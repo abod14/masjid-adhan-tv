@@ -54,6 +54,9 @@ object T {
         "p_12" to "12 ساعة", "p_24" to "24 ساعة",
         "p_lang" to "اللغة",
         "p_save" to "حفظ",
+        "s_city" to "المدينة وطريقة الحساب",
+        "s_look" to "الشكل والخلفية",
+        "s_adj" to "تصحيح الأوقات والتاريخ",
         "p_note" to "التطبيق يعمل على ساعة التلفزيون؛ تأكد أن تاريخه ووقته مضبوطان."
     )
 
@@ -108,6 +111,9 @@ object T {
         "p_12" to "12 hours", "p_24" to "24 hours",
         "p_lang" to "Language",
         "p_save" to "Save",
+        "s_city" to "City and calculation",
+        "s_look" to "Look and background",
+        "s_adj" to "Time and date corrections",
         "p_note" to "The app uses the TV clock; make sure its date and time are correct."
     )
 

@@ -113,6 +113,7 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         sb.append(".bad{background:#7a1f1f;color:#fff;padding:12px;border-radius:8px;margin-bottom:12px;display:none;}")
         sb.append(".note{font-size:14px;color:#cdb98f;margin-top:4px;}")
         sb.append(".it{background:#2a2018;padding:12px;margin-top:6px;border-radius:8px;font-size:16px;}")
+        sb.append("details{background:#201812;border-radius:10px;margin-top:12px;padding:4px 14px 12px;}summary{font-size:18px;color:#e0b64e;padding:12px 0;cursor:pointer;}")
         sb.append(".ths{display:flex;flex-wrap:wrap;gap:10px;}.th{width:30%;text-align:center;font-size:13px;margin:0;}")
         sb.append(".th input{display:none;}.th img{width:100%;border-radius:8px;border:4px solid transparent;}.th input:checked+img{border-color:#c9a24a;}")
         sb.append("</style></head><body>")
@@ -135,7 +136,7 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
 
         sb.append("<label>" + t("p_ticker") + "</label><textarea name='ticker' rows='2' maxlength='300'>" + esc(Prefs.ticker(ctx)) + "</textarea>")
 
-        sb.append("<h2>" + t("p_city") + "</h2>")
+        sb.append("<details" + (if (Prefs.hasCity(ctx)) "" else " open") + "><summary>" + t("s_city") + "</summary>")
         sb.append("<div id='sel' class='ok'>" + esc(cityLabel) + "</div>")
         sb.append("<input id='q' type='text' placeholder='" + esc(t("p_search")) + "' oninput='s()' onkeydown='if(event.keyCode==13){return false;}'>")
         sb.append("<div id='res'></div>")
@@ -147,7 +148,7 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         for (id in Prefs.methods.keys) sb.append(opt(id, Prefs.methodLabel(lang, id), id == curMethod))
         sb.append("</select>")
 
-        sb.append("<h2>" + t("p_orient") + "</h2><select name='orient'>")
+        sb.append("</details><details><summary>" + t("s_look") + "</summary><label>" + t("p_orient") + "</label><select name='orient'>")
         val o = Prefs.orient(ctx)
         for (id in Prefs.orients) sb.append(opt(id, t("o_" + id), id == o))
         sb.append("</select>")
@@ -165,17 +166,18 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         }
         sb.append("</div>")
 
-        sb.append("<h2>" + t("p_keep") + "</h2><select name='keep'>")
+        sb.append("<label>" + t("p_clock") + "</label><select name='h12'>" + opt("1", t("p_12"), Prefs.h12(ctx)) + opt("0", t("p_24"), !Prefs.h12(ctx)) + "</select>")
+        sb.append("</details><details><summary>" + t("p_keep") + "</summary><select name='keep'>")
         val kp = Prefs.keep(ctx)
         sb.append(opt("0", t("off"), !kp))
         sb.append(opt("1", t("on"), kp))
         sb.append("</select><div class='note'>" + esc(t("p_keep_note")) + "</div>")
 
-        sb.append("<h2>" + t("p_pray") + "</h2>")
+        sb.append("</details><details><summary>" + t("p_pray") + "</summary>")
         sb.append("<label>" + t("p_praymin") + "</label><input type='number' inputmode='numeric' name='praymin' min='0' max='30' value='" + Prefs.prayMin(ctx) + "'>")
         sb.append("<label>" + t("p_praymsg") + "</label><input name='praymsg' maxlength='120' value='" + esc(Prefs.prayMsg(ctx)) + "'>")
 
-        sb.append("<h2>" + t("p_off") + "</h2><div class='g'>")
+        sb.append("</details><details><summary>" + t("s_adj") + "</summary><label>" + t("p_off") + "</label><div class='g'>")
         for (id in Prefs.offsetIds) {
             sb.append("<div><label>" + esc(T.prayer(lang, id)) + "</label><input type='number' inputmode='numeric' name='off_" + id + "' min='-60' max='60' value='" + Prefs.offset(ctx, id) + "'></div>")
         }
@@ -186,16 +188,12 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         for (v in -2..2) sb.append(opt(v.toString(), (if (v > 0) "+" else "") + v, v == ha))
         sb.append("</select>")
 
-        sb.append("<label>" + t("p_clock") + "</label><select name='h12'>")
-        val h12 = Prefs.h12(ctx)
-        sb.append(opt("1", t("p_12"), h12))
-        sb.append(opt("0", t("p_24"), !h12))
-        sb.append("</select>")
 
-        sb.append("<label>" + t("p_lang") + "</label><select name='lang2' onchange=\"location.href='/?ui='+this.value\">")
+        sb.append("</details><details><summary>" + t("p_lang") + "</summary><label>" + t("p_lang") + "</label><select name='lang2' onchange=\"location.href='/?ui='+this.value\">")
         for ((code, nm) in L.langs) sb.append(opt(code, nm, code == lang))
         sb.append("</select>")
 
+        sb.append("</details>")
         sb.append("<button class='btn' type='submit'>" + t("p_save") + "</button>")
         sb.append("</form>")
         sb.append("<div class='note'>GeoNames (CC BY 4.0)</div>")
