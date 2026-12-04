@@ -10,7 +10,7 @@ import fi.iki.elonen.NanoHTTPD.Response
 class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
 
     companion object {
-        const val PORT = 8080
+        const val PORT = 8090
     }
 
     override fun serve(session: IHTTPSession): Response {
