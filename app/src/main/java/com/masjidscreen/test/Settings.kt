@@ -256,6 +256,7 @@ object Prefs {
         // مربع "لون التصميم": يمسح اللون المختار
         for (k in listOf("col_ad", "col_iq", "col_hl")) if (v[k + "_def"] == "1") e.putString(k, "")
         v["subs"]?.let { e.putString("subs", it.take(300)) }
+        v["font"]?.let { if (Regex("[a-z]{2,10}").matches(it)) e.putString("font", it) }
         e.apply()
     }
 }

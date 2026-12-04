@@ -81,6 +81,7 @@ class MainActivity : Activity() {
     private var btnPerm: TextView? = null
     private var btnKeep: TextView? = null
     private var btnLang: TextView? = null
+    private var btnFont: TextView? = null
     private var firstBtn: TextView? = null
     private var shownUrl = ""
     private var settingsUntil = 0L
@@ -112,10 +113,6 @@ class MainActivity : Activity() {
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         try {
             startForegroundService(Intent(this, PrayerService::class.java))
-        } catch (_: Exception) {
-        }
-        try {
-            font = Typeface.createFromAsset(assets, "fonts/ReemKufi.ttf")
         } catch (_: Exception) {
         }
         root = FrameLayout(this).apply {
@@ -169,7 +166,8 @@ class MainActivity : Activity() {
     private fun rebuild() {
         lang = Prefs.lang(this)
         val id = Prefs.bg(this)
-        val key = id + "|" + Prefs.orient(this) + "|" + lang + "|" + Prefs.str(this, "col_ad") + Prefs.str(this, "col_iq")
+        font = Fonts.typeface(this)
+        val key = id + "|" + Prefs.orient(this) + "|" + lang + "|" + Fonts.current(this) + "|" + Prefs.str(this, "col_ad") + Prefs.str(this, "col_iq")
         if (key == builtKey && stage != null) return
         builtKey = key
         tickerAnim?.cancel()
@@ -921,8 +919,16 @@ class MainActivity : Activity() {
             handler.post { btnLang?.requestFocus() }
         }
         btnLang = b8
+        val b9 = btn("") {
+            val list = Fonts.ids(this)
+            val next = list[(list.indexOf(Fonts.current(this)) + 1) % list.size]
+            Prefs.saveAll(this, mapOf("font" to next))
+            rebuildKeepingPanel()
+            handler.post { btnFont?.requestFocus() }
+        }
+        btnFont = b9
         btnOrient = b2; btnBg = b3; btnPerm = b4; firstBtn = b1
-        for (b in listOf(b1, b8, b2, b3, b7, b4, b5, b6)) {
+        for (b in listOf(b1, b8, b2, b3, b9, b7, b4, b5, b6)) {
             val lp = LinearLayout.LayoutParams(if (land) 640 else 760, LinearLayout.LayoutParams.WRAP_CONTENT)
             lp.setMargins(0, 7, 0, 7)
             side.addView(b, lp)
@@ -971,6 +977,7 @@ class MainActivity : Activity() {
         permText?.text = if (ok) tr("perm_ok") else tr("perm_no")
         permText?.setTextColor(if (ok) Color.parseColor("#7CFFB2") else Color.parseColor("#FF8A80"))
         btnPerm?.visibility = if (ok) View.GONE else View.VISIBLE
+        btnFont?.text = tr("btn_font").replace("{x}", Fonts.label(lang, Fonts.current(this)))
         btnLang?.text = tr("btn_lang").replace("{x}", L.langs[Prefs.lang(this)] ?: "")
         btnKeep?.text = tr("btn_keep").replace("{x}", tr(if (Prefs.keep(this)) "on" else "off"))
         btnOrient?.text = tr("btn_orient").replace("{x}", tr("o_" + Prefs.orient(this)))

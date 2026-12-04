@@ -255,6 +255,10 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         for (id in Prefs.orients) sb.append(opt(id, t("o_" + id), id == o))
         sb.append("</select>")
 
+        sb.append("<label>" + t("p_font") + "</label><select name='font'>")
+        val fc = Fonts.current(ctx)
+        for (id in Fonts.ids(ctx)) sb.append(opt(id, Fonts.label(lang, id), id == fc))
+        sb.append("</select>")
         sb.append("<label>" + t("p_bgP") + "</label><div class='ths'>")
         val bp = Prefs.bgP(ctx)
         for (id in Designs.portraitIds) {
