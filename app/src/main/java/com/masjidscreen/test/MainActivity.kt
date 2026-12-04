@@ -168,7 +168,7 @@ class MainActivity : Activity() {
     private fun rebuild() {
         lang = Prefs.lang(this)
         val id = Prefs.bg(this)
-        val key = id + "|" + Prefs.orient(this) + "|" + lang
+        val key = id + "|" + Prefs.orient(this) + "|" + lang + "|" + Prefs.str(this, "col_ad") + Prefs.str(this, "col_iq")
         if (key == builtKey && stage != null) return
         builtKey = key
         val panelWasOpen = panel?.visibility == View.VISIBLE
@@ -205,17 +205,16 @@ class MainActivity : Activity() {
         hl = h
 
         for (k in listOf("mn", "dt", "clk", "ap", "nxl", "nxv", "nxu")) {
-            d.slots[k]?.let {
-                // اسم المسجد أكبر من التصميم الأصلي
-                val s0 = if (k == "mn") {
-                    val nh = it.h * 1.5f
-                    Slot(it.x, (it.y - (nh - it.h) / 2f).coerceAtLeast(4f), it.w, nh, it.fs * 1.5f, it.col, it.al, it.sh)
-                } else it
-                tv[k] = addText(st, s0, autoFit = true)
-            }
+            d.slots[k]?.let { tv[k] = addText(st, grow(it, growBy[k] ?: 1f), autoFit = true) }
         }
-        for (s in d.heads) heads.add(addText(st, s, autoFit = true))
+        for (s in d.heads) heads.add(addText(st, grow(s, 1.4f), autoFit = true))
         for (r in d.rows) rowViews.add(arrayOf(addText(st, r.pn, true), addText(st, r.ad, true), addText(st, r.iq, true)))
+        val ca = Prefs.color(this, "col_ad")
+        val ci = Prefs.color(this, "col_iq")
+        for (v in rowViews) {
+            if (ca != null) v[1].setTextColor(ca)
+            if (ci != null) v[2].setTextColor(ci)
+        }
 
         // شريط الإعلانات: في مكان التذييل إن وُجد وإلا أسفل الشاشة
         val mnCol = d.slots["mn"]?.col ?: Color.WHITE
@@ -228,7 +227,25 @@ class MainActivity : Activity() {
             visibility = View.GONE
         }
 
-        // شاشة أثناء الصلاة
+        // الشعار
+        val lgv = ImageView(this).apply {
+            scaleType = ImageView.ScaleType.FIT_CENTER
+            visibility = View.GONE
+        }
+        st.addView(lgv, FrameLayout.LayoutParams(10, 10, Gravity.TOP or Gravity.LEFT))
+        logoView = lgv
+
+        // صورة المعرض
+        val phv = ImageView(this).apply {
+            scaleType = ImageView.ScaleType.FIT_CENTER
+            setBackgroundColor(Color.BLACK)
+            visibility = View.GONE
+        }
+        st.addView(phv, FrameLayout.LayoutParams(d.w, d.h))
+        photoView = phv
+        reloadMedia()
+
+        // شاشة الإعلانات وأثناء الصلاة والأذكار والليل
         val pc = FrameLayout(this).apply {
             setBackgroundColor(Color.BLACK)
             visibility = View.GONE
@@ -239,6 +256,8 @@ class MainActivity : Activity() {
             typeface = font
             gravity = Gravity.CENTER
         }
+        pt.setPadding(60, 40, 60, 40)
+        pt.maxLines = 12
         pc.addView(pt, FrameLayout.LayoutParams(d.w, d.h))
         st.addView(pc, FrameLayout.LayoutParams(d.w, d.h))
         prayCover = pc
@@ -265,6 +284,15 @@ class MainActivity : Activity() {
         applyTransform()
         if (panelWasOpen || !Prefs.hasCity(this)) openSettings(keepTimer = panelWasOpen)
         tick()
+    }
+
+    // تكبير النصوص الصغيرة عن التصميم الأصلي (الطول يكبر حول نفس المنتصف)
+    private val growBy = mapOf("mn" to 1.7f, "dt" to 1.35f, "ap" to 1.3f, "nxl" to 1.4f, "nxu" to 1.35f)
+
+    private fun grow(s: Slot, f: Float): Slot {
+        if (f == 1f) return s
+        val nh = s.h * f
+        return Slot(s.x, (s.y - (nh - s.h) / 2f).coerceAtLeast(2f), s.w, nh, s.fs * f, s.col, s.al, s.sh)
     }
 
     private fun addText(parent: FrameLayout, s: Slot, autoFit: Boolean): TextView {
@@ -432,7 +460,11 @@ class MainActivity : Activity() {
             heads[2].text = tr("h_iqama")
         }
 
-        fun iqMin(id: String) = if (id == "dhuhr" && friday) Prefs.iqama(this, "jumua") else Prefs.iqama(this, id)
+        val ramadan = isRamadan(now, tz) && Prefs.bv(this, "rm_on")
+        fun iqMin(id: String): Int {
+            val k = if (id == "dhuhr" && friday) "jumua" else id
+            return if (ramadan) Prefs.rmIqama(this, k) else Prefs.iqama(this, k)
+        }
 
         for (i in today.indices) {
             if (i >= rowViews.size) break
@@ -446,27 +478,38 @@ class MainActivity : Activity() {
             for (x in v) x.alpha = a
         }
 
-        // الحالة: بين الأذان والإقامة، أو أثناء الصلاة، أو انتظار الأذان القادم
+        // ---- الحالة الآن ----
+        // cover: 0 لا شيء، 1 إعلان الأذان، 2 إعلان الإقامة، 3 أثناء الصلاة، 4 الأذكار، 5 الشاشة الليلية
         var hlIdx = -1
         var label = ""
         var target = 0L
-        var praying = false
+        var cover = 0
+        var coverText = ""
+        val prayMs = Prefs.prayMin(this) * 60000L
+        val adhkarMs = Prefs.iv(this, "adhkar") * 60000L
+        var lastEnd = 0L // نهاية آخر صلاة (لبداية الصور)
         for (i in today.indices) {
             val e = today[i]
             if (e.id == "sunrise") continue
             val q = e.timeMs + iqMin(e.id) * 60000L
             val pid = if (e.id == "dhuhr" && friday) "jumua" else e.id
+            val pname = T.prayer(lang, pid)
+            if (now >= e.timeMs) lastEnd = q + prayMs + adhkarMs
             if (now >= e.timeMs && now < q) {
-                hlIdx = i; label = tr("next_iqama").replace("{p}", T.prayer(lang, pid)); target = q
+                hlIdx = i; label = tr("next_iqama").replace("{p}", pname); target = q
+                if (now < e.timeMs + 120000L) { cover = 1; coverText = tr("adhan_now").replace("{p}", pname) }
                 break
             }
-            val pm = Prefs.prayMin(this)
-            if (pm > 0 && now >= q && now < q + pm * 60000L) {
-                praying = true
+            if (now >= q && now < q + 60000L) { cover = 2; coverText = tr("iqama_now"); break }
+            if (now >= q && now < q + prayMs) { cover = 3; coverText = Prefs.prayMsg(this); break }
+            if (now >= q + prayMs && now < q + prayMs + adhkarMs) {
+                cover = 4
+                val idx = (((now - q - prayMs) / 20000L) % adhkarList.size).toInt()
+                coverText = tr("adhkar_title") + "\n\n" + adhkarList[idx]
                 break
             }
         }
-        if (hlIdx < 0 && !praying) {
+        if (hlIdx < 0) {
             for (i in today.indices) {
                 val e = today[i]
                 if (e.id == "sunrise") continue
@@ -485,11 +528,18 @@ class MainActivity : Activity() {
             }
         }
 
-        if (hasCity && !praying) {
-            val cd = countdown(target - now).first
+        // الشاشة الليلية: بعد العشاء بمدة، وحتى قبل الفجر بمدة
+        if (cover == 0 && hasCity && Prefs.bv(this, "night") && today.size >= 6) {
+            val from = today[5].timeMs + Prefs.iv(this, "night_from") * 60000L
+            val to = today[0].timeMs - Prefs.iv(this, "night_to") * 60000L
+            val toTomorrow = tomorrowFajr - Prefs.iv(this, "night_to") * 60000L
+            if ((now >= from && now < toTomorrow) || now < to) cover = 5
+        }
+
+        if (hasCity) {
             tv["nxl"]?.text = label
-            tv["nxv"]?.text = cd
-            tv["nxu"]?.text = ""
+            tv["nxv"]?.text = countdown(target - now).first
+            tv["nxu"]?.text = if (Prefs.bv(this, "extra") && today.size >= 6) extraLine(tz, h12) else ""
         } else {
             tv["nxl"]?.text = ""
             tv["nxv"]?.text = ""
@@ -501,15 +551,18 @@ class MainActivity : Activity() {
             if (hasCity && hlIdx >= 0 && hlIdx < d.rows.size) {
                 val r = d.rows[hlIdx].r
                 val lp = h.layoutParams as FrameLayout.LayoutParams
-                if (lp.leftMargin != r.x.toInt() || lp.topMargin != r.y.toInt() || h.visibility != View.VISIBLE) {
+                val hc = Prefs.color(this, "col_hl")
+                val ck = hlIdx.toString() + "|" + hc
+                if (ck != hlKey || h.visibility != View.VISIBLE) {
+                    hlKey = ck
                     lp.width = r.w.toInt(); lp.height = r.h.toInt()
                     lp.leftMargin = r.x.toInt(); lp.topMargin = r.y.toInt()
                     lp.gravity = Gravity.TOP or Gravity.LEFT
                     h.layoutParams = lp
                     h.background = GradientDrawable().apply {
                         cornerRadius = d.curRad
-                        setColor(d.curBg)
-                        setStroke(3, d.curRing)
+                        setColor(if (hc != null) ((hc and 0x00FFFFFF) or 0x33000000) else d.curBg)
+                        setStroke(3, hc ?: d.curRing)
                     }
                     h.visibility = View.VISIBLE
                 }
@@ -518,7 +571,14 @@ class MainActivity : Activity() {
             }
         }
 
-        val tk = Prefs.ticker(this)
+        // شريط الإعلانات: الإعلان المهم (حتى تاريخه) + سطر رمضان + الشريط
+        val parts = ArrayList<String>()
+        val ann = Prefs.str(this, "ann")
+        val until = Prefs.str(this, "ann_until")
+        if (ann.isNotEmpty() && (until.isEmpty() || todayIso(now, tz) <= until)) parts.add(ann)
+        if (ramadan && Prefs.str(this, "rm_note").isNotEmpty()) parts.add(Prefs.str(this, "rm_note"))
+        if (Prefs.ticker(this).isNotEmpty()) parts.add(Prefs.ticker(this))
+        val tk = parts.joinToString("   ◆   ")
         ticker?.let {
             if (tk.isEmpty()) {
                 it.visibility = View.GONE
@@ -529,8 +589,133 @@ class MainActivity : Activity() {
             }
         }
 
-        prayCover?.visibility = if (praying && panel?.visibility != View.VISIBLE) View.VISIBLE else View.GONE
-        if (praying) prayText?.text = Prefs.prayMsg(this)
+        positionLogo()
+
+        // الصور بين الصلوات
+        var photo: java.io.File? = null
+        if (cover == 0 && hasCity && photos.isNotEmpty() && lastEnd > 0) {
+            val start = lastEnd + Prefs.iv(this, "gal_after") * 60000L
+            val stop = target - Prefs.iv(this, "gal_stop") * 60000L
+            val every = Prefs.iv(this, "gal_every") * 60000L
+            val secs = Prefs.iv(this, "gal_secs") * 1000L
+            if (label.startsWith(tr("next_adhan").substringBefore("{p}")) && now >= start && now < stop && every > 0) {
+                val k = (now - start) / every
+                if ((now - start) % every < secs) photo = photos[(k % photos.size).toInt()]
+            }
+        }
+        showPhoto(photo)
+
+        val panelOpen = panel?.visibility == View.VISIBLE
+        val pc = prayCover
+        val pt = prayText
+        if (pc != null && pt != null) {
+            if (cover == 0 || panelOpen) {
+                pc.visibility = View.GONE
+            } else {
+                pc.setBackgroundColor(if (cover == 1) Color.parseColor("#E6120d09") else Color.BLACK)
+                pt.setTextColor(
+                    when (cover) {
+                        1, 2 -> Color.parseColor("#e0b64e")
+                        4 -> Color.parseColor("#f6ecd6")
+                        else -> Color.parseColor("#8a7a60")
+                    }
+                )
+                val big = if (d.w > d.h) 110f else 96f
+                pt.setTextSize(TypedValue.COMPLEX_UNIT_PX, when (cover) { 1, 2 -> big; 4 -> big * 0.6f; else -> 54f })
+                pt.text = if (cover == 5) "" else coverText
+                pc.visibility = View.VISIBLE
+            }
+        }
+    }
+
+    private var hlKey = ""
+    private var photos: List<java.io.File> = emptyList()
+    private var photoView: ImageView? = null
+    private var shownPhoto: java.io.File? = null
+    private var logoView: ImageView? = null
+
+    private val adhkarList = listOf(
+        "أستغفر الله، أستغفر الله، أستغفر الله",
+        "اللهم أنت السلام ومنك السلام، تباركت يا ذا الجلال والإكرام",
+        "لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير",
+        "اللهم لا مانع لما أعطيت، ولا معطي لما منعت، ولا ينفع ذا الجد منك الجد",
+        "سبحان الله ٣٣ — الحمد لله ٣٣ — الله أكبر ٣٣",
+        "اللهم أعني على ذكرك وشكرك وحسن عبادتك"
+    )
+
+    private fun todayIso(now: Long, tz: TimeZone): String {
+        val c = Calendar.getInstance(tz)
+        c.timeInMillis = now
+        return String.format(Locale.US, "%04d-%02d-%02d", c.get(Calendar.YEAR), c.get(Calendar.MONTH) + 1, c.get(Calendar.DAY_OF_MONTH))
+    }
+
+    private fun isRamadan(now: Long, tz: TimeZone): Boolean {
+        return try {
+            val ld = Instant.ofEpochMilli(now).atZone(ZoneId.of(tz.id)).toLocalDate().plusDays(Prefs.hijriAdj(this).toLong())
+            HijrahChronology.INSTANCE.date(ld).get(ChronoField.MONTH_OF_YEAR) == 9
+        } catch (_: Exception) {
+            false
+        }
+    }
+
+    // الضحى بعد الشروق بربع ساعة، والثلث الأخير من الليل بين المغرب والفجر التالي
+    private fun extraLine(tz: TimeZone, h12: Boolean): String {
+        val duha = today[1].timeMs + 15 * 60000L
+        val night = tomorrowFajr - today[4].timeMs
+        val third = today[4].timeMs + night * 2 / 3
+        return tr("duha") + " " + fmtTime(duha, tz, h12) + "     |     " + tr("third") + " " + fmtTime(third, tz, h12)
+    }
+
+    private fun showPhoto(f: java.io.File?) {
+        val v = photoView ?: return
+        if (f == null) {
+            if (v.visibility != View.GONE) {
+                v.visibility = View.GONE
+                v.setImageBitmap(null)
+                shownPhoto = null
+            }
+            return
+        }
+        if (f != shownPhoto) {
+            val d = design ?: return
+            v.setImageBitmap(Media.load(f, maxOf(d.w, d.h)))
+            shownPhoto = f
+        }
+        v.visibility = View.VISIBLE
+    }
+
+    private fun reloadMedia() {
+        photos = Media.photos(this)
+        shownPhoto = null
+        val lv = logoView ?: return
+        val lf = Media.logoFile(this)
+        if (lf.isFile) {
+            lv.setImageBitmap(Media.load(lf, 400))
+            lv.visibility = View.VISIBLE
+        } else {
+            lv.setImageBitmap(null)
+            lv.visibility = View.GONE
+        }
+    }
+
+    // الشعار بجانب اسم المسجد (على يمين الاسم)
+    private fun positionLogo() {
+        val lv = logoView ?: return
+        val t = tv["mn"] ?: return
+        if (lv.visibility != View.VISIBLE) return
+        val lp0 = t.layoutParams as FrameLayout.LayoutParams
+        val tw = t.paint.measureText(t.text.toString()).coerceAtMost(lp0.width.toFloat())
+        val size = (lp0.height * 1.1f).toInt()
+        val cx = lp0.leftMargin + lp0.width / 2f
+        val x = (cx + tw / 2f + 24f).toInt().coerceAtMost((design?.w ?: 1080) - size - 10)
+        val lp = lv.layoutParams as FrameLayout.LayoutParams
+        if (lp.leftMargin != x || lp.width != size) {
+            lp.width = size; lp.height = size
+            lp.leftMargin = x
+            lp.topMargin = lp0.topMargin + (lp0.height - size) / 2
+            lp.gravity = Gravity.TOP or Gravity.LEFT
+            lv.layoutParams = lp
+        }
     }
 
     // ---------------- الإعدادات ----------------
@@ -747,6 +932,8 @@ class MainActivity : Activity() {
     // حفظ من الجوال: رجوع فوري لشاشة المسجد
     private fun onPhoneSaved(cityChanged: Boolean) {
         rebuild()
+        reloadMedia()
+        hlKey = ""
         if (Prefs.hasCity(this)) closeSettings()
         cacheKey = ""
         if (cityChanged) showNotice(tr("time_note"))

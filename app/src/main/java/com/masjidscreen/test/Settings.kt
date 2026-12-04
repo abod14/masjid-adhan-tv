@@ -142,6 +142,72 @@ object Prefs {
     // وضع شاشة المسجد الدائم: يرجع التطبيق بعد 30 ثانية إذا خرج أحد منه (يفعّله صاحب الجهاز بنفسه)
     fun keep(c: Context): Boolean = p(c).getBoolean("keep", false)
 
+
+    // ---- إعدادات عامة بالمفتاح ----
+    fun int(c: Context, k: String, def: Int): Int = p(c).getInt(k, def)
+    fun str(c: Context, k: String, def: String = ""): String = p(c).getString(k, def) ?: def
+    fun bool(c: Context, k: String, def: Boolean): Boolean = p(c).getBoolean(k, def)
+    fun has(c: Context, k: String): Boolean = p(c).contains(k)
+
+    // حدود الأرقام: المفتاح -> (أقل، أكثر، الافتراضي)
+    val ints = linkedMapOf(
+        "gal_after" to Triple(0, 60, 5),
+        "gal_every" to Triple(1, 60, 5),
+        "gal_secs" to Triple(5, 120, 15),
+        "gal_stop" to Triple(0, 60, 10),
+        "adhkar" to Triple(0, 15, 5),
+        "night_from" to Triple(0, 300, 60),
+        "night_to" to Triple(0, 300, 30)
+    )
+    val bools = linkedMapOf("night" to false, "rm_on" to true, "extra" to true)
+
+    fun iv(c: Context, k: String): Int = p(c).getInt(k, ints[k]?.third ?: 0)
+    fun bv(c: Context, k: String): Boolean = p(c).getBoolean(k, bools[k] ?: false)
+
+    // إقامة رمضان: إذا لم تُضبط تأخذ إقامة الأيام العادية
+    fun rmIqama(c: Context, id: String): Int = p(c).getInt("rm_iq_" + id, iqama(c, id))
+
+    // ألوان اختيارية فوق ألوان التصميم ("" = لون التصميم)
+    fun color(c: Context, k: String): Int? {
+        val v = p(c).getString(k, "") ?: ""
+        if (!Regex("#[0-9a-fA-F]{6}").matches(v)) return null
+        return try { android.graphics.Color.parseColor(v) } catch (_: Exception) { null }
+    }
+
+    // الشاشات الفرعية: عناوين IP، واحد في كل سطر
+    fun subs(c: Context): List<String> =
+        (p(c).getString("subs", "") ?: "").split('\n', ',', ' ').map { it.trim() }
+            .filter { Regex("\\d{1,3}(\\.\\d{1,3}){3}").matches(it) }.distinct().take(10)
+
+    // نقل الإعدادات للشاشات الفرعية (بدون الاتجاه والخلفية وقائمة الشاشات)
+    private val noSync = setOf("orient", "bgP", "bgL", "subs")
+
+    fun export(c: Context): org.json.JSONObject {
+        val o = org.json.JSONObject()
+        for ((k, v) in p(c).all) {
+            if (k in noSync || v == null) continue
+            when (v) {
+                is Int, is Boolean, is String -> o.put(k, v)
+            }
+        }
+        return o
+    }
+
+    fun import(c: Context, o: org.json.JSONObject) {
+        val e = p(c).edit()
+        val iter = o.keys()
+        while (iter.hasNext()) {
+            val k = iter.next()
+            if (k in noSync) continue
+            when (val v = o.get(k)) {
+                is Int -> e.putInt(k, v)
+                is Boolean -> e.putBoolean(k, v)
+                is String -> e.putString(k, v.take(400))
+            }
+        }
+        e.apply()
+    }
+
     fun reset(c: Context) {
         p(c).edit().clear().apply()
     }
@@ -179,6 +245,18 @@ object Prefs {
         for (id in offsetIds) putInt(e, v, "off_" + id, -60, 60)
         putInt(e, v, "hadj", -2, 2)
         putInt(e, v, "praymin", 0, 30)
+        for ((k, r) in ints) putInt(e, v, k, r.first, r.second)
+        for (k in bools.keys) v[k]?.let { e.putBoolean(k, it == "1") }
+        for (id in defaultIqama.keys) putInt(e, v, "rm_iq_" + id, 0, 120)
+        v["ann"]?.let { e.putString("ann", it.replace('\n', ' ').trim().take(300)) }
+        v["ann_until"]?.let { if (it.isEmpty() || Regex("\\d{4}-\\d{2}-\\d{2}").matches(it)) e.putString("ann_until", it) }
+        v["rm_note"]?.let { e.putString("rm_note", it.replace('\n', ' ').trim().take(200)) }
+        for (k in listOf("col_ad", "col_iq", "col_hl")) {
+            v[k]?.let { if (it.isEmpty() || Regex("#[0-9a-fA-F]{6}").matches(it)) e.putString(k, it) }
+        }
+        // مربع "لون التصميم": يمسح اللون المختار
+        for (k in listOf("col_ad", "col_iq", "col_hl")) if (v[k + "_def"] == "1") e.putString(k, "")
+        v["subs"]?.let { e.putString("subs", it.take(300)) }
         e.apply()
     }
 }
