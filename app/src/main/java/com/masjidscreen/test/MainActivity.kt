@@ -479,10 +479,10 @@ class MainActivity : Activity() {
         }
 
         if (hasCity && !praying) {
-            val (cd, unit) = countdown(target - now)
+            val cd = countdown(target - now).first
             tv["nxl"]?.text = label
             tv["nxv"]?.text = cd
-            tv["nxu"]?.text = unit
+            tv["nxu"]?.text = ""
         } else {
             tv["nxl"]?.text = ""
             tv["nxv"]?.text = ""
