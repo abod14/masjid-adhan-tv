@@ -34,6 +34,17 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
                     redirect("/?saved=1" + (if (cityChanged) "&city=1" else ""))
                 }
                 uri == "/search" -> json(search(p["q"] ?: ""))
+                uri == "/savecity" -> {
+                    val m = HashMap<String, String>()
+                    for (k in listOf("c_name", "c_ar", "c_cc", "c_lat", "c_lng", "c_tz")) p[k]?.let { m[k] = it }
+                    Prefs.saveAll(ctx, m)
+                    try {
+                        Bus.onSaved?.invoke(true)
+                    } catch (_: Exception) {
+                    }
+                    Sync.push(ctx)
+                    json(if (Prefs.hasCity(ctx)) "{\"ok\":true}" else "{\"ok\":false}")
+                }
                 // صور المعرض والشعار
                 uri == "/upload" -> {
                     var n = 0
@@ -181,7 +192,7 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         if (saved) sb.append("<div class='ok'>" + t("p_saved") + (if (cityChanged) "<br>" + esc(t("time_note")).replace("\n", "<br>") else "") + "</div>")
         sb.append("<div id='tb' class='bad'></div>")
 
-        sb.append("<form action='/save' method='post'>")
+        sb.append("<form action='/save' method='post' novalidate>")
         sb.append("<input type='hidden' name='lang' value='" + lang + "'>")
 
         sb.append("<label>" + t("p_name") + "</label><input name='name' maxlength='60' value='" + esc(Prefs.name(ctx)) + "'>")
@@ -343,7 +354,10 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         sb.append("document.getElementById('c_cc').value=x.cc;document.getElementById('c_lat').value=x.lat;")
         sb.append("document.getElementById('c_lng').value=x.lng;document.getElementById('c_tz').value=x.tz;")
         sb.append("document.getElementById('sel').innerText='✓ '+((AR&&x.ar)?x.ar:x.n)+' - '+x.cn;")
-        sb.append("document.getElementById('res').innerHTML='';document.getElementById('q').value='';}")
+        sb.append("document.getElementById('res').innerHTML='';document.getElementById('q').value='';")
+        // حفظ المدينة فورًا بدون انتظار زر الحفظ
+        sb.append("var b=new URLSearchParams();b.append('c_name',x.n);b.append('c_ar',x.ar);b.append('c_cc',x.cc);b.append('c_lat',x.lat);b.append('c_lng',x.lng);b.append('c_tz',x.tz);")
+        sb.append("fetch('/savecity',{method:'POST',body:b}).then(function(r){return r.text();}).then(function(){document.getElementById('sel').innerText='✓ '+((AR&&x.ar)?x.ar:x.n)+' - '+x.cn+' — " + t("p_city_saved").replace("'", "") + "';});}")
         sb.append("</script></body></html>")
         return sb.toString()
     }
