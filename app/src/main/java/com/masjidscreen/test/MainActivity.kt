@@ -171,6 +171,7 @@ class MainActivity : Activity() {
         val key = id + "|" + Prefs.orient(this) + "|" + lang + "|" + Prefs.str(this, "col_ad") + Prefs.str(this, "col_iq")
         if (key == builtKey && stage != null) return
         builtKey = key
+        tickerAnim?.cancel()
         val panelWasOpen = panel?.visibility == View.VISIBLE
         root.removeAllViews()
         tv.clear(); heads.clear(); rowViews.clear()
@@ -216,16 +217,31 @@ class MainActivity : Activity() {
             if (ci != null) v[2].setTextColor(ci)
         }
 
-        // شريط الإعلانات: في مكان التذييل إن وُجد وإلا أسفل الشاشة
-        val mnCol = d.slots["mn"]?.col ?: Color.WHITE
-        val fs = d.slots["foot"] ?: Slot(30f, d.h - 62f, d.w - 60f, 56f, 32f, mnCol, "center", true)
-        ticker = addText(st, fs, autoFit = false).apply {
-            setSingleLine(true)
-            ellipsize = TextUtils.TruncateAt.MARQUEE
-            marqueeRepeatLimit = -1
-            isSelected = true
+        // شريط الإعلانات: شريط متحرك أسفل الشاشة بخلفية داكنة
+        val bandH = if (d.w > d.h) 84 else 96
+        val band = FrameLayout(this).apply {
+            clipChildren = true
+            background = GradientDrawable().apply {
+                setColor(Color.parseColor("#E6120d09"))
+                setStroke(3, Color.parseColor("#c9a24a"))
+            }
             visibility = View.GONE
         }
+        st.addView(band, FrameLayout.LayoutParams(d.w + 6, bandH, Gravity.TOP or Gravity.LEFT).apply {
+            leftMargin = -3
+            topMargin = d.h - bandH
+        })
+        ticker = TextView(this).apply {
+            typeface = font
+            setTextColor(Color.WHITE)
+            setTextSize(TypedValue.COMPLEX_UNIT_PX, bandH * 0.52f)
+            setSingleLine(true)
+            includeFontPadding = false
+            gravity = Gravity.CENTER_VERTICAL
+        }
+        band.addView(ticker, FrameLayout.LayoutParams(FrameLayout.LayoutParams.WRAP_CONTENT, bandH, Gravity.TOP or Gravity.LEFT))
+        tickerBand = band
+        tickerText = ""
 
         // الشعار
         val lgv = ImageView(this).apply {
@@ -579,15 +595,7 @@ class MainActivity : Activity() {
         if (ramadan && Prefs.str(this, "rm_note").isNotEmpty()) parts.add(Prefs.str(this, "rm_note"))
         if (Prefs.ticker(this).isNotEmpty()) parts.add(Prefs.ticker(this))
         val tk = parts.joinToString("   ◆   ")
-        ticker?.let {
-            if (tk.isEmpty()) {
-                it.visibility = View.GONE
-            } else {
-                if (it.text.toString() != tk) it.text = tk
-                it.visibility = View.VISIBLE
-                it.isSelected = true
-            }
-        }
+        setTicker(tk)
 
         positionLogo()
 
@@ -629,6 +637,38 @@ class MainActivity : Activity() {
     }
 
     private var hlKey = ""
+    private var tickerBand: FrameLayout? = null
+    private var tickerText = ""
+    private var tickerAnim: android.animation.ValueAnimator? = null
+
+    // يتحرك النص من اليسار إلى اليمين (اتجاه القراءة العربية) ويتكرر
+    private fun setTicker(tk: String) {
+        val band = tickerBand ?: return
+        val t = ticker ?: return
+        if (tk == tickerText) return
+        tickerText = tk
+        tickerAnim?.cancel()
+        if (tk.isEmpty()) {
+            band.visibility = View.GONE
+            return
+        }
+        band.visibility = View.VISIBLE
+        t.text = tk
+        val bw = (design?.w ?: 1920).toFloat()
+        val tw = t.paint.measureText(tk) + 40f
+        t.layoutParams = (t.layoutParams as FrameLayout.LayoutParams).apply { width = tw.toInt() }
+        val rtl = L.isRtl(lang)
+        val from = if (rtl) -tw else bw
+        val to = if (rtl) bw else -tw
+        val speed = 110f // بكسل في الثانية
+        tickerAnim = android.animation.ValueAnimator.ofFloat(from, to).apply {
+            duration = ((bw + tw) / speed * 1000f).toLong()
+            repeatCount = android.animation.ValueAnimator.INFINITE
+            interpolator = android.view.animation.LinearInterpolator()
+            addUpdateListener { t.translationX = it.animatedValue as Float }
+            start()
+        }
+    }
     private var photos: List<java.io.File> = emptyList()
     private var photoView: ImageView? = null
     private var shownPhoto: java.io.File? = null
