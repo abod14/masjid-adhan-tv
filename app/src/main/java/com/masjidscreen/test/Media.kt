@@ -7,6 +7,10 @@ import java.io.File
 
 // صور المعرض وشعار المسجد: محفوظة داخل التلفزيون فقط
 object Media {
+    // يزيد مع كل تغيير في الصور أو الشعار، فتعيد الشاشة تحميلها
+    @Volatile
+    var version = 0
+
     const val MAX_PHOTOS = 30
     const val MAX_BYTES = 15L * 1024 * 1024
 
@@ -23,12 +27,14 @@ object Media {
         if (photos(c).size >= MAX_PHOTOS || tmp.length() > MAX_BYTES || !isImage(tmp)) return false
         val dst = File(galDir(c), "p" + System.currentTimeMillis() + "_" + (100..999).random() + ".img")
         tmp.copyTo(dst, overwrite = true)
+        version++
         return true
     }
 
     fun setLogo(c: Context, tmp: File): Boolean {
         if (tmp.length() > MAX_BYTES || !isImage(tmp)) return false
         tmp.copyTo(logoFile(c), overwrite = true)
+        version++
         return true
     }
 

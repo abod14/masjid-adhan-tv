@@ -67,11 +67,13 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
                 uri == "/gdel" -> {
                     val n = p["f"] ?: ""
                     if (Media.safeName(n)) java.io.File(Media.galDir(ctx), n).delete()
+                    Media.version++
                     notifySaved()
                     redirect("/#gal")
                 }
                 uri == "/logodel" -> {
                     Media.logoFile(ctx).delete()
+                    Media.version++
                     notifySaved()
                     redirect("/#gal")
                 }
@@ -234,6 +236,7 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         sb.append("</div>")
 
         sb.append("<label>" + t("p_ticker") + "</label><textarea name='ticker' rows='2' maxlength='300'>" + esc(Prefs.ticker(ctx)) + "</textarea>")
+        sb.append("<label>" + t("p_ann_until") + "</label><input type='date' name='ann_until' value='" + esc(Prefs.str(ctx, "ann_until")) + "'><div class='note'>" + t("p_until_note") + "</div>")
 
         sb.append("<details" + (if (Prefs.hasCity(ctx)) "" else " open") + "><summary>" + t("s_city") + "</summary>")
         sb.append("<div id='sel' class='ok'>" + esc(cityLabel) + "</div>")
@@ -300,8 +303,6 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         sb.append(saveBtn + "</details><details><summary>" + t("s_adhkar") + "</summary>")
         num("adhkar", t("p_adhkar"))
         yesno("extra", t("p_extra"))
-        sb.append("<label>" + t("p_ann") + "</label><textarea name='ann' rows='2' maxlength='300'>" + esc(Prefs.str(ctx, "ann")) + "</textarea>")
-        sb.append("<label>" + t("p_ann_until") + "</label><input type='date' name='ann_until' value='" + esc(Prefs.str(ctx, "ann_until")) + "'>")
 
         // الصور والشعار
         sb.append(saveBtn + "</details><details id='gal'" + (if (up != null) " open" else "") + "><summary>" + t("s_gal") + "</summary>")
@@ -385,11 +386,12 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         sb.append("var b=new URLSearchParams();b.append('c_name',x.n);b.append('c_ar',x.ar);b.append('c_cc',x.cc);b.append('c_lat',x.lat);b.append('c_lng',x.lng);b.append('c_tz',x.tz);")
         sb.append("fetch('/savecity',{method:'POST',body:b}).then(function(r){return r.text();}).then(function(){document.getElementById('sel').innerText='✓ '+((AR&&x.ar)?x.ar:x.n)+' - '+x.cn+' — " + t("p_city_saved").replace("'", "") + "';});}")
         sb.append("function up(id,url){var fs=document.getElementById(id).files;var st=document.getElementById('ust');if(!fs||!fs.length){return;}var i=0;")
+        sb.append("var fm=document.querySelector('form');fetch('/save',{method:'POST',body:new URLSearchParams(new FormData(fm))}).then(function(){one();}).catch(function(){one();});")
         sb.append("function one(){if(i>=fs.length){location.href='/?up='+fs.length+'#gal';return;}st.innerText=(i+1)+' / '+fs.length+' ...';")
         sb.append("var img=new Image();var u=URL.createObjectURL(fs[i]);img.onload=function(){var m=1920,w=img.naturalWidth,h=img.naturalHeight,k=Math.min(1,m/Math.max(w,h));")
         sb.append("var c=document.createElement('canvas');c.width=Math.round(w*k);c.height=Math.round(h*k);c.getContext('2d').drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(u);")
         sb.append("c.toBlob(function(b){fetch(url,{method:'POST',headers:{'Content-Type':'image/jpeg'},body:b}).then(function(r){return r.text();}).then(function(){i++;one();}).catch(function(e){st.innerText='خطأ: '+e;});},'image/jpeg',0.85);};")
-        sb.append("img.onerror=function(){st.innerText='?';i++;one();};img.src=u;}one();}")
+        sb.append("img.onerror=function(){st.innerText='?';i++;one();};img.src=u;}}")
         sb.append("</script></body></html>")
         return sb.toString()
     }

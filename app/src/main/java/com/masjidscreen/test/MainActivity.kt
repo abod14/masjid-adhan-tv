@@ -459,6 +459,7 @@ class MainActivity : Activity() {
             cacheKey = key
             today = PrayerCalc.forDay(city, now) { Prefs.offset(this, it) }
             tomorrowFajr = PrayerCalc.forDay(city, now + 86400000L) { Prefs.offset(this, it) }[0].timeMs
+            yIsha = PrayerCalc.forDay(city, now - 86400000L) { Prefs.offset(this, it) }[5].timeMs
         }
 
         val c = Calendar.getInstance(tz)
@@ -597,15 +598,23 @@ class MainActivity : Activity() {
 
         // شريط الإعلانات: الإعلان المهم (حتى تاريخه) + سطر رمضان + الشريط
         val parts = ArrayList<String>()
-        val ann = Prefs.str(this, "ann")
         val until = Prefs.str(this, "ann_until")
-        if (ann.isNotEmpty() && (until.isEmpty() || todayIso(now, tz) <= until)) parts.add(ann)
         if (ramadan && Prefs.str(this, "rm_note").isNotEmpty()) parts.add(Prefs.str(this, "rm_note"))
-        if (Prefs.ticker(this).isNotEmpty()) parts.add(Prefs.ticker(this))
+        if (Prefs.ticker(this).isNotEmpty() && (until.isEmpty() || todayIso(now, tz) <= until)) parts.add(Prefs.ticker(this))
         val tk = parts.joinToString("   ◆   ")
         setTicker(tk)
 
-        positionLogo()
+        // صور أو شعار جديد من الجوال
+        if (Media.version != mediaSeen) {
+            mediaSeen = Media.version
+            reloadMedia()
+        }
+        try {
+            positionLogo()
+        } catch (_: Exception) {
+        }
+        // بعد منتصف الليل وقبل الفجر: آخر صلاة هي عشاء الأمس
+        if (lastEnd == 0L && yIsha > 0) lastEnd = yIsha + iqMin("isha") * 60000L + prayMs + adhkarMs
 
         // الصور بين الصلوات
         var photo: java.io.File? = null
@@ -647,6 +656,8 @@ class MainActivity : Activity() {
     }
 
     private var hlKey = ""
+    private var yIsha = 0L
+    private var mediaSeen = -1
     private var tickerBand: FrameLayout? = null
     private var tickerText = ""
     private var tickerAnim: android.animation.ValueAnimator? = null
