@@ -165,6 +165,12 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         }
         sb.append("</div>")
 
+        sb.append("<h2>" + t("p_keep") + "</h2><select name='keep'>")
+        val kp = Prefs.keep(ctx)
+        sb.append(opt("0", t("off"), !kp))
+        sb.append(opt("1", t("on"), kp))
+        sb.append("</select><div class='note'>" + esc(t("p_keep_note")) + "</div>")
+
         sb.append("<h2>" + t("p_pray") + "</h2>")
         sb.append("<label>" + t("p_praymin") + "</label><input type='number' inputmode='numeric' name='praymin' min='0' max='30' value='" + Prefs.prayMin(ctx) + "'>")
         sb.append("<label>" + t("p_praymsg") + "</label><input name='praymsg' maxlength='120' value='" + esc(Prefs.prayMsg(ctx)) + "'>")

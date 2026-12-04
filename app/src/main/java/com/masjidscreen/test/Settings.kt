@@ -139,6 +139,9 @@ object Prefs {
 
     fun h12(c: Context): Boolean = p(c).getBoolean("h12", true)
 
+    // وضع شاشة المسجد الدائم: يرجع التطبيق بعد 30 ثانية إذا خرج أحد منه (يفعّله صاحب الجهاز بنفسه)
+    fun keep(c: Context): Boolean = p(c).getBoolean("keep", false)
+
     fun reset(c: Context) {
         p(c).edit().clear().apply()
     }
@@ -171,6 +174,7 @@ object Prefs {
         v["ticker"]?.let { e.putString("ticker", it.replace('\n', ' ').trim().take(300)) }
         v["praymsg"]?.let { e.putString("praymsg", it.trim().take(120)) }
         v["h12"]?.let { e.putBoolean("h12", it == "1") }
+        v["keep"]?.let { e.putBoolean("keep", it == "1") }
         for (id in defaultIqama.keys) putInt(e, v, "iq_" + id, 0, 120)
         for (id in offsetIds) putInt(e, v, "off_" + id, -60, 60)
         putInt(e, v, "hadj", -2, 2)

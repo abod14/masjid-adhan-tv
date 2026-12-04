@@ -79,6 +79,7 @@ class MainActivity : Activity() {
     private var btnOrient: TextView? = null
     private var btnBg: TextView? = null
     private var btnPerm: TextView? = null
+    private var btnKeep: TextView? = null
     private var firstBtn: TextView? = null
     private var shownUrl = ""
     private var settingsUntil = 0L
@@ -619,8 +620,13 @@ class MainActivity : Activity() {
         val b4 = btn(tr("btn_perm")) { openPermission() }
         val b5 = btn(tr("btn_reset")) { askReset() }
         val b6 = btn(tr("btn_back")) { if (Prefs.hasCity(this)) closeSettings() }
+        val b7 = btn("") {
+            Prefs.saveAll(this, mapOf("keep" to (if (Prefs.keep(this)) "0" else "1")))
+            refreshPanel()
+        }
+        btnKeep = b7
         btnOrient = b2; btnBg = b3; btnPerm = b4; firstBtn = b1
-        for (b in listOf(b1, b2, b3, b4, b5, b6)) {
+        for (b in listOf(b1, b2, b3, b7, b4, b5, b6)) {
             val lp = LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT)
             lp.setMargins(10, 10, 10, 10)
             row.addView(b, lp)
@@ -666,6 +672,7 @@ class MainActivity : Activity() {
         permText?.text = if (ok) tr("perm_ok") else tr("perm_no")
         permText?.setTextColor(if (ok) Color.parseColor("#7CFFB2") else Color.parseColor("#FF8A80"))
         btnPerm?.visibility = if (ok) View.GONE else View.VISIBLE
+        btnKeep?.text = tr("btn_keep").replace("{x}", tr(if (Prefs.keep(this)) "on" else "off"))
         btnOrient?.text = tr("btn_orient").replace("{x}", tr("o_" + Prefs.orient(this)))
         btnBg?.text = tr("btn_bg").replace("{x}", Designs.label(lang, Prefs.bg(this)))
     }

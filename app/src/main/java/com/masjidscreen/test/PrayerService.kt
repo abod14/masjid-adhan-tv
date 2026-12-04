@@ -33,11 +33,14 @@ class PrayerService : Service() {
     private var server: SetupServer? = null
     private var away = 0
     private var threshold = AFTER_LEAVE
+    // بعد التشغيل أو رجوع الشاشة: يفتح دائمًا. بعد الخروج: فقط إذا فُعّل الوضع الدائم
+    private var afterBoot = false
 
     private val screenOn = object : BroadcastReceiver() {
         override fun onReceive(c: Context, i: Intent) {
             away = 0
             threshold = AFTER_BOOT
+            afterBoot = true
         }
     }
 
@@ -70,6 +73,7 @@ class PrayerService : Service() {
         if (intent?.getBooleanExtra(EXTRA_BOOT, false) == true) {
             away = 0
             threshold = AFTER_BOOT
+            afterBoot = true
         }
         return START_STICKY
     }
@@ -91,6 +95,11 @@ class PrayerService : Service() {
         if (MainActivity.visible) {
             away = 0
             threshold = AFTER_LEAVE
+            afterBoot = false
+            return
+        }
+        if (!afterBoot && !Prefs.keep(this)) {
+            away = 0
             return
         }
         if (!pm.isInteractive) {
@@ -101,6 +110,7 @@ class PrayerService : Service() {
         if (away >= threshold) {
             away = 0
             threshold = AFTER_LEAVE
+            afterBoot = false
             bringBack()
         }
     }
