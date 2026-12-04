@@ -514,7 +514,7 @@ class MainActivity : Activity() {
             val pname = T.prayer(lang, pid)
             // الجمعة: لا إقامة ولا عدّاد؛ إعلان الأذان فقط، ولا صور لمدة ساعة (الخطبة والصلاة)
             if (e.id == "dhuhr" && friday) {
-                if (now >= e.timeMs) lastEnd = e.timeMs + 60 * 60000L
+                if (now >= e.timeMs) lastEnd = e.timeMs + 90 * 60000L
                 if (now >= e.timeMs && now < e.timeMs + 120000L) { cover = 1; coverText = tr("adhan_now").replace("{p}", pname); hlIdx = i; break }
                 continue
             }
@@ -609,7 +609,9 @@ class MainActivity : Activity() {
 
         // الصور بين الصلوات
         var photo: java.io.File? = null
-        if (cover == 0 && hasCity && photos.isNotEmpty() && lastEnd > 0) {
+        // الجمعة: لا صور من الفجر حتى بعد أذان الجمعة بساعة ونصف
+        val fridayBlock = friday && today.size >= 6 && now >= today[0].timeMs && now < today[2].timeMs + 90 * 60000L
+        if (cover == 0 && hasCity && photos.isNotEmpty() && lastEnd > 0 && !fridayBlock) {
             val start = lastEnd + Prefs.iv(this, "gal_after") * 60000L
             val stop = target - Prefs.iv(this, "gal_stop") * 60000L
             val every = Prefs.iv(this, "gal_every") * 60000L
