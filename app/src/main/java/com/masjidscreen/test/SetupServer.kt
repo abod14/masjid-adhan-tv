@@ -15,6 +15,9 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
 
     override fun serve(session: IHTTPSession): Response {
         return try {
+            if (session.method == NanoHTTPD.Method.POST && (session.uri == "/up1" || session.uri == "/uplogo")) {
+                return rawUpload(session)
+            }
             val files = HashMap<String, String>()
             if (session.method == NanoHTTPD.Method.POST) {
                 session.parseBody(files)
@@ -131,6 +134,31 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         return r
     }
 
+    // صورة واحدة يرسلها المتصفح بعد تصغيرها (JPEG مباشرة بدون نموذج)
+    private fun rawUpload(session: IHTTPSession): Response {
+        val len = (session.headers["content-length"] ?: "0").toLongOrNull() ?: 0L
+        if (len <= 0 || len > Media.MAX_BYTES) return json("{\"ok\":false}")
+        val tmp = java.io.File(ctx.cacheDir, "up_" + System.nanoTime() + ".jpg")
+        try {
+            val buf = ByteArray(16384)
+            var left = len
+            tmp.outputStream().use { out ->
+                val inp = session.inputStream
+                while (left > 0) {
+                    val n = inp.read(buf, 0, minOf(buf.size.toLong(), left).toInt())
+                    if (n < 0) break
+                    out.write(buf, 0, n)
+                    left -= n
+                }
+            }
+            val ok = if (session.uri == "/uplogo") Media.setLogo(ctx, tmp) else Media.addPhoto(ctx, tmp)
+            notifySaved()
+            return json(if (ok) "{\"ok\":true}" else "{\"ok\":false}")
+        } finally {
+            tmp.delete()
+        }
+    }
+
     private fun notifySaved() {
         try {
             Bus.onSaved?.invoke(false)
@@ -192,6 +220,7 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         if (saved) sb.append("<div class='ok'>" + t("p_saved") + (if (cityChanged) "<br>" + esc(t("time_note")).replace("\n", "<br>") else "") + "</div>")
         sb.append("<div id='tb' class='bad'></div>")
 
+        val saveBtn = "<button type='submit' class='mini'>" + t("p_save") + "</button>"
         sb.append("<form action='/save' method='post' novalidate>")
         sb.append("<input type='hidden' name='lang' value='" + lang + "'>")
 
@@ -218,7 +247,7 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         for (id in Prefs.methods.keys) sb.append(opt(id, Prefs.methodLabel(lang, id), id == curMethod))
         sb.append("</select>")
 
-        sb.append("</details><details><summary>" + t("s_look") + "</summary><label>" + t("p_orient") + "</label><select name='orient'>")
+        sb.append(saveBtn + "</details><details><summary>" + t("s_look") + "</summary><label>" + t("p_orient") + "</label><select name='orient'>")
         val o = Prefs.orient(ctx)
         for (id in Prefs.orients) sb.append(opt(id, t("o_" + id), id == o))
         sb.append("</select>")
@@ -237,17 +266,17 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         sb.append("</div>")
 
         sb.append("<label>" + t("p_clock") + "</label><select name='h12'>" + opt("1", t("p_12"), Prefs.h12(ctx)) + opt("0", t("p_24"), !Prefs.h12(ctx)) + "</select>")
-        sb.append("</details><details><summary>" + t("p_keep") + "</summary><select name='keep'>")
+        sb.append(saveBtn + "</details><details><summary>" + t("p_keep") + "</summary><select name='keep'>")
         val kp = Prefs.keep(ctx)
         sb.append(opt("0", t("off"), !kp))
         sb.append(opt("1", t("on"), kp))
         sb.append("</select><div class='note'>" + esc(t("p_keep_note")) + "</div>")
 
-        sb.append("</details><details><summary>" + t("p_pray") + "</summary>")
+        sb.append(saveBtn + "</details><details><summary>" + t("p_pray") + "</summary>")
         sb.append("<label>" + t("p_praymin") + "</label><input type='number' inputmode='numeric' name='praymin' min='0' max='30' value='" + Prefs.prayMin(ctx) + "'>")
         sb.append("<label>" + t("p_praymsg") + "</label><input name='praymsg' maxlength='120' value='" + esc(Prefs.prayMsg(ctx)) + "'>")
 
-        sb.append("</details><details><summary>" + t("s_adj") + "</summary><label>" + t("p_off") + "</label><div class='g'>")
+        sb.append(saveBtn + "</details><details><summary>" + t("s_adj") + "</summary><label>" + t("p_off") + "</label><div class='g'>")
         for (id in Prefs.offsetIds) {
             sb.append("<div><label>" + esc(T.prayer(lang, id)) + "</label><input type='number' inputmode='numeric' name='off_" + id + "' min='-60' max='60' value='" + Prefs.offset(ctx, id) + "'></div>")
         }
@@ -268,21 +297,20 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
             val v = Prefs.bv(ctx, k)
             sb.append("<label>" + label + "</label><select name='" + k + "'>" + opt("1", t("on"), v) + opt("0", t("off"), !v) + "</select>")
         }
-        sb.append("</details><details><summary>" + t("s_adhkar") + "</summary>")
+        sb.append(saveBtn + "</details><details><summary>" + t("s_adhkar") + "</summary>")
         num("adhkar", t("p_adhkar"))
         yesno("extra", t("p_extra"))
         sb.append("<label>" + t("p_ann") + "</label><textarea name='ann' rows='2' maxlength='300'>" + esc(Prefs.str(ctx, "ann")) + "</textarea>")
         sb.append("<label>" + t("p_ann_until") + "</label><input type='date' name='ann_until' value='" + esc(Prefs.str(ctx, "ann_until")) + "'>")
 
         // الصور والشعار
-        sb.append("</details><details id='gal'" + (if (up != null) " open" else "") + "><summary>" + t("s_gal") + "</summary>")
+        sb.append(saveBtn + "</details><details id='gal'" + (if (up != null) " open" else "") + "><summary>" + t("s_gal") + "</summary>")
         sb.append("<div class='note'>" + esc(t("p_gal_note")) + "</div>")
         num("gal_after", t("p_gal_after"))
-        num("gal_every", t("p_gal_every"))
         num("gal_secs", t("p_gal_secs"))
         num("gal_stop", t("p_gal_stop"))
-        sb.append("<label>" + t("p_gal_add") + "</label><input type='file' name='img' accept='image/*' multiple form='gup'>")
-        sb.append("<button type='submit' form='gup' class='mini'>" + t("p_upload") + "</button>")
+        sb.append("<label>" + t("p_gal_add") + "</label><input type='file' id='fimg' accept='image/*' multiple>")
+        sb.append("<button type='button' class='mini' onclick=\"up('fimg','/up1')\">" + t("p_upload") + "</button><div id='ust' class='note'></div>")
         val ph = Media.photos(ctx)
         sb.append("<div class='note'>" + ph.size + " / " + Media.MAX_PHOTOS + "</div><div class='ths'>")
         for (f in ph) {
@@ -291,10 +319,10 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         sb.append("</div>")
         sb.append("<label>" + t("p_logo") + "</label>")
         if (Media.logoFile(ctx).isFile) sb.append("<img src='/logo.img?" + Media.logoFile(ctx).lastModified() + "' style='max-height:90px'><br><a class='del' href='/logodel'>" + t("p_del") + "</a>")
-        sb.append("<input type='file' name='logo' accept='image/*' form='lup'><button type='submit' form='lup' class='mini'>" + t("p_upload") + "</button>")
+        sb.append("<input type='file' id='flogo' accept='image/*'><button type='button' class='mini' onclick=\"up('flogo','/uplogo')\">" + t("p_upload") + "</button>")
 
         // الألوان
-        sb.append("</details><details><summary>" + t("s_colors") + "</summary>")
+        sb.append(saveBtn + "</details><details><summary>" + t("s_colors") + "</summary>")
         for ((k, lb) in listOf("col_ad" to t("h_adhan"), "col_iq" to t("h_iqama"), "col_hl" to t("p_col_hl"))) {
             val cv = Prefs.str(ctx, k)
             sb.append("<label>" + lb + "</label><select name='" + k + "_def'>" + opt("1", t("p_col_def"), cv.isEmpty()) + opt("0", t("p_col_mine"), cv.isNotEmpty()) + "</select>")
@@ -302,7 +330,7 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         }
 
         // رمضان
-        sb.append("</details><details><summary>" + t("s_rm") + "</summary>")
+        sb.append(saveBtn + "</details><details><summary>" + t("s_rm") + "</summary>")
         yesno("rm_on", t("p_rm_on"))
         sb.append("<label>" + t("p_iq") + "</label><div class='g'>")
         for (id in Prefs.defaultIqama.keys) {
@@ -311,26 +339,24 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         sb.append("</div><label>" + t("p_rm_note") + "</label><input name='rm_note' maxlength='200' value='" + esc(Prefs.str(ctx, "rm_note")) + "'>")
 
         // الشاشة الليلية
-        sb.append("</details><details><summary>" + t("s_night") + "</summary>")
+        sb.append(saveBtn + "</details><details><summary>" + t("s_night") + "</summary>")
         yesno("night", t("p_night"))
         num("night_from", t("p_night_from"))
         num("night_to", t("p_night_to"))
         sb.append("<div class='note'>" + esc(t("p_night_note")) + "</div>")
 
         // عدة شاشات
-        sb.append("</details><details><summary>" + t("s_subs") + "</summary>")
+        sb.append(saveBtn + "</details><details><summary>" + t("s_subs") + "</summary>")
         sb.append("<div class='note'>" + esc(t("p_subs_note")) + "</div>")
         sb.append("<textarea name='subs' rows='3' dir='ltr' placeholder='192.168.1.21'>" + esc(Prefs.str(ctx, "subs")) + "</textarea>")
 
-        sb.append("</details><details><summary>" + t("p_lang") + "</summary><label>" + t("p_lang") + "</label><select name='lang2' onchange=\"location.href='/?ui='+this.value\">")
+        sb.append(saveBtn + "</details><details><summary>" + t("p_lang") + "</summary><label>" + t("p_lang") + "</label><select name='lang2' onchange=\"location.href='/?ui='+this.value\">")
         for ((code, nm) in L.langs) sb.append(opt(code, nm, code == lang))
         sb.append("</select>")
 
-        sb.append("</details>")
-        sb.append("<button class='btn' type='submit'>" + t("p_save") + "</button>")
+        sb.append(saveBtn + "</details>")
+        sb.append("<button class='btn' type='submit'>" + t("p_apply") + "</button>")
         sb.append("</form>")
-        sb.append("<form id='gup' action='/upload' method='post' enctype='multipart/form-data'></form>")
-        sb.append("<form id='lup' action='/logo' method='post' enctype='multipart/form-data'></form>")
         sb.append("<div class='note'>GeoNames (CC BY 4.0)</div>")
 
         // فحص وقت التلفزيون مقابل وقت الجوال
@@ -358,6 +384,12 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         // حفظ المدينة فورًا بدون انتظار زر الحفظ
         sb.append("var b=new URLSearchParams();b.append('c_name',x.n);b.append('c_ar',x.ar);b.append('c_cc',x.cc);b.append('c_lat',x.lat);b.append('c_lng',x.lng);b.append('c_tz',x.tz);")
         sb.append("fetch('/savecity',{method:'POST',body:b}).then(function(r){return r.text();}).then(function(){document.getElementById('sel').innerText='✓ '+((AR&&x.ar)?x.ar:x.n)+' - '+x.cn+' — " + t("p_city_saved").replace("'", "") + "';});}")
+        sb.append("function up(id,url){var fs=document.getElementById(id).files;var st=document.getElementById('ust');if(!fs||!fs.length){return;}var i=0;")
+        sb.append("function one(){if(i>=fs.length){location.href='/?up='+fs.length+'#gal';return;}st.innerText=(i+1)+' / '+fs.length+' ...';")
+        sb.append("var img=new Image();var u=URL.createObjectURL(fs[i]);img.onload=function(){var m=1920,w=img.naturalWidth,h=img.naturalHeight,k=Math.min(1,m/Math.max(w,h));")
+        sb.append("var c=document.createElement('canvas');c.width=Math.round(w*k);c.height=Math.round(h*k);c.getContext('2d').drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(u);")
+        sb.append("c.toBlob(function(b){fetch(url,{method:'POST',headers:{'Content-Type':'image/jpeg'},body:b}).then(function(r){return r.text();}).then(function(){i++;one();}).catch(function(e){st.innerText='خطأ: '+e;});},'image/jpeg',0.85);};")
+        sb.append("img.onerror=function(){st.innerText='?';i++;one();};img.src=u;}one();}")
         sb.append("</script></body></html>")
         return sb.toString()
     }
