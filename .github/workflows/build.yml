@@ -40,12 +40,10 @@ jobs:
           cd app/src/main/assets/fonts
           G=https://raw.githubusercontent.com/google/fonts/main/ofl
           get() { curl -fsSL --retry 3 -o "$1" "$2" || { echo "skip $1"; rm -f "$1"; }; }
-          get Tajawal-Bold.ttf "$G/tajawal/Tajawal-Bold.ttf"
           get Almarai-Bold.ttf "$G/almarai/Almarai-Bold.ttf"
           get Amiri-Bold.ttf "$G/amiri/Amiri-Bold.ttf"
           get Cairo.ttf "$G/cairo/Cairo%5Bslnt%2Cwght%5D.ttf"
-          get NotoKufiArabic.ttf "$G/notokufiarabic/NotoKufiArabic%5Bwght%5D.ttf"
-          get ElMessiri.ttf "$G/elmessiri/ElMessiri%5Bwght%5D.ttf"
+          get ArefRuqaa-Bold.ttf "$G/arefruqaa/ArefRuqaa-Bold.ttf"
           ls -la
 
       - name: Build debug APK

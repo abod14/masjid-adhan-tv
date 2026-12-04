@@ -315,6 +315,7 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         num("gal_every", t("p_gal_every"))
         num("gal_secs", t("p_gal_secs"))
         num("gal_stop", t("p_gal_stop"))
+        sb.append("<div class='ok'>" + esc(t(if (Prefs.portrait(ctx)) "p_size_p" else "p_size_l")) + "</div>")
         sb.append("<label>" + t("p_gal_add") + "</label><input type='file' id='fimg' accept='image/*' multiple>")
         sb.append("<button type='button' class='mini' onclick=\"up('fimg','/up1')\">" + t("p_upload") + "</button><div id='ust' class='note'></div>")
         val ph = Media.photos(ctx)
