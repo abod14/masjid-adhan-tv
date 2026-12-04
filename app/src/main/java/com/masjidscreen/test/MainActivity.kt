@@ -625,9 +625,13 @@ class MainActivity : Activity() {
             val stop = target - Prefs.iv(this, "gal_stop") * 60000L
             val every = Prefs.iv(this, "gal_every") * 60000L
             val secs = Prefs.iv(this, "gal_secs") * 1000L
-            if (label.startsWith(tr("next_adhan").substringBefore("{p}")) && now >= start && now < stop && every > 0) {
-                val k = (now - start) / every
-                if ((now - start) % every < secs) photo = photos[(k % photos.size).toInt()]
+            // بالتناوب: الصور (كل صورة عدد ثوانٍ) ثم المواقيت، كل مرحلة نفس المدة
+            if (now >= start && now < stop && every > 0 && secs > 0) {
+                val phase = ((now - start) / every) % 2
+                if (phase == 0L) {
+                    val k = (now - start) / secs
+                    photo = photos[(k % photos.size).toInt()]
+                }
             }
         }
         showPhoto(photo)

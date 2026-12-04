@@ -308,6 +308,7 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         sb.append(saveBtn + "</details><details id='gal'" + (if (up != null) " open" else "") + "><summary>" + t("s_gal") + "</summary>")
         sb.append("<div class='note'>" + esc(t("p_gal_note")) + "</div>")
         num("gal_after", t("p_gal_after"))
+        num("gal_every", t("p_gal_every"))
         num("gal_secs", t("p_gal_secs"))
         num("gal_stop", t("p_gal_stop"))
         sb.append("<label>" + t("p_gal_add") + "</label><input type='file' id='fimg' accept='image/*' multiple>")
