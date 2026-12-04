@@ -553,9 +553,11 @@ class MainActivity : Activity() {
         this.text = text
         typeface = font
         setTextColor(Color.WHITE)
-        setTextSize(TypedValue.COMPLEX_UNIT_PX, 34f)
+        setTextSize(TypedValue.COMPLEX_UNIT_PX, 30f)
         gravity = Gravity.CENTER
-        setPadding(36, 18, 36, 18)
+        maxLines = 1
+        includeFontPadding = true
+        setPadding(24, 14, 24, 14)
         isFocusable = true
         isFocusableInTouchMode = true
         isClickable = true
@@ -588,32 +590,41 @@ class MainActivity : Activity() {
             setBackgroundColor(Color.parseColor("#F2120d09"))
             isClickable = true
         }
+        val dir = if (L.isRtl(lang)) View.LAYOUT_DIRECTION_RTL else View.LAYOUT_DIRECTION_LTR
+        // عرضي: الباركود في عمود والأزرار في عمود. طولي: كل شيء تحت بعض
+        val outer = LinearLayout(this).apply {
+            orientation = if (land) LinearLayout.HORIZONTAL else LinearLayout.VERTICAL
+            gravity = Gravity.CENTER
+            layoutDirection = dir
+        }
         val col = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER_HORIZONTAL
-            layoutDirection = if (L.isRtl(lang)) View.LAYOUT_DIRECTION_RTL else View.LAYOUT_DIRECTION_LTR
+            layoutDirection = dir
         }
-        col.addView(label(70f, "#e0b64e").apply { text = L.app(lang) })
-        col.addView(label(42f, "#ffffff").apply { text = tr("scan") })
-        col.addView(label(30f, "#cdb98f").apply { text = tr("hint") }, LinearLayout.LayoutParams(if (land) 1400 else 960, LinearLayout.LayoutParams.WRAP_CONTENT))
+        col.addView(label(66f, "#e0b64e").apply { text = L.app(lang) })
+        col.addView(label(40f, "#ffffff").apply { text = tr("scan") })
+        col.addView(label(28f, "#cdb98f").apply { text = tr("hint") }, LinearLayout.LayoutParams(if (land) 980 else 960, LinearLayout.LayoutParams.WRAP_CONTENT))
         val q = ImageView(this)
-        col.addView(q, LinearLayout.LayoutParams(if (land) 400 else 560, if (land) 400 else 560).apply { topMargin = 16 })
+        val qs = if (land) 420 else 480
+        col.addView(q, LinearLayout.LayoutParams(qs, qs).apply { topMargin = 12 })
         qrView = q
-        val u = label(if (land) 66f else 72f, "#e0b64e").apply { textDirection = View.TEXT_DIRECTION_LTR }
+        val u = label(64f, "#e0b64e").apply { textDirection = View.TEXT_DIRECTION_LTR }
         col.addView(u)
         urlText = u
-        val ct = label(30f, "#ffffff")
-        col.addView(ct)
+
+        val side = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            gravity = Gravity.CENTER_HORIZONTAL
+            layoutDirection = dir
+        }
+        val ct = label(32f, "#ffffff")
+        side.addView(ct, LinearLayout.LayoutParams(if (land) 700 else 960, LinearLayout.LayoutParams.WRAP_CONTENT))
         cityText = ct
         val pt = label(26f, "#7CFFB2")
-        col.addView(pt)
+        side.addView(pt, LinearLayout.LayoutParams(if (land) 700 else 960, LinearLayout.LayoutParams.WRAP_CONTENT))
         permText = pt
 
-        val row = LinearLayout(this).apply {
-            orientation = if (land) LinearLayout.HORIZONTAL else LinearLayout.VERTICAL
-            gravity = Gravity.CENTER
-            layoutDirection = col.layoutDirection
-        }
         val b1 = btn(tr("btn_city")) { showCityPicker() }
         val b2 = btn("") { cycleOrient() }
         val b3 = btn("") { cycleBg() }
@@ -627,12 +638,15 @@ class MainActivity : Activity() {
         btnKeep = b7
         btnOrient = b2; btnBg = b3; btnPerm = b4; firstBtn = b1
         for (b in listOf(b1, b2, b3, b7, b4, b5, b6)) {
-            val lp = LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT)
-            lp.setMargins(10, 10, 10, 10)
-            row.addView(b, lp)
+            val lp = LinearLayout.LayoutParams(if (land) 640 else 760, LinearLayout.LayoutParams.WRAP_CONTENT)
+            lp.setMargins(0, 7, 0, 7)
+            side.addView(b, lp)
         }
-        col.addView(row, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { topMargin = 14 })
-        p.addView(col, FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.CENTER))
+        outer.addView(col)
+        outer.addView(side, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply {
+            if (land) marginStart = 70 else topMargin = 20
+        })
+        p.addView(outer, FrameLayout.LayoutParams(FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.CENTER))
         st.addView(p, FrameLayout.LayoutParams(d.w, d.h))
         p.visibility = View.GONE
         panel = p
