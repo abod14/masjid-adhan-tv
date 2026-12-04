@@ -205,7 +205,14 @@ class MainActivity : Activity() {
         hl = h
 
         for (k in listOf("mn", "dt", "clk", "ap", "nxl", "nxv", "nxu")) {
-            d.slots[k]?.let { tv[k] = addText(st, it, autoFit = true) }
+            d.slots[k]?.let {
+                // اسم المسجد أكبر من التصميم الأصلي
+                val s0 = if (k == "mn") {
+                    val nh = it.h * 1.5f
+                    Slot(it.x, (it.y - (nh - it.h) / 2f).coerceAtLeast(4f), it.w, nh, it.fs * 1.5f, it.col, it.al, it.sh)
+                } else it
+                tv[k] = addText(st, s0, autoFit = true)
+            }
         }
         for (s in d.heads) heads.add(addText(st, s, autoFit = true))
         for (r in d.rows) rowViews.add(arrayOf(addText(st, r.pn, true), addText(st, r.ad, true), addText(st, r.iq, true)))
