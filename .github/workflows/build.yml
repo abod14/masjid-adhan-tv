@@ -1,0 +1,74 @@
+name: Build APK
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'docs/**'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.9
+
+      # قاعدة مدن وقرى العالم من GeoNames (CC BY 4.0): الأماكن التي يزيد سكانها عن 500
+      - name: Build cities database
+        run: |
+          mkdir -p app/src/main/assets
+          curl -fsSL --retry 4 --retry-delay 5 -o cities500.zip https://download.geonames.org/export/dump/cities500.zip
+          unzip -p cities500.zip cities500.txt | python3 scripts/build_cities.py | gzip -9 > app/src/main/assets/cities.tsv.gz
+          ls -la app/src/main/assets
+          zcat app/src/main/assets/cities.tsv.gz | wc -l
+
+      - name: Build debug APK
+        run: gradle assembleDebug --no-daemon --stacktrace
+
+      # نسخة المتجر الموقّعة (AAB) — تُبنى فقط إذا أُضيفت أسرار التوقيع
+      - name: Build signed release bundle
+        env:
+          KS_B64: ${{ secrets.UPLOAD_KEYSTORE_B64 }}
+          UPLOAD_STORE_PASSWORD: ${{ secrets.UPLOAD_STORE_PASSWORD }}
+          UPLOAD_KEY_ALIAS: ${{ secrets.UPLOAD_KEY_ALIAS }}
+          UPLOAD_KEY_PASSWORD: ${{ secrets.UPLOAD_KEY_PASSWORD }}
+        run: |
+          if [ -n "$KS_B64" ]; then
+            echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+            export UPLOAD_KEYSTORE_FILE="$RUNNER_TEMP/upload.jks"
+            gradle bundleRelease --no-daemon --stacktrace
+            cp app/build/outputs/bundle/release/app-release.aab adhan-home-tv.aab
+          else
+            echo "no signing secrets; skipping"
+          fi
+
+      - uses: actions/upload-artifact@v4
+        if: hashFiles('adhan-home-tv.aab') != ''
+        with:
+          name: adhan-home-tv-aab
+          path: adhan-home-tv.aab
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: masjid-screen-test-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
+
+      # رابط ثابت للتنزيل: releases/latest/download/app-debug.apk
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk app-debug.apk
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest app-debug.apk --title "latest" --notes "نسخة تجريبية تلقائية" --target "${{ github.sha }}"
