@@ -14,14 +14,13 @@ data class City(
 
 object Prefs {
 
-    // دقائق الإقامة الافتراضية بعد الأذان (والجمعة بعد أذان الظهر)
+    // دقائق الإقامة الافتراضية بعد الأذان (الجمعة بدون إقامة)
     val defaultIqama = linkedMapOf(
         "fajr" to 25,
         "dhuhr" to 20,
         "asr" to 20,
         "maghrib" to 10,
-        "isha" to 20,
-        "jumua" to 25
+        "isha" to 20
     )
 
     // تصحيح الدقائق (زيادة أو نقص) لكل وقت

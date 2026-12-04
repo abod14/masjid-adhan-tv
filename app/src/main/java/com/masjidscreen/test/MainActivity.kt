@@ -490,7 +490,8 @@ class MainActivity : Activity() {
             val pid = if (e.id == "dhuhr" && friday) "jumua" else e.id
             v[0].text = T.prayer(lang, pid)
             v[1].text = if (hasCity) fmtTime(e.timeMs, tz, h12) else "--:--"
-            v[2].text = if (e.id == "sunrise" || !hasCity) "—" else fmtTime(e.timeMs + iqMin(e.id) * 60000L, tz, h12)
+            val jumua = e.id == "dhuhr" && friday
+            v[2].text = if (e.id == "sunrise" || jumua || !hasCity) "—" else fmtTime(e.timeMs + iqMin(e.id) * 60000L, tz, h12)
             val a = if (e.id == "sunrise") d.sunOp else 1f
             for (x in v) x.alpha = a
         }
@@ -511,6 +512,12 @@ class MainActivity : Activity() {
             val q = e.timeMs + iqMin(e.id) * 60000L
             val pid = if (e.id == "dhuhr" && friday) "jumua" else e.id
             val pname = T.prayer(lang, pid)
+            // الجمعة: لا إقامة ولا عدّاد؛ إعلان الأذان فقط، ولا صور لمدة ساعة (الخطبة والصلاة)
+            if (e.id == "dhuhr" && friday) {
+                if (now >= e.timeMs) lastEnd = e.timeMs + 60 * 60000L
+                if (now >= e.timeMs && now < e.timeMs + 120000L) { cover = 1; coverText = tr("adhan_now").replace("{p}", pname); hlIdx = i; break }
+                continue
+            }
             if (now >= e.timeMs) lastEnd = q + prayMs + adhkarMs
             if (now >= e.timeMs && now < q) {
                 hlIdx = i; label = tr("next_iqama").replace("{p}", pname); target = q
