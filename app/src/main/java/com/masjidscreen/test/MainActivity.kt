@@ -80,6 +80,7 @@ class MainActivity : Activity() {
     private var btnBg: TextView? = null
     private var btnPerm: TextView? = null
     private var btnKeep: TextView? = null
+    private var btnLang: TextView? = null
     private var firstBtn: TextView? = null
     private var shownUrl = ""
     private var settingsUntil = 0L
@@ -868,8 +869,16 @@ class MainActivity : Activity() {
             refreshPanel()
         }
         btnKeep = b7
+        val b8 = btn("") {
+            val codes = L.langs.keys.toList()
+            val next = codes[(codes.indexOf(Prefs.lang(this)) + 1) % codes.size]
+            Prefs.saveAll(this, mapOf("lang" to next))
+            rebuildKeepingPanel()
+            handler.post { btnLang?.requestFocus() }
+        }
+        btnLang = b8
         btnOrient = b2; btnBg = b3; btnPerm = b4; firstBtn = b1
-        for (b in listOf(b1, b2, b3, b7, b4, b5, b6)) {
+        for (b in listOf(b1, b8, b2, b3, b7, b4, b5, b6)) {
             val lp = LinearLayout.LayoutParams(if (land) 640 else 760, LinearLayout.LayoutParams.WRAP_CONTENT)
             lp.setMargins(0, 7, 0, 7)
             side.addView(b, lp)
@@ -918,6 +927,7 @@ class MainActivity : Activity() {
         permText?.text = if (ok) tr("perm_ok") else tr("perm_no")
         permText?.setTextColor(if (ok) Color.parseColor("#7CFFB2") else Color.parseColor("#FF8A80"))
         btnPerm?.visibility = if (ok) View.GONE else View.VISIBLE
+        btnLang?.text = tr("btn_lang").replace("{x}", L.langs[Prefs.lang(this)] ?: "")
         btnKeep?.text = tr("btn_keep").replace("{x}", tr(if (Prefs.keep(this)) "on" else "off"))
         btnOrient?.text = tr("btn_orient").replace("{x}", tr("o_" + Prefs.orient(this)))
         btnBg?.text = tr("btn_bg").replace("{x}", Designs.label(lang, Prefs.bg(this)))
