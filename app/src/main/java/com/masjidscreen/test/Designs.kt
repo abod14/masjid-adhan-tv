@@ -1,0 +1,112 @@
+package com.masjidscreen.test
+
+import android.content.Context
+import android.graphics.Color
+import org.json.JSONObject
+
+// مكان كل نص في التصميم (بالبكسل على مقاس التصميم الأصلي)
+class Slot(
+    val x: Float, val y: Float, val w: Float, val h: Float,
+    val fs: Float, val col: Int, val al: String, val sh: Boolean
+)
+
+class RowSlots(val r: Slot, val pn: Slot, val ad: Slot, val iq: Slot)
+
+class Design(
+    val id: String,
+    val img: String?,
+    val w: Int,
+    val h: Int,
+    val slots: Map<String, Slot>,
+    val heads: List<Slot>,
+    val rows: List<RowSlots>,
+    val curBg: Int,
+    val curRing: Int,
+    val curRad: Float,
+    val sunOp: Float
+)
+
+object Designs {
+    const val DEF_P = "BG3"
+    const val DEF_L = "LBG3"
+    const val BLACK_P = "BLACKP"
+    const val BLACK_L = "BLACKL"
+
+    val portraitIds = listOf("BG3", "BG4", "BG5", "BG1", "BG2", "N1", "W1", BLACK_P)
+    val landIds = listOf("LBG3", "LBG4", "LBG5", "LBG1", "LBG2", "A", "B", "C", "D", BLACK_L)
+
+    private val namesAr = mapOf(
+        "BG1" to "رواق داكن", "BG2" to "محراب فاتح بباب ذهبي", "BG3" to "قوس مقلّم كريمي",
+        "BG4" to "الباب والنافذة", "BG5" to "صورة المسجد", "N1" to "القوس المقلّم", "W1" to "محراب أزرق فاتح",
+        "LBG1" to "رواق داكن", "LBG2" to "محراب فاتح بباب ذهبي", "LBG3" to "قوس مقلّم كريمي",
+        "LBG4" to "الباب والنافذة", "LBG5" to "صورة المسجد",
+        "A" to "تركوازي", "B" to "داكن", "C" to "كريمي", "D" to "أخضر",
+        BLACK_P to "أسود (حماية الشاشة)", BLACK_L to "أسود (حماية الشاشة)"
+    )
+    private val namesEn = mapOf(
+        "BG1" to "Dark arcade", "BG2" to "Light mihrab", "BG3" to "Striped arch",
+        "BG4" to "Door and window", "BG5" to "Mosque photo", "N1" to "Striped arch 2", "W1" to "Light blue mihrab",
+        "LBG1" to "Dark arcade", "LBG2" to "Light mihrab", "LBG3" to "Striped arch",
+        "LBG4" to "Door and window", "LBG5" to "Mosque photo",
+        "A" to "Turquoise", "B" to "Dark", "C" to "Cream", "D" to "Green",
+        BLACK_P to "Black (screen saver)", BLACK_L to "Black (screen saver)"
+    )
+
+    fun label(lang: String, id: String): String =
+        (if (lang == "ar") namesAr[id] else namesEn[id]) ?: id
+
+    private var json: JSONObject? = null
+    private val cache = HashMap<String, Design>()
+
+    private fun col(s: String): Int {
+        val n = Regex("[0-9.]+").findAll(s).map { it.value.toFloat() }.toList()
+        if (n.size < 3) return Color.WHITE
+        val a = if (n.size >= 4) (n[3] * 255f).toInt().coerceIn(0, 255) else 255
+        return Color.argb(a, n[0].toInt(), n[1].toInt(), n[2].toInt())
+    }
+
+    private fun slot(o: JSONObject): Slot = Slot(
+        o.getDouble("x").toFloat(), o.getDouble("y").toFloat(),
+        o.getDouble("w").toFloat(), o.getDouble("h").toFloat(),
+        o.getDouble("fs").toFloat(), col(o.getString("col")),
+        o.optString("al", "center"), o.optBoolean("sh", false)
+    )
+
+    fun get(ctx: Context, id: String): Design {
+        cache[id]?.let { return it }
+        if (json == null) {
+            val txt = ctx.assets.open("layouts.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
+            json = JSONObject(txt)
+        }
+        val black = id == BLACK_P || id == BLACK_L
+        // الأسود يأخذ ترتيب الرواق الداكن بدون صورة
+        val src = when (id) {
+            BLACK_P -> "BG1"
+            BLACK_L -> "LBG1"
+            else -> id
+        }
+        val o = json!!.getJSONObject(src)
+        val slots = HashMap<String, Slot>()
+        for (k in listOf("mn", "dt", "clk", "ap", "nxl", "nxv", "nxu", "foot")) {
+            if (o.has(k)) slots[k] = slot(o.getJSONObject(k))
+        }
+        val heads = ArrayList<Slot>()
+        val ha = o.getJSONArray("hd")
+        for (i in 0 until ha.length()) heads.add(slot(ha.getJSONObject(i)))
+        val rows = ArrayList<RowSlots>()
+        val ra = o.getJSONArray("rows")
+        for (i in 0 until ra.length()) {
+            val r = ra.getJSONObject(i)
+            rows.add(RowSlots(slot(r.getJSONObject("r")), slot(r.getJSONObject("pn")), slot(r.getJSONObject("ad")), slot(r.getJSONObject("iq"))))
+        }
+        val cur = o.getJSONObject("cur")
+        val d = Design(
+            id, if (black) null else "bg/$src.jpg",
+            o.getInt("w"), o.getInt("h"), slots, heads, rows,
+            col(cur.getString("bg")), col(cur.getString("ring")),
+            cur.optDouble("rad", 14.0).toFloat(), o.optDouble("sunop", 0.65).toFloat()
+        )
+        cache[id] = d
+        return d
+    }
+}

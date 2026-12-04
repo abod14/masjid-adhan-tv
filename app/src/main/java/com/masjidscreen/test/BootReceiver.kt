@@ -4,13 +4,14 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 
+// بعد تشغيل التلفزيون (أو تحديث التطبيق): تبدأ الخدمة، وهي تفتح شاشة المسجد بعد 10 ثوانٍ
 class BootReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
-        if (intent.action == Intent.ACTION_BOOT_COMPLETED) {
-            try {
-                context.startForegroundService(Intent(context, PrayerService::class.java))
-            } catch (_: Exception) {
-            }
+        try {
+            context.startForegroundService(
+                Intent(context, PrayerService::class.java).putExtra(PrayerService.EXTRA_BOOT, true)
+            )
+        } catch (_: Exception) {
         }
     }
 }

@@ -22,7 +22,7 @@ object L {
 
     fun isRtl(lang: String) = rtl.contains(lang)
 
-    fun app(lang: String) = if (lang == "ar") "أذان البيت TV" else "Adhan Home TV"
+    fun app(lang: String) = if (lang == "ar") "أذان المساجد TV" else "Masjid Adhan TV"
 
     fun t(lang: String, key: String): String =
         all[lang]?.get(key) ?: all.getValue("en")[key] ?: key

@@ -48,20 +48,20 @@ jobs:
             echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
             export UPLOAD_KEYSTORE_FILE="$RUNNER_TEMP/upload.jks"
             gradle bundleRelease --no-daemon --stacktrace
-            cp app/build/outputs/bundle/release/app-release.aab adhan-home-tv.aab
+            cp app/build/outputs/bundle/release/app-release.aab masjid-adhan-tv.aab
           else
             echo "no signing secrets; skipping"
           fi
 
       - uses: actions/upload-artifact@v4
-        if: hashFiles('adhan-home-tv.aab') != ''
+        if: hashFiles('masjid-adhan-tv.aab') != ''
         with:
-          name: adhan-home-tv-aab
-          path: adhan-home-tv.aab
+          name: masjid-adhan-tv-aab
+          path: masjid-adhan-tv.aab
 
       - uses: actions/upload-artifact@v4
         with:
-          name: masjid-screen-test-apk
+          name: masjid-adhan-tv-apk
           path: app/build/outputs/apk/debug/app-debug.apk
 
       # رابط ثابت للتنزيل: releases/latest/download/app-debug.apk
