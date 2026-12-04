@@ -173,6 +173,7 @@ class MainActivity : Activity() {
         if (key == builtKey && stage != null) return
         builtKey = key
         tickerAnim?.cancel()
+        mnBase = null
         val panelWasOpen = panel?.visibility == View.VISIBLE
         root.removeAllViews()
         tv.clear(); heads.clear(); rowViews.clear()
@@ -764,20 +765,39 @@ class MainActivity : Activity() {
     }
 
     // الشعار بجانب اسم المسجد (على يمين الاسم)
+    // الشعار على يمين اسم المسجد بدون تداخل: نُضيّق مساحة الاسم من الجهتين بعرض الشعار
+    private var mnBase: IntArray? = null
+
     private fun positionLogo() {
         val lv = logoView ?: return
         val t = tv["mn"] ?: return
-        if (lv.visibility != View.VISIBLE) return
         val lp0 = t.layoutParams as FrameLayout.LayoutParams
-        val tw = t.paint.measureText(t.text.toString()).coerceAtMost(lp0.width.toFloat())
-        val size = (lp0.height * 1.1f).toInt()
-        val cx = lp0.leftMargin + lp0.width / 2f
-        val x = (cx + tw / 2f + 24f).toInt().coerceAtMost((design?.w ?: 1080) - size - 10)
+        if (mnBase == null) mnBase = intArrayOf(lp0.leftMargin, lp0.width)
+        val base = mnBase!!
+        val size = (lp0.height * 1.05f).toInt()
+        val gap = 30
+        if (lv.visibility != View.VISIBLE) {
+            if (lp0.leftMargin != base[0] || lp0.width != base[1]) {
+                lp0.leftMargin = base[0]; lp0.width = base[1]; t.layoutParams = lp0
+            }
+            return
+        }
+        val nl = base[0] + size + gap
+        val nw = (base[1] - 2 * (size + gap)).coerceAtLeast(200)
+        if (lp0.leftMargin != nl || lp0.width != nw) {
+            lp0.leftMargin = nl; lp0.width = nw; t.layoutParams = lp0
+            return
+        }
+        // العرض الفعلي للنص بعد التصغير التلقائي
+        val tw = (t.layout?.getLineWidth(0) ?: t.paint.measureText(t.text.toString())).coerceAtMost(nw.toFloat())
+        val cx = nl + nw / 2f
+        val x = (cx + tw / 2f + gap).toInt().coerceAtMost((design?.w ?: 1080) - size - 8)
         val lp = lv.layoutParams as FrameLayout.LayoutParams
-        if (lp.leftMargin != x || lp.width != size) {
+        val y = lp0.topMargin + (lp0.height - size) / 2
+        if (lp.leftMargin != x || lp.width != size || lp.topMargin != y) {
             lp.width = size; lp.height = size
             lp.leftMargin = x
-            lp.topMargin = lp0.topMargin + (lp0.height - size) / 2
+            lp.topMargin = y
             lp.gravity = Gravity.TOP or Gravity.LEFT
             lv.layoutParams = lp
         }
