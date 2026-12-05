@@ -281,7 +281,6 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
 
         sb.append(saveBtn + "</details><details><summary>" + t("p_pray") + "</summary>")
         sb.append("<label>" + t("p_praymin") + "</label><input type='number' inputmode='numeric' name='praymin' min='0' max='30' value='" + Prefs.prayMin(ctx) + "'>")
-        sb.append("<label>" + t("p_praymsg") + "</label><input name='praymsg' maxlength='120' value='" + esc(Prefs.prayMsg(ctx)) + "'>")
 
         sb.append(saveBtn + "</details><details><summary>" + t("s_adj") + "</summary><label>" + t("p_off") + "</label><div class='g'>")
         for (id in Prefs.offsetIds) {

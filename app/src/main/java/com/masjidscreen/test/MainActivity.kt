@@ -528,13 +528,16 @@ class MainActivity : Activity() {
             if (now >= e.timeMs && now < q) {
                 hlIdx = i; label = tr("next_iqama").replace("{p}", pname); target = q
                 if (now < e.timeMs + 120000L) { cover = 1; coverText = tr("adhan_now").replace("{p}", pname) }
+                // آخر دقيقة قبل الإقامة: عدّ تنازلي كبير بالثواني
+                else if (q - now <= 60000L) { cover = 6; coverText = ((q - now + 999) / 1000).coerceAtMost(59).toString() }
                 break
             }
-            if (now >= q && now < q + 60000L) { cover = 2; coverText = tr("iqama_now"); break }
-            if (now >= q && now < q + prayMs) { cover = 3; coverText = Prefs.prayMsg(this); break }
+            if (now >= q && now < q + 60000L) { cover = 2; coverText = tr("iqama_now") + "\n📵"; break }
+            // أثناء الصلاة: الساعة فقط في الوسط
+            if (now >= q && now < q + prayMs) { cover = 3; coverText = fmtTime(now, tz, h12); break }
             if (now >= q + prayMs && now < q + prayMs + adhkarMs) {
                 cover = 4
-                val idx = (((now - q - prayMs) / 20000L) % adhkarList.size).toInt()
+                val idx = (((now - q - prayMs) / 30000L) % adhkarList.size).toInt()
                 coverText = tr("adhkar_title") + "\n\n" + adhkarList[idx]
                 break
             }
@@ -652,12 +655,20 @@ class MainActivity : Activity() {
                 pt.setTextColor(
                     when (cover) {
                         1, 2 -> Color.parseColor("#e0b64e")
-                        4 -> Color.parseColor("#f6ecd6")
+                        4, 6 -> Color.parseColor("#f6ecd6")
+                        3 -> Color.parseColor("#6f6a60")
                         else -> Color.parseColor("#8a7a60")
                     }
                 )
                 val big = if (d.w > d.h) 110f else 96f
-                pt.setTextSize(TypedValue.COMPLEX_UNIT_PX, when (cover) { 1, 2 -> big; 4 -> big * 0.6f; else -> 54f })
+                val minSide = minOf(d.w, d.h).toFloat()
+                pt.setTextSize(TypedValue.COMPLEX_UNIT_PX, when (cover) {
+                    1, 2 -> big
+                    4 -> big * 0.6f
+                    6 -> minSide * 0.62f
+                    3 -> minSide * 0.30f
+                    else -> 54f
+                })
                 pt.text = if (cover == 5) "" else coverText
                 pc.visibility = View.VISIBLE
             }
