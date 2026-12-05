@@ -954,8 +954,15 @@ class MainActivity : Activity() {
             handler.post { btnFont?.requestFocus() }
         }
         btnFont = b9
+        val b10 = btn(tr("btn_device")) {
+            PrayerService.settingsGrace = true
+            try {
+                startActivity(Intent(Settings.ACTION_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+            } catch (_: Exception) {
+            }
+        }
         btnOrient = b2; btnBg = b3; btnPerm = b4; firstBtn = b1
-        for (b in listOf(b1, b8, b2, b3, b9, b7, b4, b5, b6)) {
+        for (b in listOf(b1, b8, b2, b3, b9, b7, b10, b4, b5, b6)) {
             val lp = LinearLayout.LayoutParams(if (land) 640 else 760, LinearLayout.LayoutParams.WRAP_CONTENT)
             lp.setMargins(0, 7, 0, 7)
             side.addView(b, lp)
@@ -1045,6 +1052,7 @@ class MainActivity : Activity() {
     }
 
     private fun openPermission() {
+        PrayerService.settingsGrace = true
         try {
             startActivity(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:" + packageName)))
         } catch (_: Exception) {

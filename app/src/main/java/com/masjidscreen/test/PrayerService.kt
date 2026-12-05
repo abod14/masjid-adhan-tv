@@ -26,7 +26,11 @@ class PrayerService : Service() {
         const val EXTRA_BOOT = "boot"
         private const val CHANNEL = "main"
         const val AFTER_BOOT = 10
-        const val AFTER_LEAVE = 30
+        const val AFTER_LEAVE = 10
+        // إذا خرج إلى إعدادات الجهاز أو المتجر من أزرار التطبيق: 25 دقيقة قبل الرجوع
+        const val AFTER_SETTINGS = 25 * 60
+        @Volatile
+        var settingsGrace = false
     }
 
     private val handler = Handler(Looper.getMainLooper())
@@ -94,6 +98,7 @@ class PrayerService : Service() {
         val pm = getSystemService(PowerManager::class.java)
         if (MainActivity.visible) {
             away = 0
+            settingsGrace = false
             threshold = AFTER_LEAVE
             afterBoot = false
             return
@@ -107,7 +112,8 @@ class PrayerService : Service() {
             return
         }
         away++
-        if (away >= threshold) {
+        if (away >= (if (settingsGrace) AFTER_SETTINGS else threshold)) {
+            settingsGrace = false
             away = 0
             threshold = AFTER_LEAVE
             afterBoot = false
