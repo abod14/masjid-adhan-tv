@@ -32,8 +32,8 @@ object Designs {
     const val BLACK_P = "BLACKP"
     const val BLACK_L = "BLACKL"
 
-    val portraitIds = listOf("BG3", "BG4", "BG5", "BG1", "BG2", "N1", "W1", BLACK_P)
-    val landIds = listOf("LBG3", "LBG4", "LBG5", "LBG1", "LBG2", "A", "B", "C", "D", BLACK_L)
+    val portraitIds = listOf("BG3", "BG4", "BG5", "BG1", "BG2", "N1", "W1", "SP1", "SP1P", "SP2", "SP2P", "SP3", "SP3P", "SP4", "SP4P", BLACK_P)
+    val landIds = listOf("LBG3", "LBG4", "LBG5", "LBG1", "LBG2", "A", "B", "C", "D", "SL1", "SL1P", "SL2", "SL2P", "SL3", "SL3P", "SL4", "SL4P", BLACK_L)
 
     private val namesAr = mapOf(
         "BG1" to "رواق داكن", "BG2" to "محراب فاتح بباب ذهبي", "BG3" to "قوس مقلّم كريمي",
@@ -41,7 +41,8 @@ object Designs {
         "LBG1" to "رواق داكن", "LBG2" to "محراب فاتح بباب ذهبي", "LBG3" to "قوس مقلّم كريمي",
         "LBG4" to "الباب والنافذة", "LBG5" to "صورة المسجد",
         "A" to "تركوازي", "B" to "داكن", "C" to "كريمي", "D" to "أخضر",
-        BLACK_P to "أسود (حماية الشاشة)", BLACK_L to "أسود (حماية الشاشة)"
+        BLACK_P to "أسود (حماية الشاشة)", BLACK_L to "أسود (حماية الشاشة)",
+        "SP1" to "أزرق سادة", "SP1P" to "أزرق مزخرف", "SP2" to "أخضر سادة", "SP2P" to "أخضر مزخرف", "SP3" to "عنابي سادة", "SP3P" to "عنابي مزخرف", "SP4" to "أسود سادة", "SP4P" to "أسود مزخرف", "SL1" to "أزرق سادة", "SL1P" to "أزرق مزخرف", "SL2" to "أخضر سادة", "SL2P" to "أخضر مزخرف", "SL3" to "عنابي سادة", "SL3P" to "عنابي مزخرف", "SL4" to "أسود سادة", "SL4P" to "أسود مزخرف"
     )
     private val namesEn = mapOf(
         "BG1" to "Dark arcade", "BG2" to "Light mihrab", "BG3" to "Striped arch",
@@ -49,7 +50,8 @@ object Designs {
         "LBG1" to "Dark arcade", "LBG2" to "Light mihrab", "LBG3" to "Striped arch",
         "LBG4" to "Door and window", "LBG5" to "Mosque photo",
         "A" to "Turquoise", "B" to "Dark", "C" to "Cream", "D" to "Green",
-        BLACK_P to "Black (screen saver)", BLACK_L to "Black (screen saver)"
+        BLACK_P to "Black (screen saver)", BLACK_L to "Black (screen saver)",
+        "SP1" to "Blue plain", "SP1P" to "Blue pattern", "SP2" to "Green plain", "SP2P" to "Green pattern", "SP3" to "Maroon plain", "SP3P" to "Maroon pattern", "SP4" to "Black plain", "SP4P" to "Black pattern", "SL1" to "Blue plain", "SL1P" to "Blue pattern", "SL2" to "Green plain", "SL2P" to "Green pattern", "SL3" to "Maroon plain", "SL3P" to "Maroon pattern", "SL4" to "Black plain", "SL4P" to "Black pattern"
     )
 
     fun label(lang: String, id: String): String =

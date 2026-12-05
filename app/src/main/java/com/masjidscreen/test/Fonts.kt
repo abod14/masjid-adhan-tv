@@ -7,15 +7,15 @@ import android.graphics.Typeface
 object Fonts {
     // المعرّف -> (اسم الملف، خط متغيّر الوزن؟، الاسم بالعربي، الاسم بالإنجليزي)
     private val all = linkedMapOf(
-        "almarai" to arrayOf("Almarai-Bold.ttf", "0", "المراعي (عادي)", "Almarai"),
-        "reem" to arrayOf("ReemKufi.ttf", "0", "ريم كوفي", "Reem Kufi"),
         "cairo" to arrayOf("Cairo.ttf", "1", "القاهرة", "Cairo"),
-        "amiri" to arrayOf("Amiri-Bold.ttf", "0", "أميري (نسخ)", "Amiri"),
+        "almarai" to arrayOf("Almarai-Bold.ttf", "0", "المراعي", "Almarai"),
+                "reem" to arrayOf("ReemKufi.ttf", "0", "ريم كوفي", "Reem Kufi"),
+                "amiri" to arrayOf("Amiri-Bold.ttf", "0", "أميري (نسخ)", "Amiri"),
         "ruqaa" to arrayOf("ArefRuqaa-Bold.ttf", "0", "رقعة (زخرفي)", "Aref Ruqaa"),
         "system" to arrayOf("", "0", "خط الجهاز", "Device default")
     )
 
-    const val DEF = "almarai"
+    const val DEF = "cairo"
 
     private var present: Set<String>? = null
 
