@@ -28,6 +28,23 @@ android {
         }
     }
 
+    buildFeatures {
+        buildConfig = true
+    }
+
+    // نسختان: المتجر (الوضع الدائم مطفأ في البداية) والرابط المباشر للبوكس (مفعّل في البداية)
+    flavorDimensions += "dist"
+    productFlavors {
+        create("play") {
+            dimension = "dist"
+            buildConfigField("boolean", "KEEP_DEFAULT", "false")
+        }
+        create("direct") {
+            dimension = "dist"
+            buildConfigField("boolean", "KEEP_DEFAULT", "true")
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false

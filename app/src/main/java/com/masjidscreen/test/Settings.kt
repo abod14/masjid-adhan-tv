@@ -139,7 +139,7 @@ object Prefs {
     fun h12(c: Context): Boolean = p(c).getBoolean("h12", true)
 
     // وضع شاشة المسجد الدائم: يرجع التطبيق بعد 30 ثانية إذا خرج أحد منه (يفعّله صاحب الجهاز بنفسه)
-    fun keep(c: Context): Boolean = p(c).getBoolean("keep", false)
+    fun keep(c: Context): Boolean = p(c).getBoolean("keep", BuildConfig.KEEP_DEFAULT)
 
 
     // ---- إعدادات عامة بالمفتاح ----

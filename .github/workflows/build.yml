@@ -47,7 +47,7 @@ jobs:
           ls -la
 
       - name: Build debug APK
-        run: gradle assembleDebug --no-daemon --stacktrace
+        run: gradle assembleDirectDebug --no-daemon --stacktrace
 
       # نسخة المتجر الموقّعة (AAB) — تُبنى فقط إذا أُضيفت أسرار التوقيع
       - name: Build signed release bundle
@@ -60,8 +60,8 @@ jobs:
           if [ -n "$KS_B64" ]; then
             echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
             export UPLOAD_KEYSTORE_FILE="$RUNNER_TEMP/upload.jks"
-            gradle bundleRelease --no-daemon --stacktrace
-            cp app/build/outputs/bundle/release/app-release.aab masjid-adhan-tv.aab
+            gradle bundlePlayRelease --no-daemon --stacktrace
+            cp app/build/outputs/bundle/playRelease/app-play-release.aab masjid-adhan-tv.aab
           else
             echo "no signing secrets; skipping"
           fi
@@ -75,13 +75,13 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: masjid-adhan-tv-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: app/build/outputs/apk/direct/debug/app-direct-debug.apk
 
       # رابط ثابت للتنزيل: releases/latest/download/app-debug.apk
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cp app/build/outputs/apk/debug/app-debug.apk app-debug.apk
+          cp app/build/outputs/apk/direct/debug/app-direct-debug.apk app-debug.apk
           gh release delete latest --yes --cleanup-tag || true
           gh release create latest app-debug.apk --title "latest" --notes "نسخة تجريبية تلقائية" --target "${{ github.sha }}"
