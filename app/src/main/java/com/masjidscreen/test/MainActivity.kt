@@ -206,7 +206,7 @@ class MainActivity : Activity() {
         hl = h
 
         for (k in listOf("mn", "dt", "clk", "ap", "nxl", "nxv", "nxu")) {
-            d.slots[k]?.let { tv[k] = addText(st, grow(it, growBy[k] ?: 1f), autoFit = true) }
+            d.slots[k]?.let { tv[k] = addText(st, grow(it, growBy[k] ?: 1f, if (k == "mn") -1 else if (k == "dt") 1 else 0), autoFit = true) }
         }
         for (s in d.heads) heads.add(addText(st, grow(s, 1.4f), autoFit = true))
         for (r in d.rows) rowViews.add(arrayOf(addText(st, r.pn, true), addText(st, r.ad, true), addText(st, r.iq, true)))
@@ -303,12 +303,18 @@ class MainActivity : Activity() {
     }
 
     // تكبير النصوص الصغيرة عن التصميم الأصلي (الطول يكبر حول نفس المنتصف)
-    private val growBy = mapOf("mn" to 1.7f, "dt" to 1.35f, "ap" to 1.3f, "nxl" to 1.4f, "nxu" to 1.35f)
+    private val growBy = mapOf("mn" to 1.5f, "dt" to 1.35f, "ap" to 1.3f, "nxl" to 1.4f, "nxu" to 1.35f)
 
-    private fun grow(s: Slot, f: Float): Slot {
+    // dir: -1 يكبر للأعلى (اسم المسجد)، 1 للأسفل (التاريخ)، 0 حول المنتصف
+    private fun grow(s: Slot, f: Float, dir: Int = 0): Slot {
         if (f == 1f) return s
         val nh = s.h * f
-        return Slot(s.x, (s.y - (nh - s.h) / 2f).coerceAtLeast(2f), s.w, nh, s.fs * f, s.col, s.al, s.sh)
+        val y = when (dir) {
+            -1 -> s.y - (nh - s.h)
+            1 -> s.y
+            else -> s.y - (nh - s.h) / 2f
+        }
+        return Slot(s.x, y.coerceAtLeast(2f), s.w, nh, s.fs * f, s.col, s.al, s.sh)
     }
 
     private fun addText(parent: FrameLayout, s: Slot, autoFit: Boolean): TextView {
@@ -563,7 +569,7 @@ class MainActivity : Activity() {
         if (hasCity) {
             tv["nxl"]?.text = label
             tv["nxv"]?.text = countdown(target - now).first
-            tv["nxu"]?.text = if (Prefs.bv(this, "extra") && today.size >= 6) extraLine(tz, h12) else ""
+            tv["nxu"]?.text = if (Prefs.bv(this, "extra") && today.size >= 6 && cover == 0) extraLine(tz, h12) else ""
         } else {
             tv["nxl"]?.text = ""
             tv["nxv"]?.text = ""
@@ -722,12 +728,22 @@ class MainActivity : Activity() {
         }
     }
 
-    // الضحى بعد الشروق بربع ساعة، والثلث الأخير من الليل بين المغرب والفجر التالي
+    // بعد العشاء: باقي على الثلث الأخير من الليل، ثم «حان الثلث الأخير» حتى الفجر
     private fun extraLine(tz: TimeZone, h12: Boolean): String {
-        val duha = today[1].timeMs + 15 * 60000L
-        val night = tomorrowFajr - today[4].timeMs
-        val third = today[4].timeMs + night * 2 / 3
-        return tr("duha") + " " + fmtTime(duha, tz, h12) + "     |     " + tr("third") + " " + fmtTime(third, tz, h12)
+        val now = System.currentTimeMillis()
+        val isha = today[5].timeMs
+        val nightStart: Long
+        val fajr: Long
+        if (now >= isha) {
+            nightStart = today[4].timeMs; fajr = tomorrowFajr
+        } else if (now < today[0].timeMs) {
+            nightStart = today[4].timeMs - 86400000L; fajr = today[0].timeMs
+        } else {
+            return ""
+        }
+        val third = nightStart + (fajr - nightStart) * 2 / 3
+        return if (now < third) tr("third_in") + "  " + countdown(third - now).first
+        else tr("third_now")
     }
 
     private fun showPhoto(f: java.io.File?) {
