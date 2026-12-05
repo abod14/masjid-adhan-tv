@@ -303,7 +303,7 @@ class MainActivity : Activity() {
     }
 
     // تكبير النصوص الصغيرة عن التصميم الأصلي (الطول يكبر حول نفس المنتصف)
-    private val growBy = mapOf("mn" to 1.5f, "dt" to 1.35f, "ap" to 1.3f, "nxl" to 1.4f, "nxu" to 1.35f)
+    private val growBy = mapOf("mn" to 1.65f, "dt" to 1.35f, "ap" to 1.3f, "nxl" to 1.4f, "nxu" to 1.35f)
 
     // dir: -1 يكبر للأعلى (اسم المسجد)، 1 للأسفل (التاريخ)، 0 حول المنتصف
     private fun grow(s: Slot, f: Float, dir: Int = 0): Slot {

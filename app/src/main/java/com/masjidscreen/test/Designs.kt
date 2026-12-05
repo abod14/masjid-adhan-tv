@@ -27,13 +27,13 @@ class Design(
 )
 
 object Designs {
-    const val DEF_P = "BG3"
-    const val DEF_L = "LBG3"
+    const val DEF_P = "N1"
+    const val DEF_L = "B"
     const val BLACK_P = "BLACKP"
     const val BLACK_L = "BLACKL"
 
-    val portraitIds = listOf("BG3", "BG4", "BG5", "BG1", "BG2", "N1", "W1", "SP1", "SP1P", "SP2", "SP2P", "SP3", "SP3P", "SP4", "SP4P", BLACK_P)
-    val landIds = listOf("LBG3", "LBG4", "LBG5", "LBG1", "LBG2", "A", "B", "C", "D", "SL1", "SL1P", "SL2", "SL2P", "SL3", "SL3P", "SL4", "SL4P", BLACK_L)
+    val portraitIds = listOf("N1", "BG3", "BG4", "BG5", "BG1", "BG2", "W1", "SP1", "SP1P", "SP2", "SP2P", "SP3", "SP3P", "SP4", "SP4P", BLACK_P)
+    val landIds = listOf("B", "LBG3", "LBG4", "LBG5", "LBG1", "LBG2", "A", "C", "D", "SL1", "SL1P", "SL2", "SL2P", "SL3", "SL3P", "SL4", "SL4P", BLACK_L)
 
     private val namesAr = mapOf(
         "BG1" to "رواق داكن", "BG2" to "محراب فاتح بباب ذهبي", "BG3" to "قوس مقلّم كريمي",
