@@ -218,6 +218,7 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         sb.append("</style></head><body>")
         sb.append("<h1>" + esc(L.app(lang)) + " - " + t("p_title") + "</h1>")
 
+        sb.append("<div class='note' style='margin-bottom:10px'>📺 " + esc(t("open_hint")) + "</div>")
         if (up != null) sb.append("<div class='ok'>" + t("p_up").replace("{n}", esc(up)) + "</div>")
         if (saved) sb.append("<div class='ok'>" + t("p_saved") + (if (cityChanged) "<br>" + esc(t("time_note")).replace("\n", "<br>") else "") + "</div>")
         sb.append("<div id='tb' class='bad'></div>")

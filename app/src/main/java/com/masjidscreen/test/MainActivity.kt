@@ -830,13 +830,29 @@ class MainActivity : Activity() {
 
     // ---------------- الإعدادات ----------------
 
+    private var presses = 0
+    private var lastPress = 0L
+
     override fun onKeyDown(keyCode: Int, event: KeyEvent?): Boolean {
         val open = panel?.visibility == View.VISIBLE
         if (!open) {
             when (keyCode) {
                 KeyEvent.KEYCODE_DPAD_CENTER, KeyEvent.KEYCODE_ENTER, KeyEvent.KEYCODE_NUMPAD_ENTER,
                 KeyEvent.KEYCODE_MENU, KeyEvent.KEYCODE_BUTTON_A, KeyEvent.KEYCODE_SETTINGS -> {
-                    openSettings(false)
+                    // 5 ضغطات متتالية (خلال 4 ثوانٍ) تفتح الإعدادات، حتى لا تُفتح بالخطأ
+                    val now = System.currentTimeMillis()
+                    if (now - lastPress > 4000) presses = 0
+                    lastPress = now
+                    presses++
+                    if (presses >= 5 || !Prefs.hasCity(this)) {
+                        presses = 0
+                        notice?.visibility = View.GONE
+                        openSettings(false)
+                    } else {
+                        notice?.text = tr("press_more").replace("{n}", (5 - presses).toString())
+                        notice?.visibility = View.VISIBLE
+                        noticeUntil = now + 4000
+                    }
                     return true
                 }
                 // زر الرجوع لا يغلق شاشة المسجد
@@ -905,6 +921,9 @@ class MainActivity : Activity() {
             layoutDirection = dir
         }
         col.addView(label(66f, "#e0b64e").apply { text = L.app(lang) })
+        val ct = label(34f, "#7CFFB2")
+        col.addView(ct, LinearLayout.LayoutParams(if (land) 980 else 960, LinearLayout.LayoutParams.WRAP_CONTENT))
+        cityText = ct
         col.addView(label(40f, "#ffffff").apply { text = tr("scan") })
         col.addView(label(28f, "#cdb98f").apply { text = tr("hint") }, LinearLayout.LayoutParams(if (land) 980 else 960, LinearLayout.LayoutParams.WRAP_CONTENT))
         val q = ImageView(this)
@@ -920,9 +939,6 @@ class MainActivity : Activity() {
             gravity = Gravity.CENTER_HORIZONTAL
             layoutDirection = dir
         }
-        val ct = label(32f, "#ffffff")
-        side.addView(ct, LinearLayout.LayoutParams(if (land) 700 else 960, LinearLayout.LayoutParams.WRAP_CONTENT))
-        cityText = ct
         val pt = label(26f, "#7CFFB2")
         side.addView(pt, LinearLayout.LayoutParams(if (land) 700 else 960, LinearLayout.LayoutParams.WRAP_CONTENT))
         permText = pt
@@ -1006,7 +1022,7 @@ class MainActivity : Activity() {
                 urlText?.text = tr("no_wifi")
             }
         }
-        cityText?.text = if (Prefs.hasCity(this)) tr("city_now").replace("{c}", Prefs.cityName(this) + " - " + Prefs.countryName(this)) else tr("no_city")
+        cityText?.text = if (Prefs.hasCity(this)) tr("set_on").replace("{c}", Prefs.cityName(this) + " - " + Prefs.countryName(this)) else tr("no_city")
         val ok = Settings.canDrawOverlays(this)
         permText?.text = if (ok) tr("perm_ok") else tr("perm_no")
         permText?.setTextColor(if (ok) Color.parseColor("#7CFFB2") else Color.parseColor("#FF8A80"))
@@ -1072,7 +1088,7 @@ class MainActivity : Activity() {
         hlKey = ""
         if (Prefs.hasCity(this)) closeSettings()
         cacheKey = ""
-        if (cityChanged) showNotice(tr("time_note"))
+        if (cityChanged) showNotice(tr("time_note") + "\n\n" + tr("open_hint"))
         tick()
     }
 
@@ -1142,7 +1158,7 @@ class MainActivity : Activity() {
             dlg.dismiss()
             closeSettings()
             cacheKey = ""
-            showNotice(tr("time_note"))
+            showNotice(tr("time_note") + "\n\n" + tr("open_hint"))
             tick()
         }
         dlg.show()
