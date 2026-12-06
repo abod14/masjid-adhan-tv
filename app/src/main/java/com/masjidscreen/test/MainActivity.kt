@@ -124,11 +124,18 @@ class MainActivity : Activity() {
         root.addOnLayoutChangeListener { _, _, _, _, _, _, _, _, _ -> applyTransform() }
         Bus.onSaved = { cityChanged -> handler.post { onPhoneSaved(cityChanged) } }
         rebuild()
+        if (!intent.getBooleanExtra("auto", false)) hintOnResume = true
     }
 
     override fun onResume() {
         super.onResume()
         visible = true
+        if (hintOnResume) {
+            hintOnResume = false
+            if (Prefs.hasCity(this) && panel?.visibility != View.VISIBLE) {
+                handler.postDelayed({ showNotice(tr("reset_hint"), 5000L) }, 300)
+            }
+        }
         hideBars()
         handler.removeCallbacks(loop)
         handler.post(loop)
@@ -1075,10 +1082,19 @@ class MainActivity : Activity() {
         }
     }
 
-    private fun showNotice(text: String) {
+    private fun showNotice(text: String, ms: Long = NOTICE_MS) {
         notice?.text = text
         notice?.visibility = View.VISIBLE
-        noticeUntil = System.currentTimeMillis() + NOTICE_MS
+        noticeUntil = System.currentTimeMillis() + ms
+    }
+
+    // من فتح التطبيق بنفسه (الأيقونة) بعد الضبط: تلميح 5 ثوانٍ لطريقة فتح الإعدادات.
+    // لا يظهر إذا فتحه التطبيق وحده (بعد التشغيل أو الرجوع التلقائي)
+    private var hintOnResume = false
+
+    override fun onNewIntent(intent: Intent?) {
+        super.onNewIntent(intent)
+        if (intent?.getBooleanExtra("auto", false) != true) hintOnResume = true
     }
 
     // حفظ من الجوال: رجوع فوري لشاشة المسجد

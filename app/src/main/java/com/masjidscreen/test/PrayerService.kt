@@ -127,6 +127,7 @@ class PrayerService : Service() {
         try {
             startActivity(
                 Intent(this, MainActivity::class.java)
+                    .putExtra("auto", true)
                     .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_REORDER_TO_FRONT)
             )
         } catch (_: Exception) {
