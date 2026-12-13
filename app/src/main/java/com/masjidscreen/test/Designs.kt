@@ -12,6 +12,12 @@ class Slot(
 
 class RowSlots(val r: Slot, val pn: Slot, val ad: Slot, val iq: Slot)
 
+// شريط عريض أعلى الشاشة لاسم المسجد وشعاره (في التصاميم التي تحدده)
+class Banner(
+    val x: Float, val y: Float, val w: Float, val h: Float,
+    val bg: Int, val line: Int, val rad: Float
+)
+
 class Design(
     val id: String,
     val img: String?,
@@ -23,7 +29,8 @@ class Design(
     val curBg: Int,
     val curRing: Int,
     val curRad: Float,
-    val sunOp: Float
+    val sunOp: Float,
+    val ban: Banner? = null
 )
 
 object Designs {
@@ -102,11 +109,20 @@ object Designs {
             rows.add(RowSlots(slot(r.getJSONObject("r")), slot(r.getJSONObject("pn")), slot(r.getJSONObject("ad")), slot(r.getJSONObject("iq"))))
         }
         val cur = o.getJSONObject("cur")
+        val ban = o.optJSONObject("ban")?.let {
+            Banner(
+                it.getDouble("x").toFloat(), it.getDouble("y").toFloat(),
+                it.getDouble("w").toFloat(), it.getDouble("h").toFloat(),
+                col(it.getString("bg")), col(it.getString("line")),
+                it.optDouble("rad", 16.0).toFloat()
+            )
+        }
         val d = Design(
             id, if (black) null else "bg/$src.jpg",
             o.getInt("w"), o.getInt("h"), slots, heads, rows,
             col(cur.getString("bg")), col(cur.getString("ring")),
-            cur.optDouble("rad", 14.0).toFloat(), o.optDouble("sunop", 0.65).toFloat()
+            cur.optDouble("rad", 14.0).toFloat(), o.optDouble("sunop", 0.65).toFloat(),
+            if (black) null else ban
         )
         cache[id] = d
         return d

@@ -207,13 +207,34 @@ class MainActivity : Activity() {
             }
         }
 
+        // شريط اسم المسجد العريض: خلفية فاتحة بإطار وخط داخلي رفيع
+        d.ban?.let { b ->
+            val outer = GradientDrawable().apply {
+                cornerRadius = b.rad
+                setColor(b.bg)
+                setStroke(5, b.line)
+            }
+            val inner = GradientDrawable().apply {
+                cornerRadius = (b.rad - 8f).coerceAtLeast(4f)
+                setColor(Color.TRANSPARENT)
+                setStroke(2, (b.line and 0x00FFFFFF) or 0x99000000.toInt())
+            }
+            val ld = android.graphics.drawable.LayerDrawable(arrayOf<android.graphics.drawable.Drawable>(outer, inner)).apply { setLayerInset(1, 12, 12, 12, 12) }
+            val bv = View(this).apply { background = ld }
+            st.addView(bv, FrameLayout.LayoutParams(b.w.toInt(), b.h.toInt(), Gravity.TOP or Gravity.LEFT).apply {
+                leftMargin = b.x.toInt(); topMargin = b.y.toInt()
+            })
+        }
+
         // تظليل الصلاة القادمة
         val h = View(this).apply { visibility = View.GONE }
         st.addView(h, FrameLayout.LayoutParams(10, 10))
         hl = h
 
         for (k in listOf("mn", "dt", "clk", "ap", "nxl", "nxv", "nxu")) {
-            d.slots[k]?.let { tv[k] = addText(st, grow(it, growBy[k] ?: 1f, if (k == "mn") -1 else if (k == "dt") 1 else 0), autoFit = true) }
+            // داخل الشريط العريض يأخذ الاسم مكانه كما هو بدون تكبير
+            val f = if (k == "mn" && d.ban != null) 1f else growBy[k] ?: 1f
+            d.slots[k]?.let { tv[k] = addText(st, grow(it, f, if (k == "mn") -1 else if (k == "dt") 1 else 0), autoFit = true) }
         }
         for (s in d.heads) heads.add(addText(st, grow(s, 1.4f), autoFit = true))
         for (r in d.rows) rowViews.add(arrayOf(addText(st, r.pn, true), addText(st, r.ad, true), addText(st, r.iq, true)))
@@ -801,6 +822,10 @@ class MainActivity : Activity() {
     private var mnBase: IntArray? = null
 
     private fun positionLogo() {
+        if (design?.ban != null) {
+            positionLogoBanner()
+            return
+        }
         val lv = logoView ?: return
         val t = tv["mn"] ?: return
         val lp0 = t.layoutParams as FrameLayout.LayoutParams
@@ -826,6 +851,45 @@ class MainActivity : Activity() {
         val x = (cx + tw / 2f + gap).toInt().coerceAtMost((design?.w ?: 1080) - size - 8)
         val lp = lv.layoutParams as FrameLayout.LayoutParams
         val y = lp0.topMargin + (lp0.height - size) / 2
+        if (lp.leftMargin != x || lp.width != size || lp.topMargin != y) {
+            lp.width = size; lp.height = size
+            lp.leftMargin = x
+            lp.topMargin = y
+            lp.gravity = Gravity.TOP or Gravity.LEFT
+            lv.layoutParams = lp
+        }
+    }
+
+    // في الشريط العريض: الشعار على يمين الاسم، والاثنان معًا في منتصف الشريط
+    private fun positionLogoBanner() {
+        val d = design ?: return
+        val b = d.ban ?: return
+        val lv = logoView ?: return
+        val t = tv["mn"] ?: return
+        val lp0 = t.layoutParams as FrameLayout.LayoutParams
+        if (mnBase == null) mnBase = intArrayOf(lp0.leftMargin, lp0.width)
+        val base = mnBase!!
+        val size = (b.h * 0.74f).toInt()
+        val gap = (b.h * 0.14f).toInt()
+        val hasLogo = lv.visibility == View.VISIBLE
+        // مساحة الاسم: عرض الشريط ناقص الشعار
+        val nw = if (hasLogo) (base[1] - size - gap).coerceAtLeast(200) else base[1]
+        if (lp0.width != nw) {
+            lp0.width = nw; lp0.leftMargin = base[0]; t.layoutParams = lp0
+            return
+        }
+        val tw = (t.layout?.getLineWidth(0) ?: t.paint.measureText(t.text.toString())).coerceAtMost(nw.toFloat())
+        val group = tw + (if (hasLogo) gap + size else 0)
+        val cx = b.x + b.w / 2f
+        val gx = cx - group / 2f
+        val nl = (gx + tw / 2f - nw / 2f).toInt()
+        if (lp0.leftMargin != nl) {
+            lp0.leftMargin = nl; t.layoutParams = lp0
+        }
+        if (!hasLogo) return
+        val x = (gx + tw + gap).toInt()
+        val y = (b.y + (b.h - size) / 2f).toInt()
+        val lp = lv.layoutParams as FrameLayout.LayoutParams
         if (lp.leftMargin != x || lp.width != size || lp.topMargin != y) {
             lp.width = size; lp.height = size
             lp.leftMargin = x
