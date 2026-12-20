@@ -66,6 +66,22 @@ jobs:
             echo "no signing secrets; skipping"
           fi
 
+      # بدون أسرار توقيع: نبني نسخة المتجر غير موقّعة ونحفظها في فرع play-bundle، وتُوقَّع بمفتاح الرفع خارج GitHub
+      - name: Unsigned store bundle to play-bundle branch
+        if: hashFiles('masjid-adhan-tv.aab') == ''
+        run: |
+          gradle bundlePlayRelease --no-daemon --stacktrace
+          mkdir -p "$RUNNER_TEMP/pb"
+          cp app/build/outputs/bundle/playRelease/app-play-release.aab "$RUNNER_TEMP/pb/masjid-adhan-tv-unsigned.aab"
+          cd "$RUNNER_TEMP/pb"
+          echo "${{ github.sha }}" > SOURCE_COMMIT.txt
+          git init -q -b play-bundle
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Unsigned Play bundle from ${{ github.sha }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" play-bundle
+
       - uses: actions/upload-artifact@v4
         if: hashFiles('masjid-adhan-tv.aab') != ''
         with:
