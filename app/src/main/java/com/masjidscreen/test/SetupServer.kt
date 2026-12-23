@@ -306,7 +306,6 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         }
         sb.append(saveBtn + "</details><details><summary>" + t("s_adhkar") + "</summary>")
         num("adhkar", t("p_adhkar"))
-        yesno("extra", t("p_extra"))
 
         // الصور والشعار
         sb.append(saveBtn + "</details><details id='gal'" + (if (up != null) " open" else "") + "><summary>" + t("s_gal") + "</summary>")

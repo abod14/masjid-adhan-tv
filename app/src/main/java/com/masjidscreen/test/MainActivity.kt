@@ -600,7 +600,7 @@ class MainActivity : Activity() {
         if (hasCity) {
             tv["nxl"]?.text = label
             tv["nxv"]?.text = countdown(target - now).first
-            tv["nxu"]?.text = if (Prefs.bv(this, "extra") && today.size >= 6 && cover == 0) extraLine(tz, h12) else ""
+            tv["nxu"]?.text = "" // الثلث الأخير محذوف نهائيًا
         } else {
             tv["nxl"]?.text = ""
             tv["nxv"]?.text = ""
