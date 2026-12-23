@@ -158,7 +158,7 @@ object Prefs {
         "night_from" to Triple(0, 300, 60),
         "night_to" to Triple(0, 300, 30)
     )
-    val bools = linkedMapOf("night" to false, "rm_on" to true, "extra" to true)
+    val bools = linkedMapOf("night" to true, "rm_on" to true, "extra" to true)
 
     fun iv(c: Context, k: String): Int = p(c).getInt(k, ints[k]?.third ?: 0)
     fun bv(c: Context, k: String): Boolean = p(c).getBoolean(k, bools[k] ?: false)

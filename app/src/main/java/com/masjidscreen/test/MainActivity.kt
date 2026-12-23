@@ -94,7 +94,7 @@ class MainActivity : Activity() {
     private var tomorrowFajr = 0L
 
     private val shifts = listOf(
-        0 to 0, 6 to 0, 6 to 6, 0 to 6, -6 to 6, -6 to 0, -6 to -6, 0 to -6, 6 to -6
+        0 to 0, 15 to 0, 15 to 15, 0 to 15, -15 to 15, -15 to 0, -15 to -15, 0 to -15, 15 to -15
     )
 
     private val loop = object : Runnable {
