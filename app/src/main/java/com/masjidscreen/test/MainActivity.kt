@@ -234,7 +234,29 @@ class MainActivity : Activity() {
         for (k in listOf("mn", "dt", "clk", "ap", "nxl", "nxv", "nxu")) {
             // داخل الشريط العريض يأخذ الاسم مكانه كما هو بدون تكبير
             val f = if (k == "mn" && d.ban != null) 1f else growBy[k] ?: 1f
-            d.slots[k]?.let { tv[k] = addText(st, grow(it, f, if (k == "mn") -1 else if (k == "dt") 1 else 0), autoFit = true) }
+            d.slots[k]?.let {
+                // الاسم والتاريخ يكبران بعيدًا عن بعضهما حتى لا يتداخلا
+                val dateBelow = (d.slots["dt"]?.y ?: 9999f) >= (d.slots["mn"]?.y ?: 0f)
+                val dir = when (k) {
+                    "mn" -> if (dateBelow) -1 else 1
+                    "dt" -> if (dateBelow) 1 else -1
+                    else -> 0
+                }
+                var sl = grow(it, f, dir)
+                val other = if (k == "mn") d.slots["dt"] else null
+                if (other != null) {
+                    val o = grow(other, growBy["dt"] ?: 1f, -dir)
+                    if (dateBelow && sl.y + sl.h > o.y - 4f) {
+                        val nh = (o.y - 4f - sl.y).coerceAtLeast(it.h * 0.8f)
+                        sl = Slot(sl.x, sl.y, sl.w, nh, sl.fs * nh / sl.h, sl.col, sl.al, sl.sh)
+                    } else if (!dateBelow && sl.y < o.y + o.h + 4f) {
+                        val top = o.y + o.h + 4f
+                        val nh = (sl.y + sl.h - top).coerceAtLeast(it.h * 0.8f)
+                        sl = Slot(sl.x, top, sl.w, nh, sl.fs * nh / sl.h, sl.col, sl.al, sl.sh)
+                    }
+                }
+                tv[k] = addText(st, sl, autoFit = true)
+            }
         }
         for (s in d.heads) heads.add(addText(st, grow(s, 1.4f), autoFit = true))
         for (r in d.rows) rowViews.add(arrayOf(addText(st, r.pn, true), addText(st, r.ad, true), addText(st, r.iq, true)))
@@ -336,13 +358,18 @@ class MainActivity : Activity() {
     // dir: -1 يكبر للأعلى (اسم المسجد)، 1 للأسفل (التاريخ)، 0 حول المنتصف
     private fun grow(s: Slot, f: Float, dir: Int = 0): Slot {
         if (f == 1f) return s
-        val nh = s.h * f
-        val y = when (dir) {
+        var nh = s.h * f
+        var y = when (dir) {
             -1 -> s.y - (nh - s.h)
             1 -> s.y
             else -> s.y - (nh - s.h) / 2f
         }
-        return Slot(s.x, y.coerceAtLeast(2f), s.w, nh, s.fs * f, s.col, s.al, s.sh)
+        if (y < 2f) {
+            // لا نزيح النص للأسفل (فيتداخل مع ما تحته)، بل نقلل التكبير ونبقي حافته السفلى مكانها
+            y = 2f
+            nh = (s.y + s.h - y).coerceAtLeast(s.h * 0.8f)
+        }
+        return Slot(s.x, y, s.w, nh, s.fs * (nh / s.h), s.col, s.al, s.sh)
     }
 
     private fun addText(parent: FrameLayout, s: Slot, autoFit: Boolean): TextView {
@@ -1030,7 +1057,6 @@ class MainActivity : Activity() {
             val next = codes[(codes.indexOf(Prefs.lang(this)) + 1) % codes.size]
             Prefs.saveAll(this, mapOf("lang" to next))
             rebuildKeepingPanel()
-            handler.post { btnLang?.requestFocus() }
         }
         btnLang = b8
         val b9 = btn("") {
@@ -1038,7 +1064,6 @@ class MainActivity : Activity() {
             val next = list[(list.indexOf(Fonts.current(this)) + 1) % list.size]
             Prefs.saveAll(this, mapOf("font" to next))
             rebuildKeepingPanel()
-            handler.post { btnFont?.requestFocus() }
         }
         btnFont = b9
         val b10 = btn(tr("btn_device")) {
@@ -1049,7 +1074,8 @@ class MainActivity : Activity() {
             }
         }
         btnOrient = b2; btnBg = b3; btnPerm = b4; firstBtn = b1
-        for (b in listOf(b1, b8, b2, b3, b9, b7, b10, b4, b5, b6)) {
+        panelButtons = listOf(b1, b8, b2, b3, b9, b7, b10, b4, b5, b6)
+        for (b in panelButtons) {
             val lp = LinearLayout.LayoutParams(if (land) 640 else 760, LinearLayout.LayoutParams.WRAP_CONTENT)
             lp.setMargins(0, 7, 0, 7)
             side.addView(b, lp)
@@ -1120,10 +1146,17 @@ class MainActivity : Activity() {
         rebuildKeepingPanel()
     }
 
+    private var panelButtons: List<TextView> = emptyList()
+
     private fun rebuildKeepingPanel() {
+        val idx = panelButtons.indexOfFirst { it.isFocused }
         rebuild()
         if (panel?.visibility != View.VISIBLE) openSettings(true)
-        handler.post { refreshPanel() }
+        handler.post {
+            refreshPanel()
+            // يبقى التحديد على نفس الزر بدل الرجوع لأعلى القائمة
+            if (idx >= 0 && idx < panelButtons.size) panelButtons[idx].requestFocus()
+        }
     }
 
     private fun askReset() {
