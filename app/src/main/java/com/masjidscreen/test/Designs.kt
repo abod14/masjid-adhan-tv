@@ -35,12 +35,12 @@ class Design(
 
 object Designs {
     const val DEF_P = "PH2"
-    const val DEF_L = "B"
+    const val DEF_L = "LBG1"
     const val BLACK_P = "BLACKP"
     const val BLACK_L = "BLACKL"
 
     val portraitIds = listOf("PH2", "N1", "PA", "PH3", "BG3", "BG4", "BG5", "BG1", "BG2", "W1", "SP1", "SP1P", "SP2", "SP2P", "SP3", "SP3P", "SP4", "SP4P", BLACK_P)
-    val landIds = listOf("B", "LBG3", "LBG4", "LBG5", "LBG1", "LBG2", "A", "C", "D", "SL1", "SL1P", "SL2", "SL2P", "SL3", "SL3P", "SL4", "SL4P", "SK1", "SK2", "SK3", "SK4", "SK5", "SK6", "SK7", "SK8", "SK9", "SK10", "SK11", BLACK_L)
+    val landIds = listOf("LBG1", "SK1", "SK2", "SK3", "SK4", "SK5", "SK6", "SK7", "SK8", "SK9", "SK10", "SK11", BLACK_L)
 
     private val namesAr = mapOf(
         "BG1" to "رواق داكن", "BG2" to "محراب فاتح بباب ذهبي", "BG3" to "قوس مقلّم كريمي",
@@ -65,8 +65,15 @@ object Designs {
         "SK1" to "Starry night pattern", "SK2" to "Navy pattern", "SK3" to "Crescent pattern", "SK4" to "Dawn sky", "SK5" to "Starry sky", "SK6" to "Desert sunset", "SK7" to "Pink dawn", "SK8" to "Orange sunset", "SK9" to "Maghrib twilight", "SK10" to "Isha night", "SK11" to "Moonlight sky"
     )
 
-    fun label(lang: String, id: String): String =
-        (if (lang == "ar") namesAr[id] else namesEn[id]) ?: id
+    // الأسماء أرقام: طولي 1، طولي 2... وعرضي 1، عرضي 2... (الأسود باسمه)
+    fun label(lang: String, id: String): String {
+        if (id == BLACK_P || id == BLACK_L) return (if (lang == "ar") namesAr[id] else namesEn[id]) ?: id
+        val pi = portraitIds.indexOf(id)
+        if (pi >= 0) return (if (lang == "ar") "طولي " else "Portrait ") + (pi + 1)
+        val li = landIds.indexOf(id)
+        if (li >= 0) return (if (lang == "ar") "عرضي " else "Landscape ") + (li + 1)
+        return id
+    }
 
     private var json: JSONObject? = null
     private val cache = HashMap<String, Design>()

@@ -117,8 +117,8 @@ object Prefs {
         }
     }
 
-    fun bgP(c: Context): String = p(c).getString("bgP", Designs.DEF_P) ?: Designs.DEF_P
-    fun bgL(c: Context): String = p(c).getString("bgL", Designs.DEF_L) ?: Designs.DEF_L
+    fun bgP(c: Context): String = (p(c).getString("bgP", Designs.DEF_P) ?: Designs.DEF_P).let { if (Designs.portraitIds.contains(it)) it else Designs.DEF_P }
+    fun bgL(c: Context): String = (p(c).getString("bgL", Designs.DEF_L) ?: Designs.DEF_L).let { if (Designs.landIds.contains(it)) it else Designs.DEF_L }
 
     fun name(c: Context): String = p(c).getString("name", "") ?: ""
 
@@ -232,7 +232,16 @@ object Prefs {
         }
         v["method"]?.let { if (methods.containsKey(it)) e.putString("method", it) }
         v["lang"]?.let { if (L.langs.containsKey(it)) e.putString("lang", it) }
-        v["orient"]?.let { if (orients.contains(it)) e.putString("orient", it) }
+        // اختيار خلفية من الجهة الأخرى يغيّر اتجاه الشاشة تلقائيًا
+        var ori = v["orient"]
+        val oldO = orient(c)
+        if (ori == null || ori == oldO) {
+            val chL = v["bgL"] != null && v["bgL"] != bgL(c) && Designs.landIds.contains(v["bgL"])
+            val chP = v["bgP"] != null && v["bgP"] != bgP(c) && Designs.portraitIds.contains(v["bgP"])
+            if (chL && !chP && oldO != "land") ori = "land"
+            else if (chP && !chL && oldO == "land") ori = "portR"
+        }
+        ori?.let { if (orients.contains(it)) e.putString("orient", it) }
         v["bgP"]?.let { if (Designs.portraitIds.contains(it)) e.putString("bgP", it) }
         v["bgL"]?.let { if (Designs.landIds.contains(it)) e.putString("bgL", it) }
         v["name"]?.let { e.putString("name", it.trim().take(60)) }

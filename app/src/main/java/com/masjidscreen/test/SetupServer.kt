@@ -368,6 +368,10 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
 
         // فحص وقت التلفزيون مقابل وقت الجوال
         sb.append("<script>")
+        // اختيار صورة طولية أو عرضية يغيّر قائمة الاتجاه فوق مباشرة
+        sb.append("(function(){var o=document.querySelector('select[name=orient]');if(!o)return;")
+        sb.append("document.querySelectorAll('input[name=bgL]').forEach(function(r){r.addEventListener('change',function(){o.value='land';});});")
+        sb.append("document.querySelectorAll('input[name=bgP]').forEach(function(r){r.addEventListener('change',function(){if(o.value=='land')o.value='portR';});});})();")
         sb.append("var TV=" + System.currentTimeMillis() + ";var df=Math.round(Math.abs(Date.now()-TV)/60000);")
         sb.append("if(df>=2){var b=document.getElementById('tb');b.innerText='" + t("p_timebad").replace("'", "") + "'.replace('{n}',df);b.style.display='block';}")
         sb.append("var t;var R=[];var AR=" + (lang == "ar") + ";")
