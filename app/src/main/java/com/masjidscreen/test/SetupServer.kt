@@ -324,6 +324,7 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         }
         sb.append("</div>")
         sb.append("<label>" + t("p_logo") + "</label>")
+        sb.append("<div class='note'>" + esc(t("p_logo_note")) + "</div>")
         if (Media.logoFile(ctx).isFile) sb.append("<img src='/logo.img?" + Media.logoFile(ctx).lastModified() + "' style='max-height:90px'><br><a class='del' href='/logodel'>" + t("p_del") + "</a>")
         sb.append("<input type='file' id='flogo' accept='image/*'><button type='button' class='mini' onclick=\"up('flogo','/uplogo')\">" + t("p_upload") + "</button>")
 

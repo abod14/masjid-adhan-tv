@@ -848,79 +848,34 @@ class MainActivity : Activity() {
     // الشعار على يمين اسم المسجد بدون تداخل: نُضيّق مساحة الاسم من الجهتين بعرض الشعار
     private var mnBase: IntArray? = null
 
+    // الشعار يأخذ مكان اسم المسجد بالضبط: إذا رُفع شعار يختفي الاسم المكتوب
     private fun positionLogo() {
-        if (design?.ban != null) {
-            positionLogoBanner()
-            return
-        }
         val lv = logoView ?: return
         val t = tv["mn"] ?: return
-        val lp0 = t.layoutParams as FrameLayout.LayoutParams
-        if (mnBase == null) mnBase = intArrayOf(lp0.leftMargin, lp0.width)
-        val base = mnBase!!
-        val size = (lp0.height * 1.05f).toInt()
-        val gap = 30
-        if (lv.visibility != View.VISIBLE) {
-            if (lp0.leftMargin != base[0] || lp0.width != base[1]) {
-                lp0.leftMargin = base[0]; lp0.width = base[1]; t.layoutParams = lp0
-            }
-            return
-        }
-        val nl = base[0] + size + gap
-        val nw = (base[1] - 2 * (size + gap)).coerceAtLeast(200)
-        if (lp0.leftMargin != nl || lp0.width != nw) {
-            lp0.leftMargin = nl; lp0.width = nw; t.layoutParams = lp0
-            return
-        }
-        // العرض الفعلي للنص بعد التصغير التلقائي
-        val tw = (t.layout?.getLineWidth(0) ?: t.paint.measureText(t.text.toString())).coerceAtMost(nw.toFloat())
-        val cx = nl + nw / 2f
-        val x = (cx + tw / 2f + gap).toInt().coerceAtMost((design?.w ?: 1080) - size - 8)
-        val lp = lv.layoutParams as FrameLayout.LayoutParams
-        val y = lp0.topMargin + (lp0.height - size) / 2
-        if (lp.leftMargin != x || lp.width != size || lp.topMargin != y) {
-            lp.width = size; lp.height = size
-            lp.leftMargin = x
-            lp.topMargin = y
-            lp.gravity = Gravity.TOP or Gravity.LEFT
-            lv.layoutParams = lp
-        }
-    }
-
-    // في الشريط العريض: الشعار على يمين الاسم، والاثنان معًا في منتصف الشريط
-    private fun positionLogoBanner() {
         val d = design ?: return
-        val b = d.ban ?: return
-        val lv = logoView ?: return
-        val t = tv["mn"] ?: return
+        val has = lv.visibility == View.VISIBLE
+        t.visibility = if (has) View.INVISIBLE else View.VISIBLE
+        if (!has) return
         val lp0 = t.layoutParams as FrameLayout.LayoutParams
-        if (mnBase == null) mnBase = intArrayOf(lp0.leftMargin, lp0.width)
-        val base = mnBase!!
-        val size = (b.h * 0.74f).toInt()
-        val gap = (b.h * 0.14f).toInt()
-        val hasLogo = lv.visibility == View.VISIBLE
-        // مساحة الاسم: عرض الشريط ناقص الشعار
-        val nw = if (hasLogo) (base[1] - size - gap).coerceAtLeast(200) else base[1]
-        if (lp0.width != nw) {
-            lp0.width = nw; lp0.leftMargin = base[0]; t.layoutParams = lp0
-            return
+        val b = d.ban
+        var x: Int
+        var y: Int
+        var w: Int
+        var h: Int
+        if (b != null) {
+            x = (b.x + 24f).toInt(); y = (b.y + 14f).toInt(); w = (b.w - 48f).toInt(); h = (b.h - 28f).toInt()
+        } else {
+            // نفس مكان الاسم، مع ارتفاع أكبر قليلًا للأعلى إن وُجد مكان
+            w = lp0.width
+            h = (lp0.height * 1.35f).toInt()
+            x = lp0.leftMargin
+            y = (lp0.topMargin + lp0.height - h).coerceAtLeast(4)
+            h = lp0.topMargin + lp0.height - y
         }
-        val tw = (t.layout?.getLineWidth(0) ?: t.paint.measureText(t.text.toString())).coerceAtMost(nw.toFloat())
-        val group = tw + (if (hasLogo) gap + size else 0)
-        val cx = b.x + b.w / 2f
-        val gx = cx - group / 2f
-        val nl = (gx + tw / 2f - nw / 2f).toInt()
-        if (lp0.leftMargin != nl) {
-            lp0.leftMargin = nl; t.layoutParams = lp0
-        }
-        if (!hasLogo) return
-        val x = (gx + tw + gap).toInt()
-        val y = (b.y + (b.h - size) / 2f).toInt()
         val lp = lv.layoutParams as FrameLayout.LayoutParams
-        if (lp.leftMargin != x || lp.width != size || lp.topMargin != y) {
-            lp.width = size; lp.height = size
-            lp.leftMargin = x
-            lp.topMargin = y
+        if (lp.leftMargin != x || lp.topMargin != y || lp.width != w || lp.height != h) {
+            lp.width = w; lp.height = h
+            lp.leftMargin = x; lp.topMargin = y
             lp.gravity = Gravity.TOP or Gravity.LEFT
             lv.layoutParams = lp
         }
