@@ -50,7 +50,8 @@ class MainActivity : Activity() {
 
         // نافذة الإعدادات تبقى مفتوحة 25 دقيقة إذا لم يُضغط حفظ
         const val SETTINGS_MS = 25 * 60 * 1000L
-        const val NOTICE_MS = 15 * 1000L
+        const val NOTICE_MS = 10 * 1000L
+        const val NIGHT_PAUSE_MS = 10 * 60 * 1000L
     }
 
     private val handler = Handler(Looper.getMainLooper())
@@ -332,10 +333,10 @@ class MainActivity : Activity() {
         // تنبيه مؤقت (مثل تنبيه ضبط الوقت)
         val nt = TextView(this).apply {
             setTextColor(Color.WHITE)
-            setTextSize(TypedValue.COMPLEX_UNIT_PX, 44f)
+            setTextSize(TypedValue.COMPLEX_UNIT_PX, if (d.w > d.h) 30f else 28f)
             typeface = font
             gravity = Gravity.CENTER
-            setPadding(50, 40, 50, 40)
+            setPadding(30, 18, 30, 18)
             background = GradientDrawable().apply {
                 cornerRadius = 30f
                 setColor(Color.parseColor("#EE1a120a"))
@@ -343,7 +344,7 @@ class MainActivity : Activity() {
             }
             visibility = View.GONE
         }
-        st.addView(nt, FrameLayout.LayoutParams((d.w * 0.86f).toInt(), FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.CENTER))
+        st.addView(nt, FrameLayout.LayoutParams((d.w * 0.9f).toInt(), FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM or Gravity.CENTER_HORIZONTAL).apply { bottomMargin = (d.h * 0.03f).toInt() })
         notice = nt
 
         cacheKey = ""
@@ -617,7 +618,7 @@ class MainActivity : Activity() {
         }
 
         // الشاشة الليلية: بعد العشاء بمدة، وحتى قبل الفجر بمدة
-        if (cover == 0 && hasCity && Prefs.bv(this, "night") && today.size >= 6) {
+        if (cover == 0 && hasCity && Prefs.bv(this, "night") && today.size >= 6 && now >= nightPauseUntil) {
             val from = today[5].timeMs + Prefs.iv(this, "night_from") * 60000L
             val to = today[0].timeMs - Prefs.iv(this, "night_to") * 60000L
             val toTomorrow = tomorrowFajr - Prefs.iv(this, "night_to") * 60000L
@@ -712,6 +713,7 @@ class MainActivity : Activity() {
                         1, 2 -> Color.parseColor("#e0b64e")
                         4, 6 -> Color.parseColor("#f6ecd6")
                         3 -> Color.parseColor("#6f6a60")
+                        5 -> Color.parseColor("#4a443a")
                         else -> Color.parseColor("#8a7a60")
                     }
                 )
@@ -722,9 +724,10 @@ class MainActivity : Activity() {
                     4 -> big * 0.6f
                     6 -> minSide * 0.62f
                     3 -> minSide * 0.30f
+                    5 -> minSide * 0.12f
                     else -> 54f
                 })
-                pt.text = if (cover == 5) "" else coverText
+                pt.text = if (cover == 5) (tv["clk"]?.text ?: "") else coverText
                 pc.visibility = View.VISIBLE
             }
         }
@@ -1059,7 +1062,11 @@ class MainActivity : Activity() {
     private fun closeSettings() {
         panel?.visibility = View.GONE
         settingsUntil = 0L
+        nightPauseUntil = System.currentTimeMillis() + NIGHT_PAUSE_MS
     }
+
+    // بعد أي ضبط أو حفظ: لا تبدأ الشاشة الليلية إلا بعد 10 دقائق حتى يرى الإمام النتيجة
+    private var nightPauseUntil = 0L
 
     private fun refreshPanel() {
         val ip = localIp()
@@ -1151,6 +1158,7 @@ class MainActivity : Activity() {
 
     // حفظ من الجوال: رجوع فوري لشاشة المسجد
     private fun onPhoneSaved(cityChanged: Boolean) {
+        nightPauseUntil = System.currentTimeMillis() + NIGHT_PAUSE_MS
         rebuild()
         reloadMedia()
         hlKey = ""
@@ -1225,6 +1233,7 @@ class MainActivity : Activity() {
             )
             dlg.dismiss()
             closeSettings()
+            rebuild()
             cacheKey = ""
             showNotice(tr("time_note") + "\n\n" + tr("open_hint"))
             tick()
