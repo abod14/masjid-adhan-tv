@@ -40,7 +40,7 @@ object Designs {
     const val BLACK_L = "BLACKL"
 
     val portraitIds = listOf("PH2", "N1", "PA", "PH3", "BG3", "BG4", "BG5", "BG1", "BG2", "W1", "SP1", "SP1P", "SP2", "SP2P", "SP3", "SP3P", "SP4", "SP4P", BLACK_P)
-    val landIds = listOf("B", "LBG3", "LBG4", "LBG5", "LBG1", "LBG2", "A", "C", "D", "SL1", "SL1P", "SL2", "SL2P", "SL3", "SL3P", "SL4", "SL4P", BLACK_L)
+    val landIds = listOf("B", "LBG3", "LBG4", "LBG5", "LBG1", "LBG2", "A", "C", "D", "SL1", "SL1P", "SL2", "SL2P", "SL3", "SL3P", "SL4", "SL4P", "SK1", "SK2", "SK3", "SK4", "SK5", "SK6", "SK7", "SK8", "SK9", "SK10", "SK11", BLACK_L)
 
     private val namesAr = mapOf(
         "BG1" to "رواق داكن", "BG2" to "محراب فاتح بباب ذهبي", "BG3" to "قوس مقلّم كريمي",
@@ -50,7 +50,8 @@ object Designs {
         "A" to "تركوازي", "B" to "داكن", "C" to "كريمي", "D" to "أخضر",
         BLACK_P to "أسود (حماية الشاشة)", BLACK_L to "أسود (حماية الشاشة)",
         "PA" to "زخرفة بنفسجية ومحراب", "PH2" to "ممر الأقواس", "PH3" to "المسجد النبوي",
-        "SP1" to "أزرق سادة", "SP1P" to "أزرق مزخرف", "SP2" to "أخضر سادة", "SP2P" to "أخضر مزخرف", "SP3" to "عنابي سادة", "SP3P" to "عنابي مزخرف", "SP4" to "أسود سادة", "SP4P" to "أسود مزخرف", "SL1" to "أزرق سادة", "SL1P" to "أزرق مزخرف", "SL2" to "أخضر سادة", "SL2P" to "أخضر مزخرف", "SL3" to "عنابي سادة", "SL3P" to "عنابي مزخرف", "SL4" to "أسود سادة", "SL4P" to "أسود مزخرف"
+        "SP1" to "أزرق سادة", "SP1P" to "أزرق مزخرف", "SP2" to "أخضر سادة", "SP2P" to "أخضر مزخرف", "SP3" to "عنابي سادة", "SP3P" to "عنابي مزخرف", "SP4" to "أسود سادة", "SP4P" to "أسود مزخرف", "SL1" to "أزرق سادة", "SL1P" to "أزرق مزخرف", "SL2" to "أخضر سادة", "SL2P" to "أخضر مزخرف", "SL3" to "عنابي سادة", "SL3P" to "عنابي مزخرف", "SL4" to "أسود سادة", "SL4P" to "أسود مزخرف",
+        "SK1" to "ليل بنجوم ونقش", "SK2" to "نقش كحلي", "SK3" to "هلال ونقش", "SK4" to "سماء الفجر", "SK5" to "سماء النجوم", "SK6" to "غروب الصحراء", "SK7" to "فجر وردي", "SK8" to "غروب برتقالي", "SK9" to "شفق المغرب", "SK10" to "ليل العشاء", "SK11" to "ضوء القمر"
     )
     private val namesEn = mapOf(
         "BG1" to "Dark arcade", "BG2" to "Light mihrab", "BG3" to "Striped arch",
@@ -60,7 +61,8 @@ object Designs {
         "A" to "Turquoise", "B" to "Dark", "C" to "Cream", "D" to "Green",
         BLACK_P to "Black (screen saver)", BLACK_L to "Black (screen saver)",
         "PA" to "Lavender pattern and mihrab", "PH2" to "Arches corridor", "PH3" to "Prophet's Mosque",
-        "SP1" to "Blue plain", "SP1P" to "Blue pattern", "SP2" to "Green plain", "SP2P" to "Green pattern", "SP3" to "Maroon plain", "SP3P" to "Maroon pattern", "SP4" to "Black plain", "SP4P" to "Black pattern", "SL1" to "Blue plain", "SL1P" to "Blue pattern", "SL2" to "Green plain", "SL2P" to "Green pattern", "SL3" to "Maroon plain", "SL3P" to "Maroon pattern", "SL4" to "Black plain", "SL4P" to "Black pattern"
+        "SP1" to "Blue plain", "SP1P" to "Blue pattern", "SP2" to "Green plain", "SP2P" to "Green pattern", "SP3" to "Maroon plain", "SP3P" to "Maroon pattern", "SP4" to "Black plain", "SP4P" to "Black pattern", "SL1" to "Blue plain", "SL1P" to "Blue pattern", "SL2" to "Green plain", "SL2P" to "Green pattern", "SL3" to "Maroon plain", "SL3P" to "Maroon pattern", "SL4" to "Black plain", "SL4P" to "Black pattern",
+        "SK1" to "Starry night pattern", "SK2" to "Navy pattern", "SK3" to "Crescent pattern", "SK4" to "Dawn sky", "SK5" to "Starry sky", "SK6" to "Desert sunset", "SK7" to "Pink dawn", "SK8" to "Orange sunset", "SK9" to "Maghrib twilight", "SK10" to "Isha night", "SK11" to "Moonlight sky"
     )
 
     fun label(lang: String, id: String): String =
