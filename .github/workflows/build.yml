@@ -100,4 +100,5 @@ jobs:
         run: |
           cp app/build/outputs/apk/direct/debug/app-direct-debug.apk app-debug.apk
           gh release delete latest --yes --cleanup-tag || true
-          gh release create latest app-debug.apk --title "latest" --notes "نسخة تجريبية تلقائية" --target "${{ github.sha }}"
+          files="app-debug.apk"; [ -f masjid-adhan-tv.aab ] && files="$files masjid-adhan-tv.aab"
+          gh release create latest $files --title "latest" --notes "نسخة تجريبية تلقائية" --target "${{ github.sha }}"
