@@ -891,6 +891,7 @@ class MainActivity : Activity() {
                 .maxOfOrNull { o -> o.topMargin + o.height } ?: 0
             val top = maxOf(4, above + 6, (y + h - h * 1.35f).toInt())
             if (top < y) { h += y - top; y = top }
+        }
         val lp = lv.layoutParams as FrameLayout.LayoutParams
         if (lp.leftMargin != x || lp.topMargin != y || lp.width != w || lp.height != h) {
             lp.width = w; lp.height = h
