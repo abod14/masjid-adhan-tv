@@ -345,7 +345,7 @@ class MainActivity : Activity() {
             scaleType = ImageView.ScaleType.FIT_CENTER
             visibility = View.GONE
             try {
-                assets.open(if (d.w > d.h) "adhkar_h.jpg" else "adhkar_v.jpg").use { setImageBitmap(android.graphics.BitmapFactory.decodeStream(it)) }
+                assets.open(if (d.w > d.h) "adhkar_h.jpg" else "adhkar_v.jpg").use { setImageBitmap(android.graphics.BitmapFactory.decodeStream(it, null, android.graphics.BitmapFactory.Options().apply { inSampleSize = 2 })) }
             } catch (_: Exception) {
             }
         }
