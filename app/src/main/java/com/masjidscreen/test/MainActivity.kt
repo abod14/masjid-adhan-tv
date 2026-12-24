@@ -340,6 +340,17 @@ class MainActivity : Activity() {
         pt.setPadding(60, 40, 60, 40)
         pt.maxLines = 12
         pc.addView(pt, FrameLayout.LayoutParams(d.w, d.h))
+        // لوحة الأذكار بعد الصلاة (صورة: طولية للشاشة الطولية وعرضية للعرضية)
+        val av = ImageView(this).apply {
+            scaleType = ImageView.ScaleType.FIT_CENTER
+            visibility = View.GONE
+            try {
+                assets.open(if (d.w > d.h) "adhkar_h.jpg" else "adhkar_v.jpg").use { setImageBitmap(android.graphics.BitmapFactory.decodeStream(it)) }
+            } catch (_: Exception) {
+            }
+        }
+        pc.addView(av, FrameLayout.LayoutParams(d.w, d.h))
+        adhkarView = av
         st.addView(pc, FrameLayout.LayoutParams(d.w, d.h))
         prayCover = pc
         prayText = pt
@@ -718,10 +729,11 @@ class MainActivity : Activity() {
         val pc = prayCover
         val pt = prayText
         if (pc != null && pt != null) {
+            adhkarView?.visibility = if (cover == 4) View.VISIBLE else View.GONE
             if (cover == 0 || panelOpen) {
                 pc.visibility = View.GONE
             } else {
-                pc.setBackgroundColor(if (cover == 1) Color.parseColor("#E6120d09") else Color.BLACK)
+                pc.setBackgroundColor(if (cover == 1) Color.parseColor("#E6120d09") else if (cover == 4) Color.rgb(255, 253, 246) else Color.BLACK)
                 pt.setTextColor(
                     when (cover) {
                         1, 2 -> Color.parseColor("#e0b64e")
@@ -741,7 +753,7 @@ class MainActivity : Activity() {
                     5 -> minSide * 0.12f
                     else -> 54f
                 })
-                pt.text = if (cover == 5) (tv["clk"]?.text ?: "") else coverText
+                pt.text = if (cover == 5) (tv["clk"]?.text ?: "") else if (cover == 4) "" else coverText
                 pc.visibility = View.VISIBLE
             }
         }
@@ -786,6 +798,7 @@ class MainActivity : Activity() {
     private var photoView: ImageView? = null
     private var shownPhoto: java.io.File? = null
     private var logoView: ImageView? = null
+    private var adhkarView: ImageView? = null
 
     private val adhkarList = listOf(
         "أستغفر الله، أستغفر الله، أستغفر الله",
