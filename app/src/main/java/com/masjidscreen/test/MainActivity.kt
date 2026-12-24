@@ -259,8 +259,10 @@ class MainActivity : Activity() {
                 // الاسم لا يدخل على الساعة أبدًا
                 val ck = d.slots["clk"]
                 if (k == "mn" && ck != null && sl.x < ck.x + ck.w && ck.x < sl.x + sl.w) {
-                    if (ck.y >= it.y && sl.y + sl.h > ck.y - 6f) {
-                        val nh = (ck.y - 6f - sl.y).coerceAtLeast(40f)
+                    // فراغ أكبر للخطوط التي لها ذيول طويلة (الرقعة، الأميري)
+                    val gap = maxOf(6f, ck.fs * 0.08f)
+                    if (ck.y >= it.y && sl.y + sl.h > ck.y - gap) {
+                        val nh = (ck.y - gap - sl.y).coerceAtLeast(40f)
                         sl = Slot(sl.x, sl.y, sl.w, nh, sl.fs * nh / sl.h, sl.col, sl.al, sl.sh)
                     } else if (ck.y < it.y && sl.y < ck.y + ck.h + 6f) {
                         val top = ck.y + ck.h + 6f
