@@ -256,6 +256,18 @@ class MainActivity : Activity() {
                         sl = Slot(sl.x, top, sl.w, nh, sl.fs * nh / sl.h, sl.col, sl.al, sl.sh)
                     }
                 }
+                // الاسم لا يدخل على الساعة أبدًا
+                val ck = d.slots["clk"]
+                if (k == "mn" && ck != null && sl.x < ck.x + ck.w && ck.x < sl.x + sl.w) {
+                    if (ck.y >= it.y && sl.y + sl.h > ck.y - 6f) {
+                        val nh = (ck.y - 6f - sl.y).coerceAtLeast(40f)
+                        sl = Slot(sl.x, sl.y, sl.w, nh, sl.fs * nh / sl.h, sl.col, sl.al, sl.sh)
+                    } else if (ck.y < it.y && sl.y < ck.y + ck.h + 6f) {
+                        val top = ck.y + ck.h + 6f
+                        val nh = (sl.y + sl.h - top).coerceAtLeast(40f)
+                        sl = Slot(sl.x, top, sl.w, nh, sl.fs * nh / sl.h, sl.col, sl.al, sl.sh)
+                    }
+                }
                 tv[k] = addText(st, sl, autoFit = true)
             }
         }
