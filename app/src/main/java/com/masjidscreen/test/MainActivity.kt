@@ -880,13 +880,17 @@ class MainActivity : Activity() {
         if (b != null) {
             x = (b.x + 24f).toInt(); y = (b.y + 14f).toInt(); w = (b.w - 48f).toInt(); h = (b.h - 28f).toInt()
         } else {
-            // نفس مكان الاسم، مع ارتفاع أكبر قليلًا للأعلى إن وُجد مكان
+            // نفس مكان الاسم بالضبط (وهو محسوب أصلًا بحيث لا يلمس التاريخ ولا الساعة)
             w = lp0.width
-            h = (lp0.height * 1.35f).toInt()
+            h = lp0.height
             x = lp0.leftMargin
-            y = (lp0.topMargin + lp0.height - h).coerceAtLeast(4)
-            h = lp0.topMargin + lp0.height - y
-        }
+            y = lp0.topMargin
+            // يكبر للأعلى فقط إذا لم يكن فوقه شيء (لا تاريخ ولا ساعة)
+            val above = listOf("dt", "clk").mapNotNull { k -> tv[k]?.layoutParams as? FrameLayout.LayoutParams }
+                .filter { o -> o.topMargin < y && o.leftMargin < x + w && x < o.leftMargin + o.width }
+                .maxOfOrNull { o -> o.topMargin + o.height } ?: 0
+            val top = maxOf(4, above + 6, (y + h - h * 1.35f).toInt())
+            if (top < y) { h += y - top; y = top }
         val lp = lv.layoutParams as FrameLayout.LayoutParams
         if (lp.leftMargin != x || lp.topMargin != y || lp.width != w || lp.height != h) {
             lp.width = w; lp.height = h
