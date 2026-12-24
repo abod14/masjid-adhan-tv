@@ -364,6 +364,7 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         sb.append(saveBtn + "</details>")
         sb.append("<button class='btn' type='submit'>" + t("p_apply") + "</button>")
         sb.append("</form>")
+        sb.append("<div class='note'>" + t("contact") + " <a href='mailto:sabt2@hotmail.com' dir='ltr'>sabt2@hotmail.com</a></div>")
         sb.append("<div class='note'>GeoNames (CC BY 4.0)</div>")
 
         // فحص وقت التلفزيون مقابل وقت الجوال

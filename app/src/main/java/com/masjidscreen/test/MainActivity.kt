@@ -1057,6 +1057,14 @@ class MainActivity : Activity() {
             lp.setMargins(0, 7, 0, 7)
             side.addView(b, lp)
         }
+        // البريد للتواصل تحت الأزرار
+        side.addView(TextView(this).apply {
+            text = tr("contact") + " sabt2@hotmail.com"
+            setTextColor(Color.parseColor("#c9b88a"))
+            setTextSize(TypedValue.COMPLEX_UNIT_PX, 26f)
+            gravity = Gravity.CENTER
+            setPadding(0, 14, 0, 0)
+        }, LinearLayout.LayoutParams(if (land) 640 else 760, LinearLayout.LayoutParams.WRAP_CONTENT))
         outer.addView(col)
         outer.addView(side, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply {
             if (land) marginStart = 70 else topMargin = 20
