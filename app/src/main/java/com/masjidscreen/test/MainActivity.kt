@@ -1057,7 +1057,10 @@ class MainActivity : Activity() {
             if (top < y) { h += y - top; y = top }
             // الساعة تحت الشعار مباشرة؟ نصغّرها ونعطي الشعار المساحة
             val cb = clkBase ?: (tv["clk"]?.layoutParams as? FrameLayout.LayoutParams)?.let { floatArrayOf(it.leftMargin.toFloat(), it.topMargin.toFloat(), it.width.toFloat(), it.height.toFloat(), tv["clk"]!!.textSize) }
-            if (cb != null && cb[1] >= y && cb[0] < x + w && x < cb[0] + cb[2]) {
+            // فقط إذا لم يكن بين الشعار والساعة نص آخر (مثل التاريخ تحت الاسم)
+            val dtl = tv["dt"]?.layoutParams as? FrameLayout.LayoutParams
+            val dtBetween = dtl != null && cb != null && dtl.topMargin >= y && dtl.topMargin < cb[1]
+            if (cb != null && !dtBetween && cb[1] >= y && cb[0] < x + w && x < cb[0] + cb[2]) {
                 val c = fitClock(true)
                 if (c != null) h = maxOf(h, c.topMargin - 10 - y)
             }
