@@ -643,6 +643,19 @@ class MainActivity : Activity() {
         }
 
         // الشاشة الليلية: بعد العشاء بمدة، وحتى قبل الفجر بمدة
+        // العرض التجريبي: الأذان ← آخر 10 ثوانٍ قبل الإقامة ← الإقامة ← أثناء الصلاة ← الأذكار ← رجوع
+        if (demoStart > 0L) {
+            val de = now - demoStart
+            val pn = T.prayer(lang, "asr")
+            when {
+                de < 8000L -> { cover = 1; coverText = tr("adhan_now").replace("{p}", pn) }
+                de < 18000L -> { cover = 6; coverText = ((18000L - de + 999) / 1000).toString() }
+                de < 24000L -> { cover = 2; coverText = tr("iqama_now") + "\n📵" }
+                de < 30000L -> { cover = 3; coverText = fmtTime(now, tz, h12) }
+                de < 40000L -> { cover = 4; coverText = "" }
+                else -> { demoStart = 0L; cover = 0 }
+            }
+        }
         if (cover == 0 && hasCity && Prefs.bv(this, "night") && today.size >= 6 && now >= nightPauseUntil) {
             val from = today[5].timeMs + Prefs.iv(this, "night_from") * 60000L
             val to = today[0].timeMs - Prefs.iv(this, "night_to") * 60000L
@@ -799,6 +812,7 @@ class MainActivity : Activity() {
     private var shownPhoto: java.io.File? = null
     private var logoView: ImageView? = null
     private var adhkarView: ImageView? = null
+    private var demoStart = 0L
 
     private val adhkarList = listOf(
         "أستغفر الله، أستغفر الله، أستغفر الله",
@@ -1063,8 +1077,15 @@ class MainActivity : Activity() {
             } catch (_: Exception) {
             }
         }
+        // عرض سريع لمراحل الصلاة (40 ثانية) ليرى الإمام كيف تبدو الشاشة
+        val b11 = btn(tr("btn_demo")) {
+            closeSettings()
+            demoStart = System.currentTimeMillis()
+            cacheKey = ""
+            tick()
+        }
         btnOrient = b2; btnBg = b3; btnPerm = b4; firstBtn = b1
-        panelButtons = listOf(b1, b8, b2, b3, b9, b7, b10, b4, b5, b6)
+        panelButtons = listOf(b1, b8, b2, b3, b9, b11, b7, b10, b4, b5, b6)
         for (b in panelButtons) {
             val lp = LinearLayout.LayoutParams(if (land) 640 else 760, LinearLayout.LayoutParams.WRAP_CONTENT)
             lp.setMargins(0, 7, 0, 7)
