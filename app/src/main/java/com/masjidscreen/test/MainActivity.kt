@@ -180,6 +180,7 @@ class MainActivity : Activity() {
         builtKey = key
         tickerAnim?.cancel()
         mnBase = null
+        clkBase = null
         val panelWasOpen = panel?.visibility == View.VISIBLE
         root.removeAllViews()
         tv.clear(); heads.clear(); rowViews.clear()
@@ -892,6 +893,23 @@ class MainActivity : Activity() {
     // الشعار بجانب اسم المسجد (على يمين الاسم)
     // الشعار على يمين اسم المسجد بدون تداخل: نُضيّق مساحة الاسم من الجهتين بعرض الشعار
     private var mnBase: IntArray? = null
+    private var clkBase: FloatArray? = null
+
+    // مع الشعار: الساعة تصغر قليلًا (تبقى بنفس مكان أسفلها) ليأخذ الشعار ارتفاعًا أكبر
+    private fun fitClock(shrink: Boolean): FrameLayout.LayoutParams? {
+        val c = tv["clk"] ?: return null
+        val lp = c.layoutParams as FrameLayout.LayoutParams
+        val b = clkBase ?: floatArrayOf(lp.leftMargin.toFloat(), lp.topMargin.toFloat(), lp.width.toFloat(), lp.height.toFloat(), c.textSize).also { clkBase = it }
+        val k = if (shrink) 0.62f else 1f
+        val nh = (b[3] * k).toInt()
+        val nt = (b[1] + b[3] - nh).toInt()
+        if (lp.topMargin != nt || lp.height != nh) {
+            lp.topMargin = nt; lp.height = nh
+            c.layoutParams = lp
+            c.setTextSize(TypedValue.COMPLEX_UNIT_PX, b[4] * k)
+        }
+        return lp
+    }
 
     // الشعار يأخذ مكان اسم المسجد بالضبط: إذا رُفع شعار يختفي الاسم المكتوب
     private fun positionLogo() {
@@ -900,7 +918,7 @@ class MainActivity : Activity() {
         val d = design ?: return
         val has = lv.visibility == View.VISIBLE
         t.visibility = if (has) View.INVISIBLE else View.VISIBLE
-        if (!has) return
+        if (!has) { if (d.ban == null) fitClock(false); return }
         val lp0 = t.layoutParams as FrameLayout.LayoutParams
         val b = d.ban
         var x: Int
@@ -921,6 +939,12 @@ class MainActivity : Activity() {
                 .maxOfOrNull { o -> o.topMargin + o.height } ?: 0
             val top = maxOf(4, above + 6, (y + h - h * 1.35f).toInt())
             if (top < y) { h += y - top; y = top }
+            // الساعة تحت الشعار مباشرة؟ نصغّرها ونعطي الشعار المساحة
+            val cb = clkBase ?: (tv["clk"]?.layoutParams as? FrameLayout.LayoutParams)?.let { floatArrayOf(it.leftMargin.toFloat(), it.topMargin.toFloat(), it.width.toFloat(), it.height.toFloat(), tv["clk"]!!.textSize) }
+            if (cb != null && cb[1] >= y && cb[0] < x + w && x < cb[0] + cb[2]) {
+                val c = fitClock(true)
+                if (c != null) h = maxOf(h, c.topMargin - 10 - y)
+            }
             // عرض الشعار: الطولية بعرض الشاشة كاملًا، والعرضية 70% من العرض، بدون أن يلمس أي نص بجانبه
             val cx = x + w / 2
             var lo = 24
