@@ -126,10 +126,6 @@ class MainActivity : Activity() {
         Bus.onSaved = { cityChanged -> handler.post { onPhoneSaved(cityChanged) } }
         rebuild()
         if (!intent.getBooleanExtra("auto", false)) hintOnResume = true
-        // بعد تشغيل التلفزيون بدون إنترنت: تنبيه للتأكد من الساعة
-        handler.postDelayed({
-            if (Prefs.hasCity(this) && noNetwork() && !clockBad) showNotice(tr("no_net"), 30000L)
-        }, 15000L)
     }
 
     override fun onResume() {
@@ -402,6 +398,46 @@ class MainActivity : Activity() {
         }
         st.addView(nt, FrameLayout.LayoutParams((d.w * 0.9f).toInt(), FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM or Gravity.CENTER_HORIZONTAL).apply { bottomMargin = (d.h * 0.03f).toInt() })
         notice = nt
+        // تنبيه الساعة: رسالة لطيفة بزرين (20 ثانية) ثم علامة صغيرة في الزاوية
+        val cb = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            gravity = Gravity.CENTER
+            setPadding(40, 30, 40, 30)
+            background = GradientDrawable().apply { cornerRadius = 28f; setColor(Color.parseColor("#F21a120a")); setStroke(3, Color.parseColor("#c9a24a")) }
+            visibility = View.GONE
+        }
+        cb.addView(TextView(this).apply {
+            text = tr("clock_q")
+            typeface = font
+            setTextColor(Color.WHITE)
+            setTextSize(TypedValue.COMPLEX_UNIT_PX, if (d.w > d.h) 34f else 32f)
+            gravity = Gravity.CENTER
+            setLineSpacing(0f, 1.2f)
+        })
+        val bw = if (d.w > d.h) 520 else 640
+        val bFix = btn(tr("clock_fix")) {
+            hideClockBox()
+            PrayerService.settingsGrace = true
+            try { startActivity(Intent(Settings.ACTION_DATE_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) } catch (_: Exception) {
+                try { startActivity(Intent(Settings.ACTION_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) } catch (_: Exception) {}
+            }
+        }
+        val bOk = btn(tr("clock_ok")) { acceptClock() }
+        cb.addView(bFix, LinearLayout.LayoutParams(bw, LinearLayout.LayoutParams.WRAP_CONTENT).apply { topMargin = 24 })
+        cb.addView(bOk, LinearLayout.LayoutParams(bw, LinearLayout.LayoutParams.WRAP_CONTENT).apply { topMargin = 14 })
+        st.addView(cb, FrameLayout.LayoutParams((d.w * 0.8f).toInt(), FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.CENTER))
+        clockBox = cb; clockBtn = bFix
+        val ci = TextView(this).apply {
+            text = "⚠️ " + tr("clock_mark")
+            typeface = font
+            setTextColor(Color.parseColor("#ffd27a"))
+            setTextSize(TypedValue.COMPLEX_UNIT_PX, 26f)
+            setPadding(16, 8, 16, 8)
+            background = GradientDrawable().apply { cornerRadius = 14f; setColor(Color.parseColor("#99000000")) }
+            visibility = View.GONE
+        }
+        st.addView(ci, FrameLayout.LayoutParams(FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.TOP or Gravity.LEFT).apply { leftMargin = 40; topMargin = (d.h * 0.05f).toInt() })
+        clockMark = ci
 
         cacheKey = ""
         applyTransform()
@@ -1325,17 +1361,41 @@ class MainActivity : Activity() {
     // نحفظ آخر وقت معروف كل دقيقة؛ إذا رجع الوقت للخلف أو كانت السنة قديمة فالوقت غلط.
     private var clockChecked = 0L
     private var clockBad = false
+    private var clockBoxUntil = 0L
+    private var clockBox: LinearLayout? = null
+    private var clockBtn: TextView? = null
+    private var clockMark: TextView? = null
+
     private fun checkClock(now: Long) {
-        if (now - clockChecked < 30000L && clockChecked != 0L) return
-        clockChecked = now
-        val sp = getSharedPreferences("clock", MODE_PRIVATE)
-        val last = sp.getLong("last", 0L)
-        val year = Calendar.getInstance().get(Calendar.YEAR)
-        val bad = year < 2026 || (last > 0L && now + 5 * 60000L < last)
-        if (!bad) sp.edit().putLong("last", maxOf(now, last)).apply()
-        if (bad) showNotice(tr("clock_bad"), 40000L)
-        else if (clockBad) noticeUntil = 1L
-        clockBad = bad
+        if (now - clockChecked >= 30000L || clockChecked == 0L) {
+            clockChecked = now
+            val sp = getSharedPreferences("clock", MODE_PRIVATE)
+            val last = sp.getLong("last", 0L)
+            val year = Calendar.getInstance().get(Calendar.YEAR)
+            val bad = year < 2026 || (last > 0L && now + 5 * 60000L < last)
+            if (!bad) sp.edit().putLong("last", maxOf(now, last)).apply()
+            if (bad && !clockBad && panel?.visibility != View.VISIBLE) {
+                clockBoxUntil = now + 20000L
+                clockBox?.visibility = View.VISIBLE
+                clockBtn?.requestFocus()
+            }
+            clockBad = bad
+        }
+        if (clockBox?.visibility == View.VISIBLE && (now > clockBoxUntil || !clockBad)) hideClockBox()
+        val mark = clockBad && clockBox?.visibility != View.VISIBLE
+        clockMark?.visibility = if (mark) View.VISIBLE else View.GONE
+    }
+
+    private fun hideClockBox() {
+        clockBox?.visibility = View.GONE
+    }
+
+    // «الوقت صحيح، متابعة»: نعتمد الوقت الحالي ولا نعيد التنبيه حتى يتغير الوقت للخلف مرة أخرى
+    private fun acceptClock() {
+        getSharedPreferences("clock", MODE_PRIVATE).edit().putLong("last", System.currentTimeMillis()).apply()
+        clockBad = false
+        hideClockBox()
+        clockMark?.visibility = View.GONE
     }
 
     private fun noNetwork(): Boolean = try {
