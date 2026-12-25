@@ -51,7 +51,9 @@ for line in sys.stdin:
         ar = min(cands, key=len)
     name = clean(name)
     ar = clean(ar)
-    key = norm(name) + ((' ' + norm(ar)) if ar else '')
+    # كل الأسماء العربية في مفتاح البحث (مانشستر / منشستر ...) حتى لا تضيع مدينة كُتب اسمها بطريقة أخرى
+    keys = [norm(name)] + sorted({norm(clean(a)) for a in cands})
+    key = ' '.join(k for k in keys if k)
     rows.append((pop, key, name, ar, p[8], '%.4f' % lat, '%.4f' % lng, tz))
 
 rows.sort(key=lambda r: -r[0])
