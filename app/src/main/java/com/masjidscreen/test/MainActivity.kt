@@ -457,9 +457,11 @@ class MainActivity : Activity() {
             1 -> s.y
             else -> s.y - (nh - s.h) / 2f
         }
-        if (y < 2f) {
+        // هامش آمن من حافة الشاشة: بعض التلفزيونات تقص أطراف الصورة
+        val safe = 36f
+        if (y < safe) {
             // لا نزيح النص للأسفل (فيتداخل مع ما تحته)، بل نقلل التكبير ونبقي حافته السفلى مكانها
-            y = 2f
+            y = minOf(safe, s.y)
             nh = (s.y + s.h - y).coerceAtLeast(s.h * 0.8f)
         }
         return Slot(s.x, y, s.w, nh, s.fs * (nh / s.h), s.col, s.al, s.sh)
@@ -1053,7 +1055,7 @@ class MainActivity : Activity() {
             val above = listOf("dt", "clk").mapNotNull { k -> tv[k]?.layoutParams as? FrameLayout.LayoutParams }
                 .filter { o -> o.topMargin < y && o.leftMargin < x + w && x < o.leftMargin + o.width }
                 .maxOfOrNull { o -> o.topMargin + o.height } ?: 0
-            val top = maxOf(4, above + 6, (y + h - h * 1.35f).toInt())
+            val top = maxOf(minOf(36, y), above + 6, (y + h - h * 1.35f).toInt())
             if (top < y) { h += y - top; y = top }
             // الساعة تحت الشعار مباشرة؟ نصغّرها ونعطي الشعار المساحة
             val cb = clkBase ?: (tv["clk"]?.layoutParams as? FrameLayout.LayoutParams)?.let { floatArrayOf(it.leftMargin.toFloat(), it.topMargin.toFloat(), it.width.toFloat(), it.height.toFloat(), tv["clk"]!!.textSize) }
