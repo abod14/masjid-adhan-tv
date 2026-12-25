@@ -11,8 +11,8 @@ android {
         applicationId = "app.masjidscreen.tv"
         minSdk = 26
         targetSdk = 34
-        versionCode = 5
-        versionName = "0.5"
+        versionCode = 6
+        versionName = "0.6"
     }
 
     // توقيع نسخة المتجر: القيم تأتي من أسرار GitHub (لا تُكتب في الكود)
