@@ -603,14 +603,9 @@ class MainActivity : Activity() {
             val pid = if (e.id == "dhuhr" && friday) "jumua" else e.id
             val pname = T.prayer(lang, pid)
             // الجمعة: لا إقامة ولا عدّاد؛ إعلان الأذان فقط، ولا صور لمدة ساعة (الخطبة والصلاة)
-            // الجمعة: إعلان الأذان دقيقة، ثم الساعة على أسود (الخطبة والصلاة)، ثم لوحة الأذكار
             if (e.id == "dhuhr" && friday) {
-                val jb = Prefs.iv(this, "jumua_min") * 60000L
-                val t1 = e.timeMs + 60000L
-                if (now >= e.timeMs) lastEnd = t1 + jb + adhkarMs
-                if (now >= e.timeMs && now < t1) { cover = 1; coverText = tr("adhan_now").replace("{p}", pname); hlIdx = i; break }
-                if (now >= t1 && now < t1 + jb) { cover = 3; coverText = fmtTime(now, tz, h12); hlIdx = i; break }
-                if (now >= t1 + jb && now < t1 + jb + adhkarMs) { cover = 4; coverText = ""; hlIdx = i; break }
+                if (now >= e.timeMs) lastEnd = e.timeMs + 90 * 60000L
+                if (now >= e.timeMs && now < e.timeMs + 120000L) { cover = 1; coverText = tr("adhan_now").replace("{p}", pname); hlIdx = i; break }
                 continue
             }
             if (now >= e.timeMs) lastEnd = q + prayMs + adhkarMs

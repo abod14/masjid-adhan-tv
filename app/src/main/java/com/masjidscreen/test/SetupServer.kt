@@ -306,7 +306,6 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         }
         sb.append(saveBtn + "</details><details><summary>" + t("s_adhkar") + "</summary>")
         num("adhkar", t("p_adhkar"))
-        num("jumua_min", t("p_jumua_min"))
 
         // الصور والشعار
         // الشعار (قسم الصور حُذف)

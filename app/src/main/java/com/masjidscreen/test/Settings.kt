@@ -155,7 +155,6 @@ object Prefs {
         "gal_secs" to Triple(5, 120, 15),
         "gal_stop" to Triple(0, 60, 10),
         "adhkar" to Triple(0, 15, 5),
-        "jumua_min" to Triple(5, 90, 20),
         "night_from" to Triple(0, 300, 60),
         "night_to" to Triple(0, 300, 60)
     )
