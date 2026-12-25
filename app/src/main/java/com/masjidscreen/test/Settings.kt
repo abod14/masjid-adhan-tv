@@ -156,7 +156,7 @@ object Prefs {
         "gal_stop" to Triple(0, 60, 10),
         "adhkar" to Triple(0, 15, 5),
         "night_from" to Triple(0, 300, 60),
-        "night_to" to Triple(0, 300, 30)
+        "night_to" to Triple(0, 300, 60)
     )
     val bools = linkedMapOf("night" to true, "rm_on" to true, "extra" to true)
 
