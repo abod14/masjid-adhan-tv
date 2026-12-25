@@ -236,7 +236,7 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         }
         sb.append("</div>")
 
-        sb.append("<label>" + t("p_ticker") + "</label><textarea name='ticker' rows='2' maxlength='300'>" + esc(Prefs.ticker(ctx)) + "</textarea>")
+        sb.append("<label>" + t("p_ticker") + "</label><div class='note'>" + t("p_ticker_note") + "</div><textarea name='ticker' rows='4' maxlength='800'>" + esc(Prefs.ticker(ctx)) + "</textarea>")
         sb.append("<label>" + t("p_ann_until") + "</label><input type='date' name='ann_until' value='" + esc(Prefs.str(ctx, "ann_until")) + "'><div class='note'>" + t("p_until_note") + "</div>")
 
         sb.append("<details" + (if (Prefs.hasCity(ctx)) "" else " open") + "><summary>" + t("s_city") + "</summary>")

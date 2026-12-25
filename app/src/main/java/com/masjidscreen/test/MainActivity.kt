@@ -511,9 +511,10 @@ class MainActivity : Activity() {
             else d.toString() + " " + hijriEn[m - 1] + " " + y + " AH"
         } catch (_: Exception) {
         }
-        val iso = { x: String -> "⁨" + x + "⁩" }
-        val parts = listOf(day, hij, greg).filter { it.isNotEmpty() }.map(iso)
-        return parts.joinToString("  |  ")
+        // اتجاه ثابت من اليمين: اليوم | الهجري | الميلادي (كل جزء معزول حتى لا تختلط الأرقام)
+        if (!ar) return listOf(day, hij, greg).filter { it.isNotEmpty() }.joinToString("  |  ")
+        val rli = { x: String -> "\u2067" + x + "\u2069" }
+        return "\u200F" + listOf(day, hij, greg).filter { it.isNotEmpty() }.map(rli).joinToString("\u200F  |  \u200F")
     }
 
     private fun tick() {
@@ -704,8 +705,10 @@ class MainActivity : Activity() {
         val parts = ArrayList<String>()
         val until = Prefs.str(this, "ann_until")
         if (ramadan && Prefs.str(this, "rm_note").isNotEmpty()) parts.add(Prefs.str(this, "rm_note"))
-        if (Prefs.ticker(this).isNotEmpty() && (until.isEmpty() || todayIso(now, tz) <= until)) parts.add(Prefs.ticker(this))
-        val tk = parts.joinToString("   ◆   ")
+        // كل سطر في الشريط إعلان مستقل، وبينها فاصل ومسافة واضحة
+        if (Prefs.ticker(this).isNotEmpty() && (until.isEmpty() || todayIso(now, tz) <= until))
+            parts.addAll(Prefs.ticker(this).split('\n').map { it.trim() }.filter { it.isNotEmpty() })
+        val tk = parts.joinToString("          ◆          ")
         setTicker(tk)
 
         // صور أو شعار جديد من الجوال

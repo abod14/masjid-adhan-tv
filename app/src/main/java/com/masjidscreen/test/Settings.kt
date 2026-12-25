@@ -245,7 +245,7 @@ object Prefs {
         v["bgP"]?.let { if (Designs.portraitIds.contains(it)) e.putString("bgP", it) }
         v["bgL"]?.let { if (Designs.landIds.contains(it)) e.putString("bgL", it) }
         v["name"]?.let { e.putString("name", it.trim().take(60)) }
-        v["ticker"]?.let { e.putString("ticker", it.replace('\n', ' ').trim().take(300)) }
+        v["ticker"]?.let { e.putString("ticker", it.split('\n').map { l -> l.trim() }.filter { l -> l.isNotEmpty() }.joinToString("\n").take(800)) }
         v["praymsg"]?.let { e.putString("praymsg", it.trim().take(120)) }
         v["h12"]?.let { e.putBoolean("h12", it == "1") }
         v["keep"]?.let { e.putBoolean("keep", it == "1") }
