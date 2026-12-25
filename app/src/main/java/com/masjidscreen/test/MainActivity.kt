@@ -921,6 +921,20 @@ class MainActivity : Activity() {
                 .maxOfOrNull { o -> o.topMargin + o.height } ?: 0
             val top = maxOf(4, above + 6, (y + h - h * 1.35f).toInt())
             if (top < y) { h += y - top; y = top }
+            // عرض الشعار: الطولية بعرض الشاشة كاملًا، والعرضية 70% من العرض، بدون أن يلمس أي نص بجانبه
+            val cx = x + w / 2
+            var lo = 24
+            var hi = d.w - 24
+            for ((k, v) in tv) {
+                if (k == "mn" || v.visibility != View.VISIBLE) continue
+                val o = v.layoutParams as? FrameLayout.LayoutParams ?: continue
+                if (o.topMargin >= y + h || o.topMargin + o.height <= y) continue
+                if (o.leftMargin + o.width <= cx) lo = maxOf(lo, o.leftMargin + o.width + 12)
+                else if (o.leftMargin >= cx) hi = minOf(hi, o.leftMargin - 12)
+            }
+            val want = if (d.w > d.h) (d.w * 0.70f).toInt() else d.w - 48
+            val half = minOf(want / 2, cx - lo, hi - cx)
+            if (half * 2 > w) { x = cx - half; w = half * 2 }
         }
         val lp = lv.layoutParams as FrameLayout.LayoutParams
         if (lp.leftMargin != x || lp.topMargin != y || lp.width != w || lp.height != h) {
