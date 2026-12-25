@@ -313,7 +313,7 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         sb.append("<label>" + t("p_logo") + "</label>")
         sb.append("<div class='note'>" + esc(t("p_logo_note")) + "</div>")
         if (Media.logoFile(ctx).isFile) sb.append("<img src='/logo.img?" + Media.logoFile(ctx).lastModified() + "' style='max-height:90px'><br><a class='del' href='/logodel'>" + t("p_del") + "</a>")
-        sb.append("<input type='file' id='flogo' accept='image/*'><button type='button' class='mini' onclick=\"up('flogo','/uplogo')\">" + t("p_upload") + "</button>")
+        sb.append("<input type='file' id='flogo' accept='image/*'><button type='button' class='mini' onclick=\"up('flogo','/uplogo')\">" + t("p_upload") + "</button><div id='ust' class='note'></div>")
 
         // الألوان
         sb.append(saveBtn + "</details><details><summary>" + t("s_colors") + "</summary>")
@@ -388,7 +388,7 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         sb.append("function one(){if(i>=fs.length){location.href='/?up='+fs.length+'#gal';return;}st.innerText=(i+1)+' / '+fs.length+' ...';")
         sb.append("var img=new Image();var u=URL.createObjectURL(fs[i]);img.onload=function(){var m=1920,w=img.naturalWidth,h=img.naturalHeight,k=Math.min(1,m/Math.max(w,h));")
         sb.append("var c=document.createElement('canvas');c.width=Math.round(w*k);c.height=Math.round(h*k);c.getContext('2d').drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(u);")
-        sb.append("c.toBlob(function(b){fetch(url,{method:'POST',headers:{'Content-Type':'image/jpeg'},body:b}).then(function(r){return r.text();}).then(function(){i++;one();}).catch(function(e){st.innerText='خطأ: '+e;});},'image/jpeg',0.85);};")
+        sb.append("var png=url=='/uplogo';c.toBlob(function(b){fetch(url,{method:'POST',headers:{'Content-Type':png?'image/png':'image/jpeg'},body:b}).then(function(r){return r.text();}).then(function(){i++;one();}).catch(function(e){st.innerText='خطأ: '+e;});},png?'image/png':'image/jpeg',0.85);};")
         sb.append("img.onerror=function(){st.innerText='?';i++;one();};img.src=u;}}")
         sb.append("</script></body></html>")
         return sb.toString()
