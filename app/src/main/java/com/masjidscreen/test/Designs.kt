@@ -39,8 +39,8 @@ object Designs {
     const val BLACK_P = "BLACKP"
     const val BLACK_L = "BLACKL"
 
-    val portraitIds = listOf("PH2", "N1", "PA", "PH3", "BG3", "BG4", "BG5", "BG1", "BG2")
-    val landIds = listOf("LBG1", "SK1", "SK2", "SK3", "SK4", "SK5", "SK6", "SK7", "SK8", "SK9", "SK10", "SK11", BLACK_L)
+    val portraitIds = listOf("PH2", "N1", "PA", "PH3", "BG3", "BG4", "BG5", "BG1", "BG2", "NV1", "NV2", "NV3", "NV4", "NV5", "NV6", "NV7", "NV8")
+    val landIds = listOf("LBG1", "SK1", "SK2", "SK3", "SK4", "SK5", "SK6", "SK7", "SK8", "SK9", "SK10", "SK11", "NH1", "NH2", "NH3", "NH4", "NH5", "NH6", "NH7", "NH8", BLACK_L)
 
     private val namesAr = mapOf(
         "BG1" to "رواق داكن", "BG2" to "محراب فاتح بباب ذهبي", "BG3" to "قوس مقلّم كريمي",
