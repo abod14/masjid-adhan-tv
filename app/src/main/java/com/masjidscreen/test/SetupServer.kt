@@ -308,21 +308,8 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         num("adhkar", t("p_adhkar"))
 
         // الصور والشعار
-        sb.append(saveBtn + "</details><details id='gal'" + (if (up != null) " open" else "") + "><summary>" + t("s_gal") + "</summary>")
-        sb.append("<div class='note'>" + esc(t("p_gal_note")) + "</div>")
-        num("gal_after", t("p_gal_after"))
-        num("gal_every", t("p_gal_every"))
-        num("gal_secs", t("p_gal_secs"))
-        num("gal_stop", t("p_gal_stop"))
-        sb.append("<div class='ok'>" + esc(t(if (Prefs.portrait(ctx)) "p_size_p" else "p_size_l")) + "</div>")
-        sb.append("<label>" + t("p_gal_add") + "</label><input type='file' id='fimg' accept='image/*' multiple>")
-        sb.append("<button type='button' class='mini' onclick=\"up('fimg','/up1')\">" + t("p_upload") + "</button><div id='ust' class='note'></div>")
-        val ph = Media.photos(ctx)
-        sb.append("<div class='note'>" + ph.size + " / " + Media.MAX_PHOTOS + "</div><div class='ths'>")
-        for (f in ph) {
-            sb.append("<div class='th'><img src='/g/" + f.name + "'><a class='del' href='/gdel?f=" + f.name + "'>" + t("p_del") + "</a></div>")
-        }
-        sb.append("</div>")
+        // الشعار (قسم الصور حُذف)
+        sb.append(saveBtn + "</details><details id='gal'" + (if (up != null) " open" else "") + "><summary>" + t("s_logo") + "</summary>")
         sb.append("<label>" + t("p_logo") + "</label>")
         sb.append("<div class='note'>" + esc(t("p_logo_note")) + "</div>")
         if (Media.logoFile(ctx).isFile) sb.append("<img src='/logo.img?" + Media.logoFile(ctx).lastModified() + "' style='max-height:90px'><br><a class='del' href='/logodel'>" + t("p_del") + "</a>")

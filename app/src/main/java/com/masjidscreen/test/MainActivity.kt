@@ -880,7 +880,7 @@ class MainActivity : Activity() {
     }
 
     private fun reloadMedia() {
-        photos = Media.photos(this)
+        photos = emptyList() // قسم الصور محذوف: الشعار فقط
         shownPhoto = null
         val lv = logoView ?: return
         val lf = Media.logoFile(this)
