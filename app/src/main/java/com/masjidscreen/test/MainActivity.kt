@@ -1334,7 +1334,7 @@ class MainActivity : Activity() {
         val bad = year < 2026 || (last > 0L && now + 5 * 60000L < last)
         if (!bad) sp.edit().putLong("last", maxOf(now, last)).apply()
         if (bad) showNotice(tr("clock_bad"), 40000L)
-        else if (clockBad) noticeUntil = 0L
+        else if (clockBad) noticeUntil = 1L
         clockBad = bad
     }
 
