@@ -353,6 +353,31 @@ class MainActivity : Activity() {
         }
         pc.addView(av, FrameLayout.LayoutParams(d.w, d.h))
         adhkarView = av
+        // أذكار الصباح والمساء: خلفية بالعنوان + كل ذكر 30 ثانية بخط كبير
+        val land = d.w > d.h
+        val zb = ImageView(this).apply { scaleType = ImageView.ScaleType.FIT_XY; visibility = View.GONE }
+        pc.addView(zb, FrameLayout.LayoutParams(d.w, d.h))
+        val amiri = try { Typeface.createFromAsset(assets, "fonts/Amiri-Bold.ttf") } catch (_: Exception) { font }
+        val zt = TextView(this).apply {
+            typeface = amiri
+            setTextColor(Color.parseColor("#1c1c1c"))
+            gravity = Gravity.CENTER
+            setLineSpacing(0f, 1.25f)
+            visibility = View.GONE
+        }
+        val zw = d.w - (if (land) 160 else 100)
+        val zh = if (land) 780 else 1380
+        pc.addView(zt, FrameLayout.LayoutParams(zw, zh, Gravity.TOP or Gravity.LEFT).apply { leftMargin = (d.w - zw) / 2; topMargin = if (land) 240 else 430 })
+        zt.setAutoSizeTextTypeUniformWithConfiguration(24, if (land) 92 else 96, 2, TypedValue.COMPLEX_UNIT_PX)
+        val zn = TextView(this).apply {
+            typeface = font
+            setTextColor(Color.parseColor("#b8642a"))
+            setTextSize(TypedValue.COMPLEX_UNIT_PX, if (land) 38f else 44f)
+            gravity = Gravity.CENTER
+            visibility = View.GONE
+        }
+        pc.addView(zn, FrameLayout.LayoutParams(d.w, 70, Gravity.TOP or Gravity.LEFT).apply { topMargin = if (land) 168 else 322 })
+        dkBg = zb; dkText = zt; dkNum = zn; dkShown = ""
         st.addView(pc, FrameLayout.LayoutParams(d.w, d.h))
         prayCover = pc
         prayText = pt
@@ -619,6 +644,15 @@ class MainActivity : Activity() {
             if (now >= q && now < q + 60000L) { cover = 2; coverText = tr("iqama_now") + "\n📵"; break }
             // أثناء الصلاة: الساعة فقط في الوسط
             if (now >= q && now < q + prayMs) { cover = 3; coverText = fmtTime(now, tz, h12); break }
+            // بعد لوحة الأذكار: أذكار الصباح بعد الفجر، وأذكار المساء بعد العصر (كل ذكر 30 ثانية)
+            val zl = if (e.id == "fajr") Adhkar.sabah else if (e.id == "asr") Adhkar.masa else emptyList()
+            val zs = q + prayMs + adhkarMs
+            if (zl.isNotEmpty() && now >= zs && now < zs + zl.size * Adhkar.SECS * 1000L) {
+                cover = 7
+                dkKey = if (e.id == "fajr") "sabah" else "masa"
+                dkIdx = ((now - zs) / (Adhkar.SECS * 1000L)).toInt()
+                break
+            }
             if (now >= q + prayMs && now < q + prayMs + adhkarMs) {
                 cover = 4
                 val idx = (((now - q - prayMs) / 30000L) % adhkarList.size).toInt()
@@ -656,6 +690,7 @@ class MainActivity : Activity() {
                 de < 24000L -> { cover = 2; coverText = tr("iqama_now") + "\n📵" }
                 de < 30000L -> { cover = 3; coverText = fmtTime(now, tz, h12) }
                 de < 40000L -> { cover = 4; coverText = "" }
+                de < 55000L -> { cover = 7; dkKey = "sabah"; dkIdx = ((de - 40000L) / 5000L).toInt() }
                 else -> { demoStart = 0L; cover = 0 }
             }
         }
@@ -748,10 +783,13 @@ class MainActivity : Activity() {
         val pt = prayText
         if (pc != null && pt != null) {
             adhkarView?.visibility = if (cover == 4) View.VISIBLE else View.GONE
+            val dk = if (cover == 7 && !panelOpen) View.VISIBLE else View.GONE
+            dkBg?.visibility = dk; dkText?.visibility = dk; dkNum?.visibility = dk
+            if (cover == 7) showDhikr()
             if (cover == 0 || panelOpen) {
                 pc.visibility = View.GONE
             } else {
-                pc.setBackgroundColor(if (cover == 1) Color.parseColor("#E6120d09") else if (cover == 4) Color.rgb(255, 253, 246) else Color.BLACK)
+                pc.setBackgroundColor(if (cover == 1) Color.parseColor("#E6120d09") else if (cover == 4 || cover == 7) Color.rgb(255, 253, 246) else Color.BLACK)
                 pt.setTextColor(
                     when (cover) {
                         1, 2 -> Color.parseColor("#e0b64e")
@@ -771,7 +809,7 @@ class MainActivity : Activity() {
                     5 -> minSide * 0.12f
                     else -> 54f
                 })
-                pt.text = if (cover == 5) (tv["clk"]?.text ?: "") else if (cover == 4) "" else coverText
+                pt.text = if (cover == 5) (tv["clk"]?.text ?: "") else if (cover == 4 || cover == 7) "" else coverText
                 pc.visibility = View.VISIBLE
             }
         }
@@ -817,6 +855,45 @@ class MainActivity : Activity() {
     private var shownPhoto: java.io.File? = null
     private var logoView: ImageView? = null
     private var adhkarView: ImageView? = null
+    private var dkBg: ImageView? = null
+    private var dkText: TextView? = null
+    private var dkNum: TextView? = null
+    private var dkShown = ""
+    private var dkKey = ""
+    private var dkIdx = 0
+
+    private fun showDhikr() {
+        val list = if (dkKey == "sabah") Adhkar.sabah else Adhkar.masa
+        if (list.isEmpty()) return
+        val i = dkIdx.coerceIn(0, list.size - 1)
+        val tag = dkKey + i
+        if (tag == dkShown) return
+        val d = design ?: return
+        if (!dkShown.startsWith(dkKey) || dkShown.isEmpty()) {
+            try {
+                assets.open(dkKey + (if (d.w > d.h) "_h.jpg" else "_v.jpg")).use { dkBg?.setImageBitmap(android.graphics.BitmapFactory.decodeStream(it)) }
+            } catch (_: Exception) {
+            }
+        }
+        dkShown = tag
+        val (title, text, count) = list[i]
+        val sb = android.text.SpannableStringBuilder()
+        if (title.isNotEmpty()) {
+            val a = sb.length
+            sb.append(title).append("\n")
+            sb.setSpan(android.text.style.ForegroundColorSpan(Color.parseColor("#1e3a9e")), a, sb.length, 0)
+            sb.setSpan(android.text.style.RelativeSizeSpan(0.8f), a, sb.length, 0)
+        }
+        sb.append(text)
+        if (count.isNotEmpty()) {
+            val a = sb.length
+            sb.append("\n(").append(count).append(")")
+            sb.setSpan(android.text.style.ForegroundColorSpan(Color.parseColor("#b5121b")), a, sb.length, 0)
+            sb.setSpan(android.text.style.RelativeSizeSpan(0.7f), a, sb.length, 0)
+        }
+        dkText?.text = sb
+        dkNum?.text = T.arDigits((i + 1).toString()) + " / " + T.arDigits(list.size.toString())
+    }
     private var demoStart = 0L
 
     private val adhkarList = listOf(
