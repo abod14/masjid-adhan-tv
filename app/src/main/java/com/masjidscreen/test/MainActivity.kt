@@ -126,6 +126,10 @@ class MainActivity : Activity() {
         Bus.onSaved = { cityChanged -> handler.post { onPhoneSaved(cityChanged) } }
         rebuild()
         if (!intent.getBooleanExtra("auto", false)) hintOnResume = true
+        // بعد تشغيل التلفزيون بدون إنترنت: تنبيه للتأكد من الساعة
+        handler.postDelayed({
+            if (Prefs.hasCity(this) && noNetwork() && !clockBad) showNotice(tr("no_net"), 30000L)
+        }, 15000L)
     }
 
     override fun onResume() {
@@ -544,6 +548,7 @@ class MainActivity : Activity() {
 
     private fun tick() {
         val now = System.currentTimeMillis()
+        try { checkClock(now) } catch (_: Exception) {}
         val d = design ?: return
         val hasCity = Prefs.hasCity(this)
 
@@ -1314,6 +1319,29 @@ class MainActivity : Activity() {
         } catch (_: Exception) {
         }
     }
+
+    // ---- التحقق من ساعة التلفزيون ----
+    // بعض الأجهزة تفقد الوقت إذا انقطعت عنها الكهرباء ولا يوجد إنترنت يضبطها.
+    // نحفظ آخر وقت معروف كل دقيقة؛ إذا رجع الوقت للخلف أو كانت السنة قديمة فالوقت غلط.
+    private var clockChecked = 0L
+    private var clockBad = false
+    private fun checkClock(now: Long) {
+        if (now - clockChecked < 30000L && clockChecked != 0L) return
+        clockChecked = now
+        val sp = getSharedPreferences("clock", MODE_PRIVATE)
+        val last = sp.getLong("last", 0L)
+        val year = Calendar.getInstance().get(Calendar.YEAR)
+        val bad = year < 2026 || (last > 0L && now + 5 * 60000L < last)
+        if (!bad) sp.edit().putLong("last", maxOf(now, last)).apply()
+        if (bad) showNotice(tr("clock_bad"), 40000L)
+        else if (clockBad) noticeUntil = 0L
+        clockBad = bad
+    }
+
+    private fun noNetwork(): Boolean = try {
+        val cm = getSystemService(android.net.ConnectivityManager::class.java)
+        cm.activeNetwork == null
+    } catch (_: Exception) { false }
 
     private fun showNotice(text: String, ms: Long = NOTICE_MS) {
         notice?.text = text

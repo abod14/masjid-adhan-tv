@@ -41,7 +41,7 @@ android {
         }
         create("direct") {
             dimension = "dist"
-            buildConfigField("boolean", "KEEP_DEFAULT", "true")
+            buildConfigField("boolean", "KEEP_DEFAULT", "false")
         }
     }
 
