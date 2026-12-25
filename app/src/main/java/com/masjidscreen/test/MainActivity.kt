@@ -294,7 +294,8 @@ class MainActivity : Activity() {
         }
         st.addView(band, FrameLayout.LayoutParams(d.w + 6, bandH, Gravity.TOP or Gravity.LEFT).apply {
             leftMargin = -3
-            topMargin = d.h - bandH
+            // مرفوع عن الحافة: بعض التلفزيونات تقص أطراف الصورة (Overscan) + إزاحة حماية الشاشة
+            topMargin = d.h - bandH - maxOf(30, (d.h * 0.045f).toInt())
         })
         ticker = TextView(this).apply {
             typeface = font
