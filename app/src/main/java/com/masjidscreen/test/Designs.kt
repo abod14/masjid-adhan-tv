@@ -35,7 +35,7 @@ class Design(
 
 object Designs {
     const val DEF_P = "PH2"
-    const val DEF_L = "LBG1"
+    const val DEF_L = "NH1"
     const val BLACK_P = "BLACKP"
     const val BLACK_L = "BLACKL"
 
