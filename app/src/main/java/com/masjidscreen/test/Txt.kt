@@ -187,7 +187,7 @@ object T {
         "p_lang" to "Language",
         "p_up" to "Uploaded {n} ✓",
         "p_city_saved" to "City saved",
-        "s_adhkar" to "Adhkar and Duha",
+        "s_adhkar" to "Adhkar",
         "p_adhkar" to "Adhkar after prayer (minutes, 0 = off)",
         "p_extra" to "Show the last third of the night (after Isha)",
         "p_ann" to "Important announcement",
@@ -218,7 +218,7 @@ object T {
         "p_night_to" to "Ends before Fajr adhan by (minutes)",
         "p_night_note" to "The app cannot turn the TV off; it shows a black screen. For a real power off use the TV sleep timer; when the TV starts, the app opens by itself after 10 seconds.",
         "s_subs" to "Several screens",
-        "p_subs_note" to "Other screens with the app: type the number shown under each screen's QR code, one per line. Saving here sends the settings to them. Orientation, background and photos stay per screen.",
+        "p_subs_note" to "Other screens with the app: type the number shown under each screen's QR code, one per line. Saving here sends the settings to them. Orientation and background stay per screen. All screens and the phone must be on the same Wi-Fi when saving.",
         "adhan_now" to "{p} adhan now",
         "iqama_now" to "Prayer is starting now",
         "adhkar_title" to "Adhkar after prayer",
@@ -232,7 +232,7 @@ object T {
     )
 
     fun t(lang: String, key: String): String =
-        (if (lang == "ar") ar[key] else en[key]) ?: en[key] ?: key
+        (if (lang == "ar") ar[key] else if (lang == "en") en[key] else UiLang.get(lang, key)) ?: en[key] ?: key
 
     // اسم الصلاة بلغة الواجهة
     fun prayer(lang: String, id: String): String =

@@ -561,10 +561,11 @@ class MainActivity : Activity() {
         val c = Calendar.getInstance(tz)
         c.timeInMillis = now
         val ar = lang == "ar"
+        val loc = if (lang == "en") Locale.ENGLISH else Locale(lang)
         val day = if (ar) daysAr[c.get(Calendar.DAY_OF_WEEK) - 1]
-        else c.getDisplayName(Calendar.DAY_OF_WEEK, Calendar.LONG, Locale.ENGLISH) ?: ""
+        else c.getDisplayName(Calendar.DAY_OF_WEEK, Calendar.LONG, loc) ?: ""
         val greg = if (ar) T.arDigits(c.get(Calendar.DAY_OF_MONTH).toString()) + " " + gregAr[c.get(Calendar.MONTH)] + " " + T.arDigits(c.get(Calendar.YEAR).toString())
-        else c.get(Calendar.DAY_OF_MONTH).toString() + " " + (c.getDisplayName(Calendar.MONTH, Calendar.LONG, Locale.ENGLISH) ?: "") + " " + c.get(Calendar.YEAR)
+        else c.get(Calendar.DAY_OF_MONTH).toString() + " " + (c.getDisplayName(Calendar.MONTH, Calendar.LONG_STANDALONE, loc) ?: c.getDisplayName(Calendar.MONTH, Calendar.LONG, loc) ?: "") + " " + c.get(Calendar.YEAR)
         var hij = ""
         try {
             val ld = Instant.ofEpochMilli(now).atZone(ZoneId.of(tz.id)).toLocalDate().plusDays(Prefs.hijriAdj(this).toLong())
