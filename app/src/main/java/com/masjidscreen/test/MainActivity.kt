@@ -360,7 +360,7 @@ class MainActivity : Activity() {
         val amiri = try { Typeface.createFromAsset(assets, "fonts/Amiri-Bold.ttf") } catch (_: Exception) { font }
         val zt = TextView(this).apply {
             typeface = amiri
-            setTextColor(Color.parseColor("#1c1c1c"))
+            setTextColor(Color.WHITE)
             gravity = Gravity.CENTER
             setLineSpacing(0f, 1.25f)
             visibility = View.GONE
@@ -371,12 +371,12 @@ class MainActivity : Activity() {
         zt.setAutoSizeTextTypeUniformWithConfiguration(24, if (land) 92 else 96, 2, TypedValue.COMPLEX_UNIT_PX)
         val zn = TextView(this).apply {
             typeface = font
-            setTextColor(Color.parseColor("#b8642a"))
+            setTextColor(Color.parseColor("#8a7a60"))
             setTextSize(TypedValue.COMPLEX_UNIT_PX, if (land) 38f else 44f)
             gravity = Gravity.CENTER
             visibility = View.GONE
         }
-        pc.addView(zn, FrameLayout.LayoutParams(d.w, 70, Gravity.TOP or Gravity.LEFT).apply { topMargin = if (land) 168 else 322 })
+        pc.addView(zn, FrameLayout.LayoutParams(d.w, 70, Gravity.TOP or Gravity.LEFT).apply { topMargin = if (land) 120 else 250 })
         dkBg = zb; dkText = zt; dkNum = zn; dkShown = ""
         st.addView(pc, FrameLayout.LayoutParams(d.w, d.h))
         prayCover = pc
@@ -784,12 +784,12 @@ class MainActivity : Activity() {
         if (pc != null && pt != null) {
             adhkarView?.visibility = if (cover == 4) View.VISIBLE else View.GONE
             val dk = if (cover == 7 && !panelOpen) View.VISIBLE else View.GONE
-            dkBg?.visibility = dk; dkText?.visibility = dk; dkNum?.visibility = dk
+            dkBg?.visibility = View.GONE; dkText?.visibility = dk; dkNum?.visibility = dk
             if (cover == 7) showDhikr()
             if (cover == 0 || panelOpen) {
                 pc.visibility = View.GONE
             } else {
-                pc.setBackgroundColor(if (cover == 1) Color.parseColor("#E6120d09") else if (cover == 4 || cover == 7) Color.rgb(255, 253, 246) else Color.BLACK)
+                pc.setBackgroundColor(if (cover == 1) Color.parseColor("#E6120d09") else if (cover == 4) Color.rgb(255, 253, 246) else Color.BLACK)
                 pt.setTextColor(
                     when (cover) {
                         1, 2 -> Color.parseColor("#e0b64e")
@@ -869,30 +869,24 @@ class MainActivity : Activity() {
         val tag = dkKey + i
         if (tag == dkShown) return
         val d = design ?: return
-        if (!dkShown.startsWith(dkKey) || dkShown.isEmpty()) {
-            try {
-                assets.open(dkKey + (if (d.w > d.h) "_h.jpg" else "_v.jpg")).use { dkBg?.setImageBitmap(android.graphics.BitmapFactory.decodeStream(it)) }
-            } catch (_: Exception) {
-            }
-        }
         dkShown = tag
         val (title, text, count) = list[i]
         val sb = android.text.SpannableStringBuilder()
         if (title.isNotEmpty()) {
             val a = sb.length
             sb.append(title).append("\n")
-            sb.setSpan(android.text.style.ForegroundColorSpan(Color.parseColor("#1e3a9e")), a, sb.length, 0)
+            sb.setSpan(android.text.style.ForegroundColorSpan(Color.parseColor("#e8c46a")), a, sb.length, 0)
             sb.setSpan(android.text.style.RelativeSizeSpan(0.8f), a, sb.length, 0)
         }
         sb.append(text)
         if (count.isNotEmpty()) {
             val a = sb.length
             sb.append("\n(").append(count).append(")")
-            sb.setSpan(android.text.style.ForegroundColorSpan(Color.parseColor("#b5121b")), a, sb.length, 0)
+            sb.setSpan(android.text.style.ForegroundColorSpan(Color.parseColor("#e8c46a")), a, sb.length, 0)
             sb.setSpan(android.text.style.RelativeSizeSpan(0.7f), a, sb.length, 0)
         }
         dkText?.text = sb
-        dkNum?.text = T.arDigits((i + 1).toString()) + " / " + T.arDigits(list.size.toString())
+        dkNum?.text = (if (dkKey == "sabah") "أذكار الصباح" else "أذكار المساء") + "   " + T.arDigits((i + 1).toString()) + " / " + T.arDigits(list.size.toString())
     }
     private var demoStart = 0L
 
