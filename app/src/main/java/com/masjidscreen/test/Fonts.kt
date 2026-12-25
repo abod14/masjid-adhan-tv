@@ -15,7 +15,7 @@ object Fonts {
         "system" to arrayOf("", "0", "خط الجهاز", "Device default")
     )
 
-    const val DEF = "cairo"
+    const val DEF = "almarai"
 
     private var present: Set<String>? = null
 
