@@ -399,14 +399,14 @@ class MainActivity : Activity() {
         st.addView(nt, FrameLayout.LayoutParams((d.w * 0.9f).toInt(), FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM or Gravity.CENTER_HORIZONTAL).apply { bottomMargin = (d.h * 0.03f).toInt() })
         notice = nt
         // تنبيه الساعة: رسالة لطيفة بزرين (20 ثانية) ثم علامة صغيرة في الزاوية
-        val cb = LinearLayout(this).apply {
+        val ckb = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER
             setPadding(40, 30, 40, 30)
             background = GradientDrawable().apply { cornerRadius = 28f; setColor(Color.parseColor("#F21a120a")); setStroke(3, Color.parseColor("#c9a24a")) }
             visibility = View.GONE
         }
-        cb.addView(TextView(this).apply {
+        ckb.addView(TextView(this).apply {
             text = tr("clock_q")
             typeface = font
             setTextColor(Color.WHITE)
@@ -423,11 +423,11 @@ class MainActivity : Activity() {
             }
         }
         val bOk = btn(tr("clock_ok")) { acceptClock() }
-        cb.addView(bFix, LinearLayout.LayoutParams(bw, LinearLayout.LayoutParams.WRAP_CONTENT).apply { topMargin = 24 })
-        cb.addView(bOk, LinearLayout.LayoutParams(bw, LinearLayout.LayoutParams.WRAP_CONTENT).apply { topMargin = 14 })
-        st.addView(cb, FrameLayout.LayoutParams((d.w * 0.8f).toInt(), FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.CENTER))
-        clockBox = cb; clockBtn = bFix
-        val ci = TextView(this).apply {
+        ckb.addView(bFix, LinearLayout.LayoutParams(bw, LinearLayout.LayoutParams.WRAP_CONTENT).apply { topMargin = 24 })
+        ckb.addView(bOk, LinearLayout.LayoutParams(bw, LinearLayout.LayoutParams.WRAP_CONTENT).apply { topMargin = 14 })
+        st.addView(ckb, FrameLayout.LayoutParams((d.w * 0.8f).toInt(), FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.CENTER))
+        clockBox = ckb; clockBtn = bFix
+        val cmk = TextView(this).apply {
             text = "⚠️ " + tr("clock_mark")
             typeface = font
             setTextColor(Color.parseColor("#ffd27a"))
@@ -436,8 +436,8 @@ class MainActivity : Activity() {
             background = GradientDrawable().apply { cornerRadius = 14f; setColor(Color.parseColor("#99000000")) }
             visibility = View.GONE
         }
-        st.addView(ci, FrameLayout.LayoutParams(FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.TOP or Gravity.LEFT).apply { leftMargin = 40; topMargin = (d.h * 0.05f).toInt() })
-        clockMark = ci
+        st.addView(cmk, FrameLayout.LayoutParams(FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.TOP or Gravity.LEFT).apply { leftMargin = 40; topMargin = (d.h * 0.05f).toInt() })
+        clockMark = cmk
 
         cacheKey = ""
         applyTransform()
