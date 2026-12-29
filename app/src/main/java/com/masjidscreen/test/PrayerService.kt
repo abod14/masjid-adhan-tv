@@ -103,8 +103,10 @@ class PrayerService : Service() {
             afterBoot = false
             return
         }
-        if (!afterBoot && !Prefs.keep(this)) {
+        // وضع الرجوع مطفأ = لا رجوع أبدًا، ولا حتى بعد تشغيل الجهاز
+        if (!Prefs.keep(this)) {
             away = 0
+            afterBoot = false
             return
         }
         if (!pm.isInteractive) {
