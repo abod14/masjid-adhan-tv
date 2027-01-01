@@ -20,7 +20,7 @@ html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #000;
 .dk { position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: none; }
 .dk-num { position: absolute; left: 0; width: 100%; height: 70px; line-height: 70px; text-align: center; color: #e8c46a; direction: rtl; }
 .dk-t { position: absolute; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-.dk-in { width: 100%; text-align: center; direction: rtl; color: #fff; font-family: 'Amiri', serif; line-height: 1.55; white-space: pre-line; }
+.dk-in { width: 100%; text-align: center; direction: rtl; color: #fff; font-family: 'Amiri', serif; line-height: 1.9; white-space: pre-line; }
 .dk-title { color: #e8c46a; font-size: .8em; }
 .dk-count { color: #e8c46a; font-size: .7em; }
 .notice { position: absolute; display: none; text-align: center; color: #fff; padding: 18px 30px; box-sizing: border-box; background: rgba(26,18,10,.93); border: 4px solid #c9a24a; border-radius: 30px; direction: rtl; }
@@ -42,3 +42,4 @@ html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #000;
 /* webOS يفرض خط LG Display: نفرض خط التطبيق على كل العناصر */
 #view, #view * { font-family: var(--f, 'Almarai'), sans-serif !important; }
 #view .dk-in, #view .dk-in * { font-family: 'Amiri', serif !important; }
+.wq { display: inline-block; position: relative; top: .55em; font-size: .8em; line-height: 0; }

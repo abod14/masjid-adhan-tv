@@ -556,7 +556,10 @@
     dkText.innerHTML = '';
     var box = el('div', 'dk-in', dkText);
     if (it[0]) { var t = el('div', 'dk-title', box); t.textContent = it[0]; }
-    var b = el('div', 'dk-body', box); b.textContent = it[1];
+    var b = el('div', 'dk-body', box);
+    // علامات الوقف: خط أميري يرفعها عاليًا إذا جاءت بعد مسافة، فننزلها قليلًا بجانب الكلمة (النص نفسه لا يتغير)
+    var safe = it[1].replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    b.innerHTML = safe.replace(/ ([\u06D6-\u06ED])/g, ' <span class="wq">\u00a0$1</span>');
     if (it[2]) { var c = el('div', 'dk-count', box); c.textContent = '(' + it[2] + ')'; }
     dkNum.textContent = tr(key) + '   ' + arDigits(i + 1) + ' / ' + arDigits(list.length);
     // أكبر خط يدخل في المساحة
