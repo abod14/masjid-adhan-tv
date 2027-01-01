@@ -100,7 +100,7 @@ object Prefs {
     }
 
     fun orient(c: Context): String {
-        val v = p(c).getString("orient", "portR") ?: "portR"
+        val v = p(c).getString("orient", "land") ?: "land"
         return if (orients.contains(v)) v else "land"
     }
 
