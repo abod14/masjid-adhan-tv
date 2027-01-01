@@ -198,7 +198,14 @@
   }
   function dayTimes(ms) {
     var l = local(ms);
-    var pt = new adhan.PrayerTimes(new adhan.Coordinates(+cfg.c_lat, +cfg.c_lng), new Date(l.y, l.mo - 1, l.d, 12), params());
+    var pr = params();
+    // أم القرى: العشاء بعد المغرب بساعتين في رمضان (وساعة ونصف بقية السنة)
+    var m = cfg.method === 'auto' ? autoMethod(cfg.c_cc || '') : cfg.method;
+    if (m === 'UMM_AL_QURA') {
+      var sh = new Date(Date.UTC(l.y, l.mo - 1, l.d) + (cfg.hadj || 0) * 86400000);
+      if (hijri(sh.getUTCFullYear(), sh.getUTCMonth() + 1, sh.getUTCDate())[1] === 9) pr.ishaInterval = 120;
+    }
+    var pt = new adhan.PrayerTimes(new adhan.Coordinates(+cfg.c_lat, +cfg.c_lng), new Date(l.y, l.mo - 1, l.d, 12), pr);
     var raw = [pt.fajr, pt.sunrise, pt.dhuhr, pt.asr, pt.maghrib, pt.isha];
     return IDS.map(function (id, i) { return { id: id, t: raw[i].getTime() + (cfg['off_' + id] || 0) * 60000 }; });
   }
@@ -241,10 +248,10 @@
     e.style.fontSize = fs + 'px';
     var w = e.clientWidth;
     if (w > 0 && e.scrollWidth > w) {
-      var n = Math.max(fs / 3, fs * w / e.scrollWidth * 0.98);
+      var n = Math.max(fs / 5, fs * w / e.scrollWidth * 0.98);
       e.style.fontSize = n + 'px';
       var guard = 0;
-      while (e.scrollWidth > w && n > fs / 3 && guard++ < 20) { n *= 0.94; e.style.fontSize = n + 'px'; }
+      while (e.scrollWidth > w && n > fs / 5 && guard++ < 20) { n *= 0.94; e.style.fontSize = n + 'px'; }
     }
   }
 
@@ -274,7 +281,7 @@
     if (stage) stage.parentNode.removeChild(stage);
     stage = el('div', 'stage');
     stage.style.width = d.w + 'px'; stage.style.height = d.h + 'px';
-    stage.style.fontFamily = fontFamily();
+    view.style.setProperty('--f', "'" + (FONT_CSS[cfg.font] || 'Almarai') + "'");
     view.insertBefore(stage, view.firstChild);
     T = {}; heads = []; rows = [];
     if (d.img) { var im = el('img', 'bg', stage); im.src = d.img; im.style.width = d.w + 'px'; im.style.height = d.h + 'px'; }
@@ -311,7 +318,8 @@
     var bandH = d.w > d.h ? 84 : 96;
     band = el('div', 'band', stage);
     band.style.width = (d.w + 6) + 'px'; band.style.height = bandH + 'px'; band.style.left = '-3px';
-    band.style.top = (d.h - bandH - Math.max(30, d.h * 0.045)) + 'px';
+    // في هذين التصميمين يقع الشريط فوق العدّاد، فله مكان خاص
+    band.style.top = (id === 'N1' ? 1503 : (id === 'PA' ? 24 : (d.h - bandH - Math.max(30, d.h * 0.045)))) + 'px';
     tickerEl = el('div', 'tk', band);
     tickerEl.style.fontSize = (bandH * 0.52) + 'px'; tickerEl.style.lineHeight = bandH + 'px';
     tkText = null;
@@ -339,6 +347,29 @@
     cacheKey = '';
     layout();
     tick();
+    refitAfterFont();
+  }
+
+  // webOS يفرض خطه؛ نعيد قياس النصوص بعد تحميل خطنا حتى لا تنقص الأطراف
+  function refitAfterFont() {
+    var fam = FONT_CSS[cfg.font] || 'Almarai';
+    var again = function () {
+      var all = [];
+      for (var k in T) all.push(T[k]);
+      heads.forEach(function (h) { all.push(h); });
+      rows.forEach(function (r) { all.push(r[0], r[1], r[2]); });
+      all.forEach(function (e) { if (e) { var t = e._txt; e._txt = null; if (t !== null) setText(e, t); } });
+      tkText = null; dkShown = '';
+      tick();
+    };
+    try {
+      if (document.fonts && document.fonts.load) {
+        Promise.all([document.fonts.load("100px '" + fam + "'", 'مواقيت 0123'), document.fonts.load("100px 'Amiri'", 'ذكر')]).then(again, again);
+        if (document.fonts.ready) document.fonts.ready.then(again);
+      }
+    } catch (e) {}
+    setTimeout(again, 1500);
+    setTimeout(again, 4000);
   }
 
   // تكبير التصميم على الشاشة وتدويره في الوضع الطولي، مع إزاحة خفيفة ضد احتراق الشاشة
@@ -374,7 +405,7 @@
 
     if (city) {
       var l0 = local(now);
-      var key = cfg.c_lat + ',' + cfg.c_lng + '|' + cfg.method + '|' + l0.y + '-' + l0.mo + '-' + l0.d + '|' + IDS.map(function (i) { return cfg['off_' + i]; }).join(',');
+      var key = cfg.c_lat + ',' + cfg.c_lng + '|' + cfg.method + '|' + cfg.hadj + '|' + l0.y + '-' + l0.mo + '-' + l0.d + '|' + IDS.map(function (i) { return cfg['off_' + i]; }).join(',');
       if (key !== cacheKey) {
         cacheKey = key;
         today = dayTimes(now);
@@ -718,8 +749,11 @@
     renderPanel();
     tick();
   }
-  function closePanel() {
-    if (!hasCity()) { renderPanel(); return; }
+  function exitApp() {
+    if (window.PalmSystem && PalmSystem.platformBack) PalmSystem.platformBack(); else window.close();
+  }
+  function closePanel(fromBack) {
+    if (!hasCity()) { if (fromBack) exitApp(); else renderPanel(); return; }
     if (editing) { editing.blur(); editing = null; }
     panelEl.style.display = 'none';
     nightPauseUntil = Date.now() + 10 * 60000;
@@ -758,6 +792,8 @@
       if (inp) { inp.focus(); editing = inp; }
     } else if (x.t === 'result') {
       var c = cityResults[x.i];
+      var qn = norm(cityQuery);
+      if (c.ar && qn.indexOf('ال') === 0 && norm(c.ar).indexOf('ال') !== 0 && qn.indexOf(norm('ال' + c.ar)) === 0) c.ar = 'ال' + c.ar;
       cfg.c_lat = c.lat; cfg.c_lng = c.lng; cfg.c_tz = c.tz; cfg.c_name = c.name; cfg.c_ar = c.ar; cfg.c_cc = c.cc;
       cityResults = []; cityQuery = '';
       fmtCache = {};
@@ -792,7 +828,7 @@
     if (!panelOpen()) {
       if (k === K.BACK || k === K.ESC) {
         ev.preventDefault();
-        if (window.PalmSystem && PalmSystem.platformBack) PalmSystem.platformBack(); else window.close();
+        exitApp();
         return;
       }
       if (k === K.OK || k === K.UP || k === K.DOWN || k === K.LEFT || k === K.RIGHT || (k >= 403 && k <= 406) || k === 457) { openPanel(); ev.preventDefault(); }
@@ -805,7 +841,7 @@
     else if (k === K.LEFT) adjust(x, -1);
     else if (k === K.RIGHT) adjust(x, 1);
     else if (k === K.OK) activate(x, focus);
-    else if (k === K.BACK || k === K.ESC) closePanel();
+    else if (k === K.BACK || k === K.ESC) closePanel(true);
   }
 
   // ---------------- التشغيل ----------------
