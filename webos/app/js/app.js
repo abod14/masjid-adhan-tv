@@ -55,7 +55,7 @@
   // ---------------- الإعدادات ----------------
   var DEF = {
     lang: (navigator.language || 'ar').toLowerCase().indexOf('en') === 0 ? 'en' : 'ar',
-    orient: 'portR', bgP: 'PH2', bgL: 'NH1', font: 'almarai', h12: true, method: 'auto', name: '',
+    orient: 'land', bgP: 'PH2', bgL: 'NH1', font: 'almarai', h12: true, method: 'auto', name: '',
     iq_fajr: 25, iq_dhuhr: 20, iq_asr: 20, iq_maghrib: 10, iq_isha: 20,
     off_fajr: 0, off_sunrise: 0, off_dhuhr: 0, off_asr: 0, off_maghrib: 0, off_isha: 0,
     hadj: 0, praymin: 10, adhkar: 5, night: true, night_from: 60, night_to: 60, ticker: '',
@@ -603,7 +603,7 @@
   function numItem(k, label, min, max, step) { return { t: 'num', k: k, label: label, min: min, max: max, step: step || 1 }; }
   function buildItems() {
     var it = [];
-    it.push({ t: 'choice', k: 'orient', label: tr('s_orient'), opts: [['portR', tr('o_portR')], ['portL', tr('o_portL')], ['land', tr('o_land')]] });
+    it.push({ t: 'choice', k: 'orient', label: tr('s_orient'), opts: [['land', tr('o_land')], ['portR', tr('o_portR')], ['portL', tr('o_portL')]] });
     it.push({ t: 'choice', k: 'lang', label: tr('s_lang'), opts: [['ar', 'العربية'], ['en', 'English']] });
     it.push({ t: 'city', label: tr('s_city') });
     cityResults.forEach(function (c, i) { it.push({ t: 'result', i: i }); });
