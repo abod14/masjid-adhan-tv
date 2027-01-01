@@ -296,7 +296,12 @@ class MainActivity : Activity() {
         st.addView(band, FrameLayout.LayoutParams(d.w + 6, bandH, Gravity.TOP or Gravity.LEFT).apply {
             leftMargin = -3
             // مرفوع عن الحافة: بعض التلفزيونات تقص أطراف الصورة (Overscan) + إزاحة حماية الشاشة
-            topMargin = d.h - bandH - maxOf(30, (d.h * 0.045f).toInt())
+            topMargin = when (d.id) {
+                // في هذين التصميمين يقع الشريط فوق العدّاد، فله مكان خاص
+                "N1" -> 1503
+                "PA" -> 24
+                else -> d.h - bandH - maxOf(30, (d.h * 0.045f).toInt())
+            }
         })
         ticker = TextView(this).apply {
             typeface = font
@@ -615,9 +620,9 @@ class MainActivity : Activity() {
             Prefs.offsetIds.joinToString(",") { Prefs.offset(this, it).toString() }
         if (key != cacheKey) {
             cacheKey = key
-            today = PrayerCalc.forDay(city, now) { Prefs.offset(this, it) }
-            tomorrowFajr = PrayerCalc.forDay(city, now + 86400000L) { Prefs.offset(this, it) }[0].timeMs
-            yIsha = PrayerCalc.forDay(city, now - 86400000L) { Prefs.offset(this, it) }[5].timeMs
+            today = PrayerCalc.forDay(city, now, Prefs.hijriAdj(this)) { Prefs.offset(this, it) }
+            tomorrowFajr = PrayerCalc.forDay(city, now + 86400000L, Prefs.hijriAdj(this)) { Prefs.offset(this, it) }[0].timeMs
+            yIsha = PrayerCalc.forDay(city, now - 86400000L, Prefs.hijriAdj(this)) { Prefs.offset(this, it) }[5].timeMs
         }
 
         val c = Calendar.getInstance(tz)
