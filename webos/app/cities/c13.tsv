@@ -490,7 +490,7 @@ san carlos سان كارلوس	San Carlos	سان كارلوس	VE	9.6641	-68.5866
 centre	Bao'an Centre		CN	22.5795	113.9163	0	120170
 charsadda	Charsadda		PK	34.1482	71.7406	5	120170
 churu	Churu		IN	28.3041	74.9672	6	120157
-international city	International City		AE	25.1638	55.4099	39	120000
+international city مدينه عالميه	International City	المدينة العالمية	AE	25.1638	55.4099	39	120000
 cabudwaaq	Cabudwaaq		SO	6.2458	46.2247	37	120000
 cheremushky	Cheremushky		UA	46.4325	30.7115	46	120000
 ban i chang	Ban I Chang		TH	13.7106	99.8962	18	119858
@@ -692,7 +692,7 @@ khalifah a city مدينه خليفه ا مطار ابوظبي دولي	Khalifah
 redwood city ردوود ريدوود	Redwood City	ريدوود	US	37.4852	-122.2364	38	85288
 courbevoie كوربفوا	Courbevoie	كوربفوا	FR	48.8967	2.2567	69	85158
 monte chingolo مونته مونتي شينجولو شينغولو	Monte Chingolo	مونتي شينغولو	AR	-34.7296	-58.3542	47	85060
-mohammed bin zayed city	Mohammed Bin Zayed City		AE	24.3479	54.5537	39	85000
+mohammed bin zayed city مدينه محمد بن زايد	Mohammed Bin Zayed City	مدينة محمد بن زايد	AE	24.3479	54.5537	39	85000
 creteil كريتاي	Creteil	كريتاي	FR	48.7927	2.4657	69	84833
 como	Como		IT	45.8082	9.0832	62	84808
 ciudad mante	Ciudad Mante		MX	22.7428	-98.9717	123	84787
@@ -915,7 +915,7 @@ belize city bylyz مدينه بليز	Belize City	مدينة بليز	BZ	17.4995
 craigieburn	Craigieburn		AU	-37.6000	144.9500	28	65178
 cheyenne شايان	Cheyenne	شايان	US	41.1400	-104.8203	156	65132
 cricklewood لندن	Cricklewood		GB	51.5567	-0.2155	15	65000
-king faisal military city	King Faisal Military City		SA	28.4500	45.9667	31	65000
+king faisal military city مدينه ملك فيصل عسكريه	King Faisal Military City	مدينة الملك فيصل العسكرية	SA	28.4500	45.9667	31	65000
 conway كونوي	Conway	كونوي	US	35.0887	-92.4421	53	64980
 cair	Cair		MK	42.0153	21.4411	195	64773
 chacao	Chacao		VE	10.4958	-66.8537	45	64609
@@ -2125,7 +2125,7 @@ chettipalaiyam	Chettipalaiyam		IN	10.9125	77.0370	6	24080
 cachoeira do arari	Cachoeira do Arari		BR	-1.0114	-48.9633	96	24064
 chak one hundred twenty nine left	Chak One Hundred Twenty Nine Left		PK	30.4292	73.0452	5	24053
 castellar del valles	Castellar del Valles		ES	41.6167	2.0833	42	24036
-dubai internet city	Dubai Internet City		AE	25.0954	55.1617	39	24000
+dubai internet city مدينه دبي للانترنت	Dubai Internet City	مدينة دبي للإنترنت	AE	25.0954	55.1617	39	24000
 chinatown	Chinatown		CA	49.2800	-123.1056	164	24000
 chinobod	Chinobod		UZ	40.8768	71.9726	74	24000
 caazapa كاازابا	Caazapa	كاازابا	PY	-26.1966	-56.3679	98	23996
@@ -3069,8 +3069,8 @@ cehegin	Cehegin		ES	38.0924	-1.7985	42	15022
 cesis سسيس	Cesis	سسيس	LV	57.3119	25.2746	155	15020
 dionisio cerqueira	Dionisio Cerqueira		BR	-26.2550	-53.6397	7	15008
 campo de criptana كامبو دي كرايبتانا	Campo de Criptana	كامبو دي كرايبتانا	ES	39.4046	-3.1249	42	15006
-dubai sports city	Dubai Sports City		AE	25.0388	55.2172	39	15000
-masdar city	Masdar City		AE	24.4321	54.6158	39	15000
+dubai sports city مدينه دبي رياضيه	Dubai Sports City	مدينة دبي الرياضية	AE	25.0388	55.2172	39	15000
+masdar city مدينه مصدر	Masdar City	مدينة مصدر	AE	24.4321	54.6158	39	15000
 cacongo	Cacongo		AO	-5.2386	12.1443	51	15000
 cuchi	Cuchi		AO	-14.6498	16.8993	51	15000
 calucinga	Calucinga		AO	-11.3228	16.1959	51	15000
@@ -4144,7 +4144,7 @@ waltham cross والتهام	Waltham Cross		GB	51.6860	-0.0357	15	10000
 cockington	Cockington		GB	50.4633	-3.5569	15	10000
 castle vale	Castle Vale		GB	52.5188	-1.7968	15	10000
 cap negro ii	Cap Negro II		MA	35.6597	-5.2852	40	10000
-king abdullah city	King Abdullah City		SA	22.4463	39.1245	31	10000
+king abdullah city مدينه ملك عبدالله اقتصاديه	King Abdullah City	مدينة الملك عبدالله الاقتصادية	SA	22.4463	39.1245	31	10000
 ap binh chanh	Ap Binh Chanh		VN	10.5533	105.2581	4	10000
 jadder cemetery	Jadder Cemetery		YE	15.4670	44.1779	77	10000
 cowra	Cowra		AU	-33.8355	148.6966	26	9996

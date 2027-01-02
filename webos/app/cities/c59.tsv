@@ -85,6 +85,7 @@ kasserine قصرين	Kasserine	القصرين	TN	35.1676	8.8365	158	84365
 karakol قره قول	Karakol	قره قول	KG	42.4905	78.3920	139	84351
 al qanatir khayriyah قناطر خيريه	Al Qanatir al Khayriyah	القناطر الخيرية	EG	30.1933	31.1370	13	83568
 sidi kacem سدي قاسم	Sidi Kacem	سدي قاسم	MA	34.2215	-5.7077	40	82632
+al qunfudhah قنفذه	Al Qunfudhah	القنفذة	SA	19.1280	41.0790	31	80000
 kambar قمبر	Kambar	قمبر	PK	27.5875	68.0007	5	77481
 kannauj قنوج	Kannauj	قنوج	IN	27.0552	79.9188	6	76714
 al حصيبه قائم مركز قضاء	Al Qa'im	القائم	IQ	34.3925	40.9894	23	74100
@@ -124,6 +125,7 @@ khashm al qirbah خشم قربه	Khashm al Qirbah	خشم القربة	SD	14.9667
 arkalyk ئارقالق قزاقستان اركاليك	Arkalyk	أركاليك	KZ	50.2503	66.9038	236	42000
 dasht-e dsht دشت قلعه دشته	Dasht-e Qal'ah	دشتة قلعة	AF	37.1539	69.4435	33	41659
 al qusayr قصير	Al Qusayr	القصير	SY	34.5078	36.5803	71	41062
+al quwayiyah قويعيه	Al Quwayiyah	القويعية	SA	24.0730	45.2810	31	40000
 salih قلعه صالح	Qal'at Salih	قلعة صالح	IQ	31.5280	47.2936	23	39698
 abu qir ابو قير	Abu Qir	أبو قير	EG	31.3110	30.0612	13	37997
 ksour essaf قصور ساف	Ksour Essaf	قصور الساف	TN	35.4181	10.9947	158	37683
@@ -155,6 +157,7 @@ collo قل	Collo	القل	DZ	37.0056	6.5605	60	29354
 damavand دماوند قصبه	Damavand	دماوند	IR	35.7184	52.0696	24	29144
 nasirshahr اباد قاجار	Nasirshahr		IR	35.4921	51.1384	24	28644
 kaman قر	Kaman		TR	39.3575	33.7239	2	28605
+kafr qasim كفر قاسم	Kafr Qasim		IL	32.1144	34.9756	135	27996
 abarkuh ابر قو ابرغ ابرقوه ابركو	Abarkuh	اَبَرقوه	IR	31.1289	53.2824	24	27524
 glen cove غلين كوف قلن كلين	Glen Cove	غلين كوف	US	40.8623	-73.6337	16	27400
 garden city جاردن سيتي غاردن قاردن	Garden City	غاردن سيتي	US	42.3256	-83.3310	168	26920
@@ -204,12 +207,14 @@ cartagena قرطاجنه	Cartagena	قرطاجنة	CL	-33.5538	-71.6076	30	17978
 seyah cheshmeh سياه قره	Seyah Cheshmeh		IR	39.0651	44.3842	24	17804
 pozoblanco قرطبه	Pozoblanco		ES	38.3791	-4.8483	42	17669
 gobu قبو قوبو	Gobu	قوبو	AZ	40.4047	49.7131	61	17600
+qalansuwa قلنسوه	Qalansuwa		IL	32.2849	34.9811	135	16898
 qormi قرمي	Qormi	قرمي	MT	35.8760	14.4720	294	16801
 qasr khiyar قصر خيار	Qasr Khiyar	قصر خيار	LY	32.6968	13.8463	109	16708
 al qutayfah قطيفه	Al Qutayfah	القطيفة	SY	33.7385	36.6007	71	16118
 qusar قوسار	Qusar	قوسار	AZ	41.4275	48.4302	61	16022
 govlar قوولار	Govlar	قوولار	AZ	40.9460	45.7317	61	15600
 san jose village kly سان خوزه قريه خوسيه	San Jose Village	قرية سان خوسيه	MP	14.9682	145.6200	284	15000
+qilwah قلوه	Qilwah	قلوة	SA	19.9500	41.3800	31	15000
 qaderabad قادر اباد	Qaderabad	قادر آباد	IR	30.2778	53.2657	24	14973
 baskale باش قلعه باق	Baskale	باش قلعه	TR	38.0453	44.0172	2	14516
 ksibet el mediouni قصيبه مديوني	Ksibet el Mediouni	قصيبة المديوني	TN	35.6856	10.8426	158	14490
@@ -223,6 +228,7 @@ qarah bagh قره باغ	Qarah Bagh	قره باغ	AF	34.9402	61.7759	33	12412
 qalat قلات	Qalat	قلات	AF	32.1058	66.9083	33	12191
 glenn heights جلين هايتس غلين قلن	Glenn Heights	غلين هايتس	US	32.5487	-96.8567	53	12042
 goldenrod قولدن	Goldenrod		US	28.6103	-81.2887	16	12039
+al qurayn قرين	Al Qurayn	القرين	SA	25.4833	49.6000	31	12013
 qabbasin خربه سوده قباسين	Qabbasin	قباسين	SY	36.3077	38.1560	71	12000
 qax قاخ	Qax	قاخ	AZ	41.4183	46.9204	61	11992
 arkavaz قلعه دره	Arkavaz	قَلعِه دَرِّه	IR	33.3828	46.5983	24	11977
@@ -248,6 +254,7 @@ salmanshahr سلمان شهر سلمانشهر متل قو	Salmanshahr	متل ق
 qorveh-ye dargazin اروه در غروه قروه قوروه	Qorveh-ye Dargazin	قوروِه	IR	35.3095	49.1002	24	9540
 fernan-nunez قرطبه	Fernan-Nunez		ES	37.6704	-4.7264	42	9374
 qorovulbozor قاراوول بازار قراول قراوول	Qorovulbozor	قراوول بازار	UZ	39.5006	64.7936	178	9200
+al qarah قاره	Al Qarah	القارة	SA	25.4167	49.6667	31	9106
 qala i naw nw قلعه ناو نو ناؤ	Qala i Naw	قلعة ناو	AF	34.9873	63.1289	33	9000
 stary sacz كيس قديم	Stary Sacz	كيس قديم	PL	49.5636	20.6350	84	8959
 abu ghaush ابو غوش ابوغوش قريه عناب	Abu Ghaush	أبو غوش	IL	31.8059	35.1093	135	8848
@@ -443,6 +450,7 @@ qarah mosalla قره	Qarah Mosalla		IR	37.5594	56.8777	24	1311
 cedar glen west سيدار جلان ويست قلن وست	Cedar Glen West	سيدار جلان ويست	US	40.0421	-74.2926	16	1267
 gold hill غولد هيل قلد اورقن	Gold Hill	غولد هيل	US	42.4318	-123.0506	38	1266
 cottonwood قطنوود اباما	Cottonwood	قطنوود	US	31.0488	-85.3049	53	1264
+umm el qutuf ام قطف	Umm el Qutuf		IL	32.4672	35.0581	135	1259
 cana قانا	Cana	قانا	US	36.5896	-80.6717	16	1254
 عروجوت عروغوت قسطينه ا	'Arugot	عروغوت	IL	31.7350	34.7702	135	1243
 nazer قلعه ناظر	Qal'eh-ye Nazer	قلعه ناظر	IR	32.8841	50.8174	24	1241

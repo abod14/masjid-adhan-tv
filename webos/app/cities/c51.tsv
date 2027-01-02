@@ -91,6 +91,7 @@ shimada شيمادا	Shimada	شيمادا	JP	34.8167	138.1833	12	95719
 el shorouk شروق	El Shorouk	الشروق	EG	30.1381	31.6156	13	91899
 meshgin shahr شهر	Meshgin Shahr		IR	38.3990	47.6820	24	90987
 eslamabad-e gharb اسلام اباد غرب شاه	Eslamabad-e Gharb	اسلام آباد غرب	IR	34.1089	46.5299	24	90559
+sharurah شروره	Sharurah	شرورة	SA	17.4830	47.1170	31	90000
 fulad shahr فولاد شهر	Fulad Shahr	فولاد شهر	IR	32.4866	51.3967	24	88426
 sugar land شوجر لاند	Sugar Land	شوجر لاند	US	29.6197	-95.6350	53	88156
 al marj شعبيه مرج	Al Marj	شعبية المرج	LY	32.4926	20.8291	109	85315
@@ -377,6 +378,7 @@ temiskaming shores تيميسكيمينج شورز	Temiskaming Shores	تيميس
 fairview shores شورز	Fairview Shores		US	28.5911	-81.3942	16	10239
 shasta lake شاستا لاكي	Shasta Lake	شاستا لاكي	US	40.6804	-122.3708	38	10159
 playa blanca شط ابيض	Playa Blanca	الشط الابيض	ES	28.8643	-13.8281	211	10000
+ash shimasiyah شماسيه	Ash Shimasiyah	الشماسية	SA	26.3200	44.2700	31	10000
 east oak lane شرق اوك لين	East Oak Lane	شرق أوك لين	US	40.0501	-75.1329	16	9941
 pyeongchang بيونغتشانغ شهرستان	Pyeongchang	بيونغتشانغ	KR	37.3703	128.3931	11	9940
 shelton شيلتون	Shelton	شيلتون	US	47.2151	-123.1007	38	9834
@@ -424,6 +426,7 @@ charlestown شارلستون	Charlestown	شارلستون	US	38.4531	-85.6702	17
 shathah شطحه تحتا	Shathah	شطحة التحتا	SY	35.5051	36.2438	71	8076
 oak grove شهرستان	Oak Grove		US	39.0050	-94.1294	53	7937
 sheboygan falls شيبويغان فولز	Sheboygan Falls	شيبويغان فولز	US	43.7320	-87.8221	53	7840
+شعب	Sha'ab		IL	32.8901	35.2388	135	7789
 mohr شهرستان مهر	Mohr	مُهر	IR	27.5521	52.8816	24	7784
 shahr شهر	Qal'ah-ye Shahr		AF	35.5473	65.5676	33	7756
 qaryat manarat shabak جميل حمد قريه مناره شبك	Qaryat Manarat Shabak	قرية منارة شبك	IQ	36.3170	43.3310	23	7745
@@ -614,7 +617,7 @@ sheykh قلعه شيخ	Qal'eh Sheykh	قلعه شيخ	IR	35.5026	51.3664	24	3078
 sherrill شيريل	Sherrill	شيريل	US	43.0737	-75.5982	16	3066
 shamil-e bala شميل بالا	Shamil-e Bala	شميل بالا	IR	28.1449	56.0930	24	3028
 bandar-e shenas بندر شناس	Bandar-e Shenas	بندر شناس	IR	26.5255	54.7975	24	2998
-esh sheikh dannun شيخ	Esh Sheikh Dannun		IL	32.9941	35.1480	135	2996
+esh sheikh dannun شيخ دنون	Esh Sheikh Dannun		IL	32.9941	35.1480	135	2996
 schlieben شليبن	Schlieben	شليبن	DE	51.7238	13.3830	41	2994
 auxi-le-chateau اوكسي لي شاتو	Auxi-le-Chateau	أوكسي لي شاتو	FR	50.2310	2.1159	69	2969
 schulenburg شولنبرج شولنبرغ	Schulenburg	شولنبرغ	US	29.6819	-96.9030	53	2925

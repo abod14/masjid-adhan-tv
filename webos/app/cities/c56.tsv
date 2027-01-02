@@ -20,6 +20,7 @@ velikiy novgorod wylykya نوفغورود عظيمه	Velikiy Novgorod	نوفغو
 osmaniye عثمانيه	Osmaniye	عثمانية	TR	37.0742	36.2478	2	202837
 arish عريش	Arish	العريش	EG	31.1316	33.7984	13	199243
 laayoune عيون	Laayoune	العيون	EH	27.1418	-13.1880	239	196331
+unaizah عنيزه	Unaizah	عنيزة	SA	26.1000	44.0000	31	183319
 والايه عبري	'Ibri	والاية عبري	OM	23.2257	56.5157	152	163473
 arar عرعر	Arar	عرعر	SA	30.9753	41.0381	31	148540
 عبور	Al-'Ubur	العبور	EG	30.2289	31.4815	13	138987
@@ -27,6 +28,7 @@ larache عرائش	Larache	العرائش	MA	35.1932	-6.1557	40	136505
 al ajaylat عجيلات نقاط خمس	Al Ajaylat	النقاط الخمس	LY	32.7572	12.3763	109	130546
 aley عاليه	Aley	عاليه	LB	33.8053	35.6000	80	130000
 عجلون	'Ajlun	عجلون	JO	32.3333	35.7528	110	125557
+international city مدينه عالميه	International City	المدينة العالمية	AE	25.1638	55.4099	39	120000
 dharashiv عثمان اباد	Dharashiv	عثمان آباد	IN	18.1816	76.0389	6	112085
 atbara عطبره	Atbara	عطبرة	SD	17.7022	33.9864	76	112021
 bou saada بلد سعاده بو بوابه صحراء بوسعاده مدينه عظماء	Bou Saada	بوسعادة	DZ	35.2086	4.1740	60	111787
@@ -40,8 +42,10 @@ al matar مطار عتيق	Al Matar al 'Atiq	المطار العتيق	QA	25.251
 sur صور عمان ولايه	Sur	صور	OM	22.5667	59.5289	152	71152
 ain temouchent عين تموشنت	Ain Temouchent	عين تموشنت	DZ	35.2975	-1.1404	60	70810
 bir el ater بئر عاتر بير	Bir el Ater	بئر العاتر	DZ	34.7449	8.0602	60	70749
-abu عريش	Abu 'Arish		SA	16.9689	42.8325	31	69632
+abu ابو عريش	Abu 'Arish	أبو عريش	SA	16.9689	42.8325	31	69632
+king faisal military city مدينه ملك فيصل عسكريه	King Faisal Military City	مدينة الملك فيصل العسكرية	SA	28.4500	45.9667	31	65000
 afula عفوله	Afula	العفولة	IL	32.6091	35.2892	135	64452
+muhayil محايل عسير	Muhayil	محايل عسير	SA	18.5464	42.0470	31	60000
 kut-e عبدالله	Kut-e 'Abdollah		IR	31.2392	48.6564	24	56252
 ain defla عين دفله دفلي	Ain Defla	عين الدفلى	DZ	36.2640	1.9679	60	55259
 as sayyid عزبه علي سيد	'Izbat 'Ali as Sayyid	عزبة علي السيد	EG	31.1567	30.1477	13	53079
@@ -59,6 +63,7 @@ bani بني عبيد	Bani 'Ubayd	بني عبيد	EG	27.9524	30.7808	13	46060
 burj al jadidah برج عرب جديده	Burj al 'Arab al Jadidah	برج العرب الجديدة	EG	30.8852	29.5772	13	45865
 nazerat ناتسرات ناصره عليا ناصيرات عيليت نتسرات نوف جليل هجليل هغليل	Nazerat 'Illit	الناصرة العليا	IL	32.7082	35.3247	135	45805
 ain sukhna عين سخنه	Ain Sukhna	العين السخنة	EG	29.6002	32.3167	13	45552
+afif عفيف	Afif	عفيف	SA	23.9065	42.9172	31	45525
 al عزيزيه	Al 'Aziziyah	العزيزية	IQ	32.9094	45.0636	23	44751
 شفا عمرو شفاعمرو	Shefar'am	شفا عمرو	IL	32.8058	35.1690	135	43858
 عربين	`Irbin	عربين	SY	33.5372	36.3663	71	42474
@@ -89,6 +94,7 @@ al عدوه	Al 'Idwah	العدوة	EG	28.6992	30.7673	13	26092
 shahedshahr شاهدشهر علياباد درازه اباد	Shahedshahr	شاهدشهر	IR	35.5729	51.0850	24	25544
 king khalid military city مدينه ملك خالد عسكريه	King Khalid Military City	مدينة الملك خالد العسكرية	SA	27.9051	45.5533	31	25356
 ain arnat عين ارنات	Ain Arnat	عين أرنات	DZ	36.1868	5.3135	60	25315
+عرعره	`Ara-`Ar`ara		IL	32.4956	35.0926	135	24904
 nahiyat ali ash sharqi علي شرقي ناحيه	Nahiyat Ali ash Sharqi	ناحية علي الشرقي	IQ	32.1175	46.7364	23	23270
 عقره	'Aqrah	عقرة	IQ	36.7604	43.8943	23	23000
 abu منشاه ابو عمر	Munsha'at Abu 'Umar	منشأة أبو عمر	EG	30.9071	32.0234	13	22543
@@ -97,11 +103,14 @@ al kurum عين كروم	'Ayn al Kurum	عين الكروم	SY	35.3528	36.2643	71
 aoulef اولف عرب	Aoulef	أولف	DZ	26.9667	1.0833	60	21723
 shahrak-e علائين	Shahrak-e 'Ala'in	علائين	IR	35.5823	51.4556	24	21594
 assab عصب	Assab	عصب	ER	13.0092	42.7394	181	21300
+banegev عرعره	'Ar'ara BaNegev		IL	31.1605	35.0227	135	21259
 alibag علي باج باغ	Alibag	علي باغ	IN	18.6481	72.8758	6	20752
 عنك	'Inak	عنك	SA	26.5196	50.0271	31	20038
+al aridah عارضه	Al Aridah	العارضة	SA	17.0500	43.0500	31	20000
 sarat سراه عبيده	Sarat 'Abidah	سراة عبيدة	SA	18.0890	43.1320	31	19855
 al qadimah عنه قديمه	'Anat al Qadimah	عنة القديمة	IQ	34.4693	41.9422	23	19719
 al gharbi علي غربي	'Ali al Gharbi	علي الغربي	IQ	32.4619	46.6879	23	19711
+al عقيق	Al 'Aqiq	العقيق	SA	20.6500	41.4167	31	19269
 al عقيق	Al 'Aqiq	العقيق	SA	20.2736	41.6643	31	19269
 menzel abderhaman منزل عبد رحمان	Menzel Abderhaman	منزل عبد الرحمان	TN	37.2374	9.8631	158	19078
 beni amrane بني عمران	Beni Amrane	بني عمران	DZ	36.6677	3.5911	60	18414
@@ -114,10 +123,11 @@ arta ارتا عرتا	Arta	أرتا	DJ	11.5264	42.8519	173	17477
 al عيزريه	Al 'Ayzariyah	العيزرية	PS	31.7708	35.2692	199	17455
 osmaneli عثمان ايلي	Osmaneli	عثمان ايلى	TR	40.3572	30.0142	2	15708
 al عيون جواء	'Uyun al Jiwa'	عُيُون الجِواء	SA	26.4983	43.6312	31	15619
+maale iron معاليه عيرون	Maale Iron		IL	32.5538	35.1841	135	15486
 mahil عين ماهل	'Ein Mahil	عين ماهل	IL	32.7233	35.3530	135	14029
 bandar-e بندر عسلو عسلويه	Bandar-e 'Asaluyah	عسلويه	IR	27.4738	52.6078	24	13557
 abad عباس اباد	'Abas Abad	عباس آباد	IR	36.7277	51.1057	24	13482
-عسف رياح	'Isfiya	عسف الرياح	IL	32.7184	35.0651	135	13403
+عسف رياح عسفيا	'Isfiya	عسف الرياح	IL	32.7184	35.0651	135	13403
 pul-e علم	Pul-e 'Alam		AF	33.9953	69.0227	33	13247
 adi keyh عدي قيح	Adi Keyh	عدي قيح	ER	14.8444	39.3772	181	13061
 hukumati azrah hkwmty ازره ازرو عزره	Hukumati Azrah	ازره	AF	34.1735	69.6457	33	12526
@@ -133,12 +143,15 @@ al عبيديه	Al 'Ubaydiyah	العبيدية	PS	31.7170	35.2901	199	10618
 عتيل	'Attil	عتيل	PS	32.3693	35.0719	199	10100
 marsa alam مرسي علم	Marsa Alam	مرسى علم	EG	25.0631	34.8901	13	10000
 aajaltoun عجلتون	Aajaltoun	عجلتون	LB	33.9653	35.6828	80	10000
+king abdullah city مدينه ملك عبدالله اقتصاديه	King Abdullah City	مدينة الملك عبدالله الاقتصادية	SA	22.4463	39.1245	31	10000
+al ardiyat عرضيات	Al Ardiyat	العرضيات	SA	19.7500	41.6000	31	10000
 as suqur عقله صقور	'Uqlat as Suqur	عقلة الصُّقور	SA	25.8292	42.2012	31	9717
 عرابه	'Arrabah	عرابة	PS	32.4052	35.2019	199	9703
 aine draham عين دراهم	Aine Draham	عين دراهم	TN	36.7787	8.6874	158	9659
 janna عين جنا جنه	`Ayn Janna	عين جنة	JO	32.3347	35.7637	110	9586
 mehrian اب مهريان مريان مهربان سفلي عليا	Mehrian	مِهرَبان	IR	30.6991	51.5640	24	9421
 dishu dary dyshw علاقه داري ديشو ده شو	'Alaqahdari Dishu	علاقه داري ديشو	AF	30.4321	63.2980	33	9196
+عيلوط	'Ilut		IL	32.7176	35.2599	135	9077
 abu ghaush ابو غوش ابوغوش قريه عناب	Abu Ghaush	أبو غوش	IL	31.8059	35.1093	135	8848
 al عيينه	Al 'Uyaynah	العيينة	SA	24.9074	46.3846	31	8649
 oud metha عود ميثاء	Oud Metha	عود ميثاء	AE	25.2369	55.3142	39	8321
@@ -233,7 +246,7 @@ bayt بيت عينون	Bayt 'Inun	بيت عينون	PS	31.5587	35.1244	199	1782
 aqda اغد عقدا	Aqda	عقدا	IR	32.4409	53.6297	24	1754
 kafr كفر عين	Kafr 'Ayn	كفر عين	PS	32.0476	35.1204	199	1720
 عباس اباد	'Abbasabad	عبّاس آباد	IR	33.1152	47.3592	24	1695
-عرب	'Aramsha		IL	33.0869	35.2274	135	1682
+عرب عرامشه	'Aramsha		IL	33.0869	35.2274	135	1682
 ein vered عين فيرد	Ein Vered	عين فيرد	IL	32.2667	34.9333	135	1673
 عزريكام	'Azriqam	عزريكام	IL	31.7510	34.6950	135	1671
 bet بيت عزاري عزري	Bet El'azari	بيت إلعزري	IL	31.8443	34.8037	135	1629
@@ -308,6 +321,7 @@ nir نير عكيفا	Nir 'Aqiva	نير عكيفا	IL	31.4699	34.6463	135	686
 bozorg عباس اباد عباساباد	'Abbasabad-e Bozorg		IR	35.8638	50.7273	24	667
 بئر عونه	Bi'r 'Awnah	بئر عونة	PS	31.7197	35.1785	199	664
 darani-ye دارانئ بالا عليا	Darani-ye 'Olya	دارانئ عُليا	IR	34.5024	48.4309	24	646
+ras راس علي	Ras 'Ali		IL	32.7727	35.1552	135	643
 hadb al حدب علقه	Hadb al 'Alqah	حدب العلقة	PS	31.4555	34.9949	199	631
 عميعاد	Ami'ad	عميعاد	IL	32.9303	35.5405	135	618
 hod عين حوض	'En Hod	عين حوض	IL	32.7000	34.9826	135	605

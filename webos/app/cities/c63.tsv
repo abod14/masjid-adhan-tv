@@ -44,7 +44,7 @@ nam gjinh نام ديه	Nam GJinh	نام ديه	VN	20.4339	106.1773	18	448225
 thai nguyen تاي نجوين	Thai Nguyen	تاي نجوين	VN	21.5942	105.8482	18	420000
 nuevo laredo نوئوو لاردو	Nuevo Laredo	نوئوو لاردو	MX	27.4763	-99.5164	179	416055
 nagasaki ناجازاكي ناغاساكي	Nagasaki	ناغاساكي	JP	32.7500	129.8833	12	409118
-antakya انطاكيه نتاكيه	Antakya	أنطاكية	TR	36.2066	36.1572	2	399045
+antakya انطاكيا انطاكيه نتاكيه	Antakya	أنطاكية	TR	36.2066	36.1572	2	399045
 nara-shi نارا	Nara-shi	نارا	JP	34.6850	135.8048	12	367353
 ahilyanagar احمد نجر نغر احمدناجار احمدنقر	Ahilyanagar	أحمد نغر	IN	19.0946	74.7384	6	367140
 new orleans نيو اورلينز	New Orleans	نيو أورلينز	US	29.9547	-90.0751	53	362701
@@ -308,6 +308,7 @@ buchholz in der nordheide بوخهلتس در بوخهولتس ان نوردها
 nurtingen نورتينغن	Nurtingen	نورتينغن	DE	48.6257	9.3420	41	40210
 nibong tebal نيبون تيبال	Nibong Tebal	نيبون تيبال	MY	5.1659	100.4779	101	40072
 nowshahr نوشهر	Nowshahr	نوشهر	IR	36.6485	51.4962	24	40000
+an nairiyah نعيريه	An Nairiyah	النعيرية	SA	27.4700	48.4880	31	40000
 norwich نورويتش	Norwich	نورويتش	US	41.5243	-72.0759	16	39899
 new berlin نيو برلين	New Berlin	نيو برلين	US	42.9764	-88.1084	53	39825
 neumarkt in der oberpfalz نويماركت ان در اوبرفالتس اوبرفالتز	Neumarkt in der Oberpfalz	نويماركت إن در أوبرفالتس	DE	49.2803	11.4628	41	39557
@@ -483,6 +484,7 @@ sun valley سان نوادا سن فالي	Sun Valley	سن فالي	US	39.5963	-
 mandelieu-la-napoule مانديليو لا نابول	Mandelieu-la-Napoule	مانديليو لا نابول	FR	43.5458	6.9373	69	19292
 newton نيوتن	Newton	نيوتن	US	38.0467	-97.3450	53	19216
 ellensburg نس ينسبورغ	Ellensburg	إلينسبورغ	US	46.9965	-120.5478	38	19001
+yafa يافا يافه ناصره يفيع	Yafa	يفيع	IL	32.6892	35.2783	135	18837
 nakhl-e taqi نخل	Nakhl-e Taqi		IR	27.4975	52.5865	24	18837
 nanauta نانوته	Nanauta	نانوته	IN	29.7122	77.4173	6	18738
 neiba نيبا	Neiba	نيبا	DO	18.4898	-71.4189	66	18670
@@ -969,6 +971,7 @@ leisure knoll ليسور كنول نول	Leisure Knoll	ليسور كنول	US	40
 neusalza-spremberg نويزالتسا-شبرمبرغ	Neusalza-Spremberg	نويزالتسا-شبرمبرغ	DE	51.0395	14.5356	41	2489
 new lisbon نيو ليسبون	New Lisbon	نيو ليسبون	US	43.8791	-90.1654	53	2486
 dripping springs نازف سبرينجز سبرينغز	Dripping Springs	نازف سبرينغز	US	30.1902	-98.0867	53	2483
+ناعوره	Na'ura		IL	32.6140	35.3917	135	2481
 newmanstown نيومانستاون	Newmanstown	نيومانستاون	US	40.3495	-76.2133	16	2478
 tonopah نوادا تونوباه	Tonopah	تونوباه	US	38.0672	-117.2301	38	2478
 nekoosa نيكوسا	Nekoosa	نيكوسا	US	44.3125	-89.9043	53	2474
@@ -1201,6 +1204,7 @@ nashwauk ناشوك	Nashwauk	ناشوك	US	47.3802	-93.1683	53	968
 panaca باناكا نوادا	Panaca	باناكا	US	37.7905	-114.3894	38	963
 ellington نجتون نغتون	Ellington	إلنغتون	US	37.2417	-90.9687	53	960
 norwood court نوروود كورت	Norwood Court	نوروود كورت	US	38.7184	-90.2923	53	959
+kiryat netafim كريات نتافيم	Kiryat Netafim		IL	32.1169	35.1122	135	958
 veenhuizen فينهاوزن نوردنولد	Veenhuizen	فينهاوزن	NL	53.0317	6.3958	142	950
 new salem نيو سالم	New Salem	نيو سالم	US	42.5043	-72.3320	16	945
 blowing point village blwng d kly د نقطه باد قريه بلوينج بوينت	Blowing Point Village	قرية بلوينج بوينت	AI	18.1765	-63.0938	370	942

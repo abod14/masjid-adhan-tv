@@ -230,7 +230,7 @@ sant marti	Sant Marti		ES	41.4181	2.1993	42	235719
 muzaffargarh مظفر	Muzaffargarh		PK	30.0726	71.1938	5	235541
 magugpo poblacion تاجوم	Magugpo Poblacion	تاجوم	PH	7.4475	125.8046	44	233254
 pasir mas	Pasir Mas		MY	6.0493	102.1399	101	230424
-marka	Marka		SO	1.7159	44.7717	55	230100
+marka مركه	Marka		SO	1.7159	44.7717	55	230100
 mariupol ماريوبول	Mariupol	ماريوبول	UA	47.0951	37.5413	46	230000
 meycauayan	Meycauayan		PH	14.7369	120.9608	44	228023
 mohammedia محمديه هراويين	Mohammedia	الهراويين	MA	33.6861	-7.3830	40	227799
@@ -475,7 +475,7 @@ el monte ال مونتي	El Monte	إل مونتي	US	34.0686	-118.0276	38	116732
 santa maria	Santa Maria		BR	-16.0310	-48.0293	7	116622
 masaka	Masaka		UG	-0.3338	31.7341	86	116600
 moncloa-aravaca	Moncloa-Aravaca		ES	40.4355	-3.7317	42	116531
-al majaz	Al Majaz		AE	25.3235	55.3877	39	116503
+al majaz مجاز	Al Majaz	المجاز	AE	25.3235	55.3877	39	116503
 makumbako	Makumbako		TZ	-8.8500	34.8333	29	116232
 mariara	Mariara		VE	10.2953	-67.7177	45	116142
 bani mazar بني مزار	Bani Mazar	بني مزار	EG	28.4946	30.8053	13	115759
@@ -672,7 +672,7 @@ makeni ماكيني	Makeni	ماكيني	SL	8.8860	-12.0442	151	85116
 munoz	Munoz		PH	15.7161	120.9031	44	85061
 monte chingolo مونته مونتي شينجولو شينغولو	Monte Chingolo	مونتي شينغولو	AR	-34.7296	-58.3542	47	85060
 puerto maldonado pwyrtw بويرتو مالدونادو	Puerto Maldonado	بويرتو مالدونادو	PE	-12.5895	-69.1995	20	85024
-mohammed bin zayed city	Mohammed Bin Zayed City		AE	24.3479	54.5537	39	85000
+mohammed bin zayed city مدينه محمد بن زايد	Mohammed Bin Zayed City	مدينة محمد بن زايد	AE	24.3479	54.5537	39	85000
 madaripur	Madaripur		BD	23.1710	90.2094	10	84789
 ciudad mante	Ciudad Mante		MX	22.7428	-98.9717	123	84787
 melbourne ملبورن	Melbourne	ملبورن	US	28.0836	-80.6081	16	84678
@@ -858,7 +858,7 @@ lala musa mwsy لاله	Lala Musa		PK	32.7014	73.9575	5	65197
 lalmonirhat lal mnyr لال منير هات لالمونيرهات	Lalmonirhat	لالمونيرهات	BD	25.9172	89.4459	10	65127
 mecheria	Mecheria		DZ	33.5445	-0.2812	60	65043
 maues	Maues		BR	-3.3836	-57.7186	64	65040
-king faisal military city	King Faisal Military City		SA	28.4500	45.9667	31	65000
+king faisal military city مدينه ملك فيصل عسكريه	King Faisal Military City	مدينة الملك فيصل العسكرية	SA	28.4500	45.9667	31	65000
 igarape miri	Igarape Miri		BR	-1.9750	-48.9597	96	64831
 massa	Massa		IT	44.0354	10.1393	62	64783
 meulaboh	Meulaboh		ID	4.1440	96.1266	17	64646
@@ -944,6 +944,7 @@ la mesa لا ميسا	La Mesa	لا ميسا	US	32.7678	-117.0231	38	60089
 martinez de la torre	Martinez de la Torre		MX	20.0708	-97.0608	8	60074
 melbourne city centre	Melbourne City Centre		AU	-37.8150	144.9666	28	60057
 mbale	Mbale		KE	0.0821	34.7214	34	60000
+muhayil محايل عسير	Muhayil	محايل عسير	SA	18.5464	42.0470	31	60000
 meriden ميريديان	Meriden	ميريديان	US	41.5382	-72.8070	16	59988
 dai mo	Dai Mo		VN	20.9880	105.7670	18	59980
 maqin county	Maqin County		CN	34.4744	100.2450	0	59900
@@ -1147,7 +1148,7 @@ libertador general san martin jnrl لبرتادور جنرل سان ليبرتا
 murray موراي	Murray	موراي	US	40.6669	-111.8880	156	49250
 alto molocue	Alto Molocue		MZ	-15.6356	37.6883	113	49019
 middletown ميدلتاون	Middletown	ميدلتاون	US	39.5151	-84.3983	16	48760
-al muteena	Al Muteena		AE	25.2737	55.3227	39	48739
+al muteena مطينه	Al Muteena	المطينة	AE	25.2737	55.3227	39	48739
 megion ميجون	Megion	ميجون	RU	61.0343	76.1068	97	48691
 martaban	Martaban		MM	16.5283	97.6157	32	48629
 maricopa ماريكوبا	Maricopa	ماريكوبا	US	33.0581	-112.0476	88	48602
@@ -1396,6 +1397,8 @@ mahanoro ماهانورو	Mahanoro	ماهانورو	MG	-19.9000	48.8000	104	4003
 melur	Melur		IN	10.0324	78.3393	6	40017
 mlowo	Mlowo		TZ	-9.0000	32.9833	29	40000
 mapinga	Mapinga		TZ	-6.6000	39.0667	29	40000
+ahad al masarihah احد مسارحه	Ahad al Masarihah	أحد المسارحة	SA	16.7100	42.9550	31	40000
+al muzahimiyah مزاحميه	Al Muzahimiyah	المزاحمية	SA	24.4660	46.2670	31	40000
 massakory مسكوري	Massakory	مسكوري	TD	12.9981	15.7319	103	39944
 mingshan	Mingshan		CN	29.8783	107.6992	0	39897
 minawa	Minawa		JP	35.5228	139.3194	12	39869
@@ -1818,6 +1821,7 @@ matveyevskoye	Matveyevskoye		RU	55.7111	37.4750	9	30000
 mpwapwa	Mpwapwa		TZ	-6.3500	36.4833	29	30000
 masany	Masany		UA	51.5332	31.2313	46	30000
 mount hampden	Mount Hampden		ZW	-17.7417	30.9389	92	30000
+al makhwah مخواه	Al Makhwah	المخواة	SA	19.7740	41.4340	31	30000
 multai	Multai		IN	21.7746	78.2576	6	29976
 marhaura ماراهورا	Marhaura	ماراهورا	IN	25.9735	84.8680	6	29932
 marigliano	Marigliano		IT	40.9248	14.4561	62	29901
@@ -2321,7 +2325,7 @@ san martin cuautlalpan	San Martin Cuautlalpan		MX	19.2726	-98.8344	8	23501
 muang sing	Muang Sing		LA	21.1921	101.1479	147	23500
 manjakandriana	Manjakandriana		MG	-18.9167	47.8000	104	23498
 malpe	Malpe		IN	13.3496	74.7039	6	23496
-maghar	Maghar		IL	32.8889	35.4083	135	23486
+maghar مغار	Maghar		IL	32.8889	35.4083	135	23486
 mosta موستا	Mosta	موستا	MT	35.9094	14.4257	294	23482
 mikuni	Mikuni		JP	36.2149	136.1483	12	23480
 mandal	Mandal		IN	25.4413	74.5698	6	23478
@@ -2629,7 +2633,7 @@ melnik	Melnik		CZ	50.3505	14.4741	118	20301
 maradong	Maradong		MY	2.0833	111.6167	193	20299
 monguno	Monguno		NG	12.6706	13.6122	3	20297
 malangawa	Malangawa		NP	26.8562	85.5603	102	20284
-mahd adh dhahab	Mahd adh Dhahab		SA	23.4997	40.8841	31	20272
+mahd adh dhahab مهد ذهب	Mahd adh Dhahab	مهد الذهب	SA	23.4997	40.8841	31	20272
 meylan	Meylan		FR	45.2098	5.7776	69	20267
 muriti	Muriti		TZ	-1.9833	32.9167	29	20254
 matui	Matui		TZ	-4.8000	38.2500	29	20241
@@ -3122,7 +3126,7 @@ morton	Morton		US	40.6128	-89.4593	53	16306
 menomonie مينوموني	Menomonie	مينوموني	US	44.8755	-91.9193	53	16305
 maubara	Maubara		TL	-8.6119	125.2061	249	16300
 moroto	Moroto		UG	2.5345	34.6666	86	16300
-al munayzilah	Al Munayzilah		SA	25.3833	49.6667	31	16296
+al munayzilah منيزله	Al Munayzilah	المنيزلة	SA	25.3833	49.6667	31	16296
 middelfart	Middelfart		DK	55.5059	9.7305	120	16277
 centro novo do maranhao	Centro Novo do Maranhao		BR	-2.1409	-46.1239	58	16267
 madukkur	Madukkur		IN	10.4810	79.3994	6	16266
@@ -3240,7 +3244,7 @@ morteza gerd	Morteza Gerd		IR	35.6025	51.3496	24	15506
 kampung ayer molek	Kampung Ayer Molek		MY	2.2139	102.3278	101	15497
 mile 91	Mile 91		SL	8.4660	-12.2146	151	15491
 mani majra	Mani Majra		IN	30.7140	76.8382	6	15489
-maale iron معاليه	Maale Iron		IL	32.5538	35.1841	135	15486
+maale iron معاليه عيرون	Maale Iron		IL	32.5538	35.1841	135	15486
 mastic ماستيك	Mastic	ماستيك	US	40.8020	-72.8409	16	15481
 minas de marcona	Minas de Marcona		PE	-15.2119	-75.1103	20	15478
 les moulins	Les Moulins		FR	43.6752	7.2046	69	15476
@@ -3252,7 +3256,7 @@ winnie mandela	Winnie Mandela		ZA	-28.7003	26.4581	14	15454
 madera	Madera		MX	29.1927	-108.1433	137	15447
 mamafubedu	Mamafubedu		ZA	-27.6661	28.1313	14	15447
 moskovskiy	Moskovskiy		RU	55.5991	37.3552	9	15435
-majd el kurum مجد	Majd el Kurum		IL	32.9209	35.2544	135	15429
+majd el kurum مجد كروم	Majd el Kurum		IL	32.9209	35.2544	135	15429
 mayma	Mayma		RU	52.0027	85.8974	171	15428
 moorreesburg	Moorreesburg		ZA	-33.1539	18.6603	14	15428
 messias	Messias		BR	-9.3833	-35.8417	128	15405
@@ -3308,7 +3312,7 @@ brasilandia de minas	Brasilandia de Minas		BR	-17.0104	-46.0085	7	15020
 ocotlan de morelos	Ocotlan de Morelos		MX	16.7918	-96.6750	8	15016
 mahanje	Mahanje		TZ	-9.9333	35.3333	29	15009
 misrikh	Misrikh		IN	27.4314	80.5316	6	15007
-masdar city	Masdar City		AE	24.4321	54.6158	39	15000
+masdar city مدينه مصدر	Masdar City	مدينة مصدر	AE	24.4321	54.6158	39	15000
 mamuju ماموجو	Mamuju	ماموجو	ID	-2.6806	118.8861	99	15000
 muang khong	Muang Khong		LA	14.1179	105.8547	147	15000
 muadzam shah	Muadzam Shah		MY	3.0627	103.0892	101	15000
@@ -3339,7 +3343,7 @@ ciro marina	Ciro Marina		IT	39.3688	17.1248	62	14840
 mende	Mende		FR	44.5216	3.4998	69	14837
 metangula	Metangula		MZ	-12.6950	34.8158	113	14835
 mashpee ماشبي	Mashpee	ماشبي	US	41.6484	-70.4811	16	14834
-al majaridah	Al Majaridah		SA	19.1320	41.9240	31	14830
+al majaridah مجارده	Al Majaridah	المجاردة	SA	19.1320	41.9240	31	14830
 monterrey	Monterrey		CO	4.8780	-72.8958	21	14828
 marahui	Marahui		CI	8.6152	-2.7508	25	14827
 masonboro	Masonboro		US	34.1793	-77.8475	16	14826
@@ -4433,6 +4437,7 @@ mahabe	Mahabe		MG	-17.0833	45.3333	104	10000
 padang mat sirat	Padang Mat Sirat		MY	6.3542	99.7340	101	10000
 mutiara damansara	Mutiara Damansara		MY	3.1572	101.6082	101	10000
 maile	Maile		ZA	-25.4415	27.2816	14	10000
+maysan ميسان	Maysan	ميسان	SA	20.7000	40.8300	31	10000
 san jose de la mariquina	San Jose de la Mariquina		CL	-39.5363	-72.9657	30	9999
 muros	Muros		ES	42.7762	-9.0603	42	9999
 murowana goslina	Murowana Goslina		PL	52.5746	17.0093	84	9989
@@ -4660,7 +4665,7 @@ maxeville	Maxeville		FR	48.7132	6.1666	69	9226
 mhlambanyatsi	Mhlambanyatsi		ZA	-25.6621	31.5159	14	9219
 mayfield	Mayfield		AU	-32.8979	151.7361	26	9218
 mehatpur basdehra	Mehatpur Basdehra		IN	31.4071	76.3423	6	9218
-al mindak	Al Mindak		SA	20.1588	41.2834	31	9218
+al mindak مندق	Al Mindak	المندق	SA	20.1588	41.2834	31	9218
 mantsebo	Mantsebo		LS	-29.4833	27.5167	213	9216
 rio del mar	Rio Del Mar		US	36.9683	-121.9002	38	9216
 montescaglioso	Montescaglioso		IT	40.5502	16.6654	62	9205
@@ -4742,7 +4747,7 @@ modrica	Modrica		BA	44.9578	18.3020	157	8996
 santa maria jalapa del marques	Santa Maria Jalapa del Marques		MX	16.4399	-95.4437	8	8996
 vicuna mackenna	Vicuna Mackenna		AR	-33.9182	-64.3907	70	8994
 malmyzh	Malmyzh		RU	56.5204	50.6810	191	8990
-masfut	Masfut		AE	24.8109	56.1066	39	8988
+masfut مصفوت	Masfut	مصفوت	AE	24.8109	56.1066	39	8988
 monett مونيت	Monett	مونيت	US	36.9290	-93.9277	53	8988
 santana do manhuacu	Santana do Manhuacu		BR	-20.1075	-41.9253	7	8987
 madeira ماديرا	Madeira	ماديرا	US	39.1909	-84.3636	16	8976
@@ -4862,7 +4867,7 @@ marite	Marite		ZA	-24.9716	31.1125	14	8657
 san severino marche	San Severino Marche		IT	43.2303	13.1799	62	8655
 medemblik	Medemblik		NL	52.7717	5.1056	142	8655
 maluti	Maluti		ZA	-30.2621	28.7924	14	8654
-al madam اlmadam مدام	Al Madam		AE	24.9735	55.7778	39	8652
+al madam اlmadam مدام	Al Madam	المدام	AE	24.9735	55.7778	39	8652
 mhlume	Mhlume		SZ	-26.0261	31.8142	257	8652
 san gavino monreale	San Gavino Monreale		IT	39.5501	8.7906	62	8647
 monastyryshche	Monastyryshche		UA	48.9949	29.8099	46	8647
@@ -5366,7 +5371,7 @@ ushaw moor	Ushaw Moor		GB	54.7780	-1.6472	15	7368
 maule	Maule		CL	-35.5225	-71.6889	30	7366
 queen mary park	Queen Mary Park		CA	53.5548	-113.5172	108	7365
 manavalassery	Manavalassery		IN	10.3613	76.1724	6	7364
-al muwayh	Al Muwayh		SA	22.4333	41.7583	31	7364
+al muwayh مويه	Al Muwayh	المويه	SA	22.4333	41.7583	31	7364
 treze de maio	Treze de Maio		BR	-28.5589	-49.1478	7	7362
 monticello conte otto	Monticello Conte Otto		IT	45.5978	11.5723	62	7361
 mansfield center سنتر	Mansfield Center		US	42.0226	-71.2181	16	7360
@@ -5569,7 +5574,7 @@ nanga medamit	Nanga Medamit		MY	4.4667	114.9167	193	6968
 san martin de valdeiglesias سان مارتن دي فالديجليسياس	San Martin de Valdeiglesias	سان مارتن دي فالديجليسياس	ES	40.3618	-4.3983	42	6965
 mistelbach	Mistelbach		AT	48.5700	16.5767	85	6959
 morishita	Morishita		JP	36.6132	139.0496	12	6953
-mellouleche	Mellouleche		TN	35.1662	11.0350	158	6948
+mellouleche ملولش	Mellouleche		TN	35.1662	11.0350	158	6948
 mokhsogollokh موخسوقولوخ	Mokhsogollokh	موخسوقولوخ	RU	61.3962	128.9381	232	6947
 mathibela	Mathibela		ZA	-24.3125	29.3124	14	6943
 badh malak	Badh Malak		IN	28.9198	77.0958	6	6938
@@ -7057,7 +7062,7 @@ mangan	Mangan		IN	27.5097	88.5221	6	4644
 montauroux	Montauroux		FR	43.6182	6.7653	69	4641
 marma	Marma		IN	23.7646	86.7341	6	4640
 mount ephraim ماونت	Mount Ephraim		US	39.8785	-75.0927	16	4639
-muqeibila	Muqeibila		IL	32.5142	35.2962	135	4638
+muqeibila مقيبله	Muqeibila		IL	32.5142	35.2962	135	4638
 madisonville	Madisonville		US	30.9499	-95.9116	53	4637
 bad meinberg	Bad Meinberg		DE	51.8959	8.9831	41	4636
 mashike	Mashike		JP	43.8519	141.5214	12	4634
@@ -10884,7 +10889,7 @@ mehdi rajeh رجه	Mehdi Rajeh		IR	36.6957	53.6606	24	1954
 marmagne	Marmagne		FR	47.1000	2.2833	69	1953
 mesopolis	Mesopolis		BR	-19.9664	-50.6381	7	1952
 migdal مجدل	Migdal	المجدل	IL	32.8393	35.5021	135	1952
-meisir	Meisir		IL	32.4449	35.0416	135	1952
+meisir ميسر	Meisir		IL	32.4449	35.0416	135	1952
 malavicina	Malavicina		IT	45.2991	10.7868	62	1952
 santa marta	Santa Marta		PA	8.5229	-82.7011	208	1952
 maentylae	Maentylae		FI	64.9823	25.4966	165	1951
@@ -12626,7 +12631,7 @@ mali pozarevac	Mali Pozarevac		RS	44.5633	20.6543	111	1391
 muirhead	Muirhead		GB	55.8980	-4.1058	15	1390
 mavingouni	Mavingouni		KM	-11.7195	43.2623	272	1390
 la maruja	La Maruja		AR	-35.6738	-64.9402	189	1389
-manshiyet zabda منشيه	Manshiyet Zabda		IL	32.7067	35.1930	135	1389
+manshiyet zabda منشيه زبده	Manshiyet Zabda		IL	32.7067	35.1930	135	1389
 montebonello	Montebonello		IT	43.8303	11.4865	62	1389
 melapleu	Melapleu		CI	7.5479	-7.6520	25	1388
 monticello	Monticello		FR	42.6170	8.9548	69	1388
@@ -18748,7 +18753,7 @@ moran	Moran		US	37.9162	-95.1702	53	520
 miranda	Miranda		US	40.2346	-123.8237	38	520
 macarthur	Macarthur		AU	-38.0339	142.0018	28	519
 mulong	Mulong		CN	27.7289	109.0694	0	519
-mijek	Mijek		EH	23.4490	-12.8254	239	519
+mijek مجيك	Mijek		EH	23.4490	-12.8254	239	519
 montagrier	Montagrier		FR	45.2709	0.4766	69	519
 menet	Menet		FR	45.2970	2.5836	69	519
 mellis	Mellis		GB	52.3295	1.0798	15	519

@@ -107,6 +107,7 @@ jahrom جهرم دو	Jahrom	جهرم	IR	28.5000	53.5605	24	141634
 gao جاو غاو	Gao	جاو	ML	16.2717	-0.0447	35	133110
 gloucester جلوستر غلوستر	Gloucester	غلوستر	GB	51.8657	-2.2431	15	132416
 jijel جيجل	Jijel	جيجل	DZ	36.8210	5.7635	60	131513
+sakakah جوف سكاكا	Sakakah	سكاكا	SA	29.9697	40.2064	31	128332
 walbrzych واوب جيخ	Walbrzych	واوب جيخ	PL	50.7714	16.2843	84	127431
 al jadid جديد	Al Jadid	الجديد	LY	27.0500	14.4000	109	126386
 manas جلال اباد جلال-اباد	Manas	جلال آباد	KG	40.9450	72.9931	139	123239
@@ -226,6 +227,8 @@ saint-germain-en-laye سن جرمن ان له	Saint-Germain-en-Laye	سن جرم�
 lordegan لرد جن	Lordegan	لُرد جَن	IR	31.5134	50.8267	24	40528
 djenne جنه	Djenne	جنه	ML	13.9061	-4.5533	35	40489
 san gabriel سان جابريل غابريل	San Gabriel	سان غابريل	US	34.0961	-118.1058	38	40424
+dumat al jandal دومه جندل	Dumat al Jandal	دومة الجندل	SA	29.8110	39.8680	31	40000
+dhahran al janub ظهران جنوب	Dhahran al Janub	ظهران الجنوب	SA	17.6670	43.5170	31	40000
 cape girardeau كاب جيراردو	Cape Girardeau	كاب جيراردو	US	37.3059	-89.5182	53	39462
 jisr ash shughur جسر شغور	Jisr ash Shughur	جسر الشغور	SY	35.8142	36.3198	71	39311
 germantown جيرمانتاون	Germantown	جيرمانتاون	US	35.0868	-89.8101	53	39240
@@ -412,6 +415,7 @@ gulfport جولفبورت غولفبورت	Gulfport	غولفبورت	US	27.7484	
 gravenhurst جرافنهورست	Gravenhurst	جرافنهورست	CA	44.9168	-79.3663	48	12312
 gibraleon جبل عيون	Gibraleon	جبل العيون	ES	37.3763	-6.9690	42	12258
 jacksonville جاكسونفيل اباما	Jacksonville	جاكسونفيل	US	33.8138	-85.7613	53	12222
+jatt جت	Jatt		IL	32.3980	35.0380	135	12100
 san german سان جرمان جرمن	San German	سان جرمان	PR	18.0816	-67.0449	204	12055
 glenn heights جلين هايتس غلين قلن	Glenn Heights	غلين هايتس	US	32.5487	-96.8567	53	12042
 beit jann بيت ج جن	Beit Jann	بيت ج	IL	32.9648	35.3770	135	12001
@@ -442,6 +446,7 @@ oak grove اوك جروف غروف	Oak Grove	أوك غروف	US	33.9809	-81.1429
 shapur jan جان	Shapur Jan		IR	29.5323	52.4668	24	10280
 jerez de los caballeros جيريز دي لوس كاباليروس	Jerez de los Caballeros	جيريز دي لوس كاباليروس	ES	38.3206	-6.7726	42	10237
 jefferson جيفرسون	Jefferson	جيفرسون	US	34.1170	-83.5724	16	10195
+al jazirah جزيره حمراء	Al Jazirah al Hamra'	الجزيرة الحمراء	AE	25.7091	55.8077	39	10190
 jaljulya جلجوليه	Jaljulya	جلجوليه	IL	32.1522	34.9553	135	10148
 glodeni جلودني	Glodeni	جلودني	MD	47.7747	27.5175	170	10146
 galion جاليون غاليون	Galion	غاليون	US	40.7337	-82.7899	16	10127
@@ -545,6 +550,7 @@ gridley جريدلي غريدلي	Gridley	غريدلي	US	39.3638	-121.6936	38	6
 mont-joli مونت جولي	Mont-Joli	مونت جولي	CA	48.5839	-68.1921	48	6568
 jimani جيماني	Jimani	جيماني	DO	18.4877	-71.8515	66	6567
 geneseo جينيسيو	Geneseo	جينيسيو	US	41.4481	-90.1543	53	6538
+julis جولس	Julis		IL	32.9427	35.1828	135	6465
 general conesa جنرال كونيسا جنرل	General Conesa	جنرال كونيسا	AR	-40.1041	-64.4559	189	6432
 garrett جاريت غاريت	Garrett	غاريت	US	41.3495	-85.1355	141	6344
 woodlawn وودلاون جارجز	Woodlawn	وودلاون	US	38.9496	-76.8914	16	6334
@@ -1025,6 +1031,7 @@ grace جريس غريس	Grace	غريس	US	42.5760	-111.7305	231	897
 kamand جمند غمند	Kamand	غمند	IR	38.1117	46.4571	24	891
 gladbrook جلادبروك غلادبروك	Gladbrook	غلادبروك	US	42.1878	-92.7152	53	890
 jackson جاكسون	Jackson	جاكسون	US	44.1442	-71.1809	16	889
+guelile جليل	Guelile		DJ	11.0946	42.6485	173	885
 jowharestan جوهرستان	Jowharestan	جوهرستان	IR	32.4000	51.6177	24	884
 grant جرانت غرانت	Grant	غرانت	US	43.3361	-85.8109	168	882
 greenleaf جرينليف غرينليف	Greenleaf	غرينليف	US	43.6713	-116.8162	231	882

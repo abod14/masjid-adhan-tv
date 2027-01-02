@@ -94,11 +94,11 @@ kingston upon hull	Kingston upon Hull		GB	53.7446	-0.3352	15	314018
 hisar حصار	Hisar	حصار	IN	29.1539	75.7229	6	307024
 hai ba trung	Hai Ba Trung		VN	21.0134	105.8477	18	303586
 hamburg-mitte	Hamburg-Mitte		DE	53.5500	10.0167	41	301231
-al hufuf هفوف	Al Hufuf	الهفوف	SA	25.3647	49.5876	31	293179
+al hufuf احساء هفوف	Al Hufuf	الهفوف	SA	25.3647	49.5876	31	293179
 henderson هندرسون نوادا	Henderson	هندرسون	US	36.0397	-114.9819	38	285667
 haifa جحفيه حيفا	Haifa	حيفا	IL	32.8130	34.9993	135	285316
 hakodate هاكوداته	Hakodate	هاكوداته	JP	41.7758	140.7367	12	275730
-hafar al-batin حفر	Hafar Al-Batin		SA	28.4328	45.9708	31	271642
+hafar al-batin حفر باطن	Hafar Al-Batin	حفر الباطن	SA	28.4328	45.9708	31	271642
 ha long ها هالونج lang	Ha Long	هالونج	VN	20.9505	107.0734	18	270054
 ha tinh ها تينه	Ha Tinh	ها تينه	VN	18.3428	105.9057	18	266321
 hulan ergi	Hulan Ergi		CN	47.2042	123.6333	0	265344
@@ -879,7 +879,7 @@ escuinapa de hidalgo	Escuinapa de Hidalgo		MX	22.8347	-105.7777	150	30790
 hoyerswerda هويرسفيردا	Hoyerswerda	هويرسفيردا	DE	51.4379	14.2355	41	30759
 chak five hundred seventy-five	Chak Five Hundred Seventy-five		PK	31.5451	73.8289	5	30738
 bad hersfeld باد هرسفلد	Bad Hersfeld	باد هرسفلد	DE	50.8720	9.7089	41	30725
-hawtah bani tamim	Hawtah Bani Tamim		SA	23.4960	46.8780	31	30720
+hawtah bani tamim حوطه بني تميم	Hawtah Bani Tamim	حوطة بني تميم	SA	23.4960	46.8780	31	30720
 harpenden	Harpenden		GB	51.8168	-0.3571	15	30674
 burgess hill	Burgess Hill		GB	50.9584	-0.1329	15	30635
 glenfield-jane heights	Glenfield-Jane Heights		CA	43.7456	-79.5135	48	30491
@@ -982,7 +982,7 @@ maryland heights	Maryland Heights		US	38.7131	-90.4298	53	27389
 huimanguillo	Huimanguillo		MX	17.8350	-93.3890	115	27344
 paris 04 hotel-de-ville	Paris 04 Hotel-de-Ville		FR	48.8601	2.3507	69	27332
 hendrina	Hendrina		ZA	-26.1588	29.7153	14	27300
-badr hunayn	Badr Hunayn		SA	23.7829	38.7905	31	27257
+badr hunayn بدر حنين	Badr Hunayn	بدر	SA	23.7829	38.7905	31	27257
 hayang	Hayang		KR	35.9133	128.8200	11	27236
 hunts point	Hunts Point		US	40.8126	-73.8840	16	27204
 holbrook	Holbrook		US	40.8123	-73.0784	16	27195
@@ -1033,7 +1033,7 @@ homewood هوموود اباما	Homewood	هوموود	US	33.4718	-86.8008	53	25
 huejotzingo	Huejotzingo		MX	19.1589	-98.4082	8	25684
 hazelwood هازلوود	Hazelwood	هازلوود	US	38.7714	-90.3709	53	25661
 horb am neckar هرب ام هورب نيكار	Horb am Neckar	هورب آم نيكار	DE	48.4442	8.6913	41	25651
-haql	Haql		SA	29.2863	34.9469	31	25649
+haql حقل	Haql	حقل	SA	29.2863	34.9469	31	25649
 hjorring	Hjorring		DK	57.4642	9.9823	120	25644
 tejupilco de hidalgo	Tejupilco de Hidalgo		MX	18.9058	-100.1527	8	25631
 mint hill	Mint Hill		US	35.1796	-80.6473	16	25627
@@ -1128,7 +1128,7 @@ hinakallu	Hinakallu		IN	12.3304	76.6021	6	23162
 heanor و	Heanor		GB	53.0137	-1.3538	15	23122
 hoheluft-ost	Hoheluft-Ost		DE	53.5840	9.9758	41	23116
 haciqabul حاجي قابول	Haciqabul	حاجي قابول	AZ	40.0387	48.9429	61	23102
-hura	Hura		IL	31.3008	34.9361	135	23034
+hura حوره	Hura		IL	31.3008	34.9361	135	23034
 huimin	Huimin		CN	29.4619	106.7047	0	23017
 hukeri	Hukeri		IN	16.2308	74.6024	6	22988
 hwacheon	Hwacheon		KR	38.1071	127.7063	11	22965
@@ -1283,6 +1283,8 @@ heusweiler	Heusweiler		DE	49.3363	6.9304	41	20006
 hampton	Hampton		GB	51.4133	-0.3670	15	20000
 kempston hardwick	Kempston Hardwick		GB	52.0896	-0.4991	15	20000
 kampung hutan arau	Kampung Hutan Arau		MY	6.4294	100.2817	101	20000
+huraymila حريملاء	Huraymila	حريملاء	SA	25.1230	46.1260	31	20000
+al hinakiyah حناكيه	Al Hinakiyah	الحناكية	SA	24.8780	40.5150	31	20000
 hambantota هامبانتوتا	Hambantota	هامبانتوتا	LK	6.1241	81.1185	167	19999
 huy هوي	Huy	هوي	BE	50.5189	5.2328	131	19973
 hirokawa	Hirokawa		JP	33.2429	130.5521	12	19969
@@ -2072,7 +2074,7 @@ holbrook هولبروك	Holbrook	هولبروك	US	42.1551	-71.0087	16	10791
 hallstahammar هلستوئممر	Hallstahammar	هلستوئممر	SE	59.6140	16.2285	94	10787
 forest hill	Forest Hill		AU	-37.8333	145.1833	28	10780
 huong khe	Huong Khe		VN	18.1767	105.7002	18	10768
-deir hanna دير	Deir Hanna		IL	32.8620	35.3636	135	10762
+deir hanna دير حنا	Deir Hanna		IL	32.8620	35.3636	135	10762
 vista hermosa de negrete	Vista Hermosa de Negrete		MX	20.2730	-102.4743	8	10752
 forrest hill	Forrest Hill		NZ	-36.7645	174.7477	91	10750
 forest hill south	Forest Hill South		CA	43.6945	-79.4143	48	10732
@@ -2156,6 +2158,7 @@ herrsching am ammersee	Herrsching am Ammersee		DE	47.9989	11.1768	41	10000
 herzliya pituah	Herzliya Pituah		IL	32.1741	34.8028	135	10000
 hampi هامبي	Hampi	هامبي	IN	15.3352	76.4603	6	10000
 ayer hangat	Ayer Hangat		MY	6.4206	99.8220	101	10000
+al hariq حريق	Al Hariq	الحريق	SA	23.6230	46.5120	31	10000
 huguenot	Huguenot		US	40.5373	-74.1946	16	9995
 harrisonville ميزوري	Harrisonville		US	38.6533	-94.3488	53	9986
 south huron	South Huron		CA	43.3168	-81.5165	48	9982
@@ -3147,7 +3150,7 @@ bay harbor	Bay Harbor		US	45.3641	-85.0821	168	5749
 hausach هاوزاخ	Hausach	هاوزاخ	DE	48.2843	8.1760	41	5748
 heitersheim هايترسهايم	Heitersheim	هايترسهايم	DE	47.8747	7.6572	41	5739
 harris park	Harris Park		AU	-33.8229	151.0078	26	5738
-bir hadaj بئر	Bir Hadaj		IL	31.0242	34.7086	135	5735
+bir hadaj بئر هداج	Bir Hadaj		IL	31.0242	34.7086	135	5735
 horazgovice	Horazgovice		CZ	49.3207	13.7010	118	5727
 hutchins هاتشينز	Hutchins	هاتشينز	US	32.6493	-96.7130	53	5727
 hillsboro	Hillsboro		US	39.1613	-89.4954	53	5726
@@ -3862,7 +3865,7 @@ hangu	Hangu		RO	47.0500	26.0333	81	4046
 gordon heights جوردون هايهتس غوردون قوردون	Gordon Heights	غوردون هايهتس	US	40.8587	-72.9707	16	4042
 hutschenhausen	Hutschenhausen		DE	49.4167	7.4833	41	4039
 rosewood heights	Rosewood Heights		US	38.8870	-90.0780	53	4038
-kaukab abu el hija كوكب ابو	Kaukab Abu el Hija		IL	32.8316	35.2485	135	4037
+kaukab abu el hija كوكب ابو هيجا	Kaukab Abu el Hija		IL	32.8316	35.2485	135	4037
 bar hill	Bar Hill		GB	52.2490	0.0288	15	4032
 hviezdoslavov	Hviezdoslavov		SK	48.0679	17.3479	200	4028
 herzlake	Herzlake		DE	52.6853	7.5995	41	4027
@@ -8622,7 +8625,7 @@ haellaryd	Haellaryd		SE	56.2000	14.9500	94	673
 hills هيلز	Hills	هيلز	US	43.5280	-96.3586	53	673
 horstdorf هورستدورف	Horstdorf	هورستدورف	DE	51.8196	12.4290	41	672
 heidmuhlen	Heidmuhlen		DE	53.9704	10.0842	41	672
-assa hougoud اسا	Assa Hougoud		DJ	11.3853	42.8280	173	672
+assa hougoud اسا هوغود	Assa Hougoud		DJ	11.3853	42.8280	173	672
 vista hermosa	Vista Hermosa		MX	18.0281	-96.4502	8	672
 harmanestii noi	Harmanestii Noi		RO	47.2531	26.7988	81	672
 hriakove	Hriakove		UA	49.6241	35.3877	46	672

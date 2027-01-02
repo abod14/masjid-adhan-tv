@@ -697,7 +697,7 @@
   // البحث في قاعدة المدن (GeoNames) داخل التطبيق بدون نت
   var shardCache = {};
   function norm(s) {
-    s = String(s || '').toLowerCase().replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[\u064B-\u0652\u0640]/g, '');
+    s = String(s || '').toLowerCase().replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[\u064B-\u0652\u0640\u200e\u200f]/g, '');
     s = s.replace(/[٠-٩]/g, function (c) { return String('٠١٢٣٤٥٦٧٨٩'.indexOf(c)); });
     return s.trim().split(/\s+/).map(function (w) { return (w.indexOf('ال') === 0 && w.length > 3) ? w.substring(2) : w; }).join(' ');
   }
@@ -716,8 +716,9 @@
     if (!shard) { cityResults = []; renderKeep(); return; }
     loadShard(shard, function (txt) {
       if (norm(cityQuery) !== q) return;
-      var out = [], pos = 0, needle = ' ' + q;
-      while (out.length < 8) {
+      // الترتيب: اسم مطابق تمامًا، ثم اسم يبدأ بكلمة البحث (وكل قسم من الأكبر سكانًا)
+      var exact = [], starts = [], pos = 0, needle = ' ' + q, whole = ' ' + q + ' ';
+      while (exact.length < 8) {
         var at = txt.indexOf(q, pos);
         if (at < 0) break;
         var ls = txt.lastIndexOf('\n', at) + 1;
@@ -726,9 +727,12 @@
         pos = le + 1;
         var p = line.split('\t');
         if (p.length < 8) continue;
-        if ((' ' + p[0]).indexOf(needle) < 0) continue;
-        out.push({ name: p[1], ar: p[2], cc: p[3], lat: +p[4], lng: +p[5], tz: CITY_TZ[+p[6]], pop: +p[7] });
+        var key = ' ' + p[0] + ' ';
+        var c = { name: p[1], ar: p[2], cc: p[3], lat: +p[4], lng: +p[5], tz: CITY_TZ[+p[6]], pop: +p[7] };
+        if (key.indexOf(whole) >= 0) exact.push(c);
+        else if (key.indexOf(needle) >= 0 && starts.length < 8) starts.push(c);
       }
+      var out = exact.concat(starts).slice(0, 8);
       cityResults = out;
       renderKeep();
     });

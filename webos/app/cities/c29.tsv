@@ -54,7 +54,7 @@ sargodha	Sargodha		PK	32.0859	72.6742	5	975886
 sale سلا	Sale	سلا	MA	34.0531	-6.7985	40	972299
 cebu city sybw شهر سبو مدينه سيبو	Cebu City	مدينة سيبو	PH	10.3167	123.8907	44	965332
 sanhe	Sanhe		CN	39.9805	117.0689	0	965075
-sultanah	Sultanah		SA	24.4926	39.5857	31	946697
+sultanah سلطانه	Sultanah	سلطانة	SA	24.4926	39.5857	31	946697
 setagaya	Setagaya		JP	35.6419	139.6472	12	940071
 salem سالم تامل	Salem	سالم	IN	11.6538	78.1554	6	917414
 sao luis ساؤ سائو مارانهاو ساو لويز لويس	Sao Luis	ساو لويز	BR	-2.5297	-44.3028	58	917237
@@ -525,7 +525,7 @@ kampung sungai ara	Kampung Sungai Ara		MY	5.3270	100.2735	101	140849
 shengavit	Shengavit		AM	40.1557	44.4779	122	140600
 shuizhai	Shuizhai		CN	23.9296	115.7650	0	140493
 shanhaiguan	Shanhaiguan		CN	40.0012	119.7540	0	140000
-saham	Saham		OM	24.1722	56.8886	152	140000
+saham صحم	Saham	صحم	OM	24.1722	56.8886	152	140000
 shinyanga شينيانجا	Shinyanga	شينيانجا	TZ	-3.6639	33.4212	29	139727
 sollentuna	Sollentuna		SE	59.4280	17.9509	94	139606
 siem reap سيام ريب	Siem Reap	سيام ريب	KH	13.3618	103.8606	90	139458
@@ -586,7 +586,7 @@ sinah سينه	Sinah	سينة	IQ	36.8085	43.0393	23	128776
 shuanglonghu	Shuanglonghu		CN	29.7162	106.6068	0	128563
 bosque saude	Bosque Saude		BR	-23.6093	-46.6230	7	128469
 thanh pho song cong	Thanh pho Song Cong		VN	21.4772	105.8414	4	128357
-sakakah سكاكا	Sakakah	سكاكا	SA	29.9697	40.2064	31	128332
+sakakah جوف سكاكا	Sakakah	سكاكا	SA	29.9697	40.2064	31	128332
 serpukhov	Serpukhov		RU	54.9198	37.4162	9	128158
 shache	Shache		CN	38.4167	77.2406	0	128145
 siheungdong	Siheungdong		KR	37.4518	126.9108	11	128142
@@ -846,7 +846,8 @@ shahri	Kattaqo'rg'on Shahri		UZ	39.9055	66.2656	178	90600
 saquarema	Saquarema		BR	-22.8989	-42.4699	7	90583
 san juan bautista	San Juan Bautista		VE	11.0124	-63.9441	45	90387
 san vicente سان فيسينتي سن	San Vicente	سان فيسينتي	AR	-35.0249	-58.4241	47	90021
-dubai silicon oasis	Dubai Silicon Oasis		AE	25.1198	55.3872	39	90000
+dubai silicon oasis واحه دبي للسيليكون	Dubai Silicon Oasis	واحة دبي للسيليكون	AE	25.1198	55.3872	39	90000
+sharurah شروره	Sharurah	شرورة	SA	17.4830	47.1170	31	90000
 saphan sung	Saphan Sung		TH	13.7700	100.6848	18	89825
 sangyoung	Sangyoung		MM	16.8061	96.1335	32	89618
 sandy hills	Sandy Hills		US	40.5811	-111.8508	156	89575
@@ -1937,7 +1938,7 @@ sumerpur	Sumerpur		IN	25.1543	73.0816	6	39132
 soria	Soria		ES	41.7640	-2.4688	42	39112
 sremska mitrovica	Sremska Mitrovica		RS	44.9764	19.6122	111	39084
 sakuragawa ساكوراغاوا	Sakuragawa	ساكوراغاوا	JP	36.2505	140.1156	12	39072
-es senia	Es Senia		DZ	35.6478	-0.6240	60	39064
+es senia سانيه	Es Senia		DZ	35.6478	-0.6240	60	39064
 sidi khaled سيدي خالد	Sidi Khaled	سيدي خالد	DZ	34.3870	4.9878	60	38987
 spruce grove سبروس غرووف	Spruce Grove	سبروس غرووف	CA	53.5334	-113.9187	108	38985
 shili	Shili		CN	33.9518	105.2925	0	38961
@@ -2688,7 +2689,7 @@ nova soure	Nova Soure		BR	-11.2333	-38.4833	52	26998
 sao sebastiao da boa vista	Sao Sebastiao da Boa Vista		BR	-1.7146	-49.5315	96	26974
 siavonga	Siavonga		ZM	-16.5382	28.7088	65	26951
 shovot	Shovot		UZ	41.6582	60.2945	178	26950
-samitah	Samitah		SA	16.5960	42.9444	31	26945
+samitah صامطه	Samitah	صامطة	SA	16.5960	42.9444	31	26945
 sao bernardo	Sao Bernardo		BR	-3.3614	-42.4178	58	26943
 semirom	Semirom		IR	31.4167	51.5667	24	26942
 sungai besar	Sungai Besar		MY	3.6746	100.9867	101	26939
@@ -2981,7 +2982,7 @@ san juan ixtayopan	San Juan Ixtayopan		MX	19.2319	-98.9987	8	24120
 samborondon سامبورونديون	Samborondon	سامبورونديون	EC	-1.9607	-79.7257	49	24118
 schleswig	Schleswig		DE	54.5202	9.5683	41	24114
 suryaraopeta	Suryaraopeta		IN	16.9996	82.2232	6	24112
-as sulayyil	As Sulayyil		SA	20.4607	45.5779	31	24097
+as sulayyil سليل	As Sulayyil	السليل	SA	20.4607	45.5779	31	24097
 monte siao	Monte Siao		BR	-22.4325	-46.5725	7	24089
 summerlin south	Summerlin South		US	36.1171	-115.3300	38	24085
 someshvara	Someshvara		IN	12.8035	74.8647	6	24066
@@ -4191,7 +4192,7 @@ semender	Semender		RU	42.9856	47.4039	9	15691
 sumidouro	Sumidouro		BR	-22.0497	-42.6747	7	15690
 sashiki	Sashiki		JP	32.3017	130.5038	12	15681
 santa cruz de la palma	Santa Cruz de la Palma		ES	28.6835	-17.7642	211	15674
-al safa	Al Safa		AE	25.1705	55.2334	39	15672
+al safa صفا	Al Safa	الصفا	AE	25.1705	55.2334	39	15672
 stara lubovna ستارا لوبوفنا	Stara Lubovna	ستارا لوبوفنا	SK	49.2986	20.6862	200	15667
 siderno	Siderno		IT	38.2699	16.2961	62	15651
 neb sarai	Neb Sarai		IN	28.5084	77.2006	6	15640
@@ -4335,7 +4336,7 @@ shanto	Shanto		ET	7.0236	37.8608	37	15020
 puerto salgar	Puerto Salgar		CO	5.4630	-74.6544	21	15019
 suluktu	Suluktu		KG	39.9365	69.5678	139	15019
 zabkowice slaskie	Zabkowice Slaskie		PL	50.5897	16.8124	84	15004
-dubai sports city	Dubai Sports City		AE	25.0388	55.2172	39	15000
+dubai sports city مدينه دبي رياضيه	Dubai Sports City	مدينة دبي الرياضية	AE	25.0388	55.2172	39	15000
 sinabang	Sinabang		ID	2.4803	96.3801	17	15000
 sintansin	Sintansin		KR	36.4536	127.4311	11	15000
 san jose village kly سان خوزه قريه خوسيه	San Jose Village	قرية سان خوسيه	MP	14.9682	145.6200	284	15000
@@ -5145,7 +5146,7 @@ san juan tezompa	San Juan Tezompa		MX	19.2065	-98.9606	8	11819
 non sang	Non Sang		TH	16.8687	102.5664	18	11819
 san martino buon albergo	San Martino Buon Albergo		IT	45.4208	11.0956	62	11818
 novo selo نوفو سيلو نوو سلو نووو	Novo Selo	نوفو سيلو	MK	41.4154	22.8834	195	11818
-umm as sahik	Umm as Sahik		SA	26.6536	49.9164	31	11813
+umm as sahik ام ساهك	Umm as Sahik	أم الساهك	SA	26.6536	49.9164	31	11813
 satgawan	Satgawan		IN	24.5480	84.2820	6	11811
 neustadt in sachsen نويشتات ان زاكسن	Neustadt in Sachsen	نويشتات إن زاكسن	DE	51.0284	14.2179	41	11810
 sindo	Sindo		KP	39.8057	124.2331	43	11810
@@ -5808,6 +5809,7 @@ kot sultan	Kot Sultan		PK	30.7737	70.9313	5	10000
 saetra	Saetra		SE	60.6914	17.1101	94	10000
 sangkhla buri	Sangkhla Buri		TH	15.1555	98.4536	18	10000
 shchemylivka	Shchemylivka		UA	49.0755	33.3996	46	10000
+ash shimasiyah شماسيه	Ash Shimasiyah	الشماسية	SA	26.3200	44.2700	31	10000
 san jose de la mariquina	San Jose de la Mariquina		CL	-39.5363	-72.9657	30	9999
 kyan khin su	Kyan Khin Su		MM	16.8951	96.1420	32	9994
 san buenaventura	San Buenaventura		MX	19.2671	-99.6862	8	9991
@@ -6426,7 +6428,7 @@ nossa senhora dos remedios	Nossa Senhora dos Remedios		BR	-3.9794	-42.6206	58	85
 padinska skela	Padinska Skela		RS	44.9429	20.4255	111	8519
 sultanpur	Sultanpur		IN	29.7553	78.1103	6	8518
 strugi-krasnyye	Strugi-Krasnyye		RU	58.2707	29.1117	9	8518
-suwayr	Suwayr		SA	30.1171	40.3892	31	8515
+suwayr سوير	Suwayr	سوير	SA	30.1171	40.3892	31	8515
 sundarapandiyam	Sundarapandiyam		IN	9.6127	77.6738	6	8513
 sychevka	Sychevka		RU	55.8296	34.2770	9	8510
 steinhausen	Steinhausen		CH	47.1951	8.4858	205	8509
@@ -12189,7 +12191,7 @@ shady spring	Shady Spring		US	37.7057	-81.0984	16	2998
 san miguel	San Miguel		PH	13.8740	121.1983	44	2997
 skalistoye	Skalistoye		UA	44.8169	33.9779	185	2997
 schwegenheim	Schwegenheim		DE	49.2700	8.3286	41	2996
-esh sheikh dannun شيخ	Esh Sheikh Dannun		IL	32.9941	35.1480	135	2996
+esh sheikh dannun شيخ دنون	Esh Sheikh Dannun		IL	32.9941	35.1480	135	2996
 sistiana-visogliano	Sistiana-Visogliano		IT	45.7724	13.6382	62	2996
 manzana de san luis	Manzana de San Luis		MX	19.5624	-100.2770	8	2996
 fraccionamiento cosmopolis octavo sector	Fraccionamiento Cosmopolis Octavo Sector		MX	25.8253	-100.2461	123	2996
@@ -15754,7 +15756,7 @@ sakuragaokacho	Sakuragaokacho		JP	35.6558	139.7013	12	1818
 sao pedro de alva	Sao Pedro de Alva		PT	40.3004	-8.1662	190	1818
 saalbach	Saalbach		AT	47.3914	12.6364	85	1817
 solnhofen	Solnhofen		DE	48.8958	10.9956	41	1817
-sandala	Sandala		IL	32.5224	35.3239	135	1817
+sandala صندله	Sandala		IL	32.5224	35.3239	135	1817
 castiglione di sicilia	Castiglione di Sicilia		IT	37.8815	15.1216	62	1817
 bosques de san pedro	Bosques de San Pedro		MX	25.6014	-100.1797	123	1817
 pejelagartero seccion	Pejelagartero 1ra. Seccion (Plataforma)		MX	18.0550	-93.8247	8	1817

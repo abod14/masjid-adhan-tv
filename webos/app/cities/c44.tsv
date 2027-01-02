@@ -11,7 +11,7 @@ al qubbah حدائق قبه	Hada'iq al Qubbah	حدائق القبة	EG	30.0884	3
 qods شهر قدس شهرك قلعه حسن خان هسن كرج	Qods	شهر قدس	IR	35.7214	51.1090	24	309605
 hisar حصار	Hisar	حصار	IN	29.1539	75.7229	6	307024
 haifa جحفيه حيفا	Haifa	حيفا	IL	32.8130	34.9993	135	285316
-hafar al-batin حفر	Hafar Al-Batin		SA	28.4328	45.9708	31	271642
+hafar al-batin حفر باطن	Hafar Al-Batin	حفر الباطن	SA	28.4328	45.9708	31	271642
 afyonkarahisar ئافيون افيون قره حصار ساحب	Afyonkarahisar	أفيون قره حصار	TR	38.7567	30.5433	2	251799
 hayy khilda حي خلدا	Hayy Khilda	حي خلدا	JO	31.9920	35.8400	110	251000
 halwan حلوان	Halwan	حلوان	EG	29.8414	31.3008	13	230000
@@ -58,20 +58,28 @@ harir حرير ديره	Harir	حرير	IQ	36.5511	44.3526	23	32171
 el hed تيميزارت ماثن حد	el hed	الحد	DZ	36.6500	4.7736	60	31890
 san al hajar qibliyah صان حجر قبليه	San al Hajar al Qibliyah	صان الحجر القبلية	EG	30.9748	31.8723	13	30969
 hadithah حديثه	Hadithah	حديثة	IQ	34.1366	42.3773	23	30925
+hawtah bani tamim حوطه بني تميم	Hawtah Bani Tamim	حوطة بني تميم	SA	23.4960	46.8780	31	30720
 rais hamidou بلديه رئيس حميدو بوانت بسكاد رايس لا	Rais Hamidou	الرئيس حميدو	DZ	36.8169	3.0127	60	30000
 dayr hafir دير حافر	Dayr Hafir	دير حافر	SY	36.1569	37.7078	71	28905
+badr hunayn بدر حنين	Badr Hunayn	بدر	SA	23.7829	38.7905	31	27257
 al hamidiyah حميديه	Al Hamidiyah	الحميدية	AE	25.4000	55.5292	39	27000
 bayt hanina بيت حنينا	Bayt Hanina	بيت حنينا	PS	31.8300	35.2254	199	27000
 freeport fry ازاد بندر ميناء حر	Freeport	ميناء حر	BS	26.5333	-78.7000	234	26910
+dibba al-hisn دبا حصن	Dibba Al-Hisn	دبا الحصن	AE	25.6196	56.2729	39	26395
 hazro city حضرو	Hazro City	حضرو	PK	33.9099	72.4918	5	26309
 hammam bou hadjar حمام ابو حجر بو حجار بوحجر	Hammam Bou Hadjar	حمام أبو حجر	DZ	35.3789	-0.9678	60	25912
+haql حقل	Haql	حقل	SA	29.2863	34.9469	31	25649
 abou el hassan دائره ابو حسن	Abou el Hassan	دائرة أبو الحسن	DZ	36.4166	1.1962	60	24022
 al hirak حراك	Al Hirak	الحراك	SY	32.7495	36.3058	71	23784
 halfaya حلفايا	Halfaya	حلفايا	SY	35.2601	36.6058	71	23403
 lahij حوطه لاهج لحج	Lahij	لحج	YE	13.0567	44.8819	77	23375
 haciqabul حاجي قابول	Haciqabul	حاجي قابول	AZ	40.0387	48.9429	61	23102
+hura حوره	Hura		IL	31.3008	34.9361	135	23034
+kafr laha حوله كفر لاها	Kafr Laha	كفر لاها	SY	34.8947	36.4958	71	21819
 halhul حلحول	Halhul	حلحول	PS	31.5803	35.1018	199	21076
 hatvan حطون	Hatvan	حطون	HU	47.6667	19.6833	83	20228
+huraymila حريملاء	Huraymila	حريملاء	SA	25.1230	46.1260	31	20000
+al hinakiyah حناكيه	Al Hinakiyah	الحناكية	SA	24.8780	40.5150	31	20000
 al hammam حمام	Al Hammam	الحمام	EG	30.8453	29.3882	13	18407
 al hazm حزم	Al Hazm	الحزم	YE	16.1641	44.7769	77	18241
 wadi halfa وادي حلفا حالفا	Wadi Halfa	وادي حلفا	SD	21.7958	31.3713	76	15725
@@ -86,6 +94,9 @@ atlit عتليت حيفا	Atlit	عتليت	IL	32.6889	34.9424	135	11611
 baba heydar بابا حيدر	Baba Heydar	بابا حيدر	IR	32.3293	50.4680	24	11202
 haz-zebbug حاز-زبوج	Haz-Zebbug	حاز-زبّوج	MT	35.8719	14.4411	294	11079
 hatsor haglilit حاصور حتسور هجليليت	Hatsor HaGlilit	حتسور هجليليت	IL	32.9823	35.5449	135	11013
+deir hanna دير حنا	Deir Hanna		IL	32.8620	35.3636	135	10762
+al jazirah جزيره حمراء	Al Jazirah al Hamra'	الجزيرة الحمراء	AE	25.7091	55.8077	39	10190
+al hariq حريق	Al Hariq	الحريق	SA	23.6230	46.5120	31	10000
 hamrun حمرون	Hamrun	حمرون	MT	35.8845	14.4850	294	9743
 silat al harithiyah سيله حارثيه	Silat al Harithiyah	سيلة الحارثية	PS	32.5085	35.2275	199	9557
 horr بن خلف حر	Horr	حر	IR	32.1449	48.3911	24	9177

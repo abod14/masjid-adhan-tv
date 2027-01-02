@@ -32,6 +32,7 @@ sale سلا	Sale	سلا	MA	34.0531	-6.7985	40	972299
 jerusalem اريئيل اورسالم اورشليم قدس اولي قبلتين ايلياء بلا بيت مقدس ساليم صهيون شريف لقدس مدينه مريا ورشليم يبوس	Jerusalem	القدس	IL	31.7690	35.2163	135	971800
 cebu city sybw شهر سبو مدينه سيبو	Cebu City	مدينة سيبو	PH	10.3167	123.8907	44	965332
 rosario روساريو سانتا فه	Rosario	روساريو	AR	-32.9468	-60.6393	70	948312
+sultanah سلطانه	Sultanah	سلطانة	SA	24.4926	39.5857	31	946697
 salem سالم تامل	Salem	سالم	IN	11.6538	78.1554	6	917414
 sao luis ساؤ سائو مارانهاو ساو لويز لويس	Sao Luis	ساو لويز	BR	-2.5297	-44.3028	58	917237
 sulaymaniyah سليمانيه	Sulaymaniyah	السليمانية	IQ	35.5650	45.4329	23	878146
@@ -272,7 +273,7 @@ coral springs كورال سبرنغز	Coral Springs	كورال سبرنغز	US	2
 zacatecas ساكاتيكاس	Zacatecas	ساكاتيكاس	MX	22.7684	-102.5814	8	129011
 stamford ستامفورد	Stamford	ستامفورد	US	41.0534	-73.5387	16	128874
 sinah سينه	Sinah	سينة	IQ	36.8085	43.0393	23	128776
-sakakah سكاكا	Sakakah	سكاكا	SA	29.9697	40.2064	31	128332
+sakakah جوف سكاكا	Sakakah	سكاكا	SA	29.9697	40.2064	31	128332
 koidu كواديتون سيفادو كويدو	Koidu	كويدو	SL	8.6439	-10.9714	151	128030
 seto سيتو	Seto	سيتو	JP	35.2333	137.1000	12	127792
 sancti spiritus sankty سانكتي سبيريتوس	Sancti Spiritus	سانكتي سبيريتوس	CU	21.9343	-79.4398	68	127069
@@ -649,6 +650,7 @@ soanierana ivongo سانييرانا ايفونجو	Soanierana Ivongo	سانيي
 atlantic city اتلانتيك سيتي	Atlantic City	اتلانتيك سيتي	US	39.3642	-74.4231	16	39260
 pacifica سان كاليفورنيا	Pacifica		US	37.6138	-122.4869	38	39260
 sakuragawa ساكوراغاوا	Sakuragawa	ساكوراغاوا	JP	36.2505	140.1156	12	39072
+es senia سانيه	Es Senia		DZ	35.6478	-0.6240	60	39064
 sidi khaled سيدي خالد	Sidi Khaled	سيدي خالد	DZ	34.3870	4.9878	60	38987
 spruce grove سبروس غرووف	Spruce Grove	سبروس غرووف	CA	53.5334	-113.9187	108	38985
 thomas سانت توماس سنت	St. Thomas	سانت توماس	CA	42.7736	-81.1804	48	38909
@@ -908,6 +910,7 @@ norton shores سواحل نورتون شورز	Norton Shores	نورتون شور
 rockville centre روكفيل سينتر	Rockville Centre	روكفيل سينتر	US	40.6587	-73.6412	16	24201
 searcy سيرسي	Searcy	سيرسي	US	35.2506	-91.7362	53	24196
 samborondon سامبورونديون	Samborondon	سامبورونديون	EC	-1.9607	-79.7257	49	24118
+as sulayyil سليل	As Sulayyil	السليل	SA	20.4607	45.5779	31	24097
 svay rieng ryng سفاي ريينج	Svay Rieng	سفاي ريينج	KH	11.0878	105.7994	90	23956
 puerto san jose سان	Puerto San Jose		GT	13.9222	-90.8191	133	23887
 centerville سنترفيل	Centerville	سنترفيل	US	39.6284	-84.1594	16	23882
@@ -1265,6 +1268,7 @@ scotts valley سكوتس فالي	Scotts Valley	سكوتس فالي	US	37.0511	-
 sinaia سينايا	Sinaia	سينايا	RO	45.3500	25.5500	81	11918
 morgan city مرقن مورجان سيتي مورغان	Morgan City	مورغان سيتي	US	29.6994	-91.2068	53	11835
 novo selo نوفو سيلو نوو سلو نووو	Novo Selo	نوفو سيلو	MK	41.4154	22.8834	195	11818
+umm as sahik ام ساهك	Umm as Sahik	أم الساهك	SA	26.6536	49.9164	31	11813
 svedala سودالا	Svedala	سودالا	SE	55.5079	13.2352	94	11796
 spilimbergo سيليمبيرجو	Spilimbergo	سيليمبيرجو	IT	46.1135	12.8924	62	11789
 snyder سنايدر	Snyder	سنايدر	US	32.7179	-100.9176	53	11768
@@ -1454,6 +1458,7 @@ sunset hills سان ست صنسيت هيلز	Sunset Hills	صنسيت هيلز	US
 ladysmith لايدي سميث	Ladysmith	لايدي سميث	CA	48.9902	-123.8170	164	8537
 lincoln city لينكولن سيتي اورقن	Lincoln City	لينكولن سيتي	US	44.9582	-124.0179	38	8536
 secovce سيتسوفس	Secovce	سيتسوفس	SK	48.7007	21.6610	200	8531
+suwayr سوير	Suwayr	سوير	SA	30.1171	40.3892	31	8515
 jefferson city جفرسون جيفرسون سيتي	Jefferson City	جيفرسون سيتي	US	36.1223	-83.4924	16	8504
 salliquelo ساليكويلو	Salliquelo	ساليكويلو	AR	-36.7515	-62.9591	47	8456
 sentilj v goricah slww gwrchah ون سينتيج في غوريتسي سلوو	Sentilj v Slov. Goricah	سينتيج في غوريتسي	SI	46.6817	15.6481	225	8452
