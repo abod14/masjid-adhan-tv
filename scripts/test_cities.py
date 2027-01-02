@@ -13,10 +13,13 @@ def norm(s):
     return ' '.join(w[2:] if w.startswith('ال') and len(w) > 3 else w for w in ''.join(out).split())
 L = gzip.open(sys.argv[1], 'rt', encoding='utf8').read().split('\n')
 for q in ['الرياض', 'رياض', 'riyadh', 'القاهرة', 'cairo', 'مانشستر', 'manchester', 'لوس انجلوس', 'los angeles', 'طرابلس', 'جدة', 'مكة', 'المدينة المنورة', 'دبي', 'الدوحة', 'لندن', 'باريس', 'اسطنبول', 'بغداد', 'دمشق', 'عمان', 'الخرطوم', 'ابها', 'خميس مشيط', 'حفر الباطن', 'القنفذة', 'محايل عسير', 'رفحاء', 'شرورة', 'وادي الدواسر', 'الأحساء', 'رابغ', 'الخفجي', 'عفيف', 'الدوادمي', 'الليث', 'أبو عريش']:
-    qq = norm(q); r = []
+    qq = norm(q); ex = []; st = []
     for line in L:
         t = line.find('\t')
-        if t > 0 and ((' ' + line[:t]).find(' ' + qq) >= 0):
-            p = line.split('\t'); r.append(p[2] + '|' + p[1] + '|' + p[3] + '|' + p[7])
-            if len(r) >= 4: break
+        if t <= 0: continue
+        k = ' ' + line[:t] + ' '
+        if (' ' + qq + ' ') in k: ex.append(line)
+        elif (' ' + qq) in k and len(st) < 4: st.append(line)
+        if len(ex) >= 4: break
+    r = [ (lambda p: p[2] + '|' + p[1] + '|' + p[3] + '|' + p[7])(l.split('\t')) for l in (ex + st)[:4] ]
     print(q, '=>', ' ; '.join(r))

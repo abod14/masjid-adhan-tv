@@ -63,13 +63,15 @@ object CityDb {
             val ins: java.io.InputStream = if (isGz) GZIPInputStream(raw, 65536) else raw
             BufferedReader(InputStreamReader(ins, Charsets.UTF_8), 65536).use { br ->
                 var line = br.readLine()
+                // الترتيب: اسم مطابق تمامًا، ثم اسم يبدأ بكلمة البحث، ثم الباقي (وكل قسم من الأكبر سكانًا)
+                val starts = ArrayList<Place>()
                 val other = ArrayList<Place>()
                 val wq = " " + q
+                val eq = " " + q + " "
                 while (line != null && out.size < max) {
                     val tab = line.indexOf('\t')
                     if (tab > 0) {
                         val at = line.indexOf(q)
-                        // الكلمة داخل مفتاح البحث فقط (قبل أول tab)
                         if (at in 0 until tab) {
                             val p = line.split('\t')
                             if (p.size >= 8) {
@@ -77,8 +79,9 @@ object CityDb {
                                 val lng = p[5].toDoubleOrNull()
                                 if (lat != null && lng != null) {
                                     val pl = Place(p[1], p[2], p[3], lat, lng, p[6], p[7].toIntOrNull() ?: 0)
-                                    // الأولوية لما يبدأ فيه اسم بكلمة البحث، ثم الباقي
-                                    if ((" " + line.substring(0, tab)).contains(wq)) out.add(pl)
+                                    val key = " " + line.substring(0, tab) + " "
+                                    if (key.contains(eq)) out.add(pl)
+                                    else if (key.contains(wq)) { if (starts.size < max) starts.add(pl) }
                                     else if (other.size < max) other.add(pl)
                                 }
                             }
@@ -86,6 +89,7 @@ object CityDb {
                     }
                     line = br.readLine()
                 }
+                for (pl in starts) { if (out.size >= max) break; out.add(pl) }
                 for (pl in other) { if (out.size >= max) break; out.add(pl) }
             }
         }
