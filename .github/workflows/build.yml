@@ -107,5 +107,9 @@ jobs:
         run: |
           cp app/build/outputs/apk/direct/debug/app-direct-debug.apk app-debug.apk
           gh release delete latest --yes --cleanup-tag || true
-          files="app-debug.apk"; [ -f masjid-adhan-tv.aab ] && files="$files masjid-adhan-tv.aab"
-          gh release create latest $files --title "latest" --notes "نسخة تجريبية تلقائية" --target "${{ github.sha }}"
+          # رقم الإصدار في اسم الملف حتى تُعرف آخر نسخة (والاسم الثابت يبقى للروابط)
+          V=$(grep -oP 'versionName = "\K[^"]+' app/build.gradle.kts)
+          cp app-debug.apk "masjid-adhan-tv-$V.apk"
+          files="app-debug.apk masjid-adhan-tv-$V.apk"
+          if [ -f masjid-adhan-tv.aab ]; then cp masjid-adhan-tv.aab "masjid-adhan-tv-$V.aab"; files="$files masjid-adhan-tv.aab masjid-adhan-tv-$V.aab"; fi
+          gh release create latest $files --title "الإصدار $V" --notes "آخر نسخة: $V" --target "${{ github.sha }}"
