@@ -114,7 +114,7 @@ object T {
         "s_city" to "المدينة وطريقة الحساب",
         "s_look" to "الشكل والخلفية",
         "s_adj" to "تصحيح الأوقات والتاريخ",
-        "p_note" to "التطبيق يعمل على ساعة التلفزيون؛ تأكد أن تاريخه ووقته مضبوطان."
+        "p_note" to "التطبيق يعمل على ساعة التلفزيون؛ تأكد أن تاريخه ووقته مضبوطان. تأكد من الأوقات الرسمية في بلدك."
     )
 
     private val en = mapOf(
@@ -228,7 +228,7 @@ object T {
         "s_city" to "City and calculation",
         "s_look" to "Look and background",
         "s_adj" to "Time and date corrections",
-        "p_note" to "The app uses the TV clock; make sure its date and time are correct."
+        "p_note" to "The app uses the TV clock; make sure its date and time are correct. Check the official prayer times in your country."
     )
 
     fun t(lang: String, key: String): String =

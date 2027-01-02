@@ -23,7 +23,7 @@
       s_demo: '▶ عرض تجريبي لمراحل الصلاة', s_reset: 'إعادة ضبط كل الإعدادات', s_reset_q: 'اضغط OK مرة ثانية للتأكيد',
       s_close: 'إغلاق الإعدادات', on: 'مفعّل', off: 'مطفأ', m_auto: 'تلقائي حسب الدولة',
       s_help: '▲▼ للتنقل   ◀▶ للتغيير   OK للكتابة أو التنفيذ   رجوع للإغلاق',
-      need_city: 'اختر مدينتك أولًا: اكتب اسمها ثم اختر من القائمة',
+      need_city: 'اختر مدينتك أولًا: اكتب اسمها ثم اختر من القائمة', official: 'تأكد من الأوقات الرسمية في بلدك.',
       contact: 'للتواصل: sabt2@hotmail.com', searching: 'جارٍ البحث…', no_res: 'لا توجد نتائج'
     },
     en: {
@@ -45,7 +45,7 @@
       s_demo: '▶ Demo of the prayer stages', s_reset: 'Reset all settings', s_reset_q: 'Press OK again to confirm',
       s_close: 'Close settings', on: 'On', off: 'Off', m_auto: 'Automatic by country',
       s_help: '▲▼ move   ◀▶ change   OK type or run   Back close',
-      need_city: 'Choose your city first: type its name, then pick from the list',
+      need_city: 'Choose your city first: type its name, then pick from the list', official: 'Check the official prayer times in your country.',
       contact: 'Contact: sabt2@hotmail.com', searching: 'Searching…', no_res: 'No results'
     }
   };
@@ -676,7 +676,7 @@
       if (top < list.scrollTop + 20) list.scrollTop = Math.max(0, top - 20);
       else if (bottom > list.scrollTop + list.clientHeight - 20) list.scrollTop = bottom - list.clientHeight + 20;
     }
-    $('pmsg').textContent = hasCity() ? tr('contact') : tr('need_city');
+    $('pmsg').textContent = hasCity() ? (tr('official') + '   ' + tr('contact')) : tr('need_city');
     $('phelp').textContent = tr('s_help');
     $('ptitle').textContent = tr('s_title');
     panelEl.dir = cfg.lang === 'ar' ? 'rtl' : 'ltr';

@@ -105,7 +105,7 @@ object UiLang {
         "s_city" to "Şehir ve hesaplama",
         "s_look" to "Görünüm ve arka plan",
         "s_adj" to "Vakit ve tarih düzeltmeleri",
-        "p_note" to "Uygulama TV saatini kullanır; tarih ve saatin doğru olduğundan emin olun."
+        "p_note" to "Uygulama TV saatini kullanır; tarih ve saatin doğru olduğundan emin olun. Resmî namaz vakitlerini ülkenizden teyit edin."
     ) }
     private val ur: Map<String, String> by lazy { hashMapOf(
         "next_adhan" to "{p} کی اذان میں",
@@ -210,7 +210,7 @@ object UiLang {
         "s_city" to "شہر اور حساب",
         "s_look" to "شکل اور پس منظر",
         "s_adj" to "وقت اور تاریخ کی تصحیح",
-        "p_note" to "ایپ ٹی وی کی گھڑی استعمال کرتی ہے؛ تاریخ اور وقت درست رکھیں۔"
+        "p_note" to "ایپ ٹی وی کی گھڑی استعمال کرتی ہے؛ تاریخ اور وقت درست رکھیں۔ اپنے ملک کے سرکاری اوقات سے تصدیق کریں۔"
     ) }
     private val fa: Map<String, String> by lazy { hashMapOf(
         "next_adhan" to "تا اذان {p}",
@@ -315,7 +315,7 @@ object UiLang {
         "s_city" to "شهر و محاسبه",
         "s_look" to "ظاهر و پس‌زمینه",
         "s_adj" to "اصلاح وقت و تاریخ",
-        "p_note" to "برنامه از ساعت تلویزیون استفاده می‌کند؛ از درستی تاریخ و ساعت مطمئن شوید."
+        "p_note" to "برنامه از ساعت تلویزیون استفاده می‌کند؛ از درستی تاریخ و ساعت مطمئن شوید. اوقات رسمی کشور خود را بررسی کنید."
     ) }
     private val id: Map<String, String> by lazy { hashMapOf(
         "next_adhan" to "Azan {p} dalam",
@@ -420,7 +420,7 @@ object UiLang {
         "s_city" to "Kota dan perhitungan",
         "s_look" to "Tampilan dan latar",
         "s_adj" to "Koreksi waktu dan tanggal",
-        "p_note" to "Aplikasi memakai jam TV; pastikan tanggal dan jamnya benar."
+        "p_note" to "Aplikasi memakai jam TV; pastikan tanggal dan jamnya benar. Pastikan dengan jadwal resmi di negara Anda."
     ) }
     private val ms: Map<String, String> by lazy { hashMapOf(
         "next_adhan" to "Azan {p} dalam",
@@ -525,7 +525,7 @@ object UiLang {
         "s_city" to "Bandar dan pengiraan",
         "s_look" to "Rupa dan latar",
         "s_adj" to "Pembetulan masa dan tarikh",
-        "p_note" to "Aplikasi menggunakan jam TV; pastikan tarikh dan masa betul."
+        "p_note" to "Aplikasi menggunakan jam TV; pastikan tarikh dan masa betul. Sahkan dengan waktu rasmi di negara anda."
     ) }
     private val fr: Map<String, String> by lazy { hashMapOf(
         "next_adhan" to "Adhan de {p} dans",
@@ -630,7 +630,7 @@ object UiLang {
         "s_city" to "Ville et calcul",
         "s_look" to "Apparence et fond",
         "s_adj" to "Corrections d'heure et de date",
-        "p_note" to "L'appli utilise l'horloge de la TV ; vérifiez que la date et l'heure sont correctes."
+        "p_note" to "L'appli utilise l'horloge de la TV ; vérifiez que la date et l'heure sont correctes. Vérifiez les horaires officiels de votre pays."
     ) }
     private val es: Map<String, String> by lazy { hashMapOf(
         "next_adhan" to "Adhan de {p} en",
@@ -735,7 +735,7 @@ object UiLang {
         "s_city" to "Ciudad y cálculo",
         "s_look" to "Aspecto y fondo",
         "s_adj" to "Correcciones de hora y fecha",
-        "p_note" to "La app usa el reloj de la TV; asegúrese de que la fecha y la hora son correctas."
+        "p_note" to "La app usa el reloj de la TV; asegúrese de que la fecha y la hora son correctas. Confirme los horarios oficiales de su país."
     ) }
     private val ru: Map<String, String> by lazy { hashMapOf(
         "next_adhan" to "До азана {p}",
@@ -840,7 +840,7 @@ object UiLang {
         "s_city" to "Город и расчёт",
         "s_look" to "Вид и фон",
         "s_adj" to "Поправки времени и даты",
-        "p_note" to "Приложение использует часы телевизора; убедитесь, что дата и время верны."
+        "p_note" to "Приложение использует часы телевизора; убедитесь, что дата и время верны. Сверяйте время с официальным расписанием вашей страны."
     ) }
     private val bn: Map<String, String> by lazy { hashMapOf(
         "next_adhan" to "{p} আজান বাকি",
@@ -945,7 +945,7 @@ object UiLang {
         "s_city" to "শহর ও হিসাব",
         "s_look" to "চেহারা ও পটভূমি",
         "s_adj" to "সময় ও তারিখ সংশোধন",
-        "p_note" to "অ্যাপটি টিভির ঘড়ি ব্যবহার করে; তারিখ ও সময় সঠিক রাখুন।"
+        "p_note" to "অ্যাপটি টিভির ঘড়ি ব্যবহার করে; তারিখ ও সময় সঠিক রাখুন। আপনার দেশের সরকারি সময়সূচি মিলিয়ে নিন।"
     ) }
     private val zh: Map<String, String> by lazy { hashMapOf(
         "next_adhan" to "距{p}宣礼",
@@ -1050,7 +1050,7 @@ object UiLang {
         "s_city" to "城市与计算",
         "s_look" to "外观与背景",
         "s_adj" to "时间与日期修正",
-        "p_note" to "应用使用电视时钟；请确保日期和时间正确。"
+        "p_note" to "应用使用电视时钟；请确保日期和时间正确。 请以您所在国家的官方时间为准。"
     ) }
     private val ja: Map<String, String> by lazy { hashMapOf(
         "next_adhan" to "{p}のアザーンまで",
@@ -1155,7 +1155,7 @@ object UiLang {
         "s_city" to "都市と計算",
         "s_look" to "外観と背景",
         "s_adj" to "時刻と日付の補正",
-        "p_note" to "アプリはテレビの時計を使います。日付と時刻が正しいか確認してください。"
+        "p_note" to "アプリはテレビの時計を使います。日付と時刻が正しいか確認してください。 お住まいの国の公式時刻をご確認ください。"
     ) }
     fun get(lang: String, key: String): String? = when (lang) {
         "tr" -> tr[key]
