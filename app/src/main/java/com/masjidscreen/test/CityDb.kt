@@ -38,8 +38,10 @@ object CityDb {
         }
         val words = sb.toString().trim().split(Regex("\\s+")).map { w ->
             // «الرياض» و«رياض» يتطابقان
-            if (w.startsWith("ال") && w.length > 3) w.substring(2) else w
-        }
+            if (w.startsWith("ال") && w.length > 3) w.substring(2)
+            else if (w.startsWith("al-") && w.length > 4) w.substring(3)
+            else w
+        }.filter { it != "al" }
         return words.joinToString(" ").trim()
     }
 
@@ -64,11 +66,12 @@ object CityDb {
             BufferedReader(InputStreamReader(ins, Charsets.UTF_8), 65536).use { br ->
                 var line = br.readLine()
                 // الترتيب: اسم مطابق تمامًا، ثم اسم يبدأ بكلمة البحث، ثم الباقي (وكل قسم من الأكبر سكانًا)
+                val top = ArrayList<Place>()
                 val starts = ArrayList<Place>()
                 val other = ArrayList<Place>()
                 val wq = " " + q
                 val eq = " " + q + " "
-                while (line != null && out.size < max) {
+                while (line != null && top.size < max) {
                     val tab = line.indexOf('\t')
                     if (tab > 0) {
                         val at = line.indexOf(q)
@@ -80,7 +83,9 @@ object CityDb {
                                 if (lat != null && lng != null) {
                                     val pl = Place(p[1], p[2], p[3], lat, lng, p[6], p[7].toIntOrNull() ?: 0)
                                     val key = " " + line.substring(0, tab) + " "
-                                    if (key.contains(eq)) out.add(pl)
+                                    // المدينة التي اسمها نفس كلمة البحث بالضبط أولًا (المدينة ← المدينة المنورة)
+                                    if (norm(p[2]) == q || norm(p[1]) == q) top.add(pl)
+                                    else if (key.contains(eq)) { if (out.size < max) out.add(pl) }
                                     else if (key.contains(wq)) { if (starts.size < max) starts.add(pl) }
                                     else if (other.size < max) other.add(pl)
                                 }
@@ -89,10 +94,11 @@ object CityDb {
                     }
                     line = br.readLine()
                 }
+                out.addAll(0, top)
                 for (pl in starts) { if (out.size >= max) break; out.add(pl) }
                 for (pl in other) { if (out.size >= max) break; out.add(pl) }
             }
         }
-        return out
+        return if (out.size > max) ArrayList(out.subList(0, max)) else out
     }
 }

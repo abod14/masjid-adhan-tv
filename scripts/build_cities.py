@@ -36,6 +36,11 @@ def norm(s):
     for w in ''.join(out).split():
         if w.startswith('ال') and len(w) > 3:
             w = w[2:]
+        # al khobar = khobar ، al-batin = batin
+        if w == 'al':
+            continue
+        if w.startswith('al-') and len(w) > 4:
+            w = w[3:]
         words.append(w)
     return ' '.join(words).strip()
 
