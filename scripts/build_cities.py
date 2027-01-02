@@ -7,10 +7,14 @@ import re
 import sys
 
 AR = re.compile(r'[؀-ۿ]')
+# حروف فارسية/أردية: الاسم الذي فيها ليس عربيًا
+NON_AR = re.compile(r'[پچژگکیۀےںہٹڈڑۃۓ]')
+EMPH = set('طصضظقعحخذث')
 
 
 def norm(s):
-    """نفس تطبيع التطبيق (CityDb.norm): حروف صغيرة، توحيد الألف والياء والتاء المربوطة، حذف التشكيل."""
+    """نفس تطبيع التطبيق (CityDb.norm): حروف صغيرة، توحيد الألف والياء والتاء المربوطة، حذف التشكيل،
+    وحذف «ال» من أول كل كلمة عربية حتى يتطابق «الرياض» و«رياض»."""
     out = []
     for ch in s.lower():
         if ch in 'أإآٱ':
@@ -23,11 +27,35 @@ def norm(s):
             continue
         else:
             out.append(ch)
-    return ''.join(out).strip()
+    words = []
+    for w in ''.join(out).split():
+        if w.startswith('ال') and len(w) > 3:
+            w = w[2:]
+        words.append(w)
+    return ' '.join(words).strip()
 
 
 def clean(s):
-    return s.replace('\t', ' ').replace('\n', ' ')
+    return s.replace('\t', ' ').replace('\n', ' ').strip()
+
+
+def pick_arabic(cands):
+    """يختار الاسم العربي الأنسب للعرض من الأسماء البديلة (بدل أقصر اسم، الذي كان يختار أحيانًا الفارسي)."""
+    pure = [c for c in cands if not NON_AR.search(c) and not re.search(r'[A-Za-z0-9]', c)]
+    if not pure:
+        return ''
+    shortest = min(len(c) for c in pure)
+    ok = [c for c in pure if len(c) <= shortest * 1.8 + 2 and len(c.split()) <= 4]
+
+    def score(c):
+        words = c.split()
+        return (
+            1 if any(w.startswith('ال') for w in words) else 0,
+            1 if c.endswith('ة') else 0,
+            sum(1 for ch in c if ch in EMPH),
+            len(c),
+        )
+    return max(ok, key=score)
 
 
 rows = []
@@ -45,15 +73,16 @@ for line in sys.stdin:
         pop = int(p[14] or 0)
     except ValueError:
         continue
-    ar = ''
-    cands = [a for a in p[3].split(',') if AR.search(a)]
-    if cands:
-        ar = min(cands, key=len)
+    cands = [clean(a) for a in p[3].split(',') if AR.search(a)]
+    ar = pick_arabic(cands)
     name = clean(name)
-    ar = clean(ar)
-    # كل الأسماء العربية في مفتاح البحث (مانشستر / منشستر ...) حتى لا تضيع مدينة كُتب اسمها بطريقة أخرى
-    keys = [norm(name)] + sorted({norm(clean(a)) for a in cands})
-    key = ' '.join(k for k in keys if k)
+    # كل الأسماء (اللاتيني + كل الأسماء العربية) في مفتاح البحث
+    keys = [norm(name), norm(p[1])] + sorted({norm(a) for a in cands})
+    seen = []
+    for k in keys:
+        if k and k not in seen:
+            seen.append(k)
+    key = ' '.join(seen)
     rows.append((pop, key, name, ar, p[8], '%.4f' % lat, '%.4f' % lng, tz))
 
 rows.sort(key=lambda r: -r[0])

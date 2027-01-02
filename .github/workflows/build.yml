@@ -33,6 +33,7 @@ jobs:
           unzip -p cities500.zip cities500.txt | python3 scripts/build_cities.py | gzip -9 > app/src/main/assets/cities.tsv.gz
           ls -la app/src/main/assets
           zcat app/src/main/assets/cities.tsv.gz | wc -l
+          python3 scripts/test_cities.py app/src/main/assets/cities.tsv.gz
 
       # خطوط عربية مجانية من Google Fonts (SIL OFL). أي خط يتعذر تنزيله يُتجاوز ولا يظهر في الخيارات
       - name: Download Arabic fonts
