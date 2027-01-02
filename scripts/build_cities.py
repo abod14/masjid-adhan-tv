@@ -3,8 +3,12 @@
 الأعمدة الناتجة (مفصولة بـ tab):
 مفتاح البحث المطبَّع، الاسم اللاتيني، الاسم العربي، رمز الدولة، خط العرض، خط الطول، المنطقة الزمنية، السكان
 مرتّبة من الأكبر سكانًا للأصغر."""
+import os
 import re
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from extra_places import AR_NAMES, EXTRA_ROWS
 
 AR = re.compile(r'[؀-ۿ]')
 # حروف فارسية/أردية: الاسم الذي فيها ليس عربيًا
@@ -24,7 +28,7 @@ def norm(s):
             out.append('ي')
         elif ch == 'ة':
             out.append('ه')
-        elif 'ً' <= ch <= 'ْ' or ch == 'ـ':
+        elif 'ً' <= ch <= 'ْ' or ch in 'ـ\u200e\u200f':
             continue
         else:
             out.append(ch)
@@ -106,6 +110,11 @@ for line in sys.stdin:
         except Exception:
             ar = ''
     name = clean(name)
+    extra = AR_NAMES.get((p[8], name)) or AR_NAMES.get((p[8], clean(p[1])))
+    if extra:
+        if not ar:
+            ar = extra[0]
+        cands = cands + [extra[0]] + list(extra[1])
     # كل الأسماء (اللاتيني + كل الأسماء العربية) في مفتاح البحث
     keys = [norm(name), norm(p[1])] + sorted({norm(a) for a in cands})
     seen = []
@@ -114,6 +123,10 @@ for line in sys.stdin:
             seen.append(k)
     key = ' '.join(seen)
     rows.append((pop, key, name, ar, p[8], '%.4f' % lat, '%.4f' % lng, tz))
+
+for en, ar, cc, lat, lng, tz, pop, more in EXTRA_ROWS:
+    keys = [norm(en), norm(ar)] + [norm(m) for m in more]
+    rows.append((pop, ' '.join(k for k in keys if k), en, ar, cc, '%.4f' % lat, '%.4f' % lng, tz))
 
 rows.sort(key=lambda r: -r[0])
 out = sys.stdout

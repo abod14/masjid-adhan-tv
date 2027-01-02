@@ -8,11 +8,11 @@ def norm(s):
         if ch in 'أإآٱ': out.append('ا')
         elif ch == 'ى': out.append('ي')
         elif ch == 'ة': out.append('ه')
-        elif 'ً' <= ch <= 'ْ' or ch == 'ـ': continue
+        elif 'ً' <= ch <= 'ْ' or ch in 'ـ\u200e\u200f': continue
         else: out.append(ch)
     return ' '.join(w[2:] if w.startswith('ال') and len(w) > 3 else w for w in ''.join(out).split())
 L = gzip.open(sys.argv[1], 'rt', encoding='utf8').read().split('\n')
-for q in ['الرياض', 'رياض', 'riyadh', 'القاهرة', 'cairo', 'مانشستر', 'manchester', 'لوس انجلوس', 'los angeles', 'طرابلس', 'جدة', 'مكة', 'المدينة المنورة', 'دبي', 'الدوحة', 'لندن', 'باريس', 'اسطنبول', 'بغداد', 'دمشق', 'عمان', 'الخرطوم', 'ابها', 'خميس مشيط']:
+for q in ['الرياض', 'رياض', 'riyadh', 'القاهرة', 'cairo', 'مانشستر', 'manchester', 'لوس انجلوس', 'los angeles', 'طرابلس', 'جدة', 'مكة', 'المدينة المنورة', 'دبي', 'الدوحة', 'لندن', 'باريس', 'اسطنبول', 'بغداد', 'دمشق', 'عمان', 'الخرطوم', 'ابها', 'خميس مشيط', 'حفر الباطن', 'القنفذة', 'محايل عسير', 'رفحاء', 'شرورة', 'وادي الدواسر', 'الأحساء', 'رابغ', 'الخفجي', 'عفيف', 'الدوادمي', 'الليث', 'أبو عريش']:
     qq = norm(q); r = []
     for line in L:
         t = line.find('\t')
