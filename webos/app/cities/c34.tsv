@@ -1,24 +1,24 @@
 xiamen شيامن	Xiamen	شيامن	CN	24.4798	118.0819	0	4617251
-xining شينينغ	Xining	زننگ	CN	36.6255	101.7574	0	2467965
+xining شينينغ	Xining	شينينغ	CN	36.6255	101.7574	0	2467965
 xinyang شينيانج	Xinyang	شينيانج	CN	32.1228	114.0656	0	1416800
-xiangyang	Xiangyang	شياڭفان شەھىرى	CN	32.0422	112.1448	0	1294733
+xiangyang	Xiangyang		CN	32.0422	112.1448	0	1294733
 xuchang	Xuchang		CN	34.0319	113.8630	0	1265536
-xuzhou	Xuzhou	شوژو	CN	34.2044	117.2839	0	1253991
+xuzhou	Xuzhou		CN	34.2044	117.2839	0	1253991
 xuhui	Xuhui		CN	31.1959	121.4471	0	1109800
 xinxiang	Xinxiang		CN	35.1903	113.8015	0	1047088
-xianyang	Xianyang	شیانیانگ	CN	34.3378	108.7026	0	1034081
+xianyang	Xianyang		CN	34.3378	108.7026	0	1034081
 xinyi	Xinyi		CN	22.3730	110.9475	0	1014577
-xiangtan	Xiangtan	شیانگتان	CN	27.8500	112.9000	0	959303
-xiaogan	Xiaogan	شیاوگان	CN	30.9269	113.9222	0	908266
-xinyu	Xinyu	شینیو	CN	27.8043	114.9334	0	839488
-xingtai	Xingtai	شنگتائی	CN	37.0622	114.4927	0	798770
+xiangtan	Xiangtan		CN	27.8500	112.9000	0	959303
+xiaogan	Xiaogan		CN	30.9269	113.9222	0	908266
+xinyu	Xinyu		CN	27.8043	114.9334	0	839488
+xingtai	Xingtai		CN	37.0622	114.4927	0	798770
 xuancheng	Xuancheng		CN	30.9525	118.7553	0	774332
 xinmin	Xinmin		CN	41.9908	122.8253	0	565634
-xinzhou	Xinzhou	شنژوو	CN	38.4092	112.7333	0	544683
+xinzhou	Xinzhou		CN	38.4092	112.7333	0	544683
 xianning	Xianning		CN	29.8435	114.3220	0	512517
 xichang	Xichang		CN	27.8964	102.2634	0	481796
 xochimilco	Xochimilco		MX	19.2547	-99.1036	8	442178
-xalapa de enriquez khalapa anrykyz خالابا دي انريكيز د	Xalapa de Enriquez	خالاپا د انریکز	MX	19.5312	-96.9159	8	424755
+xalapa de enriquez khalapa anrykyz خالابا دي انريكيز د	Xalapa de Enriquez	خالابا دي انريكيز	MX	19.5312	-96.9159	8	424755
 xico	Xico		MX	19.2787	-98.9433	8	384327
 xuanhua	Xuanhua		CN	40.6121	115.0646	0	373422
 xilinhot	Xilinhot		CN	43.9389	116.0702	0	349953
@@ -27,7 +27,7 @@ xinyi	Xinyi		CN	34.3842	118.3462	0	300511
 thanh xuan	Thanh Xuan		VN	20.9947	105.7998	18	293292
 xiuying	Xiuying		CN	20.0007	110.2936	0	290000
 long xuyen لونج سوين	Long Xuyen	لونج سوين	VN	10.3864	105.4352	4	286140
-xinyuan	Xinyuan	كۈنەس	CN	43.4265	83.2496	0	282718
+xinyuan	Xinyuan		CN	43.4265	83.2496	0	282718
 xingning	Xingning		CN	24.1483	115.7227	0	274499
 xuan loc	Xuan Loc		VN	10.9333	107.2333	4	253140
 xiulin	Xiulin		CN	29.7167	112.4000	0	240082
@@ -50,7 +50,7 @@ xiva خيوه	Xiva	خيوة	UZ	41.3856	60.3641	178	115000
 xigang	Xigang		CN	38.5526	106.3481	0	112061
 xuyong	Xuyong		CN	28.1699	105.4345	0	108352
 xinghua	Xinghua		CN	32.9392	119.8342	0	105918
-xincheng	Xincheng	كۇچا	CN	41.7150	82.9325	0	102752
+xincheng	Xincheng		CN	41.7150	82.9325	0	102752
 xinzhai	Xinzhai		CN	36.4000	118.6167	0	100168
 xixiang	Xixiang		CN	32.9870	107.7640	0	99867
 xinle	Xinle		CN	38.3490	114.6853	0	99347
@@ -83,7 +83,7 @@ xininglu مايتاغ	Xininglu	مايتاغ	CN	44.3396	84.9043	0	69361
 xuantan	Xuantan		CN	29.2086	105.5697	0	69250
 xiaoshi	Xiaoshi		CN	41.2971	124.1209	0	68994
 xunyang	Xunyang		CN	32.8239	109.3653	0	67929
-xacmaz خاشماز	Xacmaz	خچماز	AZ	41.4643	48.8056	61	67600
+xacmaz خاشماز	Xacmaz	خاشماز	AZ	41.4643	48.8056	61	67600
 xinzhou	Xinzhou		CN	19.7145	109.3115	0	67316
 santa cruz xoxocotlan	Santa Cruz Xoxocotlan		MX	17.0296	-96.7352	8	67086
 xiaolingwei	Xiaolingwei		CN	32.0324	118.8540	0	66031
@@ -173,7 +173,7 @@ xincheng	Xincheng		CN	34.6743	103.5868	0	20535
 xinglong	Xinglong		CN	29.1685	107.0064	0	20489
 xinglong	Xinglong		CN	29.8893	106.7062	0	20333
 xinglong	Xinglong		CN	34.0382	105.3442	0	19803
-xambabazar	Xambabazar	شەنبەبازار	CN	36.8864	81.5097	36	19796
+xambabazar	Xambabazar		CN	36.8864	81.5097	36	19796
 xitole	Xitole		GW	11.7333	-14.8167	198	19424
 xochitepec	Xochitepec		MX	18.7816	-99.2309	8	19164
 xico	Xico		MX	19.4218	-97.0082	8	18652
@@ -303,7 +303,7 @@ xochistlahuaca	Xochistlahuaca		MX	16.7944	-98.2411	8	4152
 xujiaba	Xujiaba		CN	27.8847	108.1136	0	3989
 xpujil	Xpujil		MX	18.5026	-89.3961	115	3984
 xintian	Xintian		CN	22.5576	113.9397	0	3917
-xilli	Xilli	خیللی	AZ	39.4301	49.1017	61	3896
+xilli	Xilli		AZ	39.4301	49.1017	61	3896
 santa cruz xitla	Santa Cruz Xitla		MX	16.3223	-96.6727	8	3857
 xiaodongzhuang	Xiaodongzhuang		CN	39.0603	117.4154	0	3784
 xuan lac	Xuan Lac		VN	19.0000	105.2833	4	3764
@@ -516,6 +516,7 @@ xoconoxtle	Xoconoxtle		MX	22.0983	-100.7100	8	788
 benicull de xuquer	Benicull de Xuquer		ES	39.1833	-0.3833	42	784
 xochihuacan	Xochihuacan		MX	19.9884	-98.7086	8	783
 fraccionamiento xana	Fraccionamiento Xana		MX	19.1611	-96.1803	8	782
+as xubias	As Xubias		ES	43.3444	-8.3858	42	781
 xopanapa	Xopanapa		MX	19.2028	-97.1093	8	781
 xalcuatla	Xalcuatla		MX	21.1836	-98.7625	8	778
 xochimilco	Xochimilco		MX	20.7860	-98.5125	8	777
@@ -620,16 +621,16 @@ xegar	Xegar		CN	28.6333	87.0833	0	0
 xarsingma	Xarsingma		CN	27.4940	88.9530	0	0
 xarag	Xarag		CN	36.4000	98.1833	0	0
 xangda	Xangda		CN	32.2055	96.4781	0	0
-xirikxiy shyrykshyy شيريكشي شيريكشيي	Xirikxiy	شىرىكشي اۋىلى	CN	47.3557	88.0178	36	0
-xinhe	Xinhe	توقسۇ	CN	41.5468	82.6096	36	0
+xirikxiy shyrykshyy شيريكشي شيريكشيي	Xirikxiy		CN	47.3557	88.0178	36	0
+xinhe	Xinhe		CN	41.5468	82.6096	36	0
 xihu	Xihu		CN	40.5385	94.9906	0	0
 xidi	Xidi		CN	44.0659	89.7386	36	0
 xiaxihao	Xiaxihao		CN	40.3188	97.1176	0	0
 xiaoguai	Xiaoguai		CN	45.1285	85.0446	36	0
-xemirxek avyly	Xemirxek	شەمىرشەك اۋىلى	CN	47.7962	87.9663	36	0
+xemirxek avyly	Xemirxek		CN	47.7962	87.9663	36	0
 xazgat	Xazgat		CN	46.3434	86.2346	36	0
 xalxikay شالشيقاي	Xalxikay	شالشىقاي	CN	47.5225	86.2158	36	0
-xihu	Xihu	شىخۇ	CN	44.5338	84.6271	36	0
+xihu	Xihu		CN	44.5338	84.6271	36	0
 xidagou	Xidagou		CN	44.3348	84.5790	36	0
 xigebi	Xigebi		CN	44.0547	85.5171	36	0
 xibeiwan	Xibeiwan		CN	44.0729	89.5619	36	0
@@ -1744,8 +1745,8 @@ xiaopingba	Xiaopingba		CN	25.4949	102.5123	0	0
 fan xian	Fan Xian		CN	35.8570	115.5017	0	0
 xiying	Xiying		CN	36.4488	115.2944	0	0
 huoche xizhan	Huoche Xizhan		CN	43.8714	87.4202	36	0
-xingfulu يولي	Xingfulu	بەخت يولى	CN	43.7852	87.6355	36	0
-xorbulak	Xorbulak	شوربۇلاق	CN	43.4500	82.9591	36	0
+xingfulu يولي	Xingfulu		CN	43.7852	87.6355	36	0
+xorbulak	Xorbulak		CN	43.4500	82.9591	36	0
 xixiangtang	Xixiangtang		CN	22.8376	108.3116	0	0
 xingning	Xingning		CN	22.8759	108.4199	0	0
 xingbin	Xingbin		CN	23.7079	109.1821	0	0

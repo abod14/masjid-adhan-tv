@@ -699,7 +699,7 @@
   function norm(s) {
     s = String(s || '').toLowerCase().replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[\u064B-\u0652\u0640]/g, '');
     s = s.replace(/[٠-٩]/g, function (c) { return String('٠١٢٣٤٥٦٧٨٩'.indexOf(c)); });
-    return s.trim().replace(/\s+/g, ' ');
+    return s.trim().split(/\s+/).map(function (w) { return (w.indexOf('ال') === 0 && w.length > 3) ? w.substring(2) : w; }).join(' ');
   }
   function loadShard(name, cb) {
     if (shardCache[name]) return cb(shardCache[name]);
@@ -795,8 +795,6 @@
       if (inp) { inp.focus(); editing = inp; }
     } else if (x.t === 'result') {
       var c = cityResults[x.i];
-      var qn = norm(cityQuery);
-      if (c.ar && qn.indexOf('ال') === 0 && norm(c.ar).indexOf('ال') !== 0 && qn.indexOf(norm('ال' + c.ar)) === 0) c.ar = 'ال' + c.ar;
       cfg.c_lat = c.lat; cfg.c_lng = c.lng; cfg.c_tz = c.tz; cfg.c_name = c.name; cfg.c_ar = c.ar; cfg.c_cc = c.cc;
       cityResults = []; cityQuery = '';
       fmtCache = {};
