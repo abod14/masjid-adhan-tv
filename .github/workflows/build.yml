@@ -30,9 +30,11 @@ jobs:
         run: |
           mkdir -p app/src/main/assets
           curl -fsSL --retry 4 --retry-delay 5 -o cities500.zip https://download.geonames.org/export/dump/cities500.zip
+          set -o pipefail
           unzip -p cities500.zip cities500.txt | python3 scripts/build_cities.py | gzip -9 > app/src/main/assets/cities.tsv.gz
           ls -la app/src/main/assets
           zcat app/src/main/assets/cities.tsv.gz | wc -l
+          test $(zcat app/src/main/assets/cities.tsv.gz | wc -l) -gt 100000
           python3 scripts/test_cities.py app/src/main/assets/cities.tsv.gz
 
       # خطوط عربية مجانية من Google Fonts (SIL OFL). أي خط يتعذر تنزيله يُتجاوز ولا يظهر في الخيارات

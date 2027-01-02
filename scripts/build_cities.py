@@ -46,6 +46,8 @@ def pick_arabic(cands):
         return ''
     shortest = min(len(c) for c in pure)
     ok = [c for c in pure if len(c) <= shortest * 1.8 + 2 and len(c.split()) <= 4]
+    if not ok:
+        ok = pure
 
     def score(c):
         words = c.split()
@@ -74,7 +76,10 @@ for line in sys.stdin:
     except ValueError:
         continue
     cands = [clean(a) for a in p[3].split(',') if AR.search(a)]
-    ar = pick_arabic(cands)
+    try:
+        ar = pick_arabic(cands)
+    except Exception:
+        ar = ''
     name = clean(name)
     # كل الأسماء (اللاتيني + كل الأسماء العربية) في مفتاح البحث
     keys = [norm(name), norm(p[1])] + sorted({norm(a) for a in cands})
