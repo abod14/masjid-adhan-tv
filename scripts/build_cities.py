@@ -8,7 +8,8 @@ import sys
 
 AR = re.compile(r'[؀-ۿ]')
 # حروف فارسية/أردية: الاسم الذي فيها ليس عربيًا
-NON_AR = re.compile(r'[پچژگکیۀےںہٹڈڑۃۓ]')
+# الاسم العربي السليم: حروف عربية أساسية وتشكيل ومسافات فقط (يستبعد الفارسي والأردي والكردي والأويغوري)
+PURE_AR = re.compile(r'^[\u0621-\u063A\u0641-\u0652 \-]+$')
 EMPH = set('طصضظقعحخذث')
 
 
@@ -41,7 +42,7 @@ def clean(s):
 
 def pick_arabic(cands):
     """يختار الاسم العربي الأنسب للعرض من الأسماء البديلة (بدل أقصر اسم، الذي كان يختار أحيانًا الفارسي)."""
-    pure = [c for c in cands if not NON_AR.search(c) and not re.search(r'[A-Za-z0-9]', c)]
+    pure = [c for c in cands if PURE_AR.match(c) and not re.search(r'(.)\1\1', c)]
     if not pure:
         return ''
     shortest = min(len(c) for c in pure)
@@ -60,6 +61,25 @@ def pick_arabic(cands):
     return max(ok, key=score)
 
 
+# الأسماء العربية الرسمية من GeoNames (alternateNames بلغة ar) إن وُجد الملف
+OFFICIAL = {}
+if len(sys.argv) > 1:
+    with open(sys.argv[1], encoding='utf8') as f:
+        for ln in f:
+            q = ln.rstrip('\n').split('\t')
+            if len(q) < 8 or q[2] != 'ar' or not q[3]:
+                continue
+            if q[6] == '1' or q[7] == '1':  # عامي أو تاريخي
+                continue
+            nm = clean(q[3])
+            if not PURE_AR.match(nm):
+                continue
+            # الأولوية: المفضّل، ثم المختصر، ثم غيره
+            rank = 2 if q[4] == '1' else (1 if q[5] == '1' else 0)
+            old = OFFICIAL.get(q[1])
+            if old is None or rank > old[0]:
+                OFFICIAL[q[1]] = (rank, nm)
+
 rows = []
 for line in sys.stdin:
     p = line.rstrip('\n').split('\t')
@@ -76,10 +96,15 @@ for line in sys.stdin:
     except ValueError:
         continue
     cands = [clean(a) for a in p[3].split(',') if AR.search(a)]
-    try:
-        ar = pick_arabic(cands)
-    except Exception:
-        ar = ''
+    off = OFFICIAL.get(p[0])
+    if off:
+        ar = off[1]
+        cands.append(ar)
+    else:
+        try:
+            ar = pick_arabic(cands)
+        except Exception:
+            ar = ''
     name = clean(name)
     # كل الأسماء (اللاتيني + كل الأسماء العربية) في مفتاح البحث
     keys = [norm(name), norm(p[1])] + sorted({norm(a) for a in cands})

@@ -31,7 +31,10 @@ jobs:
           mkdir -p app/src/main/assets
           curl -fsSL --retry 4 --retry-delay 5 -o cities500.zip https://download.geonames.org/export/dump/cities500.zip
           set -o pipefail
-          unzip -p cities500.zip cities500.txt | python3 scripts/build_cities.py | gzip -9 > app/src/main/assets/cities.tsv.gz
+          curl -fsSL --retry 4 --retry-delay 5 -o altnames.zip https://download.geonames.org/export/dump/alternateNamesV2.zip
+          unzip -p altnames.zip alternateNamesV2.txt | awk -F'\t' '$3=="ar"' > ar_names.txt
+          wc -l ar_names.txt
+          unzip -p cities500.zip cities500.txt | python3 scripts/build_cities.py ar_names.txt | gzip -9 > app/src/main/assets/cities.tsv.gz
           ls -la app/src/main/assets
           zcat app/src/main/assets/cities.tsv.gz | wc -l
           test $(zcat app/src/main/assets/cities.tsv.gz | wc -l) -gt 100000
