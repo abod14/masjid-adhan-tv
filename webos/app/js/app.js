@@ -58,7 +58,7 @@
     orient: 'land', bgP: 'PH2', bgL: 'NH1', font: 'almarai', h12: true, method: 'auto', name: '',
     iq_fajr: 25, iq_dhuhr: 20, iq_asr: 20, iq_maghrib: 10, iq_isha: 20,
     off_fajr: 0, off_sunrise: 0, off_dhuhr: 0, off_asr: 0, off_maghrib: 0, off_isha: 0,
-    hadj: 0, praymin: 10, adhkar: 5, night: true, night_from: 60, night_to: 60, ticker: '',
+    hadj: 0, asr: 'auto', praymin: 10, adhkar: 5, night: true, night_from: 60, night_to: 60, ticker: '',
     c_lat: null, c_lng: null, c_tz: null, c_name: '', c_ar: '', c_cc: ''
   };
   var cfg = {};
@@ -78,7 +78,14 @@
   var METHODS = [['auto', 'تلقائي حسب الدولة', 'Automatic by country'], ['UMM_AL_QURA', 'أم القرى', 'Umm al-Qura'],
     ['MUSLIM_WORLD_LEAGUE', 'رابطة العالم الإسلامي', 'Muslim World League'], ['EGYPTIAN', 'الهيئة المصرية', 'Egyptian General Authority'],
     ['KARACHI', 'جامعة العلوم الإسلامية - كراتشي', 'Karachi'], ['NORTH_AMERICA', 'أمريكا الشمالية (ISNA)', 'North America (ISNA)'],
-    ['SINGAPORE', 'سنغافورة وجنوب شرق آسيا', 'Singapore / SE Asia']];
+    ['SINGAPORE', 'سنغافورة وجنوب شرق آسيا', 'Singapore / SE Asia'],
+    ['TURKEY', 'رئاسة الشؤون الدينية (تركيا)', 'Diyanet (Turkey)'], ['MOROCCO', 'وزارة الأوقاف (المغرب)', 'Ministry of Habous (Morocco)'],
+    ['ALGERIA', 'وزارة الشؤون الدينية (الجزائر)', 'Ministry of Religious Affairs (Algeria)'], ['TUNISIA', 'وزارة الشؤون الدينية (تونس)', 'Ministry of Religious Affairs (Tunisia)'],
+    ['FRANCE', 'فرنسا (زاوية 12)', 'France (12°)'], ['MOON_SIGHTING_COMMITTEE', 'لجنة رؤية الهلال (بريطانيا وأمريكا)', 'Moonsighting Committee (UK / USA)']];
+  var HANAFI_CC = ['PK', 'IN', 'BD', 'AF', 'UZ', 'TJ', 'KZ', 'KG', 'TM'];
+  function hanafi() { return cfg.asr === 'auto' ? HANAFI_CC.indexOf(cfg.c_cc || '') >= 0 : cfg.asr === 'hanafi'; }
+  function methodName(id) { for (var i = 0; i < METHODS.length; i++) if (METHODS[i][0] === id) return cfg.lang === 'ar' ? METHODS[i][1] : METHODS[i][2]; return id; }
+  function curMethod() { return cfg.method === 'auto' ? autoMethod(cfg.c_cc || '') : cfg.method; }
   function portrait() { return cfg.orient !== 'land'; }
   function curBg() {
     if (portrait()) return PORTRAIT.indexOf(cfg.bgP) >= 0 ? cfg.bgP : 'PH2';
@@ -93,10 +100,16 @@
   }
   function autoMethod(cc) {
     if (['SA', 'YE'].indexOf(cc) >= 0) return 'UMM_AL_QURA';
-    if (['EG', 'SD', 'LY', 'SY', 'LB'].indexOf(cc) >= 0) return 'EGYPTIAN';
+    if (['EG', 'SD', 'LY', 'SY', 'LB', 'JO', 'PS'].indexOf(cc) >= 0) return 'EGYPTIAN';
     if (['PK', 'IN', 'BD', 'AF', 'LK', 'NP'].indexOf(cc) >= 0) return 'KARACHI';
     if (['US', 'CA'].indexOf(cc) >= 0) return 'NORTH_AMERICA';
     if (['SG', 'MY', 'ID', 'BN', 'TH'].indexOf(cc) >= 0) return 'SINGAPORE';
+    if (cc === 'TR') return 'TURKEY';
+    if (cc === 'MA') return 'MOROCCO';
+    if (cc === 'DZ') return 'ALGERIA';
+    if (cc === 'TN') return 'TUNISIA';
+    if (cc === 'FR' || cc === 'BE') return 'FRANCE';
+    if (cc === 'GB' || cc === 'IE') return 'MOON_SIGHTING_COMMITTEE';
     return 'MUSLIM_WORLD_LEAGUE';
   }
 
@@ -187,14 +200,24 @@
   function params() {
     var m = cfg.method === 'auto' ? autoMethod(cfg.c_cc || '') : cfg.method;
     var C = adhan.CalculationMethod;
+    var pr;
+    var other = function (f, i) { var x = C.Other(); x.fajrAngle = f; x.ishaAngle = i; return x; };
     switch (m) {
-      case 'UMM_AL_QURA': return C.UmmAlQura();
-      case 'EGYPTIAN': return C.Egyptian();
-      case 'KARACHI': return C.Karachi();
-      case 'NORTH_AMERICA': return C.NorthAmerica();
-      case 'SINGAPORE': return C.Singapore();
-      default: return C.MuslimWorldLeague();
+      case 'UMM_AL_QURA': pr = C.UmmAlQura(); break;
+      case 'EGYPTIAN': pr = C.Egyptian(); break;
+      case 'KARACHI': pr = C.Karachi(); break;
+      case 'NORTH_AMERICA': pr = C.NorthAmerica(); break;
+      case 'SINGAPORE': pr = C.Singapore(); break;
+      case 'TURKEY': pr = C.Turkey ? C.Turkey() : other(18, 17); break;
+      case 'MOROCCO': pr = other(19, 17); break;
+      case 'ALGERIA': pr = other(18, 17); break;
+      case 'TUNISIA': pr = other(18, 18); break;
+      case 'FRANCE': pr = other(12, 12); break;
+      case 'MOON_SIGHTING_COMMITTEE': pr = C.MoonsightingCommittee(); break;
+      default: pr = C.MuslimWorldLeague();
     }
+    if (hanafi()) pr.madhab = adhan.Madhab.Hanafi;
+    return pr;
   }
   function dayTimes(ms) {
     var l = local(ms);
@@ -405,7 +428,7 @@
 
     if (city) {
       var l0 = local(now);
-      var key = cfg.c_lat + ',' + cfg.c_lng + '|' + cfg.method + '|' + cfg.hadj + '|' + l0.y + '-' + l0.mo + '-' + l0.d + '|' + IDS.map(function (i) { return cfg['off_' + i]; }).join(',');
+      var key = cfg.c_lat + ',' + cfg.c_lng + '|' + cfg.method + '|' + cfg.asr + '|' + cfg.hadj + '|' + l0.y + '-' + l0.mo + '-' + l0.d + '|' + IDS.map(function (i) { return cfg['off_' + i]; }).join(',');
       if (key !== cacheKey) {
         cacheKey = key;
         today = dayTimes(now);
@@ -608,6 +631,8 @@
     it.push({ t: 'city', label: tr('s_city') });
     cityResults.forEach(function (c, i) { it.push({ t: 'result', i: i }); });
     it.push({ t: 'choice', k: 'method', label: tr('s_method'), opts: METHODS.map(function (m) { return [m[0], cfg.lang === 'ar' ? m[1] : m[2]]; }) });
+    it.push({ t: 'choice', k: 'asr', label: cfg.lang === 'ar' ? 'وقت العصر' : 'Asr time', opts: [['auto', tr('m_auto')], ['shafi', cfg.lang === 'ar' ? 'الجمهور (شافعي، مالكي، حنبلي)' : 'Standard (Shafi, Maliki, Hanbali)'], ['hanafi', cfg.lang === 'ar' ? 'حنفي' : 'Hanafi']] });
+    if (hasCity()) it.push({ t: 'info', label: cfg.lang === 'ar' ? ('المطبّق الآن: ' + methodName(curMethod()) + '، والعصر: ' + (hanafi() ? 'حنفي' : 'الجمهور') + '. وتقدر تغيّرها من الخيارين فوق.') : ('Now applied: ' + methodName(curMethod()) + ', Asr: ' + (hanafi() ? 'Hanafi' : 'Standard') + '. You can change them above.') });
     it.push({ t: 'text', k: 'name', label: tr('s_name'), ph: tr('s_name_ph'), max: 60 });
     it.push({ t: 'design', label: tr('s_design') });
     it.push({ t: 'choice', k: 'font', label: tr('s_font'), opts: FONTS.map(function (f) { return [f[0], cfg.lang === 'ar' ? f[1] : f[2]]; }) });
@@ -650,6 +675,7 @@
     items.forEach(function (x, i) {
       var row = el('div', 'prow' + (i === focus ? ' foc' : '') + (x.t === 'result' ? ' res' : '') + (x.t === 'btn' ? ' btn' : ''), list);
       if (x.t === 'result') { row.textContent = '📍 ' + cityLabel(cityResults[x.i]); return; }
+      if (x.t === 'info') { row.className += ' info'; row.textContent = x.label; return; }
       var lb = el('div', 'plab', row); lb.textContent = x.label;
       if (x.t === 'btn') return;
       if (x.t === 'text' || x.t === 'city') {
@@ -722,7 +748,7 @@
       if (norm(cityQuery) !== q) return;
       // الترتيب: اسم مطابق تمامًا، ثم اسم يبدأ بكلمة البحث (وكل قسم من الأكبر سكانًا)
       var top = [], exact = [], starts = [], pos = 0, needle = ' ' + q, whole = ' ' + q + ' ';
-      while (top.length < 8) {
+      while (true) {
         var at = txt.indexOf(q, pos);
         if (at < 0) break;
         var ls = txt.lastIndexOf('\n', at) + 1;
@@ -734,11 +760,17 @@
         var key = ' ' + p[0] + ' ';
         var c = { name: p[1], ar: p[2], cc: p[3], lat: +p[4], lng: +p[5], tz: CITY_TZ[+p[6]], pop: +p[7] };
         // المدينة التي اسمها نفس كلمة البحث بالضبط أولًا (المدينة ← المدينة المنورة)
-        if (norm(p[2]) === q || norm(p[1]) === q) top.push(c);
+        if (norm(p[2]) === q || norm(p[1]) === q) { if (top.length < 8) top.push(c); }
         else if (key.indexOf(whole) >= 0) { if (exact.length < 8) exact.push(c); }
         else if (key.indexOf(needle) >= 0 && starts.length < 8) starts.push(c);
       }
-      var out = top.concat(exact, starts).slice(0, 8);
+      // الاسم المطابق تمامًا يتقدم، إلا إذا كانت مدينة أكبر منه بكثير فيها نفس الكلمة (mecca ← مكة المكرمة)
+      var full = function (x) { return String(x || '').toLowerCase().replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[\u064B-\u0652\u0640\u200e\u200f]/g, '').trim().replace(/\s+/g, ' '); };
+      var qf = full(qRaw);
+      // نفس الاسم بالضبط مع «ال» يتقدم (الرين ← الرين لا رين)
+      top.forEach(function (c) { c._s = c.pop * (full(c.ar) === qf ? 1000000 : 100) + 1; });
+      exact.forEach(function (c) { c._s = c.pop; });
+      var out = top.concat(exact).sort(function (a, b) { return b._s - a._s; }).concat(starts).slice(0, 8);
       cityResults = out;
       renderKeep();
     });

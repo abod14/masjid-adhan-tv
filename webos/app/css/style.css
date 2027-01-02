@@ -43,3 +43,4 @@ html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #000;
 #view, #view * { font-family: var(--f, 'Almarai'), sans-serif !important; }
 #view .dk-in, #view .dk-in * { font-family: 'Amiri', serif !important; }
 .wq { display: inline-block; position: relative; top: .55em; font-size: .8em; line-height: 0; }
+.prow.info { font-size: 22px; color: #9fdc9f; min-height: 40px; }

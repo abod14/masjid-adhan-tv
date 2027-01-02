@@ -140,6 +140,7 @@ ciudad del este aysth سيوداد ديل استه دل	Ciudad del Este	سيود
 augsburg اوغسبورغ	Augsburg	آوغسبورغ	DE	48.3715	10.8985	41	301105
 aomori اوموري	Aomori	آوموري	JP	40.8167	140.7333	12	298394
 aizawl ائزال	Aizawl	آئزال	IN	23.7289	92.7179	6	293416
+hufuf ahsa hasa احساء هفوف	Al Hufuf	الهفوف	SA	25.3647	49.5876	31	293179
 adiyaman ئاديياما اديامان	Adiyaman	أديامان	TR	37.7644	38.2763	2	290883
 atyrau ئاتراو اتيراو قزاقستان	Atyrau	أتيراو	KZ	47.1048	51.8843	222	290700
 anchorage انكوريج	Anchorage	أنكوريج	US	61.2181	-149.9003	223	289600
@@ -2023,7 +2024,7 @@ abyei ابيي	Abyei	أبيي	SD	9.5953	28.4349	76	20000
 charlotte amalie شارلوت امالي	Charlotte Amalie	شارلوت أمالي	VI	18.3419	-64.9307	283	20000
 rijal alma رجال مع	Rijal Alma	رجال ألمع	SA	18.2080	42.2620	31	20000
 aridah عارضه	Al Aridah	العارضة	SA	17.0500	43.0500	31	20000
-ad dayer داير بني مالك	Ad Dayer	الداير	SA	17.3625	43.1900	31	20000
+ad dayer داير بني مالك	Ad Dayer	الداير	SA	17.3385	43.1329	31	20000
 ciudad miguel aleman	Ciudad Miguel Aleman		MX	26.3982	-99.0286	123	19997
 anak	Anak		KP	38.5108	125.4942	43	19995
 golungo alto	Golungo Alto		AO	-9.1333	14.7667	51	19992
@@ -3442,7 +3443,6 @@ akademmistechko	Akademmistechko		UA	50.4694	30.3622	46	10000
 ap binh chanh	Ap Binh Chanh		VN	10.5533	105.2581	4	10000
 ash shimasiyah شماسيه	Ash Shimasiyah	الشماسية	SA	26.3200	44.2700	31	10000
 adham اضم	Adham	أضم	SA	20.4497	40.8791	31	10000
-ardiyat عرضيات	Al Ardiyat	العرضيات	SA	19.7500	41.6000	31	10000
 at tuwal طوال	At Tuwal	الطوال	SA	16.5300	42.9800	31	10000
 ar-rahaibat رحيبات	Ar-Rahaibat	الرحيبات	LY	31.8464	11.8436	109	9989
 simbach am inn زيمباخ ام ان	Simbach am Inn	زيمباخ آم إن	DE	48.2655	13.0231	41	9979
@@ -5268,6 +5268,16 @@ au long	Au Long		MY	4.8500	100.7167	101	5000
 sint annaparochie	Sint Annaparochie		NL	53.2762	5.6573	142	5000
 aul	Vol'nyy Aul		RU	43.4786	43.6275	9	5000
 atlasovo	Atlasovo		RU	55.6065	159.6427	241	5000
+ardiyat عرضيات نمره	Al Ardiyat	العرضيات	SA	19.5814	41.6654	31	5000
+tanomah asir تنومه عسير	Tanomah Asir	تنومة عسير	SA	18.9535	42.1703	31	5000
+ais عيص	Al Ais	العيص	SA	25.0636	38.1085	31	5000
+asyah اسياح	Al Asyah	الأسياح	SA	26.7958	44.2036	31	5000
+an nabhaniyah نبهانيه	An Nabhaniyah	النبهانية	SA	25.8609	43.0664	31	5000
+ash shinan شنان	Ash Shinan	الشنان	SA	27.1750	42.4439	31	5000
+as sulaymi سليمي	As Sulaymi	السليمي	SA	26.2903	41.3596	31	5000
+aydabi عيدابي	Al Aydabi	العيدابي	SA	17.2352	42.9404	31	5000
+ar rayth ريث	Ar Rayth	الريث	SA	17.6039	42.8567	31	5000
+ghamid az zinad غامد زناد	Ghamid Az Zinad	غامد الزناد	SA	19.5944	41.5201	31	5000
 anlong romiet	Anlong Romiet		KH	11.4222	104.8027	90	4999
 aninoasa	Aninoasa		RO	45.4092	23.3150	81	4998
 saint augustine south	Saint Augustine South		US	29.8425	-81.3145	16	4998
@@ -7070,7 +7080,7 @@ allendale	Allendale		CA	53.5028	-113.5052	108	2728
 arroyo cabral	Arroyo Cabral		AR	-32.4914	-63.4004	70	2727
 akowebo	Akowebo		CI	6.9446	-5.8737	25	2726
 do asb دو اسب	Do Asb	دو اسب	IR	36.7086	48.5658	24	2726
-ar rayn	Ar Rayn		SA	23.5427	45.5152	31	2726
+ar rayn رين	Ar Rayn	الرين	SA	23.5427	45.5152	31	2726
 ashley	Ashley		US	41.2104	-75.8966	16	2726
 amygdaleonas	Amygdaleonas		GR	40.9635	24.3601	162	2724
 quebrada de arena	Quebrada de Arena		HN	15.7667	-85.9167	143	2723
