@@ -54,6 +54,7 @@ object CityDb {
     // النتائج مرتبة من الأكبر سكانًا للأصغر. الأخطاء تظهر للمستخدم في صفحة الإعداد.
     fun search(ctx: Context, query: String, max: Int = 25): List<Place> {
         val q = norm(query)
+        val qFull = fullForm(query)
         if (q.length < 2) return emptyList()
         val out = ArrayList<Place>()
         ctx.assets.open(assetName(ctx)).use { raw0 ->
@@ -96,7 +97,8 @@ object CityDb {
                 }
                 // الاسم المطابق تمامًا يتقدم، إلا إذا كانت مدينة أخرى أكبر منه بكثير فيها نفس الكلمة (mecca ← مكة المكرمة)
                 val merged = ArrayList<Pair<Place, Double>>()
-                for (pl in top) merged.add(Pair(pl, pl.pop.toDouble() * 100 + 1))
+                // نفس الاسم بالضبط مع «ال» (الرين ← الرين لا رين)
+                for (pl in top) merged.add(Pair(pl, pl.pop.toDouble() * (if (fullForm(pl.ar) == qFull) 1000000.0 else 100.0) + 1))
                 for (pl in out) merged.add(Pair(pl, pl.pop.toDouble()))
                 out.clear()
                 for (m in merged.sortedByDescending { it.second }) out.add(m.first)
@@ -105,5 +107,19 @@ object CityDb {
             }
         }
         return if (out.size > max) ArrayList(out.subList(0, max)) else out
+    }
+
+    // شكل الاسم بعد التطبيع لكن مع إبقاء «ال»
+    fun fullForm(s: String): String {
+        val sb = StringBuilder(s.length)
+        for (ch in s.lowercase()) {
+            when (ch) {
+                'أ', 'إ', 'آ', 'ٱ' -> sb.append('ا')
+                'ى' -> sb.append('ي')
+                'ة' -> sb.append('ه')
+                else -> if (!((ch in 'ً'..'ْ') || ch == 'ـ' || ch == '\u200e' || ch == '\u200f')) sb.append(ch)
+            }
+        }
+        return sb.toString().trim().replace(Regex("\\s+"), " ")
     }
 }
