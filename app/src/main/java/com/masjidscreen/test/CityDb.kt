@@ -71,7 +71,7 @@ object CityDb {
                 val other = ArrayList<Place>()
                 val wq = " " + q
                 val eq = " " + q + " "
-                while (line != null && top.size < max) {
+                while (line != null) {
                     val tab = line.indexOf('\t')
                     if (tab > 0) {
                         val at = line.indexOf(q)
@@ -84,7 +84,7 @@ object CityDb {
                                     val pl = Place(p[1], p[2], p[3], lat, lng, p[6], p[7].toIntOrNull() ?: 0)
                                     val key = " " + line.substring(0, tab) + " "
                                     // المدينة التي اسمها نفس كلمة البحث بالضبط أولًا (المدينة ← المدينة المنورة)
-                                    if (norm(p[2]) == q || norm(p[1]) == q) top.add(pl)
+                                    if (norm(p[2]) == q || norm(p[1]) == q) { if (top.size < max) top.add(pl) }
                                     else if (key.contains(eq)) { if (out.size < max) out.add(pl) }
                                     else if (key.contains(wq)) { if (starts.size < max) starts.add(pl) }
                                     else if (other.size < max) other.add(pl)
@@ -94,7 +94,12 @@ object CityDb {
                     }
                     line = br.readLine()
                 }
-                out.addAll(0, top)
+                // الاسم المطابق تمامًا يتقدم، إلا إذا كانت مدينة أخرى أكبر منه بكثير فيها نفس الكلمة (mecca ← مكة المكرمة)
+                val merged = ArrayList<Pair<Place, Double>>()
+                for (pl in top) merged.add(Pair(pl, pl.pop.toDouble() * 100 + 1))
+                for (pl in out) merged.add(Pair(pl, pl.pop.toDouble()))
+                out.clear()
+                for (m in merged.sortedByDescending { it.second }) out.add(m.first)
                 for (pl in starts) { if (out.size >= max) break; out.add(pl) }
                 for (pl in other) { if (out.size >= max) break; out.add(pl) }
             }
