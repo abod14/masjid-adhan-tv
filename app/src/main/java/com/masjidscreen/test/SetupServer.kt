@@ -250,6 +250,12 @@ class SetupServer(private val ctx: Context) : NanoHTTPD(PORT) {
         val curMethod = Prefs.method(ctx)
         for (id in Prefs.methods.keys) sb.append(opt(id, Prefs.methodLabel(lang, id), id == curMethod))
         sb.append("</select>")
+        sb.append("<label>" + (if (lang == "ar") "وقت العصر" else "Asr time") + "</label><select name='asr'>")
+        val curAsr = Prefs.asr(ctx)
+        for (id in listOf("auto", "shafi", "hanafi")) sb.append(opt(id, Prefs.asrLabel(lang, id), id == curAsr))
+        sb.append("</select>")
+        val al = Prefs.autoLine(ctx, lang)
+        if (al.isNotEmpty()) sb.append("<div class='note'>" + esc(al) + "</div>")
 
         sb.append(saveBtn + "</details><details><summary>" + t("s_look") + "</summary><label>" + t("p_orient") + "</label><select name='orient'>")
         val o = Prefs.orient(ctx)

@@ -37,7 +37,13 @@ object Prefs {
         "EGYPTIAN" to "الهيئة المصرية",
         "KARACHI" to "جامعة العلوم الإسلامية - كراتشي",
         "NORTH_AMERICA" to "أمريكا الشمالية (ISNA)",
-        "SINGAPORE" to "سنغافورة وجنوب شرق آسيا"
+        "SINGAPORE" to "سنغافورة وجنوب شرق آسيا",
+        "TURKEY" to "رئاسة الشؤون الدينية (تركيا)",
+        "MOROCCO" to "وزارة الأوقاف (المغرب)",
+        "ALGERIA" to "وزارة الشؤون الدينية (الجزائر)",
+        "TUNISIA" to "وزارة الشؤون الدينية (تونس)",
+        "FRANCE" to "فرنسا (زاوية 12)",
+        "MOON_SIGHTING_COMMITTEE" to "لجنة رؤية الهلال (بريطانيا وأمريكا)"
     )
 
     private val methodsEn = mapOf(
@@ -46,16 +52,51 @@ object Prefs {
         "EGYPTIAN" to "Egyptian General Authority",
         "KARACHI" to "Karachi (Univ. of Islamic Sciences)",
         "NORTH_AMERICA" to "North America (ISNA)",
-        "SINGAPORE" to "Singapore / Southeast Asia"
+        "SINGAPORE" to "Singapore / Southeast Asia",
+        "TURKEY" to "Diyanet (Turkey)",
+        "MOROCCO" to "Ministry of Habous (Morocco)",
+        "ALGERIA" to "Ministry of Religious Affairs (Algeria)",
+        "TUNISIA" to "Ministry of Religious Affairs (Tunisia)",
+        "FRANCE" to "France (12°)",
+        "MOON_SIGHTING_COMMITTEE" to "Moonsighting Committee (UK / USA)"
     )
 
     private fun autoMethod(cc: String): String = when (cc) {
         "SA", "YE" -> "UMM_AL_QURA"
-        "EG", "SD", "LY", "SY", "LB" -> "EGYPTIAN"
+        "EG", "SD", "LY", "SY", "LB", "JO", "PS" -> "EGYPTIAN"
         "PK", "IN", "BD", "AF", "LK", "NP" -> "KARACHI"
         "US", "CA" -> "NORTH_AMERICA"
         "SG", "MY", "ID", "BN", "TH" -> "SINGAPORE"
+        "TR" -> "TURKEY"
+        "MA" -> "MOROCCO"
+        "DZ" -> "ALGERIA"
+        "TN" -> "TUNISIA"
+        "FR", "BE" -> "FRANCE"
+        "GB", "IE" -> "MOON_SIGHTING_COMMITTEE"
         else -> "MUSLIM_WORLD_LEAGUE"
+    }
+
+    // العصر: الحنفي للدول التي تصلي عليه، والجمهور لغيرها
+    private val hanafiCountries = setOf("PK", "IN", "BD", "AF", "UZ", "TJ", "KZ", "KG", "TM")
+    fun asr(c: Context): String = p(c).getString("asr", "auto") ?: "auto"
+    fun asrIsHanafi(c: Context, cc: String): Boolean {
+        val a = asr(c)
+        return if (a == "auto") cc in hanafiCountries else a == "hanafi"
+    }
+    fun asrLabel(lang: String, id: String): String = if (lang == "ar") when (id) {
+        "shafi" -> "الجمهور (شافعي، مالكي، حنبلي)"; "hanafi" -> "حنفي"; else -> "تلقائي حسب الدولة"
+    } else when (id) {
+        "shafi" -> "Standard (Shafi, Maliki, Hanbali)"; "hanafi" -> "Hanafi"; else -> "Automatic by country"
+    }
+
+    // سطر يوضح ما اختير تلقائيًا، وأنه يمكن تغييره
+    fun autoLine(c: Context, lang: String): String {
+        if (!hasCity(c)) return ""
+        val cc = p(c).getString("c_cc", "") ?: ""
+        val m = methodLabel(lang, if (method(c) == "auto") autoMethod(cc) else method(c))
+        val a = asrLabel(lang, if (asrIsHanafi(c, cc)) "hanafi" else "shafi")
+        return if (lang == "ar") "المطبّق الآن: $m، والعصر: $a. وتقدر تغيّرها من القائمتين."
+        else "Now applied: $m, Asr: $a. You can change them from the two lists."
     }
 
     fun methodLabel(lang: String, id: String): String =
@@ -80,7 +121,7 @@ object Prefs {
         val name = sp.getString("c_name", "Riyadh") ?: "Riyadh"
         val ar = sp.getString("c_ar", "") ?: ""
         val chosen = method(c)
-        val m = if (chosen == "auto") autoMethod(cc) else chosen
+        val m = (if (chosen == "auto") autoMethod(cc) else chosen) + (if (asrIsHanafi(c, cc)) "+H" else "")
         return City("c" + lat + "_" + lng, if (ar.isNotEmpty()) ar else name, name, lat, lng, tz, m)
     }
 
@@ -231,6 +272,7 @@ object Prefs {
             e.putString("c_cc", (v["c_cc"] ?: "").take(2).uppercase())
         }
         v["method"]?.let { if (methods.containsKey(it)) e.putString("method", it) }
+        v["asr"]?.let { if (it in listOf("auto", "shafi", "hanafi")) e.putString("asr", it) }
         v["lang"]?.let { if (L.langs.containsKey(it)) e.putString("lang", it) }
         // اختيار خلفية من الجهة الأخرى يغيّر اتجاه الشاشة تلقائيًا
         var ori = v["orient"]
