@@ -15,14 +15,14 @@ object PrayerCalc {
     val ids = listOf("fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha")
 
     fun dayKey(city: City, epochMs: Long): String {
-        val cal = Calendar.getInstance(TimeZone.getTimeZone(city.tz))
+        val cal = Calendar.getInstance(Tz.zone(city.tz, epochMs))
         cal.timeInMillis = epochMs
         return "${cal.get(Calendar.YEAR)}-${cal.get(Calendar.MONTH) + 1}-${cal.get(Calendar.DAY_OF_MONTH)}"
     }
 
     // مواقيت اليوم (حسب توقيت المدينة) داخل الجهاز بدون نت، مع تصحيح الدقائق
     fun forDay(city: City, epochMs: Long, hadj: Int = 0, offsetMin: (String) -> Int): List<Entry> {
-        val cal = Calendar.getInstance(TimeZone.getTimeZone(city.tz))
+        val cal = Calendar.getInstance(Tz.zone(city.tz, epochMs))
         cal.timeInMillis = epochMs
         val dc = DateComponents(
             cal.get(Calendar.YEAR),

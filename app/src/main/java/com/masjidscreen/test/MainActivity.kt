@@ -111,6 +111,7 @@ class MainActivity : Activity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        Tz.init(this)
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         try {
             startForegroundService(Intent(this, PrayerService::class.java))
@@ -575,7 +576,7 @@ class MainActivity : Activity() {
         else c.get(Calendar.DAY_OF_MONTH).toString() + " " + (c.getDisplayName(Calendar.MONTH, Calendar.LONG_STANDALONE, loc) ?: c.getDisplayName(Calendar.MONTH, Calendar.LONG, loc) ?: "") + " " + c.get(Calendar.YEAR)
         var hij = ""
         try {
-            val ld = Instant.ofEpochMilli(now).atZone(ZoneId.of(tz.id)).toLocalDate().plusDays(Prefs.hijriAdj(this).toLong())
+            val ld = Instant.ofEpochMilli(now).atZone(java.time.ZoneOffset.ofTotalSeconds(tz.rawOffset / 1000)).toLocalDate().plusDays(Prefs.hijriAdj(this).toLong())
             val hd = HijrahChronology.INSTANCE.date(ld)
             val d = hd.get(ChronoField.DAY_OF_MONTH)
             val m = hd.get(ChronoField.MONTH_OF_YEAR)
@@ -614,7 +615,7 @@ class MainActivity : Activity() {
         }
 
         val city = Prefs.city(this)
-        val tz = TimeZone.getTimeZone(city.tz)
+        val tz = Tz.zone(city.tz, now)
         val h12 = Prefs.h12(this)
         val key = city.id + "|" + city.method + "|" + PrayerCalc.dayKey(city, now) + "|" +
             Prefs.offsetIds.joinToString(",") { Prefs.offset(this, it).toString() }
@@ -956,7 +957,7 @@ class MainActivity : Activity() {
 
     private fun isRamadan(now: Long, tz: TimeZone): Boolean {
         return try {
-            val ld = Instant.ofEpochMilli(now).atZone(ZoneId.of(tz.id)).toLocalDate().plusDays(Prefs.hijriAdj(this).toLong())
+            val ld = Instant.ofEpochMilli(now).atZone(java.time.ZoneOffset.ofTotalSeconds(tz.rawOffset / 1000)).toLocalDate().plusDays(Prefs.hijriAdj(this).toLong())
             HijrahChronology.INSTANCE.date(ld).get(ChronoField.MONTH_OF_YEAR) == 9
         } catch (_: Exception) {
             false

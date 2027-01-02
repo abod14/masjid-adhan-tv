@@ -60,6 +60,7 @@ class PrayerService : Service() {
 
     override fun onCreate() {
         super.onCreate()
+        Tz.init(this)
         startAsForeground()
         server = SetupServer(this)
         try {
