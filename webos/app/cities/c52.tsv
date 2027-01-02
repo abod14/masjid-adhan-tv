@@ -25,7 +25,7 @@ seyid sadiq سيد صادق سادق	Seyid Sadiq	سيد صادق	IQ	35.3528	45.8
 surman صرمان	Surman	صرمان	LY	32.7567	12.5716	109	77114
 sur صور عمان ولايه	Sur	صور	OM	22.5667	59.5289	152	71152
 as saff صف	As Saff	الصف	EG	29.5647	31.2811	13	61531
-as salihiyah al jadidah صالحيه جديده	As Salihiyah al Jadidah	الصالحية الجديدة	EG	30.6315	31.9393	13	59320
+as salihiyah jadidah صالحيه جديده	As Salihiyah al Jadidah	الصالحية الجديدة	EG	30.6315	31.9393	13	59320
 salehieh صالح اباد	Salehieh		IR	35.5053	51.1914	24	58683
 sabbashahr صباشهر قاسم اباد	Sabbashahr	قاسم آباد	IR	35.5803	51.1139	24	53971
 صعده	Sa'dah	صعده	YE	16.9402	43.7639	77	51870
@@ -44,7 +44,7 @@ awlad saqr اولاد صقر	Awlad Saqr	أولاد صقر	EG	30.9306	31.6986	13	
 in salah ان صالح عين	In Salah	عين صالح	DZ	27.1968	2.4791	60	32518
 safadasht صفادشت	Safadasht	صفادشت	IR	35.6924	50.8483	24	32476
 sun prairie سان سن صن برايري	Sun Prairie	صن برايري	US	43.1836	-89.2137	53	32365
-san al hajar qibliyah صان حجر قبليه	San al Hajar al Qibliyah	صان الحجر القبلية	EG	30.9748	31.8723	13	30969
+san hajar qibliyah صان حجر قبليه	San al Hajar al Qibliyah	صان الحجر القبلية	EG	30.9748	31.8723	13	30969
 suran صوران	Suran	صوران	SY	35.2919	36.7485	71	30716
 sabirabad اباد صابراباد	Sabirabad	صابرآباد	AZ	40.0087	48.4770	61	30612
 sahnaya صحنايا	Sahnaya	صحنايا	SY	33.4253	36.2255	71	30519
@@ -63,7 +63,7 @@ sunny isles beach ائلز صني ايلز بيتش	Sunny Isles Beach	صني آ�
 seddouk صدوق	Seddouk	صدوق	DZ	36.5472	4.6861	60	19884
 szarvas صارواش	Szarvas	صارواش	HU	46.8667	20.5500	83	18170
 sadabe صدابه	Sadabe	صدابه	MG	-18.6333	47.7000	104	17000
-al safa صفا	Al Safa	الصفا	AE	25.1705	55.2334	39	15672
+safa صفا	Al Safa	الصفا	AE	25.1705	55.2334	39	15672
 safi صافي غورالصافي	Safi	غورالصافي	JO	31.0361	35.4654	110	15200
 sur bahir صور باهر	Sur Bahir	صور باهر	PS	31.7368	35.2334	199	15000
 as suqaylibiyah سقيلبيه صقلبيه صقيلبيه	As Suqaylibiyah	صقيلبية	SY	35.3667	36.3936	71	13920
@@ -88,7 +88,7 @@ sunset hills سان ست صنسيت هيلز	Sunset Hills	صنسيت هيلز	US
 salehabad ساليه اباد صالح	Salehabad	صالِح آباد	IR	34.9237	48.3427	24	7899
 sidqabad سدق اباد صدقاباد	Sidqabad	صدقآباد	AF	35.0230	69.3511	33	7407
 sadakhlo ساداخلو صداخلو	Sadakhlo	صداخلو	GE	41.2402	44.7891	106	7337
-al jadidah عبسان جديده صغيره	'Abasan al Jadidah	عبسان الجديدة	PS	31.3416	34.3459	207	5984
+jadidah عبسان جديده صغيره	'Abasan al Jadidah	عبسان الجديدة	PS	31.3416	34.3459	207	5984
 sabha صبحا	Sabha	صبحا	JO	32.3270	36.5016	110	5315
 sunset صنسيت	Sunset	صنسيت	US	41.1363	-112.0310	156	5183
 sarfa صرفا صرفه	Sarfa	صرفة	JO	31.3296	35.6544	110	4873
@@ -98,7 +98,7 @@ lesnica صربستان ليشنيكا	Lesnica	ليشنيكا	RS	44.6525	19.3100	
 sanur صانور	Sanur	صانور	PS	32.3561	35.2454	199	4141
 saffa صفا	Saffa	صفا	PS	31.9056	35.0609	199	3904
 high rock صخره بالا عاليه rak	High Rock	صخرة عالية	BS	26.6265	-78.2821	234	3744
-al sufouh صفوح	Al Sufouh	الصفوح	AE	25.1201	55.1829	39	3337
+sufouh صفوح	Al Sufouh	الصفوح	AE	25.1201	55.1829	39	3337
 saheb صاحب	Saheb	صاحِب	IR	36.2025	46.4609	24	3101
 samad صماد	Samad	صماد	SY	32.4764	36.5211	71	3098
 sayda صيدا	Sayda	صيدا	PS	32.3849	35.1186	199	2988
@@ -137,7 +137,7 @@ shahr-e safa sfa شهر صفا	Shahr-e Safa	شهر صفا	AF	31.8035	66.3238	33	
 deh-e salah slah ده سلاح صلاح	Deh-e Salah	ده سلاح	AF	35.6903	69.3151	33	0
 baba sahib بابا صاحب باباصاحب	Baba Sahib	باباصاحب	AF	31.6614	65.6610	33	0
 hard bargain سخت سودا معامله صفقه صعبه دشوار	Hard Bargain	صفقة صعبة	BS	26.3167	-77.5667	234	0
-al manadhirah ابو صخير مناذره	Al Manadhirah	ابو صخير	IQ	31.9069	44.4865	23	0
+manadhirah ابو صخير مناذره	Al Manadhirah	ابو صخير	IQ	31.9069	44.4865	23	0
 as subayhi صبيحي	As Subayhi	الصبيحي	JO	32.1484	35.7054	110	0
 muthallath sabha مثلث صبحا	Muthallath Sabha	مثلث صبحا	JO	32.2601	36.4678	110	0
 little cayman kymn كايمان صغري	Little Cayman	كايمان الصغرى	KY	19.6611	-80.1098	299	0
@@ -150,7 +150,7 @@ saydnaya صيدنايا	Saydnaya	صيدنايا	SY	33.6947	36.3715	71	0
 sadad صدد	Sadad	صدد	SY	34.3125	36.9256	71	0
 sabburah صبوره	Sabburah	صبورة	SY	35.1559	37.2091	71	0
 as safsafah صفصافه	As Safsafah	صفصافة	SY	34.7348	36.0532	71	0
-al تل كوجك صغير كوشك يعربيه	Al Ya`rubiyah	اليعربية	SY	36.8114	42.0621	71	0
+تل كوجك صغير كوشك يعربيه	Al Ya`rubiyah	اليعربية	SY	36.8114	42.0621	71	0
 suq sirwah سوق صرواح مركز	Suq Sirwah	سوق صرواح	YE	15.4493	45.0189	77	0
 suwayr صوير	Suwayr	صوير	YE	16.1818	43.6099	77	0
 sif صيف	Sif	صيف	YE	15.3139	48.3300	77	0

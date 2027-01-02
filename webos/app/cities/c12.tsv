@@ -212,6 +212,7 @@ bedok new town	Bedok New Town		SG	1.3264	103.9417	27	276990
 bab ezzouar باب زوار	Bab Ezzouar	باب الزوار	DZ	36.7261	3.1829	60	275630
 bani suwayf بني سويف	Bani Suwayf	بني سويف	EG	29.0744	31.0979	13	273151
 baguio باجيو	Baguio	باجيو	PH	16.4164	120.5931	44	272714
+hafar batin حفر باطن	Hafar Al-Batin	حفر الباطن	SA	28.4328	45.9708	31	271642
 birganj برغنج بيرغونج	Birganj	برغنج	NP	27.0174	84.8805	102	268273
 banda aceh باندا اتشيه اسه بندا	Banda Aceh	باندا آتشيه	ID	5.5417	95.3333	17	267962
 bagerhat baghr باغر هات باغرهات	Bagerhat	باغرهات	BD	22.6566	89.7912	10	266388
@@ -384,7 +385,7 @@ bukit batok new town	Bukit Batok New Town		SG	1.3590	103.7637	27	158030
 san blas-canillejas	San Blas-Canillejas		ES	40.4389	-3.6154	42	157367
 batu pahat	Batu Pahat		MY	1.8548	102.9325	101	156236
 bac lieu	Bac Lieu		VN	9.2941	105.7278	4	156110
-fes al bali	Fes al Bali		MA	34.0701	-4.9547	40	156000
+fes bali	Fes al Bali		MA	34.0701	-4.9547	40	156000
 brusque	Brusque		BR	-27.0980	-48.9128	7	155307
 birendranagar بيرندرانجر	Birendranagar	بيرندرانجر	NP	28.5967	81.6166	102	154886
 braila براila براiلا	Braila		RO	45.2715	27.9743	81	154686
@@ -458,7 +459,7 @@ bettiah	Bettiah		IN	26.8023	84.5031	6	132209
 bielany	Bielany		PL	52.2924	20.9353	84	131910
 bulaon	Bulaon		PH	15.0826	120.6629	44	131818
 bhakkar	Bhakkar		PK	31.6269	71.0647	5	131658
-al bab باب	Al Bab	الباب	SY	36.3705	37.5157	71	130745
+bab باب	Al Bab	الباب	SY	36.3705	37.5157	71	130745
 baharkah بحركه بركه بهركه مركز	Baharkah	بركه	IQ	36.3156	44.0353	23	130518
 bayan lepas	Bayan Lepas		MY	5.2999	100.2605	101	130455
 botad	Botad		IN	22.1692	71.6667	6	130327
@@ -549,7 +550,7 @@ ballarat بالارات بالارت بلرت	Ballarat	بالارات	AU	-37.566
 bagalkot باجالاكوت باغالاكوت	Bagalkot	باغالاكوت	IN	16.1867	75.6961	6	111933
 bou saada بلد سعاده بو بوابه صحراء بوسعاده مدينه عظماء	Bou Saada	بوسعادة	DZ	35.2086	4.1740	60	111787
 bangaon	Bangaon		IN	23.0455	88.8308	6	111693
-al fqih ben calah	Al Fqih Ben Calah		MA	32.5021	-6.6877	40	111402
+fqih ben calah	Al Fqih Ben Calah		MA	32.5021	-6.6877	40	111402
 beau bassin-rose hill bw basn-rwz بو باسن-روز باسين - روز هيل	Beau Bassin-Rose Hill	بو باسين - روز هيل	MU	-20.2333	57.4661	247	111355
 bokhtar بختار	Bokhtar	بختار	TJ	37.8365	68.7776	160	110800
 borazjan برازجان برزدجن	Borazjan	بُرَزدجَن	IR	29.2699	51.2188	24	110567
@@ -676,7 +677,7 @@ banga	Banga		PH	6.4238	124.7760	44	91536
 bagaha	Bagaha		IN	24.5290	85.0602	6	91383
 bach mai	Bach Mai		VN	20.9833	105.8333	18	91308
 bethlehem	Bethlehem		ZA	-28.2308	28.3071	14	91075
-al badrashayn	Al Badrashayn		EG	29.8500	31.2667	13	90833
+badrashayn	Al Badrashayn		EG	29.8500	31.2667	13	90833
 bohodukhivskyi	Bohodukhivskyi		UA	47.9669	37.8625	46	90600
 san juan bautista	San Juan Bautista		VE	11.0124	-63.9441	45	90387
 berdsk بيردسك	Berdsk	بيردسك	RU	54.7535	83.0962	89	90250
@@ -694,7 +695,7 @@ biryulevo zapadnoye	Biryulevo Zapadnoye		RU	55.5873	37.6458	9	89000
 budapest keruelet	Budapest II. keruelet		HU	47.5198	19.0222	83	88729
 barra do corda	Barra do Corda		BR	-5.5056	-45.2433	58	88492
 berisso بيريسو	Berisso	بيريسو	AR	-34.8715	-57.8833	47	88470
-al bahah باحه	Al Bahah	الباحة	SA	20.0129	41.4677	31	88419
+bahah باحه	Al Bahah	الباحة	SA	20.0129	41.4677	31	88419
 bhimdatta	Bhimdatta		NP	28.9640	80.1771	102	88381
 ben arous بن عروس	Ben Arous	بن عروس	TN	36.7545	10.2217	158	88322
 baixi	Baixi		CN	28.6997	104.5492	0	88251
@@ -791,7 +792,7 @@ budapest keruelet	Budapest XVII. keruelet		HU	47.4800	19.2539	83	78250
 blue mountains	Blue Mountains		AU	-33.7133	150.3306	26	78121
 jardim botanico	Jardim Botanico		BR	-15.8653	-47.8148	7	77767
 bauang	Bauang		PH	16.5308	120.3331	44	77670
-itay al barud ايتاي بارود	Itay al Barud	إيتاي البارود	EG	30.8870	30.6672	13	77606
+itay barud ايتاي بارود	Itay al Barud	إيتاي البارود	EG	30.8870	30.6672	13	77606
 bodhan	Bodhan		IN	18.6621	77.8858	6	77573
 bogenhausen	Bogenhausen		DE	48.1522	11.6159	41	77542
 bagong barrio	Bagong Barrio		PH	14.6664	120.9932	44	77490
@@ -846,7 +847,7 @@ boynton beach بوينتون	Boynton Beach	بوينتون	US	26.5253	-80.0664	16
 bocholt مان	Bocholt		DE	51.8388	6.6153	41	73943
 bundaberg بوندابيرج	Bundaberg	بوندابيرج	AU	-24.8662	152.3479	50	73747
 bawana	Bawana		IN	28.7982	77.0343	6	73680
-al buraymi بريمي	Al Buraymi	البريمي	OM	24.2509	55.7931	152	73670
+buraymi بريمي	Al Buraymi	البريمي	OM	24.2509	55.7931	152	73670
 birobidzhan بيروبيجان	Birobidzhan	بيروبيجان	RU	48.7930	132.9203	176	73623
 walvis bay ولفس بي	Walvis Bay	ولفس بي	NA	-22.9575	14.5053	210	73598
 cao bang كاو بانج	Cao Bang	كاو بانج	VN	22.6657	106.2579	18	73549
@@ -913,7 +914,7 @@ borisoglebsk بوريسوغليبسك	Borisoglebsk	بوريسوغليبسك	RU	5
 sosnovyy bor	Sosnovyy Bor		RU	59.8996	29.0857	9	68563
 bouira بويره	Bouira	البويرة	DZ	36.3749	3.9020	60	68545
 budapest keruelet	Budapest XVI. keruelet		HU	47.5148	19.1703	83	68484
-al balyana بلينا	Al Balyana	البلينا	EG	26.2365	32.0039	13	68413
+balyana بلينا	Al Balyana	البلينا	EG	26.2365	32.0039	13	68413
 baranoa	Baranoa		CO	10.7941	-74.9164	21	68383
 bisalpur	Bisalpur		IN	28.2925	79.8047	6	68355
 redondo beach ردوندو ريدوندو بيتش	Redondo Beach	ريدوندو بيتش	US	33.8492	-118.3884	38	68166
@@ -1000,7 +1001,7 @@ buduburam	Buduburam		GH	5.5231	-0.4772	56	63217
 novaya balakhna	Novaya Balakhna		RU	56.4899	43.6011	9	63083
 botou	Botou		CN	38.0737	116.5667	0	63045
 baoqing	Baoqing		CN	46.3245	132.1897	0	62991
-al bajur باجور	Al Bajur	الباجور	EG	30.4305	31.0368	13	62961
+bajur باجور	Al Bajur	الباجور	EG	30.4305	31.0368	13	62961
 belchatow	Belchatow		PL	51.3688	19.3567	84	62896
 campo bom	Campo Bom		BR	-29.6789	-51.0533	7	62886
 brighouse-city centre	Brighouse-City Centre		CA	49.1667	-123.1333	164	62855
@@ -1042,7 +1043,7 @@ bor بور استان	Bor	بور	RU	56.3594	44.0730	9	60647
 bhadravati	Bhadravati		IN	20.1001	79.1144	6	60565
 bristol بريستول	Bristol	بريستول	US	41.6718	-72.9493	16	60452
 bensalem	Bensalem		US	40.1046	-74.9513	16	60427
-al burj برج	Al Burj	البرج	EG	31.5823	30.9809	13	60320
+burj برج	Al Burj	البرج	EG	31.5823	30.9809	13	60320
 umm el fahm auma اlfahm biaumi اlnuwr ام فحم بام نور	Umm el Fahm	أم الفحم	IL	32.5176	35.1540	135	60209
 bandar-e kangan بندر	Bandar-e Kangan		IR	27.8343	52.0631	24	60187
 bambang	Bambang		PH	16.3865	121.1066	44	60146
@@ -1061,7 +1062,7 @@ bekescsaba	Bekescsaba		HU	46.6833	21.1000	83	59732
 ksar el boukhari	Ksar el Boukhari		DZ	35.8889	2.7490	60	59634
 baimajing	Baimajing		CN	19.7120	109.2180	0	59585
 berlin koepenick	Berlin Koepenick		DE	52.4425	13.5823	41	59561
-dayr al balah دير بلح	Dayr al Balah	دير البلح	PS	31.4183	34.3493	207	59504
+dayr balah دير بلح	Dayr al Balah	دير البلح	PS	31.4183	34.3493	207	59504
 rio bonito	Rio Bonito		BR	-22.7086	-42.6097	7	59113
 brentwood برنت برينتوود برينتووود	Brentwood	برينتوود	US	37.9319	-121.6958	38	58968
 goz beida gwz قوز بيدا بيض بيضه قوزبيضه	Goz Beida	قوز بيضة	TD	12.2264	21.4098	103	58941
@@ -1112,7 +1113,7 @@ boudouaou بودواو	Boudouaou	بودواو	DZ	36.7274	3.4099	60	56398
 berwyn بروين ايلينوي	Berwyn	بروين	US	41.8506	-87.7937	53	56368
 bankra	Bankra		IN	22.6029	88.2775	6	56273
 baidi	Baidi		CN	31.0576	109.5909	0	56216
-al badari بداري	Al Badari	البداري	EG	26.9931	31.4160	13	56033
+badari بداري	Al Badari	البداري	EG	26.9931	31.4160	13	56033
 bonga	Bonga		ET	7.2889	36.2417	37	56000
 barabai	Barabai		ID	-2.5833	115.3833	99	55956
 bolvadin	Bolvadin		TR	38.7111	31.0486	2	55870
@@ -1204,7 +1205,7 @@ bad homburg vor der hoehe باد فور در هوهه	Bad Homburg vor der Hoehe	
 blora	Blora		ID	-6.9698	111.4186	17	51811
 boundiali	Boundiali		CI	9.5217	-6.4869	25	51803
 baljurashi بلجرشي	Baljurashi	بلجرشي	SA	19.8594	41.5572	31	51787
-bulaq abu al بولاق ابو علا	Bulaq Abu al 'Ila	بولاق أبو العلا	EG	30.0604	31.2315	13	51741
+bulaq abu بولاق ابو علا	Bulaq Abu al 'Ila	بولاق أبو العلا	EG	30.0604	31.2315	13	51741
 bonita springs بونيتا سبرنغز	Bonita Springs	بونيتا سبرنغز	US	26.3398	-81.7787	16	51704
 bitonto	Bitonto		IT	41.1101	16.6909	62	51661
 shahr-e babak شهر	Shahr-e Babak		IR	30.1165	55.1186	24	51620
@@ -1314,7 +1315,7 @@ upper bicutan	Upper Bicutan		PH	14.4996	121.0507	44	47397
 pran buri	Pran Buri		TH	12.3849	99.9016	18	47293
 bria بريا	Bria	بريا	CF	6.5423	21.9863	148	47226
 degeh bur	Degeh Bur		ET	8.2206	43.5572	37	47200
-kafr al battikh كفر بطيخ	Kafr al Battikh	كفر البطيخ	EG	31.4040	31.7378	13	47198
+kafr battikh كفر بطيخ	Kafr al Battikh	كفر البطيخ	EG	31.4040	31.7378	13	47198
 battipaglia	Battipaglia		IT	40.6086	14.9821	62	47104
 barberena	Barberena		GT	14.3074	-90.3616	133	47093
 qiryat bialik	Qiryat Bialik		IL	32.8275	35.0858	135	47073
@@ -1348,7 +1349,7 @@ bure بوري	Bure	بوري	ET	10.7000	37.0667	37	46000
 banka	Banka		IN	24.8809	86.9226	6	45977
 brighton	Brighton		US	42.3501	-71.1564	16	45977
 san benedetto del tronto	San Benedetto del Tronto		IT	42.9568	13.8768	62	45873
-burj al jadidah برج عرب جديده	Burj al 'Arab al Jadidah	برج العرب الجديدة	EG	30.8852	29.5772	13	45865
+burj jadidah برج عرب جديده	Burj al 'Arab al Jadidah	برج العرب الجديدة	EG	30.8852	29.5772	13	45865
 santa barbara	Santa Barbara		VE	7.8135	-71.1779	45	45808
 bugo	Bugo		PH	8.5083	124.7594	44	45787
 bauta	Bauta		CU	22.9821	-82.5476	68	45768
@@ -1412,7 +1413,7 @@ barajas de madrid	Barajas de Madrid		ES	40.4737	-3.5778	42	43423
 bozeman بوزيمان مونتانا	Bozeman	بوزيمان	US	45.6797	-111.0386	156	43405
 barwala	Barwala		IN	29.3675	75.9081	6	43384
 pedra branca	Pedra Branca		BR	-5.4542	-39.7172	58	43309
-al bukayriyah بكيريه	Al Bukayriyah	البُكَيرِيَّة	SA	26.1392	43.6578	31	43229
+bukayriyah بكيريه	Al Bukayriyah	البُكَيرِيَّة	SA	26.1392	43.6578	31	43229
 bellinzona بيلينتسونا	Bellinzona	بيلينتسونا	CH	46.1928	9.0170	205	43220
 bad kreuznach باد كرويتسناخ	Bad Kreuznach	باد كرويتسناخ	DE	49.8414	7.8671	41	43213
 west babylon وست ويست بابيلون	West Babylon	ويست بابيلون	US	40.7182	-73.3543	16	43213
@@ -1600,7 +1601,7 @@ ban sang	Ban Sang		TH	13.9955	101.2208	18	38245
 barrancas	Barrancas		CO	10.9567	-72.7946	21	38232
 bassano del grappa باسانو دل غرابا	Bassano del Grappa	باسانو دل غرابا	IT	45.7666	11.7274	62	38224
 buxtehude بوكستهوده	Buxtehude	بوكستهوده	DE	53.4699	9.6897	41	38192
-al birah بيره	Al Birah	البيرة	PS	31.9100	35.2165	199	38192
+birah بيره	Al Birah	البيرة	PS	31.9100	35.2165	199	38192
 rio brilhante	Rio Brilhante		BR	-21.8019	-54.5464	138	38186
 bheramara	Bheramara		BD	24.0245	88.9923	10	38159
 bradford	Bradford		CA	44.1168	-79.5663	48	38128
@@ -1610,10 +1611,10 @@ burhaniye	Burhaniye		TR	39.5004	26.9727	2	38083
 whitley bay	Whitley Bay		GB	55.0397	-1.4471	15	38055
 brookfield بروكفيلد	Brookfield	بروكفيلد	US	43.0606	-88.1065	53	38025
 dimitrovgrad bwlgarya بلغارستان	Dimitrovgrad		BG	42.0500	25.6000	121	38015
-al burj عزبه برج	`Izbat al Burj	عزبة البرج	EG	31.5084	31.8411	13	37953
+burj عزبه برج	`Izbat al Burj	عزبة البرج	EG	31.5084	31.8411	13	37953
 gharonda neemka bangar	Gharonda Neemka Bangar		IN	28.6164	77.2880	6	37876
 bron برون	Bron	برون	FR	45.7386	4.9130	69	37825
-al bayda بيضاء	Al Bayda	البيضاء	YE	13.9852	45.5727	77	37821
+bayda بيضاء	Al Bayda	البيضاء	YE	13.9852	45.5727	77	37821
 beckum مان	Beckum		DE	51.7557	8.0407	41	37814
 baniachang	Baniachang		BD	24.5186	91.3579	10	37807
 bilasipara	Bilasipara		IN	26.2328	90.2341	6	37739
@@ -1733,7 +1734,7 @@ bonn hardtberg	Bonn Hardtberg		DE	50.7040	7.0540	41	35000
 bukit kerinchi	Bukit Kerinchi		MY	3.1063	101.6676	101	35000
 padre bernardo	Padre Bernardo		BR	-15.1654	-48.2842	7	34967
 baiyang	Baiyang		CN	30.8164	108.6110	0	34962
-al burayj بريج	Al Burayj	البريج	PS	31.4394	34.4031	207	34951
+burayj بريج	Al Burayj	البريج	PS	31.4394	34.4031	207	34951
 bankstown	Bankstown		AU	-33.9167	151.0333	26	34933
 beverly hills بيفرلي هيلز	Beverly Hills	بيفرلي هيلز	US	34.0736	-118.4004	38	34869
 bernau bei berlin برنا	Bernau bei Berlin		DE	52.6798	13.5871	41	34866
@@ -1767,7 +1768,7 @@ afurada de baixo	Afurada de Baixo		PT	41.1439	-8.6464	190	34332
 bimbila	Bimbila		GH	8.8549	0.0592	56	34262
 beruwala	Beruwala		LK	6.4788	79.9828	167	34250
 blagoveshchensk بلاغوفيشتشينسك	Blagoveshchensk	بلاغوفيشتشينسك	RU	55.0352	55.9770	97	34238
-bayt al faqih بيت فقيه	Bayt al Faqih	بيت الفقيه	YE	14.5163	43.3245	77	34204
+bayt faqih بيت فقيه	Bayt al Faqih	بيت الفقيه	YE	14.5163	43.3245	77	34204
 butte مونتانا بوتي	Butte	بوتي	US	46.0038	-112.5347	156	34190
 benton بنتون	Benton	بنتون	US	34.5645	-92.5868	53	34177
 sao luis de montes belos	Sao Luis de Montes Belos		BR	-16.5250	-50.3722	7	34157
@@ -1827,7 +1828,7 @@ brugherio	Brugherio		IT	45.5530	9.2991	62	33061
 bhadasar	Bhadasar		IN	28.3146	74.2895	6	33006
 burglesum	Burglesum		DE	53.1653	8.6887	41	33000
 badr	Badr		EG	30.1360	31.7150	13	32940
-al basaliyah bahri	Al Basaliyah Bahri		EG	25.1500	32.7167	13	32920
+basaliyah bahri	Al Basaliyah Bahri		EG	25.1500	32.7167	13	32920
 buer	Buer		DE	51.5774	7.0518	41	32919
 busesa	Busesa		UG	0.6263	33.6003	86	32900
 bhokar	Bhokar		IN	19.2193	77.6696	6	32899
@@ -1860,7 +1861,7 @@ bangor بانجور	Bangor	بانجور	US	44.7988	-68.7726	16	32391
 biberach an der riss ان در	Biberach an der Riss		DE	48.0934	9.7905	41	32333
 boyolangu	Boyolangu		ID	-8.1181	111.8935	17	32287
 ban khlong bang phran	Ban Khlong Bang Phran		TH	13.6631	100.3878	18	32286
-bani suwayf al jadidah	Bani Suwayf al Jadidah		EG	29.0330	31.1141	13	32278
+bani suwayf jadidah	Bani Suwayf al Jadidah		EG	29.0330	31.1141	13	32278
 bogdanovich	Bogdanovich		RU	56.7767	62.0507	97	32270
 sao bento	Sao Bento		BR	-6.2833	-37.7500	58	32235
 kawasan penempatan ulu sungai benut	Kawasan Penempatan Ulu Sungai Benut		MY	1.7541	103.2798	101	32226
@@ -1906,7 +1907,7 @@ bektemir	Bektemir		UZ	41.2097	69.3342	74	31400
 rio bueno	Rio Bueno		CL	-40.3349	-72.9556	30	31366
 bussum بوسوم	Bussum	بوسوم	NL	52.2733	5.1611	142	31334
 bagre	Bagre		BR	-1.8997	-50.2082	96	31325
-al burayqah بريقه قصر مرسي	Al Burayqah	البريقة	LY	30.4062	19.5739	109	31300
+burayqah بريقه قصر مرسي	Al Burayqah	البريقة	LY	30.4062	19.5739	109	31300
 brentwood estates	Brentwood Estates		US	36.0251	-86.7792	53	31279
 baqa el gharbiya باقه غربيه	Baqa el Gharbiya	باقة الغربيه	IL	32.4206	35.0427	135	31275
 bandeirantes	Bandeirantes		BR	-23.1100	-50.3675	7	31273
@@ -2290,12 +2291,12 @@ herne bay	Herne Bay		GB	51.3730	1.1286	15	24875
 blasewitz	Blasewitz		DE	51.0530	13.7983	41	24863
 bangbontai	Bangbontai		TH	13.6472	100.3714	18	24860
 ghoti budrukh	Ghoti Budrukh		IN	19.7164	73.6282	6	24838
-ar ram wa dahiyat al barid رام وضاحيه بريد	Ar Ram wa Dahiyat al Barid	الرام وضاحية البريد	PS	31.8495	35.2342	199	24838
+ar ram wa dahiyat barid رام وضاحيه بريد	Ar Ram wa Dahiyat al Barid	الرام وضاحية البريد	PS	31.8495	35.2342	199	24838
 gimja bet maryam	Gimja Bet Maryam		ET	10.8500	36.8833	37	24800
 ginja bet	Ginja Bet		ET	10.8503	36.8928	37	24800
 brahmana periya agraharam	Brahmana Periya Agraharam		IN	11.3690	77.7063	6	24798
 buzovna بوزوونا	Buzovna	بوزوونا	AZ	40.5190	50.1144	61	24795
-rahad al bardi	Rahad al Bardi		SD	11.3000	23.8833	76	24768
+rahad bardi	Rahad al Bardi		SD	11.3000	23.8833	76	24768
 bang yi khan	Bang Yi Khan		TH	13.7633	100.4898	18	24745
 bintuni	Bintuni		ID	-2.1097	133.5246	206	24742
 bamusso	Bamusso		CM	4.4591	8.9027	105	24741
@@ -2379,6 +2380,7 @@ batang	Batang		CN	29.8354	106.2927	0	23851
 bloomington	Bloomington		US	34.0703	-117.3959	38	23851
 bainbridge island بينبريج ايلاند	Bainbridge Island	بينبريج آيلاند	US	47.6262	-122.5212	38	23840
 old bridge	Old Bridge		US	40.4148	-74.3654	16	23753
+barka	Al-Barka		PH	6.4862	122.1755	44	23736
 bezenchuk بيزينتشوك	Bezenchuk	بيزينتشوك	RU	52.9806	49.4320	119	23736
 boshkengash	Boshkengash		TJ	38.4661	68.8053	160	23696
 barstow بارستاو	Barstow	بارستاو	US	34.8986	-117.0228	38	23692
@@ -2398,7 +2400,7 @@ belleville	Belleville		CI	6.1802	-6.9053	25	23595
 belleville	Belleville		CI	6.8734	-6.8483	25	23595
 bogo	Bogo		PH	11.0517	124.0055	44	23562
 balik pulau	Balik Pulau		MY	5.3492	100.2394	101	23559
-al bayadiyah بياضيه	Al Bayadiyah	البياضية	EG	25.6648	32.6354	13	23550
+bayadiyah بياضيه	Al Bayadiyah	البياضية	EG	25.6648	32.6354	13	23550
 bambui	Bambui		BR	-20.0064	-45.9769	7	23546
 brandon براندون	Brandon	براندون	US	32.2732	-89.9859	53	23529
 los barrios لوس باريوس	Los Barrios	لوس باريوس	ES	36.1848	-5.4921	42	23513
@@ -2491,7 +2493,7 @@ bikram	Bikram		IN	25.4471	84.8626	6	22486
 belur	Belur		IN	13.1656	75.8652	6	22484
 bad mergentheim باد مرغنتهايم	Bad Mergentheim	باد مرغنتهايم	DE	49.4925	9.7736	41	22472
 buriti bravo	Buriti Bravo		BR	-5.8372	-43.8336	58	22455
-burj al برج عرب	Burj al 'Arab	برج العرب	EG	30.9032	29.5528	13	22444
+burj برج عرب	Burj al 'Arab	برج العرب	EG	30.9032	29.5528	13	22444
 bediala	Bediala		CI	7.1601	-6.3064	25	22419
 buedingen بودينغن	Buedingen	بودينغن	DE	50.2901	9.1114	41	22411
 bignay uno	Bignay Uno		PH	13.8644	121.4879	44	22401
@@ -2607,7 +2609,7 @@ devgadh bariya	Devgadh Bariya		IN	22.7052	73.9088	6	21030
 belas	Belas		PT	38.7767	-9.2635	190	21019
 bhanpura	Bhanpura		IN	24.5130	75.7469	6	21013
 bangkit	Bangkit		SG	1.3798	103.7725	27	21010
-al brouj	Al Brouj		MA	32.5047	-7.1924	40	21004
+brouj	Al Brouj		MA	32.5047	-7.1924	40	21004
 bagula	Bagula		IN	23.3366	88.6411	6	20999
 burunday	Burunday		KZ	43.3557	76.8548	75	20996
 bordon	Bordon		GB	51.1136	-0.8625	15	20978
@@ -3161,7 +3163,7 @@ balezino باليزينو	Balezino	باليزينو	RU	57.9787	53.0138	119	16618
 barona	Barona		IT	45.4371	9.1544	62	16616
 baliguda	Baliguda		IN	20.1997	83.9094	6	16611
 bothell west باتل وست	Bothell West	باتل وست	US	47.8053	-122.2406	38	16607
-al battaliyah بطاليه	Al Battaliyah	البطالية	SA	25.4333	49.6333	31	16606
+battaliyah بطاليه	Al Battaliyah	البطالية	SA	25.4333	49.6333	31	16606
 san juan bautista سان جوان باتستا خوان باوتيستا	San Juan Bautista	سان خوان باوتيستا	PY	-26.6703	-57.1407	98	16593
 bang ban	Bang Ban		TH	14.3740	100.4853	18	16588
 bergschenhoek	Bergschenhoek		NL	51.9900	4.4986	142	16579
@@ -3308,7 +3310,7 @@ berck-plage	Berck-Plage		FR	50.4070	1.5645	69	15675
 bagar	Bagar		IN	28.1878	75.5001	6	15670
 balneario gaivota	Balneario Gaivota		BR	-29.1567	-49.5794	7	15669
 ban kengkok	Ban Kengkok		LA	16.4437	105.1980	147	15658
-al bawiti باويطي بويطي	Al Bawiti	الباويطى	EG	28.3483	28.8694	13	15653
+bawiti باويطي بويطي	Al Bawiti	الباويطى	EG	28.3483	28.8694	13	15653
 bryn mawr-skyway	Bryn Mawr-Skyway		US	47.4943	-122.2409	38	15645
 bina	Bina		IN	26.0792	86.6326	6	15633
 badhoevedorp	Badhoevedorp		NL	52.3372	4.7852	142	15625
@@ -4376,7 +4378,7 @@ bolivar	Bolivar		US	37.6145	-93.4105	53	10714
 governador newton bello	Governador Newton Bello		BR	-3.4261	-45.6758	58	10713
 bastrop	Bastrop		US	32.7783	-91.9114	53	10713
 bataypora	Bataypora		BR	-22.2953	-53.2711	138	10712
-bayt al	Bayt al `Awabi		OM	23.3032	57.5246	152	10711
+bayt	Bayt al `Awabi		OM	23.3032	57.5246	152	10711
 bykovo	Bykovo		RU	55.6361	38.0803	9	10700
 baspiti	Baspiti		IN	26.0939	86.5289	6	10686
 baetovo	Baetovo		KG	41.2667	74.9570	139	10682
@@ -4574,7 +4576,7 @@ telaga batu	Telaga Batu		MY	5.4667	100.2333	101	10000
 bandar penawar	Bandar Penawar		MY	1.5513	104.2260	101	10000
 sangkhla buri	Sangkhla Buri		TH	15.1555	98.4536	18	10000
 ap binh chanh	Ap Binh Chanh		VN	10.5533	105.2581	4	10000
-al birk برك	Al Birk	البرك	SA	18.2100	41.5400	31	10000
+birk برك	Al Birk	البرك	SA	18.2100	41.5400	31	10000
 baraki	Baraki		JP	35.6980	139.9512	12	9991
 san buenaventura	San Buenaventura		MX	19.2671	-99.6862	8	9991
 brinkleys	Brinkleys		KY	19.3491	-81.2409	299	9987
@@ -4603,7 +4605,7 @@ lackland air force base	Lackland Air Force Base		US	29.3866	-98.6180	53	9918
 bidadi	Bidadi		IN	12.7993	77.3865	6	9917
 rose bay	Rose Bay		AU	-33.8688	151.2706	26	9915
 buga	Buga		NG	8.4834	7.3261	3	9913
-al barakat بركات	Al Barakat	البركات	LY	24.8940	10.1834	109	9908
+barakat بركات	Al Barakat	البركات	LY	24.8940	10.1834	109	9908
 busteni	Busteni		RO	45.4000	25.5333	81	9906
 briceni بريتشيني	Briceni	بريتشيني	MD	48.3630	27.0785	170	9900
 bloemendaal	Bloemendaal		NL	52.0288	4.6944	142	9900
@@ -4879,7 +4881,7 @@ blackstone	Blackstone		US	42.0179	-71.5412	16	9163
 bayt ula بيت اولا	Bayt Ula	بيت أولا	PS	31.5962	35.0296	199	9159
 bad laer	Bad Laer		DE	52.1000	8.0833	41	9151
 buenopolis	Buenopolis		BR	-17.8733	-44.1800	7	9150
-al bardiyah برديه	Al Bardiyah	البردية	LY	31.7560	25.0853	109	9149
+bardiyah برديه	Al Bardiyah	البردية	LY	31.7560	25.0853	109	9149
 bermejillo	Bermejillo		MX	25.8885	-103.6214	123	9149
 bokaa	Bokaa		BW	-24.4500	26.0167	229	9146
 belley بيلي	Belley	بيلي	FR	45.7592	5.6881	69	9145
@@ -4898,7 +4900,7 @@ san juan de betulia	San Juan de Betulia		CO	9.2735	-75.2410	21	9092
 praia bebe	Praia Bebe		AO	-12.4096	13.5035	51	9082
 galaxia bonito jalisco	Galaxia Bonito Jalisco		MX	20.5050	-103.2047	8	9082
 bewbush	Bewbush		GB	51.1033	-0.2231	15	9081
-souq al had bradya	Souq Al Had Bradya		MA	32.4493	-6.5366	40	9080
+souq had bradya	Souq Al Had Bradya		MA	32.4493	-6.5366	40	9080
 baldeogarh	Baldeogarh		IN	24.7562	79.0671	6	9079
 bennington ورمونت بينينغتون	Bennington	بينينغتون	US	42.8781	-73.1968	16	9074
 berkeley بيركلي	Berkeley	بيركلي	US	38.7545	-90.3312	53	9073
@@ -5102,7 +5104,7 @@ bandol	Bandol		FR	43.1425	5.7472	69	8546
 santa maria de belem	Santa Maria de Belem		PT	38.7000	-9.2000	190	8541
 belbeji	Belbeji		NE	14.6769	7.9828	107	8540
 bacobampo	Bacobampo		MX	26.9824	-109.6535	149	8539
-bayta al fawqa	Bayta al Fawqa		PS	32.1426	35.2877	199	8535
+bayta fawqa	Bayta al Fawqa		PS	32.1426	35.2877	199	8535
 buda-kashalyova	Buda-Kashalyova		BY	52.7172	30.5679	82	8534
 billy-montigny بيلي مونتيجني	Billy-Montigny	بيلي مونتيجني	FR	50.4171	2.9029	69	8533
 bajina basta بايينا باشتا	Bajina Basta	بايينا باشتا	RS	43.9708	19.5675	111	8533
@@ -6400,7 +6402,7 @@ balsthal	Balsthal		CH	47.3161	7.6932	205	5863
 brenna	Brenna		PL	49.7258	18.9025	84	5859
 bondantila	Bondantila		IN	12.9036	74.9253	6	5858
 broitzem	Broitzem		DE	52.2346	10.4772	41	5853
-bandar al-muktafi billah shah	Bandar Al-Muktafi Billah Shah		MY	4.6111	103.2092	101	5853
+bandar muktafi billah shah	Bandar Al-Muktafi Billah Shah		MY	4.6111	103.2092	101	5853
 bombarral	Bombarral		PT	39.2672	-9.1579	190	5852
 balabyne	Balabyne		UA	47.7369	35.2136	46	5850
 orange beach	Orange Beach		US	30.2944	-87.5736	53	5850
@@ -6629,7 +6631,7 @@ beratzhausen براتسهاوزن	Beratzhausen	براتسهاوزن	DE	49.0952	1
 baneasa	Baneasa		RO	44.0461	26.0642	81	5582
 little bay	Little Bay		SX	18.0264	-63.0646	337	5581
 bodo	Bodo		CI	5.9096	-4.6850	25	5579
-hayy al bunayyat حي بنيات	Hayy al Bunayyat	حي البنيات	JO	31.8960	35.8847	110	5579
+hayy bunayyat حي بنيات	Hayy al Bunayyat	حي البنيات	JO	31.8960	35.8847	110	5579
 boncelles	Boncelles		BE	50.5711	5.5362	131	5578
 belfeld	Belfeld		NL	51.3125	6.1153	142	5575
 barrosas	Barrosas		PT	41.3553	-8.2994	190	5573
@@ -6655,7 +6657,7 @@ bad schlema	Bad Schlema		DE	50.6026	12.6729	41	5540
 burdell	Burdell		AU	-19.2506	146.6988	50	5539
 begues	Begues		ES	41.3333	1.9333	42	5538
 borgo	Borgo		FR	42.5549	9.4264	69	5538
-qaryat al bayyadah بياضه قريه	Qaryat al Bayyadah	البياضة	LY	32.5650	21.2541	109	5538
+qaryat bayyadah بياضه قريه	Qaryat al Bayyadah	البياضة	LY	32.5650	21.2541	109	5538
 grissom air force base	Grissom Air Force Base		US	40.6575	-86.1475	141	5537
 heron bay	Heron Bay		CA	48.0219	-66.3960	269	5536
 bad birnbach باد	Bad Birnbach		DE	48.4449	13.0910	41	5533
@@ -8701,7 +8703,7 @@ bawison	Bawison		PH	5.9375	120.8745	44	3461
 bergtheim	Bergtheim		DE	49.9000	10.0667	41	3460
 besenyszog	Besenyszog		HU	47.3000	20.2667	83	3460
 bilca	Bilca		RO	47.9167	25.7500	81	3460
-scano al brembo	Scano al Brembo		IT	45.7186	9.6090	62	3458
+scano brembo	Scano al Brembo		IT	45.7186	9.6090	62	3458
 balerna	Balerna		CH	45.8464	9.0072	205	3456
 bridel	Bridel		LU	49.6558	6.0800	271	3456
 bangan-oda	Bangan-Oda		PH	16.1087	119.8307	44	3456
@@ -9857,7 +9859,7 @@ waedenswil bueelen	Waedenswil / Bueelen		CH	47.2340	8.6635	205	2710
 brixen im thale	Brixen im Thale		AT	47.4500	12.2500	85	2709
 burgsinn	Burgsinn		DE	50.1497	9.6512	41	2709
 bordo blanco	Bordo Blanco		MX	20.4962	-99.9283	8	2709
-badr al-janub بدر جنوب	Badr al-Janub	بدر الجنوب	SA	17.8853	43.7141	31	2709
+badr janub بدر جنوب	Badr al-Janub	بدر الجنوب	SA	17.8853	43.7141	31	2709
 el boxtha	El Boxtha		MX	20.2597	-98.9742	8	2708
 weedon bec	Weedon Bec		GB	52.2296	-1.0837	15	2706
 badian	Badian		PH	13.0317	123.3078	44	2706
@@ -10013,7 +10015,7 @@ sawyer air force base	K. I. Sawyer Air Force Base		US	46.3321	-87.3657	168	2624
 bosham	Bosham		GB	50.8309	-0.8538	15	2623
 buttstaedt	Buttstaedt		DE	51.1223	11.4172	41	2622
 biviers	Biviers		FR	45.2333	5.8000	69	2622
-san bartolomeo al mare	San Bartolomeo al Mare		IT	43.9231	8.1048	62	2622
+san bartolomeo mare	San Bartolomeo al Mare		IT	43.9231	8.1048	62	2622
 budureasa	Budureasa		RO	46.6740	22.5006	81	2622
 better waverly	Better Waverly		US	39.3244	-76.6052	16	2622
 bayou la batre بايو لا باتر	Bayou La Batre	بايو لا باتر	US	30.4035	-88.2485	53	2621
@@ -10367,7 +10369,7 @@ rio blanquito	Rio Blanquito		HN	15.7276	-87.9015	143	2458
 besalma	Besalma		MD	46.1691	28.6470	170	2458
 bautista	Bautista		PH	13.9944	121.2778	44	2458
 bangui	Bangui		PH	18.5376	120.7671	44	2458
-al badhan باذان	Al Badhan	الباذان	PS	32.2586	35.3325	199	2458
+badhan باذان	Al Badhan	الباذان	PS	32.2586	35.3325	199	2458
 galatii bistritei	Galatii Bistritei		RO	46.9833	24.4000	81	2458
 jaslovske bohunice	Jaslovske Bohunice		SK	48.4755	17.6474	200	2458
 big coppitt key	Big Coppitt Key		US	24.5965	-81.6601	16	2458
@@ -10531,7 +10533,7 @@ brownville بروانفيل	Brownville	بروانفيل	US	40.4007	-74.2952	16	2
 braunsbach	Braunsbach		DE	49.1992	9.7906	41	2382
 bath	Bath		JM	17.9482	-76.3492	136	2382
 biabas	Biabas		PH	9.8000	124.4667	44	2381
-al burj برج	Al Burj	البرج	PS	31.4361	34.9170	199	2381
+burj برج	Al Burj	البرج	PS	31.4361	34.9170	199	2381
 empire bay	Empire Bay		AU	-33.4939	151.3629	26	2380
 borchtlombeek	Borchtlombeek		BE	50.8479	4.1388	131	2380
 de bouwhof	De Bouwhof		NL	52.1855	5.9470	142	2380
@@ -11837,7 +11839,7 @@ bobivtsi	Bobivtsi		UA	48.2640	25.6899	46	1852
 amiaes de baixo	Amiaes de Baixo		PT	39.4430	-8.7336	190	1851
 south bloomfield ساوث بلومفيلد اوهايو سوت	South Bloomfield	ساوث بلومفيلد	US	39.7184	-82.9869	16	1851
 beizhai	Beizhai		CN	36.2197	120.5289	0	1850
-sala al barro	Sala al Barro		IT	45.8206	9.3622	62	1850
+sala barro	Sala al Barro		IT	45.8206	9.3622	62	1850
 bangor بانجور بانغور	Bangor	بانغور	US	42.3125	-86.1131	168	1850
 bazouges-la-perouse	Bazouges-la-Perouse		FR	48.4261	-1.5744	69	1849
 busselton city centre	Busselton city centre		AU	-33.6508	115.3493	59	1848
@@ -12479,7 +12481,7 @@ bloma	Bloma		CI	7.8064	-8.0591	25	1625
 policastro bussentino	Policastro Bussentino		IT	40.0751	15.5216	62	1625
 bray	Bray		ZA	-25.4614	23.6971	14	1625
 borotapia	Borotapia		CI	6.4970	-6.5461	25	1624
-baqat al hatab باقه حطب	Baqat al Hatab	باقة الحطب	PS	32.2043	35.1143	199	1624
+baqat hatab باقه حطب	Baqat al Hatab	باقة الحطب	PS	32.2043	35.1143	199	1624
 borgo podgora	Borgo Podgora		IT	41.5146	12.8538	62	1623
 bonarcado	Bonarcado		IT	40.0984	8.6553	62	1623
 biola بيولا	Biola	بيولا	US	36.8022	-120.0163	38	1623
@@ -13714,7 +13716,7 @@ benton بنتون	Benton	بنتون	US	35.1742	-84.6535	16	1292
 boston heights	Boston Heights		US	41.2648	-81.5132	16	1292
 brandesburton	Brandesburton		GB	53.9111	-0.3012	15	1291
 buenavista	Buenavista		MX	19.7996	-100.0415	8	1291
-bir al basha بير باشا	Bir al Basha	بير الباشا	PS	32.4202	35.2301	199	1291
+bir basha بير باشا	Bir al Basha	بير الباشا	PS	32.4202	35.2301	199	1291
 velyka buda	Velyka Buda		UA	48.1479	26.0973	46	1291
 fall branch فال برانش فل	Fall Branch	فال برانش	US	36.4182	-82.6238	16	1291
 bradley	Bradley		US	44.9209	-68.6281	16	1291
@@ -14442,7 +14444,7 @@ baia	Baia		IT	41.3037	14.2502	62	1145
 bugeac	Bugeac		MD	46.3655	28.6625	170	1145
 el barrido	El Barrido		MX	20.4503	-99.1908	8	1145
 barrio de san miguel	Barrio de San Miguel		MX	18.9314	-97.1250	8	1145
-al bayda عين بيضا	'Ayn al Bayda	عين البيضا	PS	32.3805	35.5084	199	1145
+bayda عين بيضا	'Ayn al Bayda	عين البيضا	PS	32.3805	35.5084	199	1145
 tomyna balka	Tomyna Balka		UA	46.6244	32.3078	46	1145
 benjamin	Benjamin		US	40.0983	-111.7313	156	1145
 brezina	Brezina		CZ	49.2816	16.7495	118	1144
@@ -14528,7 +14530,7 @@ berlyn	Berlyn		UA	50.1199	25.0761	46	1128
 blue ridge manor	Blue Ridge Manor		US	33.8601	-84.6002	16	1128
 bohi	Bohi		CI	7.9249	-2.8621	25	1127
 bazoges-en-pareds	Bazoges-en-Pareds		FR	46.6570	-0.9183	69	1127
-badia al pino	Badia al Pino		IT	43.4042	11.7723	62	1127
+badia pino	Badia al Pino		IT	43.4042	11.7723	62	1127
 general juan jose baz del	General Juan Jose Baz (San Jose del Corral)		MX	18.8217	-96.8181	8	1127
 boise city بويز سيتي	Boise City	بويز سيتي	US	36.7295	-102.5132	53	1127
 beaulieu-sur-layon	Beaulieu-sur-Layon		FR	47.3109	-0.5902	69	1126
@@ -15507,7 +15509,7 @@ boerrstadt	Boerrstadt		DE	49.5777	7.9425	41	964
 benquerencia de la serena	Benquerencia de la Serena		ES	38.7001	-5.4951	42	964
 la bastide-de-serou لا	La Bastide-de-Serou		FR	43.0123	1.4279	69	964
 beetley	Beetley		GB	52.7182	0.9245	15	964
-bayt ar rush al fawqa بيت روش فوقا	Bayt ar Rush al Fawqa	بيت الروش الفوقا	PS	31.4520	34.9265	199	964
+bayt ar rush fawqa بيت روش فوقا	Bayt ar Rush al Fawqa	بيت الروش الفوقا	PS	31.4520	34.9265	199	964
 balikhisar	Balikhisar		TR	40.1018	33.0026	2	964
 benton	Benton		US	42.5697	-90.3807	53	964
 homestead base	Homestead Base		US	25.4937	-80.3913	16	964
@@ -16301,7 +16303,7 @@ beckeln	Beckeln		DE	52.8621	8.5817	41	852
 bruailles	Bruailles		FR	46.5959	5.2355	69	852
 bellignies	Bellignies		FR	50.3267	3.7688	69	852
 bostaq بسطاق	Bostaq	بسطاق	IR	33.7531	58.5418	24	852
-bayt al fawqa بيت عور فوقا	Bayt 'Ur al Fawqa	بيت عور الفوقا	PS	31.8853	35.1153	199	852
+bayt fawqa بيت عور فوقا	Bayt 'Ur al Fawqa	بيت عور الفوقا	PS	31.8853	35.1153	199	852
 basalan	Basalan		TR	37.5247	28.4080	2	852
 bainbridge	Bainbridge		US	39.2276	-83.2705	16	852
 bear river city بيفر ريفر سيتي	Bear River City	بيفر ريفر سيتي	US	41.6146	-112.1266	156	852
@@ -17179,7 +17181,7 @@ batisandal	Batisandal		TR	36.5639	34.1842	2	744
 boca mismaloya	Boca Mismaloya		MX	20.5293	-105.2866	8	743
 bimbaletes atlas	Bimbaletes Atlas		MX	22.2453	-102.0354	8	743
 manzana sexta parte baja	Manzana Sexta Parte Baja		MX	19.5347	-99.5982	8	743
-badiw al بدو معرجات	Badiw al Mu'arrajat	بدو المعرجات	PS	31.9255	35.3183	199	743
+badiw بدو معرجات	Badiw al Mu'arrajat	بدو المعرجات	PS	31.9255	35.3183	199	743
 burnley	Burnley		AU	-37.8296	145.0173	28	742
 bieupleu	Bieupleu		CI	7.3853	-8.3668	25	742
 bohuslavice u zlina	Bohuslavice u Zlina		CZ	49.1658	17.6385	118	742
@@ -17776,7 +17778,7 @@ san benedetto ullano	San Benedetto Ullano		IT	39.4271	16.1238	62	684
 baranello	Baranello		IT	41.5272	14.5580	62	684
 bautista grande	Bautista Grande		MX	16.7975	-92.7285	8	684
 santa barbara	Santa Barbara		MX	21.4395	-102.1624	8	684
-al buwayrah بويره	Al Buwayrah	البويرة	PS	31.4879	35.1166	199	684
+buwayrah بويره	Al Buwayrah	البويرة	PS	31.4879	35.1166	199	684
 burunkoey	Burunkoey		TR	37.7028	27.5064	2	684
 bolagac	Bolagac		TR	37.5039	43.0532	2	684
 berkkoey	Berkkoey		TR	40.7032	31.6139	2	684
@@ -18734,7 +18736,7 @@ turago bordone	Turago Bordone		IT	45.2930	9.1682	62	598
 canada blanca	Canada Blanca		MX	18.9539	-96.8565	8	598
 nuevo brasil	Nuevo Brasil		MX	15.1976	-92.5335	8	598
 la bonita	La Bonita		PA	8.6190	-82.7639	208	598
-al buwayb بويب	Al Buwayb	البويب	PS	31.4640	35.1523	199	598
+buwayb بويب	Al Buwayb	البويب	PS	31.4640	35.1523	199	598
 bezirhane	Bezirhane		TR	39.4805	32.8513	2	598
 bukovets	Bukovets		UA	48.8614	22.9350	46	598
 barnum بارنوم	Barnum	بارنوم	US	46.5030	-92.6885	53	598
@@ -20139,7 +20141,7 @@ bland	Bland		US	37.1021	-81.1162	16	409
 beadnell	Beadnell		GB	55.5567	-1.6325	15	408
 bescheid	Bescheid		DE	49.7500	6.8833	41	407
 burfjord	Burfjord		NO	69.9380	22.0521	127	405
-olmo al brembo	Olmo al Brembo		IT	45.9701	9.6503	62	404
+olmo brembo	Olmo al Brembo		IT	45.9701	9.6503	62	404
 bohoyo	Bohoyo		ES	40.3158	-5.4429	42	402
 beteta	Beteta		ES	40.5719	-2.0759	42	402
 brienno	Brienno		IT	45.9117	9.1314	62	402
@@ -20747,7 +20749,7 @@ bagues	Bagues		ES	42.5493	-0.9458	42	42
 berceruelo	Berceruelo		ES	41.5803	-5.0327	42	41
 barcones	Barcones		ES	41.2915	-2.8163	42	41
 banuelos de bureba	Banuelos de Bureba		ES	42.5026	-3.2796	42	41
-bani al بني عوام	Bani al `Awwam	بني العوام	YE	15.5812	43.5873	77	41
+bani بني عوام	Bani al `Awwam	بني العوام	YE	15.5812	43.5873	77	41
 bea	Bea		ES	41.0363	-1.1473	42	39
 boqueron	Boqueron		PA	8.2435	-80.8584	208	38
 san cristobal de boedo	San Cristobal de Boedo		ES	42.5419	-4.3533	42	37
@@ -22886,7 +22888,7 @@ banjar badung	Banjar Badung		ID	-8.5816	115.1884	99	0
 bangunrejo	Bangunrejo		ID	-5.1076	105.0766	17	0
 babakanloa	Babakanloa		ID	-7.1968	107.8859	17	0
 barat	Barat		ID	-7.0442	113.5762	17	0
-al butayhah بطيحه عامريه محجار منجار	Al Butayhah	المحجار	IL	32.9087	35.6320	135	0
+butayhah بطيحه عامريه محجار منجار	Al Butayhah	المحجار	IL	32.9087	35.6320	135	0
 kirk braddan	Kirk Braddan		IM	54.1667	-4.5167	304	0
 bride	Bride		IM	54.3826	-4.3892	304	0
 ballasalla	Ballasalla		IM	54.0959	-4.6296	304	0
@@ -22900,11 +22902,11 @@ bazar-e rudbar رودبار بازار	Pa'in-e Bazar-e Rudbar	رودبار	IR	36
 bajestan بجستان	Bajestan	بجستان	IR	34.5164	58.1845	24	0
 badreh بدره	Badreh	بدره	IR	33.3057	47.0371	24	0
 shahrak-e bakharz باخرز	Shahrak-e Bakharz		IR	34.9920	60.3171	24	0
-umm al basatin ام بساتين	Umm al Basatin	أم البساتين	JO	31.8245	35.8779	110	0
+umm basatin ام بساتين	Umm al Basatin	أم البساتين	JO	31.8245	35.8779	110	0
 birayn بيرين	Birayn	بيرين	JO	32.0994	35.9578	110	0
-al basha عين باشا	`Ayn al Basha	عين الباشا	JO	32.0573	35.8311	110	0
+basha عين باشا	`Ayn al Basha	عين الباشا	JO	32.0573	35.8311	110	0
 manshiyat bani hasan منشيه بني حسن	Manshiyat Bani Hasan	منشية بني حسن	JO	32.3707	36.0793	110	0
-muthallath al bayt مثلث جامعه ال بيت	Muthallath Jami`at Al al Bayt	مثلث جامعة آل البيت	JO	32.3459	36.2335	110	0
+muthallath bayt مثلث جامعه ال بيت	Muthallath Jami`at Al al Bayt	مثلث جامعة آل البيت	JO	32.3459	36.2335	110	0
 bungo-ono	Bungo-ono		JP	32.9715	131.5283	12	0
 bungoma	Bungoma		KE	0.5833	34.5833	34	0
 bakai-ata	Bakai-Ata		KG	42.4930	71.9236	139	0
@@ -22960,7 +22962,7 @@ bouabout	Bouabout		MA	31.2655	-9.1786	40	0
 bigoudine	Bigoudine		MA	30.7238	-9.2110	40	0
 bouarouss	Bouarouss		MA	34.3600	-4.8100	40	0
 boukhalef	Boukhalef		MA	35.7328	-5.8995	40	0
-zawit al bour	Zawit Al Bour		MA	30.6748	-8.1742	40	0
+zawit bour	Zawit Al Bour		MA	30.6748	-8.1742	40	0
 baroueli	Baroueli		ML	13.0770	-6.8312	35	0
 buyant	Buyant		MN	48.5797	89.5475	296	0
 buyant	Buyant		MN	48.0667	91.8167	296	0
@@ -23199,10 +23201,10 @@ berezniki	Bol'shiye Berezniki		RU	54.1748	45.9670	9	0
 bolgatovo	Bolgatovo		RU	56.8031	28.9488	9	0
 berezovka	Berezovka		RU	57.6036	57.3164	97	0
 blyasino	Blyasino		RU	56.9457	28.3062	9	0
-burri al drayssah بري درايسه	Burri Al Drayssah	بري الدرايسة	SD	15.6037	32.5668	76	0
-burri al shreef بري شريف	Burri Al Shreef	بري الشريف	SD	15.6041	32.5813	76	0
-burri al lamab بري لاماب	Burri Al Lamab	بري اللاماب	SD	15.6012	32.5751	76	0
-burri al mahas بري محس	Burri Al Mahas	بري المحس	SD	15.6061	32.5597	76	0
+burri drayssah بري درايسه	Burri Al Drayssah	بري الدرايسة	SD	15.6037	32.5668	76	0
+burri shreef بري شريف	Burri Al Shreef	بري الشريف	SD	15.6041	32.5813	76	0
+burri lamab بري لاماب	Burri Al Lamab	بري اللاماب	SD	15.6012	32.5751	76	0
+burri mahas بري محس	Burri Al Mahas	بري المحس	SD	15.6061	32.5597	76	0
 bollmora	Bollmora		SE	59.2420	18.2276	94	0
 baligubadle	Baligubadle		SO	9.0000	44.0003	55	0
 as biyar سبع ابار بيار	As Sab` Biyar	السبع آبار	SY	33.7797	37.6836	71	0
@@ -23210,15 +23212,15 @@ bayt jinn مزرعه بيت جن	Mazra`at Bayt Jinn	مزرعة بيت جن	SY	33
 kafr batna كفر بطنا	Kafr Batna	كفر بطنا	SY	33.5117	36.3727	71	0
 jawbat burghal جوبه برغال	Jawbat Burghal	جوبة برغال	SY	35.4900	36.1747	71	0
 bulbul بلبل	Bulbul	بلبل	SY	36.7695	36.8197	71	0
-brummanat al mashayikh برمانه مشايخ	Brummanat al Mashayikh	برمانة المشايخ	SY	35.0188	36.1708	71	0
+brummanat mashayikh برمانه مشايخ	Brummanat al Mashayikh	برمانة المشايخ	SY	35.0188	36.1708	71	0
 bdama بداما	Bdama	بداما	SY	35.8115	36.1965	71	0
 barri ash sharqi بري شرقي	Barri ash Sharqi	برّي الشرقي	SY	34.9810	37.2010	71	0
 banan بنان	Banan	بنان	SY	35.9736	37.3023	71	0
-al bayda عين بيضا بيضه	`Ayn al Bayda	عين البيضا	SY	35.6560	35.8887	71	0
+bayda عين بيضا بيضه	`Ayn al Bayda	عين البيضا	SY	35.6560	35.8887	71	0
 ash shaykh badr شيخ بدر	Ash Shaykh Badr	الشيخ بدر	SY	34.9917	36.0835	71	0
-al busayrah بصيره	Al Busayrah	البصيرة	SY	35.1562	40.4272	71	0
-al bariqiyah بارقيه برقيه	Al Bariqiyah	برقية	SY	34.8292	36.2286	71	0
-al bahluliyah بهلوليه	Al Bahluliyah	البهلولية	SY	35.6368	35.9602	71	0
+busayrah بصيره	Al Busayrah	البصيرة	SY	35.1562	40.4272	71	0
+bariqiyah بارقيه برقيه	Al Bariqiyah	برقية	SY	34.8292	36.2286	71	0
+bahluliyah بهلوليه	Al Bahluliyah	البهلولية	SY	35.6368	35.9602	71	0
 nahiyat as biyar ناحيه سبع بيار	Nahiyat as Sab` Biyar	ناحية السبع بيار	SY	33.5323	38.0082	71	0
 bayt yashut بيت ياشوط	Bayt Yashut	بيت ياشوط	SY	35.3103	36.1152	71	0
 ban huai i huak	Ban Huai I Huak		TH	18.0786	98.0350	18	0
@@ -23448,13 +23450,13 @@ bayt بيت عذاقه	Bayt `Adhaqah	بيت عذاقة	YE	15.6158	43.7023	77	0
 bayhan بيحان	Bayhan	بيحان	YE	14.8007	45.7189	77	0
 bani hujjaj	Bani Hujjaj		YE	15.4168	43.3193	77	0
 bani bakr بني بكر	Bani Bakr	بني بكر	YE	13.9333	45.2667	77	0
-al bilad بلاد	Al Bilad	البلاد	YE	16.1381	49.2917	77	0
-al burayqah بريقه	Al Burayqah	البريقة	YE	12.7394	44.8842	77	0
-al batinah باطنه	Al Batinah	الباطنة	YE	15.4833	48.4333	77	0
+bilad بلاد	Al Bilad	البلاد	YE	16.1381	49.2917	77	0
+burayqah بريقه	Al Burayqah	البريقة	YE	12.7394	44.8842	77	0
+batinah باطنه	Al Batinah	الباطنة	YE	15.4833	48.4333	77	0
 markaz bilad at مركز بلاد طعام	Markaz Bilad at Ta`am	مركز بلاد الطعام	YE	14.8336	43.5364	77	0
 bayt marran	Bayt Marran		YE	15.6931	44.2053	77	0
 hisn bani حصن بني سعد	Hisn Bani Sa`d	حصن بني سعد	YE	16.2729	44.4773	77	0
-tawr al bahah طور باحه	Tawr al Bahah	طور الباحة	YE	13.1818	44.2997	77	0
+tawr bahah طور باحه	Tawr al Bahah	طور الباحة	YE	13.1818	44.2997	77	0
 bani an nahari بني نهاري	Bani an Nahari	بني النهاري	YE	15.6398	43.5563	77	0
 baqim as suq باقم سوق	Baqim as Suq	باقم السوق	YE	17.3971	43.4774	77	0
 bela-bela	Bela-Bela		ZA	-24.8850	28.2942	14	0

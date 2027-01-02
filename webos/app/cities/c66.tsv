@@ -56,7 +56,7 @@ joenkoeping يونشوبينغ	Joenkoeping	يونشوبينغ	SE	57.7814	14.1562
 universal city يونيفرسال سيتي	Universal City	يونيفرسال سيتي	US	34.1389	-118.3534	38	105000
 jena يينا	Jena	يينا	DE	50.9288	11.5899	41	104712
 jaffa يافا	Jaffa	يافا	IL	32.0504	34.7522	135	100000
-al-yarmuk مخيم يرموك	al-Yarmuk	مخيم اليرموك	SY	33.4699	36.3018	71	99999
+yarmuk مخيم يرموك	al-Yarmuk	مخيم اليرموك	SY	33.4699	36.3018	71	99999
 allen الن ين	Allen	ألين	US	33.1032	-96.6706	53	98143
 yasuj ياسوج يسج يسوج	Yasuj	ياسوج	IR	30.6682	51.5880	24	96786
 jaworzno يافورجنو	Jaworzno	يافورجنو	PL	50.2053	19.2750	84	96541
@@ -163,7 +163,7 @@ young يونج يونغ	Young	يونغ	UY	-32.6984	-57.6269	112	16756
 yanqul ينقل	Yanqul	ينقل	OM	23.5864	56.5397	152	16599
 seeheim-jugenheim سيهيم - يوجينهايم	Seeheim-Jugenheim	سيهيم - يوجينهايم	DE	49.7650	8.6519	41	16395
 yorkton يوركتن	Yorkton	يوركتن	CA	51.2167	-102.4677	226	16343
-al yamun يامون	Al Yamun	اليامون	PS	32.4856	35.2301	199	16164
+yamun يامون	Al Yamun	اليامون	PS	32.4856	35.2301	199	16164
 el escorial ال يسكوريال	El Escorial	إليسكوريال	ES	40.5825	-4.1285	42	15842
 west university place وست ويسانت يونيفرسيتي بلايس ويست	West University Place	ويست يونيفرسيتي بلايس	US	29.7180	-95.4338	53	15741
 aleksandrovsk يكساندروفيسك	Aleksandrovsk	أليكساندروفيسك	RU	59.1584	57.5705	97	15486
@@ -405,6 +405,6 @@ beijinglu يولي	Beijinglu		CN	43.8340	87.5742	36	0
 cabezon de liebana كابيزون دي يبانا	Cabezon de Liebana	كابيزون دي يبانا	ES	43.1344	-4.5763	42	0
 liendo ييندو	Liendo	ييندو	ES	43.4008	-3.3703	42	0
 aleksandrovac يكساندروفاتس	Aleksandrovac	أليكساندروفاتس	RS	43.4586	21.0525	111	0
-al تل كوجك صغير كوشك يعربيه	Al Ya`rubiyah	اليعربية	SY	36.8114	42.0621	71	0
+تل كوجك صغير كوشك يعربيه	Al Ya`rubiyah	اليعربية	SY	36.8114	42.0621	71	0
 bayt yashut بيت ياشوط	Bayt Yashut	بيت ياشوط	SY	35.3103	36.1152	71	0
 yufrus يفرس	Yufrus	يفرس	YE	13.4553	43.9470	77	0

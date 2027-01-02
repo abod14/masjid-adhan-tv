@@ -400,7 +400,7 @@ twin falls توين فولز	Twin Falls	توين فولز	US	42.5630	-114.4609	2
 chabahar بندر تشابهار بهار	Chabahar	تشابهار	IR	25.2919	60.6430	24	47287
 tsiroanomandidy تسيروانومانديدي	Tsiroanomandidy	تسيروانومانديدي	MG	-18.7697	46.0465	104	47087
 takashima تاكاشيما	Takashima	تاكاشيما	JP	35.4135	136.0161	12	46976
-at tall al kabir تل كبير	At Tall al Kabir	التل الكبير	EG	30.5432	31.7850	13	46962
+at tall kabir تل كبير	At Tall al Kabir	التل الكبير	EG	30.5432	31.7850	13	46962
 charleston تشارلستون	Charleston	تشارلستون	US	38.3498	-81.6326	16	46838
 chacabuco تشاكابوكو	Chacabuco	تشاكابوكو	AR	-34.6420	-60.4712	47	46440
 tindouf تندوف تيندوف	Tindouf	تندوف	DZ	27.6711	-8.1474	60	45610
@@ -592,7 +592,7 @@ tervuren ترووران	Tervuren	ترووران	BE	50.8237	4.5142	131	20623
 vranov nad toplou فرانوف ناد توبلوا ورانو	Vranov nad Toplou	فرانوف ناد توبلوا	SK	48.8884	21.6848	200	20595
 chernogolovka تشيرنوغولوفكا	Chernogolovka	تشيرنوغولوفكا	RU	56.0012	38.3649	9	20483
 tartar تارتار ترتر	Tartar	تارتار	AZ	40.3420	46.9316	61	20400
-timayy al imdid تمي امديد	Timayy al Imdid	تمي الإمديد	EG	30.9438	31.5293	13	20389
+timayy imdid تمي امديد	Timayy al Imdid	تمي الإمديد	EG	30.9438	31.5293	13	20389
 buinsk بوينسك تاتارستان	Buinsk	بوينسك	RU	54.9742	48.2909	9	20266
 anatuya انا تويا اناتويا	Anatuya	أناتويا	AR	-28.4602	-62.8335	70	20261
 tyrnyauz تيرنياوز	Tyrnyauz	تيرنياوز	RU	43.3828	42.9183	9	20104
@@ -1384,7 +1384,7 @@ villa tulumba فيلا تولومبا تولمبا	Villa Tulumba	فيلا تول
 jahadabad تلمبه جهاد اباد جهاداباد	Jahadabad	جهاد آباد	IR	28.8704	52.4773	24	1159
 timpson تيمسون	Timpson	تيمسون	US	31.9038	-94.3952	53	1149
 aletshausen تشاوسن	Aletshausen	التشاوسن	DE	48.1986	10.3888	41	1140
-tirabin al-sana ترابين	Tirabin al-Sana		IL	31.3448	34.7387	135	1139
+tirabin sana ترابين	Tirabin al-Sana		IL	31.3448	34.7387	135	1139
 twijzel تفايزل	Twijzel	تفايزل	NL	53.2315	6.0895	142	1135
 tamest تامست	Tamest	تامست	DZ	27.4259	-0.2434	60	1133
 talmage تالماج	Talmage	تالماج	US	39.1332	-123.1678	38	1130
@@ -1503,7 +1503,7 @@ triantafyllia تريانتافيليا سيرري	Triantafyllia	تريانتاف
 towqdar توقدار طوق وار طوقدار	Towqdar	طُوق وار	IR	36.7807	53.0307	24	697
 dry tavern تاورن	Dry Tavern		US	39.9392	-80.0123	16	697
 thurleigh تورلي	Thurleigh	تورلي	GB	52.2147	-0.4635	15	694
-al كعابنه تجمع بدوي	Al Ka'abinah (Tajammu' Badawi)	الكعابنه تجمع بدوي	PS	31.8072	35.3277	199	688
+كعابنه تجمع بدوي	Al Ka'abinah (Tajammu' Badawi)	الكعابنه تجمع بدوي	PS	31.8072	35.3277	199	688
 fratta todina فراتا تودينا	Fratta Todina	فراتا تودينا	IT	42.8568	12.3637	62	686
 taleh gerd تله جرد تهل سرد تهله	Taleh Gerd	تِهلَ سَرد	IR	36.4719	48.2326	24	685
 charleston تشارلستون	Charleston	تشارلستون	US	35.2873	-84.7583	16	676
@@ -1552,7 +1552,7 @@ trout lake تراوت لاك تروت	Trout Lake	تراوت لاك	US	45.9973	-1
 talabad تل اباد	Talabad	تل آباد	IR	35.1726	58.4247	24	556
 tezerj تذرج	Tezerj	تذرج	IR	29.3231	56.8645	24	553
 tonalea توناليا	Tonalea	توناليا	US	36.3225	-110.9635	156	549
-dayr al at tahta دير عسل تحتا	Dayr al 'Asal at Tahta	دير العسل التحتا	PS	31.4733	34.9446	199	547
+dayr at tahta دير عسل تحتا	Dayr al 'Asal at Tahta	دير العسل التحتا	PS	31.4733	34.9446	199	547
 taylor تايلور	Taylor	تايلور	US	33.1004	-93.4610	53	545
 guendogan تل باشر	Guendogan	تل باشر	TR	36.8767	37.5469	2	539
 tazeh kand-e khan kandi تازه كند خانكندي خان	Tazeh Kand-e Khan Kandi	تازة كند خانكندي	IR	37.1591	46.0723	24	538
@@ -1643,7 +1643,7 @@ at tinah عين تينه	`Ayn at Tinah	عين التينة	SY	35.5645	36.1010	71
 sabbah سبه عين تينه	Sabbah	عين التينة	SY	34.9029	36.2371	71	0
 at tibni تبني	At Tibni	التبني	SY	35.6117	39.8181	71	0
 at تمانعه	At Tamani`ah	تمانعة	SY	35.4585	36.7482	71	0
-al تل كوجك صغير كوشك يعربيه	Al Ya`rubiyah	اليعربية	SY	36.8114	42.0621	71	0
+تل كوجك صغير كوشك يعربيه	Al Ya`rubiyah	اليعربية	SY	36.8114	42.0621	71	0
 amir timur امير تيمور	Amir Timur	أمير تيمور	UZ	41.0194	68.9408	74	0
 ash shuqayrah تريس شقيره	Ash Shuqayrah	الشقيرة	YE	13.1345	43.7864	77	0
 tarim تريم	Tarim	تريم	YE	16.0569	48.9989	77	0

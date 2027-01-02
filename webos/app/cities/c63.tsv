@@ -121,7 +121,7 @@ nevinnomyssk نافينوميسك	Nevinnomyssk	نافينوميسك	RU	44.6333	4
 san nicolas de los arroyos nkwls lws arwyyws سان نيكولاس دي لوس ارويوس ده	San Nicolas de los Arroyos	سان نيكولاس دي لوس آرويوس	AR	-33.3342	-60.2108	47	134217
 narita ناريتا	Narita	ناريتا	JP	35.7833	140.3167	12	132906
 novomoskovsk نوفوموسكوفيك	Novomoskovsk	نوفوموسكوفيك	RU	54.0110	38.2908	9	130982
-al ajaylat عجيلات نقاط خمس	Al Ajaylat	النقاط الخمس	LY	32.7572	12.3763	109	130546
+ajaylat عجيلات نقاط خمس	Al Ajaylat	النقاط الخمس	LY	32.7572	12.3763	109	130546
 nablus نابلس نابلوس	Nablus	نابلس	PS	32.2211	35.2544	199	130326
 new haven نيو هيفن	New Haven	نيو هيفن	US	41.3081	-72.9282	16	130322
 nankana sahib نانكانا صاحب	Nankana Sahib	نانكانا صاحب	PK	31.4501	73.7065	5	130041
@@ -157,13 +157,13 @@ piatra neamt بياترا نيامتس	Piatra Neamt	بياترا نيامتس	RO
 nakhon si thammarat نخون سي تمارت	Nakhon Si Thammarat	نخون سي تمارت	TH	8.4333	99.9667	18	102152
 dartmouth دارتموث نوا	Dartmouth	دارتموث	CA	44.6713	-63.5772	196	101343
 new bedford بدفورد نيو	New Bedford	نيو بدفورد	US	41.6353	-70.9270	16	101079
-nahiyat al iskandariyah اسكندريه ناحيه	Nahiyat al Iskandariyah	ناحية الإسكندرية	IQ	32.8873	44.3462	23	100600
+nahiyat iskandariyah اسكندريه ناحيه	Nahiyat al Iskandariyah	ناحية الإسكندرية	IQ	32.8873	44.3462	23	100600
 niagara falls نياجارا فولز فالز	Niagara Falls	نياجارا فولز	CA	43.1001	-79.0663	48	99818
 naxcivan ناختشيفان نخجوان	Naxcivan	ناختشيفان	AZ	39.2089	45.4122	61	97200
 sparks نوادا سباركس	Sparks	سباركس	US	39.5349	-119.7527	38	96094
 novopolotsk نوفوبولوتسك	Novopolotsk	نوفوبولوتسك	BY	55.5262	28.5931	82	95370
 norrkoeping نورشوبينغ	Norrkoeping	نورشوبينغ	SE	58.5942	16.1826	94	93765
-al-qasim قاسم ناحيه	Al-Qasim	القاسم	IQ	32.2980	44.6828	23	93546
+qasim قاسم ناحيه	Al-Qasim	القاسم	IQ	32.2980	44.6828	23	93546
 noumea نومئا نوميا	Noumea	نوميا	NC	-22.2741	166.4488	265	93060
 njombe نجومبه نجومبي	Njombe	نجومبي	TZ	-9.3492	34.7717	29	92537
 nisshin نيشين	Nisshin	نيشين	JP	35.1368	137.0524	12	91795
@@ -328,7 +328,7 @@ pahrump باهرومب نوادا	Pahrump	باهرومب	US	36.2083	-115.9839	38
 novokubansk نوفوكيوبانسك	Novokubansk	نوفوكيوبانسك	RU	45.1133	41.0365	9	36401
 nilanga نلنجا نلنغا	Nilanga	نلنغا	IN	18.1167	76.7528	6	36172
 an nusayrat نصيرات	An Nusayrat	النصيرات	PS	31.4486	34.3925	207	36123
-saddat al hindiyah سده هنديه ناحيه	Saddat al Hindiyah	ناحية سدة الهندية	IQ	32.7156	44.2786	23	35720
+saddat hindiyah سده هنديه ناحيه	Saddat al Hindiyah	ناحية سدة الهندية	IQ	32.7156	44.2786	23	35720
 notse نوتسي	Notse	نوتسي	TG	6.9500	1.1667	67	35039
 namerikawa ناميريكاوا	Namerikawa	ناميريكاوا	JP	36.7597	137.3622	12	34638
 nakhon phanom ناخون فانوم	Nakhon Phanom	ناخون فانوم	TH	17.4108	104.7786	18	34595
@@ -564,7 +564,7 @@ julfa جلفا نخجوان	Julfa	جلفا	AZ	38.9540	45.6296	61	13700
 fort campbell north فورت كامبل نورث نورت	Fort Campbell North	فورت كامبل نورث	US	36.6543	-87.4606	53	13685
 namin نمين	Namin	نمين	IR	38.4269	48.4839	24	13659
 alexandria دو نورت	Alexandria		BR	-6.4125	-38.0158	58	13640
-nadd al humr ند حمر	Nadd al Humr	ند الحمر	AE	25.2013	55.3839	39	13589
+nadd humr ند حمر	Nadd al Humr	ند الحمر	AE	25.2013	55.3839	39	13589
 nova odesa نووا اودسا	Nova Odesa	نووا اودسا	UA	47.3127	31.7697	46	13547
 north mankato نورث مانكاتو	North Mankato	نورث مانكاتو	US	44.1733	-94.0339	53	13529
 naranja نارانجا	Naranja	نارانجا	US	25.5182	-80.4228	16	13509
@@ -1212,7 +1212,7 @@ genoa نوادا	Genoa		US	39.0044	-119.8471	38	939
 now kand نو كند	Now Kand	نو كند	IR	35.9057	50.6608	24	935
 nah neh karan ننه كران نه	Nah Neh Karan	نه نه كران	IR	38.3711	48.5221	24	935
 nahalal نحلل نهلال	Nahalal	نهلال	IL	32.6903	35.1964	135	930
-an nazlah al gharbiyah نزله غربيه	An Nazlah al Gharbiyah	النزلة الغربية	PS	32.4027	35.0846	199	929
+an nazlah gharbiyah نزله غربيه	An Nazlah al Gharbiyah	النزلة الغربية	PS	32.4027	35.0846	199	929
 northwood نورثوود	Northwood	نورثوود	US	47.7341	-97.5667	53	927
 narman نرمان	Narman	نرمان	IR	27.5024	53.0114	24	926
 landrethun-le-nord لاندريثون لي نورد	Landrethun-le-Nord	لاندريثون لي نورد	FR	50.8472	1.7837	69	922
@@ -1382,11 +1382,11 @@ nilphamari نيلفاماري فاماري	Nilphamari	نيلفاماري	BD	25.9
 niya نييا	Niya	نىيا	CN	37.0654	82.6804	36	0
 nilka نيلقا	Nilka	نىلقا	CN	43.7889	82.4960	36	0
 navarredonda de gredos ناباردندا د نافاريدوندا دي غريدوس	Navarredonda de Gredos	نافاريدوندا دي غريدوس	ES	40.3614	-5.1327	42	0
-al عباسي ناحيه	Al `Abbasi	العباسي	IQ	35.2752	43.5959	23	0
+عباسي ناحيه	Al `Abbasi	العباسي	IQ	35.2752	43.5959	23	0
 hiran مركز ناحيه خوشان هيران	Hiran	مركز ناحية خوشان	IQ	36.2763	44.4943	23	0
 ar riyad رياض ناحيه	Ar Riyad	الرياض	IQ	35.2696	43.9107	23	0
-al qayyarah قياره ناحيه	Al Qayyarah	ناحية القيارة	IQ	35.7993	43.2945	23	0
-al عوجه ناحيه	Al 'Awjah	العوجة	IQ	34.5333	43.7333	23	0
+qayyarah قياره ناحيه	Al Qayyarah	ناحية القيارة	IQ	35.7993	43.2945	23	0
+عوجه ناحيه	Al 'Awjah	العوجة	IQ	34.5333	43.7333	23	0
 nahiyat hiran ناحيه هيران	Nahiyat Hiran	ناحية هيران	IQ	36.2790	44.4881	23	0
 nahiyat bahar ناحيه بحار	Nahiyat Bahar	ناحية بحار	IQ	30.1765	48.3978	23	0
 nahiyat ناحيه عتبه	Nahiyat `Atbah	ناحية عتبة	IQ	30.4812	48.0142	23	0
@@ -1403,13 +1403,13 @@ an nashabiyah نشابيه	An Nashabiyah	النشابية	SY	33.5105	36.4857	71	
 an nasirah خريبه ناصره	An Nasirah	خريبة	SY	34.7877	36.2856	71	0
 an nasr عين دات ظاطا نسر	`Ayn an Nasr	عين النسر	SY	34.8411	36.9284	71	0
 nahiyat as biyar ناحيه سبع بيار	Nahiyat as Sab` Biyar	ناحية السبع بيار	SY	33.5323	38.0082	71	0
-najd al نجد جماعي	Najd al Jama`i	نجد الجماعي	YE	13.9158	44.3245	77	0
+najd نجد جماعي	Najd al Jama`i	نجد الجماعي	YE	13.9158	44.3245	77	0
 an nazir نظير	An Nazir	النظير	YE	16.9092	43.2623	77	0
 nisab نصاب	Nisab	نصاب	YE	14.5074	46.4935	77	0
 dhi ذي ناعم	Dhi Na`im	ذي ناعم	YE	14.1057	45.4481	77	0
 dar an nasir دار ناصر نصر	Dar an Nasir	دار النصر	YE	13.5571	44.0152	77	0
 an nadirah نادره	An Nadirah	النادرة	YE	14.0963	44.4756	77	0
 an nasirah ناصره	An Nasirah	الناصرة	YE	15.7728	43.8090	77	0
-al nashmah نجد نشمه	Al Nashmah	نجد النشمة	YE	13.3903	43.9683	77	0
+nashmah نجد نشمه	Al Nashmah	نجد النشمة	YE	13.3903	43.9683	77	0
 bani an nahari بني نهاري	Bani an Nahari	بني النهاري	YE	15.6398	43.5563	77	0
 an najd نجد	An Najd	النجد	YE	14.4215	45.2960	77	0

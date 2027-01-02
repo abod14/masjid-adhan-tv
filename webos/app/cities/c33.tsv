@@ -197,7 +197,7 @@ wadgaon kolhati	Wadgaon Kolhati		IN	19.8431	75.2360	6	65620
 wufeng	Wufeng		TW	24.0637	120.6980	19	65567
 west lynchburg	West Lynchburg		US	37.4032	-79.1781	16	65517
 wrzeszcz	Wrzeszcz		PL	54.3765	18.6075	84	65000
-sumusta al waqf سمسطا وقف	Sumusta al Waqf	سمسطا الوقف	EG	28.9210	30.8537	13	64965
+sumusta waqf سمسطا وقف	Sumusta al Waqf	سمسطا الوقف	EG	28.9210	30.8537	13	64965
 weimar فايمر وائمر	Weimar	فايمر	DE	50.9803	11.3290	41	64727
 west bloomfield township بلده ويست بلومفيلد بلوم	West Bloomfield Township	بلدة ويست بلومفيلد	US	42.5689	-83.3836	168	64690
 waterlooville	Waterlooville		GB	50.8807	-1.0304	15	64350
@@ -219,14 +219,14 @@ wuzhen	Wuzhen		CN	30.7454	120.4851	0	60000
 wenshang	Wenshang		CN	35.7275	116.4961	0	59455
 wendo	Wendo		ET	6.6000	38.4167	37	59300
 wanchaq	Wanchaq		PE	-13.5249	-71.9653	20	59134
-al warqaa ورقاء	Al Warqaa	الورقاء	AE	25.1927	55.4201	39	59111
+warqaa ورقاء	Al Warqaa	الورقاء	AE	25.1927	55.4201	39	59111
 wani	Wani		IN	20.0551	78.9531	6	58840
 wallasey	Wallasey		GB	53.4232	-3.0650	15	58794
 woodland ووودلاند	Woodland	ووودلاند	US	38.6785	-121.7733	38	58567
 white plains وايت بلينس	White Plains	وايت بلينس	US	41.0340	-73.7629	16	58459
 weleri	Weleri		ID	-6.9713	110.0666	17	58448
 wayne	Wayne		US	40.9254	-74.2765	16	57915
-al wasitah	Al Wasitah		EG	29.3378	31.2056	13	57870
+wasitah	Al Wasitah		EG	29.3378	31.2056	13	57870
 villa hayes wyla فيلا هايز	Villa Hayes	فيلا هايز	PY	-25.0930	-57.5273	98	57217
 south whittier	South Whittier		US	33.9502	-118.0392	38	57156
 wenxing	Wenxing		CN	28.6821	112.8786	0	57117
@@ -277,7 +277,7 @@ wodzislaw slaski	Wodzislaw Slaski		PL	50.0038	18.4720	84	49521
 wolmaransstad	Wolmaransstad		ZA	-27.1974	25.9831	14	49366
 whanganui وانجانوي	Whanganui	وانجانوي	NZ	-39.9333	175.0500	91	49200
 weert	Weert		NL	51.2517	5.7069	142	48662
-al wusta بدائع وسطي	Al Bada'i' al Wusta	البَدائع الوُسطى	SA	25.9855	43.7366	31	48474
+wusta بدائع وسطي	Al Bada'i' al Wusta	البَدائع الوُسطى	SA	25.9855	43.7366	31	48474
 woerden	Woerden		NL	52.0850	4.8833	142	48431
 wheaton ويتون	Wheaton	ويتون	US	39.0398	-77.0553	16	48284
 wakasugi	Wakasugi		JP	33.6094	130.5263	12	48190
@@ -408,7 +408,7 @@ mount waverley	Mount Waverley		AU	-37.8771	145.1294	28	35340
 waris aliganj	Waris Aliganj		IN	25.0172	85.6405	6	35243
 wedel فيدل ودل	Wedel	فيدل	DE	53.5837	9.6983	41	34912
 winter springs	Winter Springs		US	28.6989	-81.3081	16	34789
-al waqf وقف	Al Waqf	الوقف	EG	26.0866	32.4226	13	34723
+waqf وقف	Al Waqf	الوقف	EG	26.0866	32.4226	13	34723
 west little river وست	West Little River		US	25.8570	-80.2370	16	34699
 wujia	Wujia		CN	29.6348	105.3911	0	34549
 wuying	Wuying		CN	35.0149	105.8988	0	34509
@@ -540,12 +540,12 @@ weidian	Weidian		CN	35.1024	105.5656	0	26896
 watertown واتيرتاون	Watertown	واتيرتاون	US	43.9748	-75.9108	16	26780
 wooster ووستير	Wooster	ووستير	US	40.8052	-81.9365	16	26749
 wethersfield	Wethersfield		US	41.7143	-72.6526	16	26668
-al wajh وجه	Al Wajh	الوجه	SA	26.2309	36.4649	31	26636
+wajh وجه	Al Wajh	الوجه	SA	26.2309	36.4649	31	26636
 west linn وست ويست لين	West Linn	ويست لين	US	45.3657	-122.6123	38	26593
 weiterstadt فايترشتات	Weiterstadt	فايترشتات	DE	49.9039	8.5887	41	26583
 waka	Waka		ET	7.0667	37.1667	37	26500
 wyszkow	Wyszkow		PL	52.5928	21.4584	84	26500
-al wakrah وكره	Al Wakrah	الوكرة	QA	25.1715	51.6034	217	26436
+wakrah وكره	Al Wakrah	الوكرة	QA	25.1715	51.6034	217	26436
 westport	Westport		US	41.1415	-73.3579	16	26391
 wiehl فيهل	Wiehl	فيهل	DE	50.9495	7.5506	41	26291
 wasco واسكو	Wasco	واسكو	US	35.5941	-119.3410	38	26279
@@ -586,7 +586,7 @@ westmont وست مونت	Westmont	وست مونت	US	41.7959	-87.9756	53	24941
 wakefield	Wakefield		US	42.5065	-71.0728	16	24932
 whitehall township وايتهول	Whitehall Township	وايتهول	US	40.6668	-75.4999	16	24896
 wertheim فرتهايم ام ماين	Wertheim	فرتهايم آم ماين	DE	49.7590	9.5085	41	24869
-ar ram wa dahiyat al barid رام وضاحيه بريد	Ar Ram wa Dahiyat al Barid	الرام وضاحية البريد	PS	31.8495	35.2342	199	24838
+ar ram wa dahiyat barid رام وضاحيه بريد	Ar Ram wa Dahiyat al Barid	الرام وضاحية البريد	PS	31.8495	35.2342	199	24838
 wetzikon ويتزيكون	Wetzikon	ويتزيكون	CH	47.3264	8.7978	205	24764
 west end	West End		CA	47.5345	-52.7661	258	24755
 wittenau	Wittenau		DE	52.5932	13.3213	41	24726
@@ -663,7 +663,7 @@ ath thumamah sittah wa ثمامه ٤٦	Ath Thumamah Sittah wa Arba'un		QA	25.234
 wanshun	Wanshun		CN	30.0401	106.9716	0	22256
 weligama	Weligama		LK	5.9750	80.4297	167	22179
 willowridge-martingrove-richview	Willowridge-Martingrove-Richview		CA	43.6836	-79.5542	48	22156
-al wasl وصل	Al Wasl	الوصل	AE	25.1988	55.2557	39	22153
+wasl وصل	Al Wasl	الوصل	AE	25.1988	55.2557	39	22153
 wangyin	Wangyin		CN	34.8339	105.7617	0	22131
 watertown	Watertown		US	44.8994	-97.1151	53	22073
 dutsen wai	Dutsen Wai		NG	10.8501	8.1990	3	22062
@@ -685,7 +685,7 @@ lusaka west	Lusaka West		ZM	-15.3186	28.1103	65	21655
 wrzeszcz dolny	Wrzeszcz Dolny		PL	54.3847	18.6127	84	21648
 hadley wood	Hadley Wood		GB	51.6667	-0.1698	15	21639
 wielun	Wielun		PL	51.2210	18.5696	84	21624
-al waheda	Al Waheda		AE	25.2917	55.3382	39	21608
+waheda	Al Waheda		AE	25.2917	55.3382	39	21608
 westford	Westford		US	42.5793	-71.4378	16	21587
 wexford	Wexford		IE	52.3342	-6.4575	130	21524
 wilnsdorf	Wilnsdorf		DE	50.8167	8.1000	41	21505
@@ -1076,7 +1076,7 @@ worthi	Worthi		IN	21.2401	79.6442	6	13058
 walsh acres-lakeridge-garden ridge	Walsh Acres-Lakeridge-Garden Ridge		CA	50.4970	-104.6566	226	13055
 wehr	Wehr		DE	47.6298	7.9042	41	13037
 north walsham نورث والشام	North Walsham	نورث والشام	GB	52.8212	1.3875	15	13007
-wadi al-joz وادي جوز	Wadi al-Joz	وادي الجوز	PS	31.7899	35.2366	199	13000
+wadi joz وادي جوز	Wadi al-Joz	وادي الجوز	PS	31.7899	35.2366	199	13000
 woodward وودوارد	Woodward	وودوارد	US	36.4337	-99.3904	53	12993
 na wa	Na Wa		TH	17.4897	104.1006	18	12989
 wanderley	Wanderley		BR	-12.1200	-43.8875	52	12968
@@ -1313,7 +1313,7 @@ waverly ويفرلي	Waverly	ويفرلي	US	42.7258	-92.4755	53	10066
 werneck	Werneck		DE	49.9820	10.0988	41	10051
 weil im schonbuch	Weil im Schonbuch		DE	48.6227	9.0635	41	10037
 woodbury	Woodbury		US	39.8382	-75.1527	16	10020
-al wafrah وفره	Al Wafrah	اَلْوَفْرَة	KW	28.6392	47.9306	169	10017
+wafrah وفره	Al Wafrah	اَلْوَفْرَة	KW	28.6392	47.9306	169	10017
 waggaman	Waggaman		US	29.9185	-90.2109	53	10015
 wielki kack	Wielki Kack		PL	54.4675	18.4881	84	10012
 waltham cross والتهام	Waltham Cross		GB	51.6860	-0.0357	15	10000
@@ -2053,7 +2053,7 @@ villa huidobro wyla فيلا هويدوبرو	Villa Huidobro	فيلا هويدو
 waverley heights	Waverley Heights		CA	49.8082	-97.1676	154	5150
 wildwood	Wildwood		US	38.9918	-74.8149	16	5149
 woongarrah	Woongarrah		AU	-33.2413	151.4756	26	5147
-al wukayr وكير	Al Wukayr	اَلْوُكَيْر	QA	25.1511	51.5372	217	5146
+wukayr وكير	Al Wukayr	اَلْوُكَيْر	QA	25.1511	51.5372	217	5146
 weitnau	Weitnau		DE	47.6417	10.1273	41	5143
 whaley bridge	Whaley Bridge		GB	53.3303	-1.9826	15	5140
 white hill	White Hill		BB	13.2137	-59.5811	263	5139
@@ -3046,7 +3046,7 @@ wrightsville beach	Wrightsville Beach		US	34.2085	-77.7964	16	2564
 winters وينترز	Winters	وينترز	US	31.9565	-99.9623	53	2563
 wiesent	Wiesent		DE	49.0167	12.3833	41	2561
 weiden am see	Weiden am See		AT	47.9253	16.8690	85	2560
-masakin shirkat abu al wafa lil muqawalat wa istithmar مساكن شركه ابو وفا للمقاولات و استثمار عقاري	Masakin Shirkat Abu al Wafa lil Muqawalat wa al Istithmar al 'Aqari	مساكن شركة ابو الوفا للمقاولات و الإستثمار العقاري	EG	30.0325	31.2963	13	2560
+masakin shirkat abu wafa lil muqawalat wa istithmar مساكن شركه ابو وفا للمقاولات و استثمار عقاري	Masakin Shirkat Abu al Wafa lil Muqawalat wa al Istithmar al 'Aqari	مساكن شركة ابو الوفا للمقاولات و الإستثمار العقاري	EG	30.0325	31.2963	13	2560
 waedenswil dorf	Waedenswil / Dorf (Waedenswil)		CH	47.2292	8.6722	205	2556
 weed ويد	Weed	ويد	US	41.4226	-122.3861	38	2556
 whiteman air force base	Whiteman Air Force Base		US	38.7302	-93.5589	53	2556
@@ -3070,7 +3070,7 @@ westphal	Westphal		CA	44.6855	-63.5414	196	2533
 waramanga	Waramanga		AU	-35.3530	149.0621	26	2530
 westcott	Westcott		GB	51.2244	-0.3720	15	2528
 borek wielkopolski	Borek Wielkopolski		PL	51.9167	17.2413	84	2527
-all saints al w ال و	All Saints		AG	17.0667	-61.7930	282	2526
+all saints w ال و	All Saints		AG	17.0667	-61.7930	282	2526
 wellford ويلفورد	Wellford	ويلفورد	US	34.9509	-82.1059	16	2526
 west-terschelling	West-Terschelling		NL	53.3591	5.2148	142	2525
 waller والر	Waller	والر	US	30.0566	-95.9269	53	2522
@@ -3450,7 +3450,7 @@ wanduruppa	Wanduruppa		LK	6.1105	81.0189	167	2006
 whitesburg ويتسبورغ	Whitesburg	ويتسبورغ	US	37.1184	-82.8268	16	2006
 no ward	No (1) Ward		MM	18.4672	94.3612	32	2004
 wirsberg	Wirsberg		DE	50.1057	11.6052	41	2003
-al wiqan	Al Wiqan		AE	23.7536	55.3274	39	2000
+wiqan	Al Wiqan		AE	23.7536	55.3274	39	2000
 wakefield	Wakefield		CA	45.6668	-75.8327	48	2000
 puerto williams بويرتو ويليامز	Puerto Williams	بويرتو ويليامز	CL	-54.9335	-67.6096	256	2000
 walsden	Walsden		GB	53.6936	-2.1000	15	2000
@@ -4560,7 +4560,7 @@ wemb	Wemb		DE	51.5865	6.1764	41	1000
 winteringham	Winteringham		GB	53.6873	-0.5918	15	1000
 warmley	Warmley		GB	51.4600	-2.4781	15	1000
 wela	Wela		KM	-11.6536	43.2806	272	1000
-al wadan	Al Wadan		OM	23.6237	55.5635	39	1000
+wadan	Al Wadan		OM	23.6237	55.5635	39	1000
 dajjal wala	Dajjal wala		PK	30.7787	70.8854	5	1000
 wilga	Wilga		PL	51.8521	21.3775	84	1000
 wilkowo	Wilkowo		PL	52.2546	15.4675	84	1000
@@ -6838,10 +6838,10 @@ sabon wuse	Sabon Wuse		NG	9.3342	7.2611	3	0
 wiwili de jinotega	Wiwili de Jinotega		NI	13.6149	-85.8168	134	0
 wyszki	Wyszki		PL	52.8413	22.9812	84	0
 wadi razan وادي رزان	Wadi Razan	وادي رزان	SA	17.4724	42.8407	31	0
-wadi al وادي عيون	Wadi al `Uyun	وادي العيون	SY	35.0012	36.1868	71	0
+wadi وادي عيون	Wadi al `Uyun	وادي العيون	SY	35.0012	36.1868	71	0
 hammam wasil حمام واصل	Hammam Wasil	حمام واصل	SY	35.0744	36.0868	71	0
-al hulw wardiyah بئر حلو ورديه بير	Bi'r al Hulw al Wardiyah	بئر الحلو الوردية	SY	36.6969	41.0353	71	0
-al ward عسال ورد	`Assal al Ward	عسال الورد	SY	33.8645	36.4139	71	0
+hulw wardiyah بئر حلو ورديه بير	Bi'r al Hulw al Wardiyah	بئر الحلو الوردية	SY	36.6969	41.0353	71	0
+ward عسال ورد	`Assal al Ward	عسال الورد	SY	33.8645	36.4139	71	0
 wiang pa pao	Wiang Pa Pao		TH	19.3478	99.5072	18	0
 wiang haeng	Wiang Haeng		TH	19.5570	98.6425	18	0
 wiang chai	Wiang Chai		TH	19.8836	99.9331	18	0

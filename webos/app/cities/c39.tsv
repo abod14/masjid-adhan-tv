@@ -83,7 +83,7 @@ acapulco de juarez اكابولكو	Acapulco de Juarez	أكابولكو	MX	16.84
 portland اوريغون	Portland		US	45.5234	-122.6762	38	652503
 izhevsk ايجيفسك	Izhevsk	إيجيفسك	RU	56.8522	53.1986	119	648213
 osogbo اوسوجبو	Osogbo	أوسوجبو	NG	7.7710	4.5570	3	645000
-al ahmadi احمدي	Al Ahmadi	اَلأَحْمَدِي	KW	29.0769	48.0839	169	637411
+ahmadi احمدي	Al Ahmadi	اَلأَحْمَدِي	KW	29.0769	48.0839	169	637411
 ulyanovsk اوليانوفسك	Ulyanovsk	أوليانوفسك	RU	54.3282	48.3866	172	626540
 irkutsk ايركوتسك	Irkutsk	إيركوتسك	RU	52.2957	104.2908	175	623869
 kermanshah استان كرمانشاه	Kermanshah	كرمانشاه	IR	34.3142	47.0650	24	621100
@@ -101,7 +101,7 @@ astrakhan استراخان استرخان	Astrakhan	أستراخان	RU	46.3497	
 ibague اباجي	Ibague	أباجي	CO	4.4357	-75.2029	21	529635
 antwerp انتورب انتويرب	Antwerp	أنتويرب	BE	51.2205	4.4003	131	529247
 assiut اسيوط	Assiut	أسيوط	EG	27.1810	31.1837	13	528669
-al fayyum استان فيوم محافظه	Al Fayyum	الفيوم	EG	29.3100	30.8418	13	519047
+fayyum استان فيوم محافظه	Al Fayyum	الفيوم	EG	29.3100	30.8418	13	519047
 ulhasnagar اولاسناقر اولهاسنجر اولهاسنغر ممبئي	Ulhasnagar	أولهاسنغر	IN	19.2167	73.1500	6	516584
 ujjain اوجاين	Ujjain	أوجاين	IN	23.1824	75.7764	6	515215
 edinburgh ادنبره	Edinburgh	إدنبرة	GB	55.9521	-3.1965	15	514990
@@ -157,7 +157,7 @@ new orleans نيو اورلينز	New Orleans	نيو أورلينز	US	29.9547	-
 ulan-ude awlan اولان اودا اوده	Ulan-Ude	أولان أودا	RU	51.8265	107.5998	175	360278
 aurora اورورا	Aurora	أورورا	US	39.7294	-104.8319	156	359407
 qyzylorda قزل اوردا اردا كيزيلوردا	Qyzylorda	كيزيلوردا	KZ	44.8528	65.5092	214	354800
-ras al khaimah اlkhaymat راس خيمه	Ras Al Khaimah	راس الخيمة	AE	25.7895	55.9432	39	351943
+ras khaimah اlkhaymat راس خيمه	Ras Al Khaimah	راس الخيمة	AE	25.7895	55.9432	39	351943
 anaheim اناهايم	Anaheim	آناهايم	US	33.8353	-117.9145	38	350742
 ارخانجلسك	Arkhangel'sk	أرخانجلسك	RU	64.5461	40.5518	9	349742
 ambon امبن امبون	Ambon	أمبون	ID	-3.6958	128.1833	206	347288
@@ -183,7 +183,7 @@ newcastle upon tyne نيوكاسل ابون تاين	Newcastle upon Tyne	نيو�
 aomori اوموري	Aomori	آوموري	JP	40.8167	140.7333	12	298394
 foz do iguacu فوز دو ايغواسو	Foz do Iguacu	فوز دو إيغواسو	BR	-25.5478	-54.5881	7	297352
 aizawl ائزال	Aizawl	آئزال	IN	23.7289	92.7179	6	293416
-al hufuf احساء هفوف	Al Hufuf	الهفوف	SA	25.3647	49.5876	31	293179
+hufuf احساء هفوف	Al Hufuf	الهفوف	SA	25.3647	49.5876	31	293179
 adiyaman ئاديياما اديامان	Adiyaman	أديامان	TR	37.7644	38.2763	2	290883
 atyrau ئاتراو اتيراو قزاقستان	Atyrau	أتيراو	KZ	47.1048	51.8843	222	290700
 anchorage انكوريج	Anchorage	أنكوريج	US	61.2181	-149.9003	223	289600
@@ -452,7 +452,7 @@ ebolowa ابولوا ابولووا	Ebolowa	إبولووا	CM	2.9000	11.1500	105
 orihuela اوريويلا	Orihuela	أوريويلا	ES	38.0848	-0.9440	42	101321
 mezhdurechensk ميجدوريتشينسك اوبلاست	Mezhdurechensk	ميجدوريتشينسك	RU	53.6899	88.0622	182	101026
 ahar اهر	Ahar	أهر	IR	38.4774	47.0699	24	100641
-nahiyat al iskandariyah اسكندريه ناحيه	Nahiyat al Iskandariyah	ناحية الإسكندرية	IQ	32.8873	44.3462	23	100600
+nahiyat iskandariyah اسكندريه ناحيه	Nahiyat al Iskandariyah	ناحية الإسكندرية	IQ	32.8873	44.3462	23	100600
 klagenfurt am woerthersee كلاغنفورت ام فيرترسي ورتره سي ورترسه	Klagenfurt am Woerthersee	كلاغنفورت أم فيرتِرسي	AT	46.6247	14.3053	85	100316
 udine اوديني	Udine	أوديني	IT	46.0693	13.2371	62	100170
 san angelo سان انجيلو سن	San Angelo	سان أنجيلو	US	31.4638	-100.4370	53	99893
@@ -534,7 +534,7 @@ arona اسبانيا	Arona		ES	28.0996	-16.6810	211	78614
 town country تاون ان	Town 'n' Country		US	28.0106	-82.5773	16	78442
 bandar-e emam khomeyni بندر امام خميني بندرامام ميناء	Bandar-e Emam Khomeyni	ميناء الإمام الخميني	IR	30.4370	49.1029	24	78353
 hasselt اسلت	Hasselt	اسلت	BE	50.9311	5.3378	131	77651
-itay al barud ايتاي بارود	Itay al Barud	إيتاي البارود	EG	30.8870	30.6672	13	77606
+itay barud ايتاي بارود	Itay al Barud	إيتاي البارود	EG	30.8870	30.6672	13	77606
 auburn اوبورن	Auburn	أوبورن	US	47.3073	-122.2284	38	77006
 upland ابلاند	Upland	آبلاند	US	34.0975	-117.6484	38	76443
 antibes انتيب	Antibes	أنتيب	FR	43.5813	7.1249	69	76393
@@ -642,7 +642,7 @@ idaho falls ايداهو فولز	Idaho Falls	أيداهو فولز	US	43.4666	-
 azua ازوا	Azua	أزوا	DO	18.4532	-70.7349	66	59139
 abadeh اباده	Abadeh	آباده	IR	28.8317	53.1728	24	59116
 abadeh اباده	Abadeh	آباده	IR	31.1608	52.6506	24	59116
-umm al quwain city ام قيوين مدينه	Umm Al Quwain City	أم القيوين	AE	25.5647	55.5552	39	59098
+umm quwain city ام قيوين مدينه	Umm Al Quwain City	أم القيوين	AE	25.5647	55.5552	39	59098
 owensboro اوينسبورو	Owensboro	أوينسبورو	US	37.7742	-87.1133	53	59042
 eastvale ايستفال	Eastvale	إيستفال	US	33.9636	-117.5642	38	59039
 royal oak رائل رويال اوك	Royal Oak	رويال أوك	US	42.4895	-83.1446	168	59008
@@ -698,7 +698,7 @@ aranjuez ارنخويث	Aranjuez	آرنخويث	ES	40.0311	-3.6025	42	54055
 ozone park اوزون	Ozone Park		US	40.6768	-73.8438	16	53985
 neustadt an der weinstrasse ان در	Neustadt an der Weinstrasse		DE	49.3501	8.1389	41	53984
 sabbashahr صباشهر قاسم اباد	Sabbashahr	قاسم آباد	IR	35.5803	51.1139	24	53971
-al ibrahimiyah ابراهيميه	Al Ibrahimiyah	الإبراهيمية	EG	30.7188	31.5630	13	53791
+ibrahimiyah ابراهيميه	Al Ibrahimiyah	الإبراهيمية	EG	30.7188	31.5630	13	53791
 anapa انابا	Anapa	أنابا	RU	44.8950	37.3162	9	53600
 evora اووا ايفورا	Evora	إيفورا	PT	38.5659	-7.9040	190	53591
 arles ارل	Arles	آرل	FR	43.6768	4.6303	69	53431
@@ -710,7 +710,7 @@ tres arroyos ترس تريس ارويوس arwyws	Tres Arroyos	تريس آروي�
 antratsyt انتراتسيت	Antratsyt	أنتراتسيت	UA	48.1164	39.0886	46	52150
 usulutan اسولوتان اوسولوتان	Usulutan	أوسولوتان	SV	13.3447	-88.4399	188	51910
 enid انيد	Enid	إنيد	US	36.3956	-97.8784	53	51776
-bulaq abu al بولاق ابو علا	Bulaq Abu al 'Ila	بولاق أبو العلا	EG	30.0604	31.2315	13	51741
+bulaq abu بولاق ابو علا	Bulaq Abu al 'Ila	بولاق أبو العلا	EG	30.0604	31.2315	13	51741
 irondequoit ارونديكوويت	Irondequoit	إرونديكوويت	US	43.2134	-77.5797	16	51692
 emden امدن	Emden	إمدن	DE	53.3659	7.2085	41	51526
 grand island غراند ايسلاند	Grand Island	غراند إيسلاند	US	40.9250	-98.3420	53	51440
@@ -865,7 +865,7 @@ aurich اوريش	Aurich	آوريش	DE	53.4696	7.4824	41	40319
 kirchheim unter teck كيرشهايم اونتر تك	Kirchheim unter Teck	كيرشهايم اونتر تك	DE	48.6468	9.4538	41	40206
 luga لوغا اوبلاست	Luga	لوغا	RU	58.7388	29.8476	9	40114
 florence اباما فلورنس	Florence	فلورنس	US	34.7998	-87.6773	53	40026
-ahad al masarihah احد مسارحه	Ahad al Masarihah	أحد المسارحة	SA	16.7100	42.9550	31	40000
+ahad masarihah احد مسارحه	Ahad al Masarihah	أحد المسارحة	SA	16.7100	42.9550	31	40000
 granadilla de abona غراناديا دي ابونا	Granadilla de Abona	غراناديا دي أبونا	ES	28.1188	-16.5760	211	39993
 ecija استجه	Ecija	إستجة	ES	37.5422	-5.0826	42	39882
 amherst اميرست ماساتشوستس	Amherst	أميرست	US	42.3672	-72.5185	16	39833
@@ -983,7 +983,7 @@ ostroda استرودا	Ostroda	استرودا	PL	53.6967	19.9649	84	33524
 bray ائر	Bray		IE	53.2028	-6.0983	130	33512
 otjiwarongo اوتجيوارونغو	Otjiwarongo	أوتجيوارونغو	NA	-20.4637	16.6477	210	33481
 orodara اورودارا ورودارا	Orodara	أورودارا	BF	10.9811	-4.9188	57	33422
-farij al amir فريج امير	Farij al Amir	فريج الأمير	QA	25.2873	51.4714	217	33263
+farij amir فريج امير	Farij al Amir	فريج الأمير	QA	25.2873	51.4714	217	33263
 elk grove village قريه الك غروف	Elk Grove Village	قرية إلك غروف	US	42.0039	-87.9703	53	33238
 aranda de duero اراندا دي دويرو	Aranda de Duero	أراندا دي دويرو	ES	41.6704	-3.6892	42	33187
 adelanto اديلانتو	Adelanto	أديلانتو	US	34.5828	-117.4092	38	33166
@@ -998,7 +998,7 @@ alabaster اباما اباستير	Alabaster	ألاباستير	US	33.2443	-86.
 oildale اويلدال	Oildale	أويلدال	US	35.4197	-119.0195	38	32684
 eastpointe ايستبوينت	Eastpointe	إيستبوينت	US	42.4684	-82.9555	168	32657
 ennepetal انيبهتال	Ennepetal	إنيبهتال	DE	51.2985	7.3629	41	32607
-al abyar ابيار	Al Abyar		LY	32.1900	20.5965	109	32563
+abyar ابيار	Al Abyar		LY	32.1900	20.5965	109	32563
 in salah ان صالح عين	In Salah	عين صالح	DZ	27.1968	2.4791	60	32518
 yubileyny يوبيلييني اوبلاست	Yubileyny	يوبيلييني	RU	55.9333	37.8333	9	32508
 aguilares اجويلاريس	Aguilares	أجويلاريس	AR	-27.4315	-65.6146	184	32494
@@ -1067,7 +1067,7 @@ arvayheer ارفايهير اروايهير	Arvayheer	أرفايهير	MN	46.263
 umm salal muhammad ام صلال محمد	Umm Salal Muhammad	أُمّ صَلاَل مُحَمَّد	QA	25.4152	51.4065	217	29391
 oak ridge اوك ريدج	Oak Ridge	أوك ريدج	US	36.0104	-84.2696	16	29302
 oelde اولده	Oelde	أولده	DE	51.8289	8.1472	41	29297
-tayyibat al imam طيبه امام	Tayyibat al Imam	طيبة الامام	SY	35.2659	36.7122	71	29259
+tayyibat imam طيبه امام	Tayyibat al Imam	طيبة الامام	SY	35.2659	36.7122	71	29259
 east haven ايست هيفن	East Haven	إيست هيفن	US	41.2762	-72.8684	16	29257
 atwater اتووتر	Atwater	أتووتر	US	37.3477	-120.6091	38	29237
 idar-oberstein ايدار-اوبرشتاين	Idar-Oberstein	إيدار-أوبرشتاين	DE	49.7144	7.3078	41	29158
@@ -1188,7 +1188,7 @@ athens اثينس	Athens	أثينس	US	39.3292	-82.1013	16	25044
 mercer island ميرسير ايلاند	Mercer Island	ميرسير آيلاند	US	47.5707	-122.2221	38	25042
 ramshir خلف اباد	Ramshir	خلف آباد	IR	30.8931	49.4079	24	25009
 isleworth ايزلورث	Isleworth	ايزلورث	GB	51.4752	-0.3425	15	25008
-daliyat al karmel daliati اlkarmil daliatu داليه كرمل	Daliyat al Karmel	دالية الكرمل	IL	32.6938	35.0469	135	25000
+daliyat karmel daliati اlkarmil daliatu داليه كرمل	Daliyat al Karmel	دالية الكرمل	IL	32.6938	35.0469	135	25000
 ingelheim am rhein انغلهايم ام راين	Ingelheim am Rhein	إنغلهايم آم راين	DE	49.9708	8.0588	41	24998
 edwardsville ادوردسفيل	Edwardsville	إدوردسفيل	US	38.8114	-89.9532	53	24992
 athens اباما اثنز	Athens	آثنز	US	34.8024	-86.9722	53	24966
@@ -1344,7 +1344,7 @@ american canyon اميريكان كانيون	American Canyon	أميريكان �
 guia de isora غيا دي اسورا د	Guia de Isora	غيا دي إسورا	ES	28.2115	-16.7795	211	20536
 mit abu ghalib ميت ابو غالب	Mit Abu Ghalib	ميت أبو غالب	EG	31.2884	31.6772	13	20470
 andorra la vella اندورا لا فيلا	Andorra la Vella	أندورا لا فيلا	AD	42.5078	1.5211	313	20430
-timayy al imdid تمي امديد	Timayy al Imdid	تمي الإمديد	EG	30.9438	31.5293	13	20389
+timayy imdid تمي امديد	Timayy al Imdid	تمي الإمديد	EG	30.9438	31.5293	13	20389
 oberkirch اوبركيرش	Oberkirch	أوبركيرش	DE	48.5324	8.0786	41	20375
 sharifabad اباد	Sharifabad		IR	36.2117	50.1500	24	20347
 iisalmi ايسلمي	Iisalmi	إيسلمي	FI	63.5592	27.1907	165	20330
@@ -1628,7 +1628,7 @@ pamukova اقحصار	Pamukova	اقحصار	TR	40.5081	30.1673	2	14885
 englewood انغلوود	Englewood	إنغلوود	US	26.9620	-82.3526	16	14863
 landau an der isar لانداو ان در ايزار	Landau an der Isar	لانداو آن در إيزار	DE	48.6725	12.6932	41	14801
 armagh ارما ارماغ	Armagh	آرماغ	GB	54.3500	-6.6667	15	14801
-al azraq ash shamali ازرق شمالي	Al Azraq ash Shamali	الأزرق الشمالي	JO	31.8821	36.8302	110	14800
+azraq ash shamali ازرق شمالي	Al Azraq ash Shamali	الأزرق الشمالي	JO	31.8821	36.8302	110	14800
 azpeitia اثبيتيا	Azpeitia	أثبيتيا	ES	43.1825	-2.2669	42	14786
 iksal اكسال	Iksal	اكسال	IL	32.6816	35.3237	135	14784
 neustadt an der donau نويشتات ان در دوناو دانوب	Neustadt an der Donau	نويشتات أن در دوناو	DE	48.8070	11.7695	41	14778
@@ -1828,7 +1828,7 @@ orchha اورتشها	Orchha	أورتشها	IN	25.3519	78.6403	6	11511
 ochsenfurt اوكسنفورت	Ochsenfurt	أوكسنفورت	DE	49.6643	10.0623	41	11492
 versoix فيرسوكس ورسوا او	Versoix	فيرسوكس	CH	46.2838	6.1621	205	11467
 anna انا تكساس	Anna	انّا	US	33.3490	-96.5486	53	11463
-al awjam اوجام	Al Awjam	الاوجام	SA	26.5632	49.9433	31	11460
+awjam اوجام	Al Awjam	الاوجام	SA	26.5632	49.9433	31	11460
 los alamitos لاس لوس اميتوس	Los Alamitos	لوس ألاميتوس	US	33.8031	-118.0726	38	11449
 endwell اندول اندويل	Endwell	إندويل	US	42.1129	-76.0210	16	11446
 auchel اوشيل	Auchel	أوشيل	FR	50.5035	2.4735	69	11419
@@ -1907,7 +1907,7 @@ attleborough اتلبرو	Attleborough	اتلبرو	GB	52.5178	1.0157	15	10549
 exeter اكسيتير	Exeter	إكسيتير	US	36.2961	-119.1420	38	10548
 reyhanabad اباد	Reyhanabad		IR	37.5817	45.1169	24	10536
 khalilabad خليل اباد رودبار	Khalilabad	خليل آباد	IR	36.8090	49.4149	24	10504
-umm al aranib ام ارانب	Umm al Aranib	ام الارانب	LY	26.1339	14.7372	109	10493
+umm aranib ام ارانب	Umm al Aranib	ام الارانب	LY	26.1339	14.7372	109	10493
 eisenstadt ائزن شتات ايزنشتات	Eisenstadt	آيزنشتات	AT	47.8456	16.5233	85	10492
 middle island ميدل ايلاند	Middle Island	ميدل آيلاند	US	40.8843	-72.9373	16	10483
 sankt veit an der glan snkt dr ان در سانكت فايت جلان	Sankt Veit an der Glan	سانكت فايت آن در جلان	AT	46.7681	14.3603	85	10477
@@ -1960,7 +1960,7 @@ playa blanca شط ابيض	Playa Blanca	الشط الابيض	ES	28.8643	-13.828
 rehab ارحاب	Rehab	ارحاب	JO	32.3234	36.0909	110	10000
 king abdullah city مدينه ملك عبدالله اقتصاديه	King Abdullah City	مدينة الملك عبدالله الاقتصادية	SA	22.4463	39.1245	31	10000
 ounianga kebir اونيانقا كبير	Ounianga Kebir	أونيانقا كبير	TD	19.0526	20.4889	103	10000
-adham اضم	Adham	أضم	SA	20.4700	40.4000	31	10000
+adham اضم	Adham	أضم	SA	20.4497	40.8791	31	10000
 eslamabad اسلام اباد اشرف	Eslamabad	اَشرَف آباد	IR	35.5605	51.5188	24	9999
 simbach am inn زيمباخ ام ان	Simbach am Inn	زيمباخ آم إن	DE	48.2655	13.0231	41	9979
 cottage grove كولتاج جروف كولتاغ غروف اورقن	Cottage Grove	كولتاغ غروف	US	43.7976	-123.0595	38	9969
@@ -2033,7 +2033,7 @@ bahabad بهاباد بوه اباد	Bahabad	بوه آباد	IR	31.8727	56.0235	
 independence اينديبيدينس اورقن	Independence	إينديبيدينس	US	44.8512	-123.1868	38	9227
 presque isle بريسكيو ازلي	Presque Isle	بريسكيو إزلي	US	46.6812	-68.0159	16	9171
 bayt ula بيت اولا	Bayt Ula	بيت أولا	PS	31.5962	35.0296	199	9159
-al artawiyah ارطاويه	Al Artawiyah	الارطاوية	SA	26.5039	45.3481	31	9152
+artawiyah ارطاويه	Al Artawiyah	الارطاوية	SA	26.5039	45.3481	31	9152
 zeydabad اباد	Zeydabad		IR	29.5999	55.5370	24	9112
 sheffield شفيلد اباما	Sheffield	شفيلد	US	34.7651	-87.6986	53	9108
 huetor-tajar اويتور تاخار	Huetor-Tajar	أويتور تاخار	ES	37.1983	-4.0469	42	9105
@@ -2083,7 +2083,7 @@ soltanabad سلطان اباد	Soltanabad	سلطان آباد	IR	29.5292	52.5436
 west athens وست اتنز ويست اثينا	West Athens	ويست أثينا	US	33.9233	-118.3034	38	8729
 blacklick estates بلاكليك استيتس	Blacklick Estates	بلاكليك إستيتس	US	39.9051	-82.8643	16	8682
 embrun امبرون	Embrun	امبرون	CA	45.2757	-75.2727	48	8680
-al madam اlmadam مدام	Al Madam	المدام	AE	24.9735	55.7778	39	8652
+madam اlmadam مدام	Al Madam	المدام	AE	24.9735	55.7778	39	8652
 florence اورقن فلورينس	Florence	فلورينس	US	43.9826	-124.0998	38	8649
 angola انغولا	Angola	أنغولا	US	41.6348	-84.9994	141	8644
 east grand forks ايسانت جراند فوركس ايست غراند قرند	East Grand Forks	إيست غراند فوركس	US	47.9300	-97.0245	53	8643
@@ -2125,7 +2125,7 @@ intendente alvear alwyyr انتندنته انتندينتي فيار	Intendente
 arab اراب ارب	Arab	أراب	US	34.3182	-86.4958	53	8295
 ana khatun اناخاتون	Ana Khatun	آناخاتون	IR	38.1533	46.2565	24	8288
 ararat village ارارات	Ararat village	آرارات	AM	39.8317	44.7049	122	8287
-al abraq ابرق	Al Abraq	الأبرق	LY	32.7899	22.0005	109	8276
+abraq ابرق	Al Abraq	الأبرق	LY	32.7899	22.0005	109	8276
 croton-on-hudson كروتون ان هادسون	Croton-on-Hudson	كروتون أن هادسون	US	41.2084	-73.8912	16	8269
 اباد	Zia'abad		IR	35.9933	49.4464	24	8262
 gadamabad اباد	Gadamabad		IR	37.2591	55.1463	24	8250
@@ -2344,7 +2344,7 @@ brookings بروكينغز اورقن	Brookings	بروكينغز	US	42.0526	-124
 artern ارترن	Artern	آرترن	DE	51.3643	11.2917	41	6462
 lanett لانيت اباما	Lanett	لانيت	US	32.8687	-85.1905	174	6452
 bethel بيثل ال	Bethel	بيثل	US	60.7922	-161.7558	223	6450
-al mughraqah ابو مدين مغراقه	Al Mughraqah	المغراقه	PS	31.4659	34.4121	207	6448
+mughraqah ابو مدين مغراقه	Al Mughraqah	المغراقه	PS	31.4659	34.4121	207	6448
 zagorje ob savi awb sawy زاغري اب سافي اوب ساوي	Zagorje ob Savi	زاغري أب سافي	SI	46.1318	14.9969	225	6439
 exeter اكستر	Exeter	إكستر	US	41.5776	-71.5376	16	6426
 nasrabad ناصر اباد نسير نصر	Nasrabad	ناصِر آباد	IR	32.2795	52.0632	24	6425
@@ -2371,7 +2371,7 @@ isenbuttel ايزنبتل	Isenbuttel	إيزنبتل	DE	52.4350	10.5790	41	6277
 kelarabad اباد	Kelarabad		IR	36.6998	51.2560	24	6267
 arbuzynka اربوزينكا	Arbuzynka	أربوزينكا	UA	47.9079	31.3170	46	6266
 enoch اينوك	Enoch	إينوك	US	37.7733	-113.0244	156	6265
-umm al sheif ام شيف	Umm Al Sheif	ام الشيف	AE	25.1323	55.2057	39	6263
+umm sheif ام شيف	Umm Al Sheif	ام الشيف	AE	25.1323	55.2057	39	6263
 amqui امكي	Amqui	أمكي	CA	48.4638	-67.4313	48	6261
 estes park استز استيس بارك	Estes Park	إستيس بارك	US	40.3772	-105.5217	156	6257
 mellrichstadt ملريش اشتات	Mellrichstadt	ملريش اشتات	DE	50.4285	10.3033	41	6254
@@ -2411,7 +2411,7 @@ estherville اسثرفيل	Estherville	إسثرفيل	US	43.4016	-94.8328	53	601
 linz am rhein لينتس ام راين	Linz am Rhein	لينتس آم راين	DE	50.5688	7.2844	41	6008
 roanoke اباما رونوك	Roanoke	رونوك	US	33.1512	-85.3722	53	6005
 mirabad اباد	Mirabad		IR	36.4053	45.3720	24	6000
-shibli-umm al-ghanam شبلي - ام غنم	Shibli-Umm al-Ghanam	الشبلي - أم الغنم	IL	32.6910	35.4010	135	5995
+shibli-umm ghanam شبلي - ام غنم	Shibli-Umm al-Ghanam	الشبلي - أم الغنم	IL	32.6910	35.4010	135	5995
 ordaklu اردكلو	Ordaklu	اُردَكلو	IR	38.4254	45.8077	24	5985
 idrija ادريجا	Idrija	إدريجا	SI	46.0029	14.0279	225	5955
 chickasaw تشيكاسو اباما	Chickasaw	تشيكاسو	US	30.7638	-88.0747	53	5954
@@ -2731,7 +2731,7 @@ adel ادل	Adel	أدل	US	41.6144	-94.0174	53	4245
 ardres اردريس	Ardres	أردريس	FR	50.8579	1.9817	69	4240
 mary esther ماري اسثر	Mary Esther	ماري إسثر	US	30.4102	-86.6651	53	4238
 strehla اشترلا شتريلا	Strehla	شتريلا	DE	51.3525	13.2266	41	4231
-umm al qittayn ام قطين	Umm al Qittayn	أم القطّين	JO	32.3145	36.6283	110	4225
+umm qittayn ام قطين	Umm al Qittayn	أم القطّين	JO	32.3145	36.6283	110	4225
 leisure village east ليسور فيلدج ايست	Leisure Village East	ليسور فيلدج إيست	US	40.0301	-74.1643	16	4217
 abu musa ابو	Abu Musa		AE	25.8670	55.0236	39	4213
 daqdaqabad داقداق اباد	Daqdaqabad	داقداق آباد	IR	35.1828	48.7883	24	4208
@@ -3039,13 +3039,13 @@ bad axe باد اكس	Bad Axe	باد إكس	US	43.8020	-83.0008	168	3011
 aasiaat اسيات	Aasiaat	آسيات	GL	68.7087	-52.8637	323	3005
 san genesio ed uniti سان غينيسيو اد يونيتي	San Genesio ed Uniti	سان غينيسيو إد يونيتي	IT	45.2341	9.1800	62	3003
 iuka ايوكا	Iuka	إيوكا	US	34.8118	-88.1900	53	3001
-kafr musa al-hmidiya ارض خربه كفر موسي	Kafr Musa Al-Hmidiya	أرض خربة كفر موسى	SY	34.5829	36.5339	71	3000
+kafr musa hmidiya ارض خربه كفر موسي	Kafr Musa Al-Hmidiya	أرض خربة كفر موسى	SY	34.5829	36.5339	71	3000
 adenau ادناو	Adenau	آدناو	DE	50.3824	6.9329	41	2995
 arcadia اركاديا	Arcadia	أركاديا	US	44.2527	-91.5015	53	2991
 ostritz اوزتريتس	Ostritz	أوزتريتس	DE	51.0145	14.9306	41	2988
 equihen-plage اكيويهين بلاج	Equihen-Plage	إكيويهين بلاج	FR	50.6756	1.5722	69	2986
 عصمت اباد	'Esmatabad	عصمت آباد	IR	35.8480	50.0650	24	2986
-al ittihad اتحاد بيتللو	Al Ittihad	الاتحاد	PS	31.9755	35.1159	199	2978
+ittihad اتحاد بيتللو	Al Ittihad	الاتحاد	PS	31.9755	35.1159	199	2978
 vazirabad اباد	Vazirabad		IR	29.5367	52.6217	24	2977
 rankin inlet ان نناوت	Rankin Inlet		CA	62.8091	-92.0853	362	2975
 auxi-le-chateau اوكسي لي شاتو	Auxi-le-Chateau	أوكسي لي شاتو	FR	50.2310	2.1159	69	2969
@@ -3184,7 +3184,7 @@ dayton دايتون اورقن	Dayton	دايتون	US	45.2207	-123.0762	38	2575
 alu kalateh الو كلاته	Alu Kalateh	آلو كلاته	IR	36.8935	54.4877	24	2572
 gavmishabad-e sharqi اباد	Gavmishabad-e Sharqi		IR	32.3655	48.3714	24	2569
 okanogan اوكانوغان	Okanogan	أوكانوغان	US	48.3613	-119.5834	38	2569
-masakin shirkat abu al wafa lil muqawalat wa istithmar مساكن شركه ابو وفا للمقاولات و استثمار عقاري	Masakin Shirkat Abu al Wafa lil Muqawalat wa al Istithmar al 'Aqari	مساكن شركة ابو الوفا للمقاولات و الإستثمار العقاري	EG	30.0325	31.2963	13	2560
+masakin shirkat abu wafa lil muqawalat wa istithmar مساكن شركه ابو وفا للمقاولات و استثمار عقاري	Masakin Shirkat Abu al Wafa lil Muqawalat wa al Istithmar al 'Aqari	مساكن شركة ابو الوفا للمقاولات و الإستثمار العقاري	EG	30.0325	31.2963	13	2560
 ashland اشلاند	Ashland	أشلاند	US	41.0392	-96.3684	53	2558
 east douglas ايست دوجلاس دوغلاس	East Douglas	إيست دوغلاس	US	42.0723	-71.7134	16	2557
 oderberg اودربرغ	Oderberg	أودربرغ	DE	52.8657	14.0451	41	2546
@@ -3194,7 +3194,7 @@ malekabad اباد ملك	Malekabad	مَلَك آباد	IR	34.0866	49.8770	24	25
 overton اوفرتون	Overton	اوفرتون	US	32.2746	-94.9785	53	2536
 eminence اميننس امينينس	Eminence	إميننس	US	38.3701	-85.1805	16	2535
 baltasar brum بالتاسار بروم ارتيجاس	Baltasar Brum	بالتاسار بروم	UY	-30.7190	-57.3260	112	2531
-all saints al w ال و	All Saints		AG	17.0667	-61.7930	282	2526
+all saints w ال و	All Saints		AG	17.0667	-61.7930	282	2526
 schoenau im schwarzwald شونا شوارتزوالد شوناو ام شفارتسفالد	Schoenau im Schwarzwald	شوناو إم شفارتسفالد	DE	47.7862	7.8944	41	2525
 argentine ارجنتين	Argentine	الأرجنتين	US	42.7914	-83.8463	168	2525
 myrtle point ميرتل بوينت اورقن	Myrtle Point	ميرتل بوينت	US	43.0648	-124.1390	38	2514
@@ -4511,7 +4511,7 @@ el cuy ayl ال كوي	El Cuy	إل كوي	AR	-39.9261	-68.3427	189	510
 audubon اودوبون	Audubon	أودوبون	US	46.8633	-95.9817	53	510
 eagle bend ايجل بيند ايغل	Eagle Bend	إيغل بيند	US	46.1650	-95.0392	53	510
 alt tellin الت	Alt Tellin		DE	53.8446	13.2439	41	509
-umm al khayr ام خير فقير	Umm al Khayr	أم الخير	PS	31.4254	35.1957	199	508
+umm khayr ام خير فقير	Umm al Khayr	أم الخير	PS	31.4254	35.1957	199	508
 ashley اشلي	Ashley	أشلي	US	38.3295	-89.1909	53	507
 ouve-wirquin اوف ويركيوين	Ouve-Wirquin	أوف ويركيوين	FR	50.6478	2.1371	69	506
 mount vernon ماونت فيرنون مونت اورقن	Mount Vernon	ماونت فيرنون	US	44.4177	-119.1136	38	506
@@ -4624,10 +4624,10 @@ arnuero ارنيرو	Arnuero	أرنيرو	ES	43.4776	-3.5696	42	0
 arcos اركش	Arcos	أركش	ES	42.2666	-3.7546	42	0
 stony stratford استرتفورد ستوني ستافورد	Stony Stratford	ستوني ستافورد	GB	52.0568	-0.8528	15	0
 eccleston اكلستون	Eccleston	اكلستون	GB	53.1500	-2.8833	15	0
-al manadhirah ابو صخير مناذره	Al Manadhirah	ابو صخير	IQ	31.9069	44.4865	23	0
-abi al khasib ابو خصيب ابي	Abi al Khasib	ابو الخصيب	IQ	30.4464	47.9781	23	0
+manadhirah ابو صخير مناذره	Al Manadhirah	ابو صخير	IQ	31.9069	44.4865	23	0
+abi khasib ابو خصيب ابي	Abi al Khasib	ابو الخصيب	IQ	30.4464	47.9781	23	0
 choman جومان مصطفي اغا	Choman	جومان مصطفى آغا	IQ	36.6367	44.8882	23	0
-ibrahim al khalil ئيبراهيم ابراهيم خليل	Ibrahim al Khalil	ابراهيم الخليل	IQ	37.1396	42.5699	23	0
+ibrahim khalil ئيبراهيم ابراهيم خليل	Ibrahim al Khalil	ابراهيم الخليل	IQ	37.1396	42.5699	23	0
 qarah aghaj قره اغاج	Qarah Aghaj	قره آغاج	IR	37.2187	47.2167	24	0
 soltanabad سلطان اباد	Soltanabad	سلطان آباد	IR	36.4035	58.0389	24	0
 mohammadabad محمد اباد	Mohammadabad	محمد آباد	IR	28.6688	59.0734	24	0
@@ -4639,13 +4639,13 @@ hajjiabad اباد	Hajjiabad		IR	33.6050	59.9934	24	0
 tazehabad تازه اباد	Tazehabad	تازه آباد	IR	34.7387	46.1496	24	0
 rudbar اسلام اباد رودبار	Rudbar	اسلام آباد	IR	28.0290	57.9961	24	0
 umm ar rasas ام رصاص	Umm ar Rasas	أم الرصاص	JO	31.5123	35.9184	110	0
-umm al jimal ام جمال	Umm al Jimal	أم الجمال	JO	32.3286	36.3679	110	0
-umm al basatin ام بساتين	Umm al Basatin	أم البساتين	JO	31.8245	35.8779	110	0
+umm jimal ام جمال	Umm al Jimal	أم الجمال	JO	32.3286	36.3679	110	0
+umm basatin ام بساتين	Umm al Basatin	أم البساتين	JO	31.8245	35.8779	110	0
 adhruh اذرح	Adhruh	أذرح	JO	30.3307	35.5966	110	0
 dayr abu دير ابو سعيد ابي	Dayr Abu Sa`id	دير أبي سعيد	JO	32.4982	35.6867	110	0
-muthallath al azraq مثلث ازرق	Muthallath al Azraq	مثلث الأزرق	JO	31.8327	36.8149	110	0
+muthallath azraq مثلث ازرق	Muthallath al Azraq	مثلث الأزرق	JO	31.8327	36.8149	110	0
 ayl ايل	Ayl	ايل	JO	30.2059	35.5363	110	0
-muthallath al bayt مثلث جامعه ال بيت	Muthallath Jami`at Al al Bayt	مثلث جامعة آل البيت	JO	32.3459	36.2335	110	0
+muthallath bayt مثلث جامعه ال بيت	Muthallath Jami`at Al al Bayt	مثلث جامعة آل البيت	JO	32.3459	36.2335	110	0
 amioun اميون	Amioun	أميون	LB	34.3000	35.8089	80	0
 enewetak انيويتاك	Enewetak	إنيويتاك	MH	11.3474	162.3373	305	0
 airuk ايروك	Airuk	أيروك	MH	7.2772	168.8203	305	0
@@ -4653,33 +4653,33 @@ baler بالر ارورا	Baler	بالر	PH	15.7589	121.5607	44	0
 umm salal ام سلال علي صلال	Umm Salal `Ali	أم صلال علي	QA	25.4697	51.3975	217	0
 ada ادا	Ada	أدا	RS	45.8025	20.1258	111	0
 fokino فوكينو استان	Fokino	فوكينو	RU	53.4547	34.4134	9	0
-al awdiyah اوديه	Al Awdiyah	الأودية	SA	17.5366	42.9977	31	0
+awdiyah اوديه	Al Awdiyah	الأودية	SA	17.5366	42.9977	31	0
 nasir extension امتداد ناصر	Nasir Extension	امتداد ناصر	SD	15.5939	32.5647	76	0
 tall abyad تل ابيض	Tall Abyad	تل أبيض	SY	36.6965	38.9538	71	0
 as biyar سبع ابار بيار	As Sab` Biyar	السبع آبار	SY	33.7797	37.6836	71	0
-rasm al harmal رسم حرمل امام	Rasm al Harmal	رسم الحرمل	SY	36.2449	37.7161	71	0
+rasm harmal رسم حرمل امام	Rasm al Harmal	رسم الحرمل	SY	36.2449	37.7161	71	0
 khan arnabah خان ارنبه ارينبه	Khan Arnabah	خان أرنبة	SY	33.1838	35.8916	71	0
 arwad ارواد	Arwad	أرواد	SY	34.8560	35.8585	71	0
 armanaz ارمناز	Armanaz	أرمناز	SY	36.0836	36.5031	71	0
 ariha اريحا	Ariha	أريحا	SY	35.8137	36.6096	71	0
-al jawadiyah جبل اغا جل جواديه ئاغا	Al Jawadiyah	الجوادية	SY	36.9866	41.8201	71	0
-al atarib اتارب	Al Atarib	اتارب	SY	36.1391	36.8250	71	0
-al اشاره عشاره	Al `Asharah	العشارة	SY	34.9213	40.5601	71	0
+jawadiyah جبل اغا جل جواديه ئاغا	Al Jawadiyah	الجوادية	SY	36.9866	41.8201	71	0
+atarib اتارب	Al Atarib	اتارب	SY	36.1391	36.8250	71	0
+اشاره عشاره	Al `Asharah	العشارة	SY	34.9213	40.5601	71	0
 akhtarin اخترين	Akhtarin	أخترين	SY	36.5107	37.3357	71	0
 ihsim احسم	Ihsim	إحسم	SY	35.7208	36.5563	71	0
 abu qalqal ابو قلقل	Abu Qalqal	أبو قلقل	SY	36.4381	38.1198	71	0
 abu az zuhur ابو ضهور ظهور	Abu az Zuhur	ابو الضهور	SY	35.7406	37.0448	71	0
-al hajar aswad حجر اسود	Al Hajar al Aswad	الحجر الأسود	SY	33.4576	36.3042	71	0
+hajar aswad حجر اسود	Al Hajar al Aswad	الحجر الأسود	SY	33.4576	36.3042	71	0
 ulukisla اولوقشلا	Ulukisla	اولوقشلا	TR	37.5478	34.4853	2	0
 ayranci ايرانجي عثمانيه	Ayranci	عثمانيه	TR	37.3613	33.6883	2	0
 verba ابلست	Verba		UA	50.2799	25.6018	46	0
 amir timur امير تيمور	Amir Timur	أمير تيمور	UZ	41.0194	68.9408	74	0
-al ahad احد	Al Ahad	الأحد	YE	14.2583	43.6417	77	0
+ahad احد	Al Ahad	الأحد	YE	14.2583	43.6417	77	0
 ash shatt ام شط	Ash Shatt	أم شط	YE	12.8936	44.0357	77	0
 asdas اسداس	Asdas	أسداس	YE	15.7660	45.0815	77	0
-al ام وضيع	Al Wuday`	أم وضيع	YE	13.7721	46.0179	77	0
-al ال معوضه حكومه طفه	Al Ma`udah	الطفة	YE	14.2105	45.3873	77	0
+ام وضيع	Al Wuday`	أم وضيع	YE	13.7721	46.0179	77	0
+ال معوضه حكومه طفه	Al Ma`udah	الطفة	YE	14.2105	45.3873	77	0
 ahwar احور	Ahwar	أحور	YE	13.5202	46.7137	77	0
 aslam اسلم	Aslam	أسلم	YE	16.0596	43.3274	77	0
-al اقطع	Al Aqta'	الأقطع	YE	14.6622	45.3512	77	0
-al husun حصون مركز ال جلال	Al Husun	الحصون	YE	15.4739	45.3669	77	0
+اقطع	Al Aqta'	الأقطع	YE	14.6622	45.3512	77	0
+husun حصون مركز ال جلال	Al Husun	الحصون	YE	15.4739	45.3669	77	0

@@ -297,7 +297,7 @@ nga bay	Nga Bay		VN	9.8137	105.8210	4	101192
 hong ngu	Hong Ngu		VN	10.8000	105.3500	4	101155
 new bedford بدفورد نيو	New Bedford	نيو بدفورد	US	41.6353	-70.9270	16	101079
 novyye cheremushki	Novyye Cheremushki		RU	55.7000	37.5833	9	101000
-nahiyat al iskandariyah اسكندريه ناحيه	Nahiyat al Iskandariyah	ناحية الإسكندرية	IQ	32.8873	44.3462	23	100600
+nahiyat iskandariyah اسكندريه ناحيه	Nahiyat al Iskandariyah	ناحية الإسكندرية	IQ	32.8873	44.3462	23	100600
 negara	Negara		ID	-8.3569	114.6169	99	100074
 nyagatare	Nyagatare		RW	-1.2952	30.3226	124	100000
 nabire	Nabire		ID	-3.3599	135.5007	206	99848
@@ -1294,7 +1294,7 @@ napasar	Napasar		IN	27.9606	73.5591	6	21750
 ban nong wua so	Ban Nong Wua So		TH	17.2675	103.2247	18	21722
 nucleo bandeirante	Nucleo Bandeirante		BR	-15.8707	-47.9689	7	21636
 navalcarnero نابالكارنيرو	Navalcarnero	نابالكارنيرو	ES	40.2891	-4.0120	42	21584
-nahiyat al fuhud	Nahiyat al Fuhud		IQ	30.9697	46.7228	23	21551
+nahiyat fuhud	Nahiyat al Fuhud		IQ	30.9697	46.7228	23	21551
 namrole	Namrole		ID	-3.8455	126.7262	206	21513
 naples نيبلز	Naples	نيبلز	US	26.1423	-81.7960	16	21512
 nyamata	Nyamata		RW	-2.2042	30.1449	124	21509
@@ -1804,7 +1804,7 @@ nibaliw central	Nibaliw Central		PH	16.1275	120.4027	44	13631
 new hamburg	New Hamburg		CA	43.3834	-80.6997	48	13595
 nong ki	Nong Ki		TH	14.6868	102.5380	18	13592
 east norriton	East Norriton		US	40.1504	-75.3364	16	13590
-nadd al humr ند حمر	Nadd al Humr	ند الحمر	AE	25.2013	55.3839	39	13589
+nadd humr ند حمر	Nadd al Humr	ند الحمر	AE	25.2013	55.3839	39	13589
 nandelav	Nandelav		IN	21.7203	72.9960	6	13583
 olinda nova do maranhao	Olinda Nova do Maranhao		BR	-2.9981	-44.9969	58	13577
 nova odesa نووا اودسا	Nova Odesa	نووا اودسا	UA	47.3127	31.7697	46	13547
@@ -3767,7 +3767,7 @@ nerchau	Nerchau		DE	51.2709	12.7891	41	4073
 neukirchen beim heiligen blut	Neukirchen beim Heiligen Blut		DE	49.2587	12.9687	41	4071
 neukirchen	Neukirchen		DE	49.2602	12.9692	41	4071
 new brighton north	New Brighton North		NZ	-43.4918	172.7202	91	4071
-san giovanni al natisone	San Giovanni al Natisone		IT	45.9708	13.4018	62	4067
+san giovanni natisone	San Giovanni al Natisone		IT	45.9708	13.4018	62	4067
 nong ha	Nong Ha		VN	21.9500	105.8000	4	4062
 nea raidestos	Nea Raidestos		GR	40.5245	23.0538	162	4061
 nogent-le-roi	Nogent-le-Roi		FR	48.6478	1.5293	69	4060
@@ -5046,7 +5046,7 @@ naili	Naili		PH	11.7666	122.1765	44	2221
 new palestine	New Palestine		US	39.7220	-85.8892	141	2221
 nea malgara	Nea Malgara		GR	40.6099	22.6820	162	2218
 newport	Newport		US	47.5712	-122.1807	38	2218
-jamao al norte	Jamao al Norte		DO	19.6355	-70.4466	66	2216
+jamao norte	Jamao al Norte		DO	19.6355	-70.4466	66	2216
 novokizhinginsk	Novokizhinginsk		RU	51.6192	109.6014	175	2214
 nelahozeves	Nelahozeves		CZ	50.2615	14.2988	118	2213
 nimis	Nimis		IT	46.2066	13.2678	62	2213
@@ -5995,7 +5995,7 @@ north deland نورس	North DeLand		US	29.0494	-81.2981	16	1450
 new beaver	New Beaver		US	40.8764	-80.3706	16	1450
 nuaille	Nuaille		FR	47.0950	-0.7960	69	1447
 norassouba	Norassouba		GN	10.9167	-9.4833	78	1445
-san pietro al natisone	San Pietro al Natisone		IT	46.1144	13.4830	62	1445
+san pietro natisone	San Pietro al Natisone		IT	46.1144	13.4830	62	1445
 north lewisburg	North Lewisburg		US	40.2231	-83.5574	16	1445
 neuville-saint-vaast نوفيل سان فاس	Neuville-Saint-Vaast	نوفيل سان فاس	FR	50.3576	2.7626	69	1444
 neumarkt im hausruckkreis	Neumarkt im Hausruckkreis		AT	48.2728	13.7284	85	1443
@@ -6968,7 +6968,7 @@ numancia	Brgy. Bubog, Numancia		PH	11.7103	122.3497	44	1000
 nooriabad	Nooriabad		PK	25.1750	67.7995	5	1000
 novokharitonovo	Novokharitonovo		RU	55.5955	38.5152	9	1000
 mashpee neck ماشبي نيك	Mashpee Neck	ماشبي نيك	US	41.6101	-70.4647	16	1000
-najd al	Najd Al Tha'ub		YE	13.2218	44.4121	77	1000
+najd	Najd Al Tha'ub		YE	13.2218	44.4121	77	1000
 banto nding	Banto Nding		GM	13.4667	-14.0833	218	999
 satu nou	Satu Nou		RO	45.8895	27.0982	81	999
 novoukrainka	Novoukrainka		UA	46.8151	30.2903	46	999
@@ -7169,7 +7169,7 @@ nerrina	Nerrina		AU	-37.5500	143.8833	28	931
 nahalal نحلل نهلال	Nahalal	نهلال	IL	32.6903	35.1964	135	930
 neblinas	Neblinas		MX	21.2705	-99.0562	8	930
 novomikhaylovskiy	Novomikhaylovskiy		RU	53.9000	54.1333	97	930
-an nazlah al gharbiyah نزله غربيه	An Nazlah al Gharbiyah	النزلة الغربية	PS	32.4027	35.0846	199	929
+an nazlah gharbiyah نزله غربيه	An Nazlah al Gharbiyah	النزلة الغربية	PS	32.4027	35.0846	199	929
 vila nova de ceira	Vila Nova de Ceira		PT	40.1816	-8.1514	190	929
 norroy-le-veneur	Norroy-le-Veneur		FR	49.1819	6.1039	69	928
 nuevo mieleras	Nuevo Mieleras		MX	25.4405	-103.3347	123	928
@@ -10472,13 +10472,13 @@ mot ngan	Mot Ngan		VN	9.9240	105.6296	4	0
 huynh huu nghia	Huynh Huu Nghia		VN	9.6354	105.8117	4	0
 ngoc hien	Ngoc Hien		VN	8.6572	105.0602	4	0
 quan phu nhuan	Quan Phu Nhuan		VN	10.7948	106.6763	4	0
-najd al نجد جماعي	Najd al Jama`i	نجد الجماعي	YE	13.9158	44.3245	77	0
+najd نجد جماعي	Najd al Jama`i	نجد الجماعي	YE	13.9158	44.3245	77	0
 an nazir نظير	An Nazir	النظير	YE	16.9092	43.2623	77	0
 nisab نصاب	Nisab	نصاب	YE	14.5074	46.4935	77	0
 dar an nasir دار ناصر نصر	Dar an Nasir	دار النصر	YE	13.5571	44.0152	77	0
 an nadirah نادره	An Nadirah	النادرة	YE	14.0963	44.4756	77	0
 an nasirah ناصره	An Nasirah	الناصرة	YE	15.7728	43.8090	77	0
-al nashmah نجد نشمه	Al Nashmah	نجد النشمة	YE	13.3903	43.9683	77	0
+nashmah نجد نشمه	Al Nashmah	نجد النشمة	YE	13.3903	43.9683	77	0
 bani an nahari بني نهاري	Bani an Nahari	بني النهاري	YE	15.6398	43.5563	77	0
 an najd نجد	An Najd	النجد	YE	14.4215	45.2960	77	0
 ndwedwe	Ndwedwe		ZA	-29.5169	30.9269	14	0

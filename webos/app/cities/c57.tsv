@@ -93,7 +93,7 @@ kiryat gat قسطينه ا كريات جات غات	Kiryat Gat	كريات غات
 gouda خاودا غودا غوده	Gouda	غودة	NL	52.0167	4.7083	142	71952
 guildford غلدفورد	Guildford	غلدفورد	GB	51.2354	-0.5743	15	71873
 gulfport غولفبورت	Gulfport	غولفبورت	US	30.3674	-89.0928	53	71856
-al ghanayim غنايم شرقيه	Al Ghanayim	الغنايم	EG	26.8752	31.3296	13	70884
+ghanayim غنايم شرقيه	Al Ghanayim	الغنايم	EG	26.8752	31.3296	13	70884
 grande prairie غراند براري	Grande Prairie	غراند براري	CA	55.1667	-118.8027	108	70385
 maple grove مابل جروف غروف	Maple Grove	مابل غروف	US	45.0725	-93.4558	53	68385
 gaithersburg غايثرسبيرغ	Gaithersburg	غايثرسبيرغ	US	39.1434	-77.2014	16	67456
@@ -235,7 +235,7 @@ gornji milanovac غورنيي ميلانوفاتس	Gornji Milanovac	غورنيي
 hialeah gardens هياليه غاردنز	Hialeah Gardens	هياليه غاردنز	US	25.8651	-80.3245	16	23926
 gross-gerau غروس-غيراو	Gross-Gerau	غروس-غيراو	DE	49.9214	8.4825	41	23641
 gobo غوبو	Gobo	غوبو	JP	33.8815	135.1696	12	23481
-al ghurayfah غريفه	Al Ghurayfah	الغريفة	LY	26.5216	13.0107	109	23449
+ghurayfah غريفه	Al Ghurayfah	الغريفة	LY	26.5216	13.0107	109	23449
 morton grove مورتون غروف	Morton Grove	مورتون غروف	US	42.0406	-87.7826	53	23448
 geretsried غيريتسريد	Geretsried	غيريتسريد	DE	47.8578	11.4805	41	23364
 alhaurin el grande اورين لا غراندي	Alhaurin el Grande	ألاورين لا غراندي	ES	36.6430	-4.6873	42	23319
@@ -274,13 +274,13 @@ giengen an der brenz غينغن ان در برنتس	Giengen an der Brenz	غين
 glen avon جلين افون غلين قلن	Glen Avon	غلين أفون	US	34.0117	-117.4848	38	20199
 greenfield جرينفيلد غرينفيلد	Greenfield	غرينفيلد	US	42.5876	-72.5995	16	19753
 guenzburg غونتسبورغ	Guenzburg	غونتسبورغ	DE	48.4560	10.2769	41	19737
-al gharbi علي غربي	'Ali al Gharbi	علي الغربي	IQ	32.4619	46.6879	23	19711
+gharbi علي غربي	'Ali al Gharbi	علي الغربي	IQ	32.4619	46.6879	23	19711
 ghardimaou غار دماء	Ghardimaou	غار الدماء	TN	36.4479	8.4413	158	19574
 battle ground باتيل جراوند غراوند بتل	Battle Ground	باتيل غراوند	US	45.7809	-122.5334	38	19407
 khai gala كائي غلا	Khai Gala	كائي غلا	PK	33.8459	73.8272	5	19119
 gerlingen غيرلينغن	Gerlingen	غيرلينغن	DE	48.7995	9.0632	41	19050
 ghanzi غانزي بوتسوانا	Ghanzi	غانزي	BW	-21.6978	21.6458	229	19012
-al ghanim غانم	Al Ghanim	اَلْغَانِم	QA	25.2799	51.5404	217	19010
+ghanim غانم	Al Ghanim	اَلْغَانِم	QA	25.2799	51.5404	217	19010
 galich غاليتش	Galich	غاليتش	RU	58.3788	42.3463	9	18594
 gautier غوتير	Gautier	غوتير	US	30.3858	-88.6117	53	18570
 belle glade بل جليد غليد	Belle Glade	بل غليد	US	26.6845	-80.6676	16	18251
@@ -309,7 +309,7 @@ gatesville غتسفيل	Gatesville	غتسفيل	US	31.4352	-97.7439	53	15724
 great bend غريت بيند	Great Bend	غريت بيند	US	38.3645	-98.7648	53	15717
 pacific grove باسيفيك جروف غروف	Pacific Grove	باسيفيك غروف	US	36.6177	-121.9166	38	15674
 greenwood village غرينوود فيليج	Greenwood Village	غرينوود فيليج	US	39.6172	-104.9508	156	15663
-al hilal gharbiyah هلال غربيه	Al Hilal al Gharbiyah	اَلْهِلاَل اَلْغَرْبِيَّة	QA	25.2586	51.5310	217	15461
+hilal gharbiyah هلال غربيه	Al Hilal al Gharbiyah	اَلْهِلاَل اَلْغَرْبِيَّة	QA	25.2586	51.5310	217	15461
 greenwood غرينوود	Greenwood	غرينوود	US	33.5162	-90.1795	53	15431
 west bay خليج غرب	West Bay	خليج الغرب	KY	19.3820	-81.3928	299	15335
 safi صافي غورالصافي	Safi	غورالصافي	JO	31.0361	35.4654	110	15200
@@ -393,7 +393,7 @@ grand rapids غراند رابيدز	Grand Rapids	غراند رابيدز	US	47.
 bad gandersheim باد غاندرسهايم	Bad Gandersheim	باد غاندرسهايم	DE	51.8717	10.0254	41	11099
 grand haven غراند هيفن	Grand Haven	غراند هيفن	US	43.0631	-86.2284	168	11062
 grevesmuehlen غرفسمولن	Grevesmuehlen	غرفسمولن	DE	53.8613	11.1905	41	10975
-al ghayzah غيضه غيظه	Al Ghayzah	الغيضة	YE	16.2079	52.1760	77	10948
+ghayzah غيضه غيظه	Al Ghayzah	الغيضة	YE	16.2079	52.1760	77	10948
 o grove ا ال غروفي	O Grove	إل غروفي	ES	42.4944	-8.8650	42	10700
 gernsheim غيرنسهايم	Gernsheim	غيرنسهايم	DE	49.7531	8.4886	41	10685
 gonzales غونزاليس	Gonzales	غونزاليس	US	30.2385	-90.9201	53	10678
@@ -409,7 +409,7 @@ pleasant grove بليزنت غروف اباما	Pleasant Grove	بليزنت غر
 algarrobo غاروبو	Algarrobo	الغاروبو	CL	-33.3695	-71.6765	30	10217
 galion جاليون غاليون	Galion	غاليون	US	40.7337	-82.7899	16	10127
 grantsville جرانتسفيل غرانتسفيل	Grantsville	غرانتسفيل	US	40.5999	-112.4644	156	10027
-al ghat غاط	Al Ghat	الغاط	SA	26.0270	44.9570	31	10000
+ghat غاط	Al Ghat	الغاط	SA	26.0270	44.9570	31	10000
 cottage grove كولتاج جروف كولتاغ غروف اورقن	Cottage Grove	كولتاغ غروف	US	43.7976	-123.0595	38	9969
 glenwood springs غلينوود سبرينغز	Glenwood Springs	غلينوود سبرينغز	US	39.5505	-107.3248	156	9906
 gorodovikovsk غورودوفيكوفسك	Gorodovikovsk	غورودوفيكوفسك	RU	46.0878	41.9334	9	9809
@@ -419,7 +419,7 @@ gorom-gorom غورم	Gorom-Gorom	غورم غورم	BF	14.4429	-0.2347	57	9752
 gifford غيفورد	Gifford	غيفورد	US	27.6753	-80.4092	16	9590
 qorveh-ye dargazin اروه در غروه قروه قوروه	Qorveh-ye Dargazin	قوروِه	IR	35.3095	49.1002	24	9540
 sugar grove شوغر غروف	Sugar Grove	شوغر غروف	US	41.7614	-88.4437	53	9512
-al ghantu غنطو	Al Ghantu	الغنطو	SY	34.8220	36.6961	71	9412
+ghantu غنطو	Al Ghantu	الغنطو	SY	34.8220	36.6961	71	9412
 granbury غرانبوري	Granbury	غرانبوري	US	32.4421	-97.7942	53	9386
 greenwood جرينوود غرينوود	Greenwood	غرينوود	US	35.2156	-94.2558	53	9322
 campo grande kympw كامبو غراندي	Campo Grande	كامبو غراندي	AR	-27.2077	-54.9798	70	9245
@@ -428,7 +428,7 @@ grosse pointe farms جروس بوينت فارمز غروس	Grosse Pointe Farms	
 guanica غوانيكا	Guanica	غوانيكا	PR	17.9716	-66.9079	204	9224
 garden city جاردن غاردن	Garden City	غاردن	US	33.5930	-79.0087	16	9209
 gstaad غشتاد	Gstaad	غشتاد	CH	46.4721	7.2869	205	9200
-dayr al ghusun دير غصون	Dayr al Ghusun	دير الغصون	PS	32.3524	35.0769	199	9187
+dayr ghusun دير غصون	Dayr al Ghusun	دير الغصون	PS	32.3524	35.0769	199	9187
 grinnell جرينيل غرينيل	Grinnell	غرينيل	US	41.7430	-92.7224	53	9141
 gudensberg غودنسبرغ	Gudensberg	غودنسبرغ	DE	51.1771	9.3675	41	9032
 guingamp غانغان	Guingamp	غانغان	FR	48.5626	-3.1529	69	9023
@@ -515,7 +515,7 @@ gunnison غونيسون	Gunnison	غونيسون	US	38.5458	-106.9253	156	6076
 geisingen غايزينغن	Geisingen	غايزينغن	DE	47.9250	8.6500	41	6048
 union gap يونيون غاب	Union Gap	يونيون غاب	US	46.5573	-120.4751	38	6037
 gadebusch غادهبوش	Gadebusch	غادهبوش	DE	53.7018	11.1166	41	6030
-shibli-umm al-ghanam شبلي - ام غنم	Shibli-Umm al-Ghanam	الشبلي - أم الغنم	IL	32.6910	35.4010	135	5995
+shibli-umm ghanam شبلي - ام غنم	Shibli-Umm al-Ghanam	الشبلي - أم الغنم	IL	32.6910	35.4010	135	5995
 gommern غومرن	Gommern	غومرن	DE	52.0739	11.8230	41	5992
 gas city جاز سيتي غاز قس	Gas City	غاز سيتي	US	40.4873	-85.6130	141	5968
 glendale جلنديل غلنديل	Glendale	غلنديل	US	38.5959	-90.3771	53	5927
@@ -581,7 +581,7 @@ guesten غوستن	Guesten	غوستن	DE	51.7964	11.6125	41	4218
 south greeley ساوث جريلي غريلي سوت	South Greeley	ساوث غريلي	US	41.0969	-104.8064	156	4217
 gang mills جانج ميلس غانغ قنق	Gang Mills	غانغ ميلس	US	42.1462	-77.1116	16	4185
 gatlinburg غاتلينبورغ	Gatlinburg	غاتلينبورغ	US	35.7145	-83.5119	16	4184
-al ghanam بئر غنم	Bi'r al Ghanam	بئر الغنم	LY	32.3091	12.5694	109	4182
+ghanam بئر غنم	Bi'r al Ghanam	بئر الغنم	LY	32.3091	12.5694	109	4182
 groeningen غرونينغن	Groeningen	غرونينغن	DE	51.9374	11.2160	41	4166
 grant جرانت غرانت	Grant	غرانت	US	45.0844	-92.9105	53	4147
 golden triangle غولدن تريانغل قلدن	Golden Triangle	غولدن تريانغل	US	39.9279	-75.0388	16	4145
@@ -702,7 +702,7 @@ greensboro غرينسبورو اباما	Greensboro	غرينسبورو	US	32.704
 dalton gardens دالتون جاردينس غاردينس	Dalton Gardens	دالتون غاردينس	US	47.7296	-116.7702	38	2386
 dalworthington gardens دالورثينجتون جاردنز دالورثينغتون غاردنز	Dalworthington Gardens	دالورثينغتون غاردنز	US	32.7029	-97.1553	53	2373
 gefell غيفل	Gefell	غيفل	DE	50.4405	11.8593	41	2344
-al ghuwayriyah غويريه	Al Ghuwayriyah	اَلْغُوَيْرِيَّة	QA	25.8288	51.2457	217	2332
+ghuwayriyah غويريه	Al Ghuwayriyah	اَلْغُوَيْرِيَّة	QA	25.8288	51.2457	217	2332
 garrettsville غاريتسفيل	Garrettsville	غاريتسفيل	US	41.2842	-81.0965	16	2328
 green meadows جرين ميدوز غرين	Green Meadows	غرين ميدوز	US	39.8689	-83.9444	16	2327
 greenville غرينفيل	Greenville	غرينفيل	US	39.7790	-75.5983	16	2326
@@ -792,7 +792,7 @@ ghana town شهر غنا	Ghana Town	شهر غنا	GM	13.3840	-16.7660	218	1500
 great river جريت ريفر غريت	Great River	غريت ريفر	US	40.7212	-73.1576	16	1489
 ash grove اش جروف غروف	Ash Grove	آش غروف	US	37.3153	-93.5852	53	1466
 fair grove قرو فير جروف غروف	Fair Grove	فير غروف	US	37.3839	-93.1513	53	1459
-al lubban gharbi لبن غربي	Al Lubban al Gharbi	اللبن الغربي	PS	32.0350	35.0393	199	1456
+lubban gharbi لبن غربي	Al Lubban al Gharbi	اللبن الغربي	PS	32.0350	35.0393	199	1456
 alguena غينيا	Alguena	ألغينيا	ES	38.3391	-1.0043	42	1453
 glade spring غلايد سبرينغ	Glade Spring	غلايد سبرينغ	US	36.7912	-81.7712	16	1453
 guthrie جوثري غوثري	Guthrie	غوثري	US	36.6484	-87.1664	53	1437
@@ -873,10 +873,10 @@ gibsland غيبسلاند	Gibsland	غيبسلاند	US	32.5440	-93.0529	53	948
 le grand له لي جراند غراند	Le Grand	لي غراند	US	42.0069	-92.7755	53	946
 la grange لا جرانج غرانج قرنج	La Grange	لا غرانج	US	40.0428	-91.4976	53	939
 gorabous جورابؤس جورابو غورابو قورابوس	Gorabous	غورابو	DJ	11.3043	42.2170	173	930
-an nazlah al gharbiyah نزله غربيه	An Nazlah al Gharbiyah	النزلة الغربية	PS	32.4027	35.0846	199	929
+an nazlah gharbiyah نزله غربيه	An Nazlah al Gharbiyah	النزلة الغربية	PS	32.4027	35.0846	199	929
 gayle mill جايل ميل غايل	Gayle Mill	غايل ميل	US	34.7021	-81.2401	16	913
 goshen جوشين غوشين	Goshen	غوشين	US	38.4031	-85.5741	16	909
-turah al gharbiyah طوره غربيه	Turah al Gharbiyah	طورة الغربية	PS	32.4688	35.1525	199	907
+turah gharbiyah طوره غربيه	Turah al Gharbiyah	طورة الغربية	PS	32.4688	35.1525	199	907
 garden plain جاردن بلين غاردن قاردن	Garden Plain	غاردن بلين	US	37.6583	-97.6837	53	897
 garrison جاريسون غاريسون	Garrison	غاريسون	US	31.8243	-94.4910	53	897
 grace جريس غريس	Grace	غريس	US	42.5760	-111.7305	231	897
@@ -978,15 +978,15 @@ valle grande wyly فالي غراندي	Valle Grande	فالي غراندي	AR	-2
 adolfo gonzales chaves gwnzalys chawyz ادولفو غونسالس تشافيس	Adolfo Gonzales Chaves	أدولفو غونسالس تشافيس	AR	-38.0324	-60.0994	47	0
 gaibandha غيبندا	Gaibandha	غيبندا	BD	25.3297	89.5435	10	0
 navarredonda de gredos ناباردندا د نافاريدوندا دي غريدوس	Navarredonda de Gredos	نافاريدوندا دي غريدوس	ES	40.3614	-5.1327	42	0
-rujm ash shami al gharbi رجم شامي غربي	Rujm ash Shami al Gharbi	رجم الشامي الغربي	JO	31.8369	36.0049	110	0
-ghawr al غور مزرعه	Ghawr al Mazra`ah	غور المزرعة	JO	31.2659	35.5167	110	0
+rujm ash shami gharbi رجم شامي غربي	Rujm ash Shami al Gharbi	رجم الشامي الغربي	JO	31.8369	36.0049	110	0
+ghawr غور مزرعه	Ghawr al Mazra`ah	غور المزرعة	JO	31.2659	35.5167	110	0
 veliko gradiste فيليكو غراديشتي	Veliko Gradiste	فيليكو غراديشتي	RS	44.7633	21.5165	111	0
 grocka غروتسكا	Grocka	غروتسكا	RS	44.6715	20.7165	111	0
 khirbat ghazalah خربه غزاله	Khirbat Ghazalah	خربة الغزالة	SY	32.7338	36.2045	71	0
-al ghandurah علكانه غندوره	Al Ghandurah	الغندورة	SY	36.6694	37.7325	71	0
+ghandurah علكانه غندوره	Al Ghandurah	الغندورة	SY	36.6694	37.7325	71	0
 ghabaghib غباغب	Ghabaghib	غباغب	SY	33.1823	36.2253	71	0
-al ghizlaniyah غزلانيه	Al Ghizlaniyah	الغزلانية	SY	33.3967	36.4549	71	0
-al ghariyah غاريه	Al Ghariyah	الغارية	SY	32.3933	36.6507	71	0
-al ghaylah غيله	Al Ghaylah	الغيلة	YE	14.5958	45.5833	77	0
-shaharat al ghis شهاره غيس	Shaharat al Ghis	شهارة	YE	16.1841	43.7023	77	0
-al ghayl غيل	Al Ghayl	الغيل	YE	16.1077	44.6801	77	0
+ghizlaniyah غزلانيه	Al Ghizlaniyah	الغزلانية	SY	33.3967	36.4549	71	0
+ghariyah غاريه	Al Ghariyah	الغارية	SY	32.3933	36.6507	71	0
+ghaylah غيله	Al Ghaylah	الغيلة	YE	14.5958	45.5833	77	0
+shaharat ghis شهاره غيس	Shaharat al Ghis	شهارة	YE	16.1841	43.7023	77	0
+ghayl غيل	Al Ghayl	الغيل	YE	16.1077	44.6801	77	0

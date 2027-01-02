@@ -404,7 +404,7 @@ guasave	Guasave		MX	25.5679	-108.4695	150	71196
 grazhdanka	Grazhdanka		RU	60.0170	30.4170	9	71128
 guiping	Guiping		CN	23.3948	110.0743	0	71066
 gemlik	Gemlik		TR	40.4309	29.1597	2	71063
-al ghanayim غنايم شرقيه	Al Ghanayim	الغنايم	EG	26.8752	31.3296	13	70884
+ghanayim غنايم شرقيه	Al Ghanayim	الغنايم	EG	26.8752	31.3296	13	70884
 gwadar جوادر	Gwadar	جوادر	PK	25.1216	62.3254	5	70852
 vila nova de gaia	Vila Nova de Gaia		PT	41.1240	-8.6124	190	70811
 gongchangling	Gongchangling		CN	41.1167	123.4500	0	70761
@@ -633,7 +633,7 @@ guxian	Guxian		CN	36.7341	120.2256	0	44533
 pena grande	Pena Grande		ES	40.4746	-3.7224	42	44341
 rio grande da serra	Rio Grande da Serra		BR	-23.7442	-46.3983	7	44170
 guduvancheri	Guduvancheri		IN	12.8452	80.0606	6	44098
-souq al gharb	Souq Larb'a al Gharb		MA	34.6866	-6.0027	40	44059
+souq gharb	Souq Larb'a al Gharb		MA	34.6866	-6.0027	40	44059
 georgetown جارج	Georgetown		CA	43.6501	-79.9163	48	44058
 sour el ghozlane	Sour el Ghozlane		DZ	36.1477	3.6912	60	43985
 gaojia	Gaojia		CN	30.0204	107.8600	0	43944
@@ -1144,7 +1144,7 @@ gif-sur-yvette سور	Gif-sur-Yvette		FR	48.6833	2.1333	69	23541
 greystanes	Greystanes		AU	-33.8235	150.9461	26	23511
 graham	Graham		US	47.0529	-122.2943	38	23491
 gobo غوبو	Gobo	غوبو	JP	33.8815	135.1696	12	23481
-al ghurayfah غريفه	Al Ghurayfah	الغريفة	LY	26.5216	13.0107	109	23449
+ghurayfah غريفه	Al Ghurayfah	الغريفة	LY	26.5216	13.0107	109	23449
 morton grove مورتون غروف	Morton Grove	مورتون غروف	US	42.0406	-87.7826	53	23448
 gjirokaster جيروكاسترا	Gjirokaster	جيروكاسترا	AL	40.0758	20.1389	203	23437
 galikesh	Galikesh		IR	37.2726	55.4339	24	23394
@@ -1346,7 +1346,7 @@ greenfield جرينفيلد غرينفيلد	Greenfield	غرينفيلد	US	42.5
 guenzburg غونتسبورغ	Guenzburg	غونتسبورغ	DE	48.4560	10.2769	41	19737
 galapa	Galapa		CO	10.8969	-74.8860	21	19732
 gua musang	Gua Musang		MY	4.8844	101.9686	101	19731
-al gharbi علي غربي	'Ali al Gharbi	علي الغربي	IQ	32.4619	46.6879	23	19711
+gharbi علي غربي	'Ali al Gharbi	علي الغربي	IQ	32.4619	46.6879	23	19711
 guacari	Guacari		CO	3.7639	-76.3320	21	19637
 gombi	Gombi		NG	10.1676	12.7368	3	19616
 norris green	Norris Green		GB	53.4451	-2.9207	15	19610
@@ -1390,7 +1390,7 @@ gerlingen غيرلينغن	Gerlingen	غيرلينغن	DE	48.7995	9.0632	41	19050
 guaratinga	Guaratinga		BR	-16.5820	-39.7812	52	19049
 el goloso	El Goloso		ES	40.5534	-3.6997	42	19036
 ghanzi غانزي بوتسوانا	Ghanzi	غانزي	BW	-21.6978	21.6458	229	19012
-al ghanim غانم	Al Ghanim	اَلْغَانِم	QA	25.2799	51.5404	217	19010
+ghanim غانم	Al Ghanim	اَلْغَانِم	QA	25.2799	51.5404	217	19010
 barao de grajau	Barao de Grajau		BR	-6.7564	-43.0242	58	18984
 kew gardens	Kew Gardens		US	40.7143	-73.8310	16	18983
 gorgonzola	Gorgonzola		IT	45.5307	9.4053	62	18979
@@ -1606,7 +1606,7 @@ porto san giorgio	Porto San Giorgio		IT	43.1778	13.7941	62	15558
 gaogu	Gaogu		CN	29.3956	108.0658	0	15522
 campo grande	Campo Grande		PT	38.7547	-9.1665	190	15514
 morteza gerd	Morteza Gerd		IR	35.6025	51.3496	24	15506
-al hilal gharbiyah هلال غربيه	Al Hilal al Gharbiyah	اَلْهِلاَل اَلْغَرْبِيَّة	QA	25.2586	51.5310	217	15461
+hilal gharbiyah هلال غربيه	Al Hilal al Gharbiyah	اَلْهِلاَل اَلْغَرْبِيَّة	QA	25.2586	51.5310	217	15461
 greenwood غرينوود	Greenwood	غرينوود	US	33.5162	-90.1795	53	15431
 great falls فالز	Great Falls		US	38.9982	-77.2883	16	15427
 gomboussougou	Gomboussougou		BF	11.4261	-0.7728	57	15336
@@ -2112,7 +2112,7 @@ gongoni	Gongoni		KE	-3.0367	40.1375	34	10993
 giffoni valle piana	Giffoni Valle Piana		IT	40.7181	14.9423	62	10992
 grevesmuehlen غرفسمولن	Grevesmuehlen	غرفسمولن	DE	53.8613	11.1905	41	10975
 lancaster gate	Lancaster Gate		GB	51.5132	-0.1854	15	10951
-al ghayzah غيضه غيظه	Al Ghayzah	الغيضة	YE	16.2079	52.1760	77	10948
+ghayzah غيضه غيظه	Al Ghayzah	الغيضة	YE	16.2079	52.1760	77	10948
 brzezno gdanskie	Brzezno Gdanskie		PL	54.4036	18.6314	84	10938
 gola bazar	Gola Bazar		IN	26.3446	83.3530	6	10936
 putla villa de guerrero	Putla Villa de Guerrero		MX	17.0262	-97.9284	8	10925
@@ -2235,7 +2235,7 @@ groenlo	Groenlo		NL	52.0417	6.6111	142	10000
 gahkuch	Gahkuch		PK	36.1768	73.7638	5	10000
 golovinskiy	Golovinskiy		RU	55.8538	37.4960	9	10000
 garadag	Garadag		SO	9.4883	46.8674	55	10000
-al ghat غاط	Al Ghat	الغاط	SA	26.0270	44.9570	31	10000
+ghat غاط	Al Ghat	الغاط	SA	26.0270	44.9570	31	10000
 gajsinghpur	Gajsinghpur		IN	29.6596	73.4403	6	9995
 murowana goslina	Murowana Goslina		PL	52.5746	17.0093	84	9989
 norman gardens	Norman Gardens		AU	-23.3304	150.5275	50	9980
@@ -2325,7 +2325,7 @@ gerasdorf bei wien	Gerasdorf bei Wien		AT	48.2945	16.4676	85	9442
 guntramsdorf	Guntramsdorf		AT	48.0469	16.3138	85	9441
 gudibanda	Gudibanda		IN	13.6710	77.7041	6	9441
 greymouth جريماوث	Greymouth	جريماوث	NZ	-42.4667	171.2000	91	9419
-al ghantu غنطو	Al Ghantu	الغنطو	SY	34.8220	36.6961	71	9412
+ghantu غنطو	Al Ghantu	الغنطو	SY	34.8220	36.6961	71	9412
 nerkin getashen	Nerkin Getashen		AM	40.1417	45.2709	122	9410
 gloucester point	Gloucester Point		US	37.2540	-76.4969	16	9402
 chak sixty-five a gugera distributary	Chak Sixty-five A Gugera Distributary		PK	30.8190	73.2267	5	9401
@@ -2369,7 +2369,7 @@ gunong	Gunong		MY	6.1901	100.3414	101	9200
 greenslopes	Greenslopes		AU	-27.5082	153.0495	50	9197
 ganeshpur	Ganeshpur		IN	21.1503	79.6442	6	9192
 good hope	Good Hope		US	33.7647	-117.2670	38	9192
-dayr al ghusun دير غصون	Dayr al Ghusun	دير الغصون	PS	32.3524	35.0769	199	9187
+dayr ghusun دير غصون	Dayr al Ghusun	دير الغصون	PS	32.3524	35.0769	199	9187
 gaucha do norte	Gaucha do Norte		BR	-13.2422	-53.0797	177	9181
 banksia grove	Banksia Grove		AU	-31.6961	115.8050	59	9180
 cerro grande do sul	Cerro Grande do Sul		BR	-30.5972	-51.7512	7	9178
@@ -2401,7 +2401,7 @@ glendowie	Glendowie		NZ	-36.8582	174.8702	91	9050
 greely	Greely		CA	45.2614	-75.5611	48	9049
 comendador levy gasparian	Comendador Levy Gasparian		BR	-22.0286	-43.2050	7	9044
 goekcebey	Goekcebey		TR	41.3058	32.1423	2	9044
-um jar al gharbiyya	Um Jar Al Gharbiyya		SD	13.8013	32.4078	76	9038
+um jar gharbiyya	Um Jar Al Gharbiyya		SD	13.8013	32.4078	76	9038
 gudensberg غودنسبرغ	Gudensberg	غودنسبرغ	DE	51.1771	9.3675	41	9032
 guingamp غانغان	Guingamp	غانغان	FR	48.5626	-3.1529	69	9023
 garadepe	Garadepe		TM	38.0321	54.0343	129	9016
@@ -3153,6 +3153,7 @@ garachico	Garachico		ES	28.7781	-17.7646	211	6000
 garachico	Garachico		ES	28.3737	-16.7634	211	6000
 gossops green	Gossops Green		GB	51.1110	-0.2173	15	6000
 filmski grad	Filmski Grad		RS	44.7567	20.4378	111	6000
+shibli-umm ghanam شبلي - ام غنم	Shibli-Umm al-Ghanam	الشبلي - أم الغنم	IL	32.6910	35.4010	135	5995
 grybow	Grybow		PL	49.6244	20.9480	84	5994
 gommern غومرن	Gommern	غومرن	DE	52.0739	11.8230	41	5992
 glastonbury	Glastonbury		CA	53.5033	-113.6698	108	5991
@@ -3888,7 +3889,7 @@ east gosford	East Gosford		AU	-33.4387	151.3534	26	4196
 gouetile	Gouetile		CI	7.0124	-7.7094	25	4193
 gang mills جانج ميلس غانغ قنق	Gang Mills	غانغ ميلس	US	42.1462	-77.1116	16	4185
 gatlinburg غاتلينبورغ	Gatlinburg	غاتلينبورغ	US	35.7145	-83.5119	16	4184
-al ghanam بئر غنم	Bi'r al Ghanam	بئر الغنم	LY	32.3091	12.5694	109	4182
+ghanam بئر غنم	Bi'r al Ghanam	بئر الغنم	LY	32.3091	12.5694	109	4182
 china grove	China Grove		US	35.5693	-80.5817	16	4182
 la griega	La Griega		MX	20.6663	-100.2400	8	4181
 glenwood	Glenwood		CA	49.8635	-97.1052	154	4180
@@ -3960,7 +3961,7 @@ gambsheim غامبشيم	Gambsheim	غامبشيم	FR	48.6921	7.8829	69	4071
 castrignano greci	Castrignano De' Greci		IT	40.1734	18.2964	62	4070
 del gallego	Del Gallego		PH	13.9223	122.5954	44	4070
 santa giustina in colle	Santa Giustina in Colle		IT	45.5751	11.9004	62	4069
-san giovanni al natisone	San Giovanni al Natisone		IT	45.9708	13.4018	62	4067
+san giovanni natisone	San Giovanni al Natisone		IT	45.9708	13.4018	62	4067
 senador georgino avelino	Senador Georgino Avelino		BR	-6.1628	-35.1225	58	4065
 gbazoa	Gbazoa		CI	6.2300	-6.6261	25	4065
 la galarza	La Galarza		MX	18.6678	-98.4553	8	4063
@@ -4019,7 +4020,7 @@ greenfield	Greenfield		US	35.2689	-119.0029	38	3991
 gnojnica	Gnojnica		BA	44.6206	18.4468	157	3985
 gandara	Gandara		PH	12.0130	124.8118	44	3982
 gigean	Gigean		FR	43.5003	3.7117	69	3977
-gorgo al monticano	Gorgo al Monticano		IT	45.7914	12.5500	62	3977
+gorgo monticano	Gorgo al Monticano		IT	45.7914	12.5500	62	3977
 capitao gervasio oliveira	Capitao Gervasio Oliveira		BR	-8.4903	-41.8197	58	3974
 gordola	Gordola		CH	46.1826	8.8666	205	3974
 jose goncalves de minas	Jose Goncalves de Minas		BR	-16.9069	-42.6036	7	3969
@@ -5368,7 +5369,7 @@ gaukonigshofen	Gaukonigshofen		DE	49.6333	10.0000	41	2335
 goderville	Goderville		FR	49.6457	0.3659	69	2335
 new gisborne	New Gisborne		AU	-37.4607	144.5993	28	2334
 grimisuat	Grimisuat		CH	46.2594	7.3841	205	2332
-al ghuwayriyah غويريه	Al Ghuwayriyah	اَلْغُوَيْرِيَّة	QA	25.8288	51.2457	217	2332
+ghuwayriyah غويريه	Al Ghuwayriyah	اَلْغُوَيْرِيَّة	QA	25.8288	51.2457	217	2332
 glatten	Glatten		DE	48.4425	8.5112	41	2331
 le grand-bornand	Le Grand-Bornand		FR	45.9421	6.4308	69	2331
 genoa	Genoa		US	40.7828	-81.4665	16	2331
@@ -6106,7 +6107,7 @@ goed	Betty's Goed		ZA	-26.2539	30.9119	14	1784
 gopinadhapatnam	Gopinadhapatnam		IN	16.8412	81.3897	6	1783
 golaiesti	Golaiesti		RO	47.2333	27.7000	81	1783
 gording	Gording		DK	55.4746	8.7974	120	1782
-san giorgio al tagliamento-pozzi	San Giorgio al Tagliamento-Pozzi		IT	45.7964	12.9636	62	1782
+san giorgio tagliamento-pozzi	San Giorgio al Tagliamento-Pozzi		IT	45.7964	12.9636	62	1782
 glattbrugg	Glattbrugg / Rohr/Platten-Balsberg		CH	47.4372	8.5664	205	1780
 gasselternijveen	Gasselternijveen		NL	52.9883	6.8528	142	1780
 les gonds	Les Gonds		FR	45.7154	-0.6171	69	1779
@@ -6137,7 +6138,7 @@ gross boernecke	Gross Boernecke		DE	51.8847	11.4703	41	1763
 goekdere	Goekdere		TR	37.0328	30.9000	2	1763
 geraldton	Geraldton		CA	49.7267	-86.9484	48	1761
 home garden هوم جاردن غاردن	Home Garden	هوم غاردن	US	36.3033	-119.6362	38	1761
-gironico al piano	Gironico al Piano		IT	45.8014	9.0031	62	1760
+gironico piano	Gironico al Piano		IT	45.8014	9.0031	62	1760
 guadalupe enriquez	Guadalupe Enriquez		MX	18.8937	-97.5876	8	1757
 gobojango	Gobojango		BW	-21.8327	28.7288	229	1756
 gargrave	Gargrave		GB	53.9835	-2.1046	15	1755
@@ -6517,7 +6518,7 @@ gradara	Gradara		IT	43.9386	12.7697	62	1533
 grygov	Grygov		CZ	49.5384	17.3089	118	1532
 ex-hacienda de guadalupe	Ex-Hacienda de Guadalupe		MX	19.8089	-98.9725	8	1532
 victory gardens	Victory Gardens		US	40.8759	-74.5424	16	1532
-san jacopo al girone	San Jacopo al Girone		IT	43.7696	11.3403	62	1531
+san jacopo girone	San Jacopo al Girone		IT	43.7696	11.3403	62	1531
 gordon جوردن غوردن	Gordon	غوردن	US	42.8047	-102.2032	156	1531
 goudswaard	Goudswaard		NL	51.7942	4.2764	142	1530
 north grosvenor dale	North Grosvenor Dale		US	41.9856	-71.8987	16	1530
@@ -6686,7 +6687,7 @@ fair grove قرو فير جروف غروف	Fair Grove	فير غروف	US	37.3839
 les geneveys-sur-coffrane	Les Geneveys-sur-Coffrane		CH	47.0153	6.8513	205	1458
 pedro garcia	Pedro Garcia		DO	19.5920	-70.6526	66	1457
 golmes	Golmes		ES	41.6335	0.9313	42	1456
-al lubban gharbi لبن غربي	Al Lubban al Gharbi	اللبن الغربي	PS	32.0350	35.0393	199	1456
+lubban gharbi لبن غربي	Al Lubban al Gharbi	اللبن الغربي	PS	32.0350	35.0393	199	1456
 gorzano	Gorzano		IT	44.5163	10.8798	62	1455
 galkow maly	Galkow Maly		PL	51.7255	19.7136	84	1455
 goekceoeren	Goekceoeren		TR	36.2390	29.5424	2	1455
@@ -8219,7 +8220,7 @@ motatei gara	Motatei Gara		RO	44.0388	23.1931	81	930
 genissiat	Genissiat		FR	46.0525	5.8021	69	929
 grontardo	Grontardo		IT	45.2014	10.1515	62	929
 san pedro guegorexe	San Pedro Guegorexe		MX	16.8725	-96.6726	8	929
-an nazlah al gharbiyah نزله غربيه	An Nazlah al Gharbiyah	النزلة الغربية	PS	32.4027	35.0846	199	929
+an nazlah gharbiyah نزله غربيه	An Nazlah al Gharbiyah	النزلة الغربية	PS	32.4027	35.0846	199	929
 gradiska	Gradiska		SI	46.6173	15.6480	225	929
 guttaring	Guttaring		AT	46.8854	14.5107	85	928
 gawler west	Gawler West		AU	-34.6044	138.7325	100	928
@@ -8322,7 +8323,7 @@ gauriac	Gauriac		FR	45.0680	-0.6134	69	908
 giuliano teatino	Giuliano Teatino		IT	42.3122	14.2808	62	908
 glogoveanu	Glogoveanu		RO	44.4848	25.3461	81	908
 goldsborough	Goldsborough		AU	-17.1547	145.7372	50	907
-turah al gharbiyah طوره غربيه	Turah al Gharbiyah	طورة الغربية	PS	32.4688	35.1525	199	907
+turah gharbiyah طوره غربيه	Turah al Gharbiyah	طورة الغربية	PS	32.4688	35.1525	199	907
 guelluece	Guelluece		TR	39.8959	43.6643	2	907
 gleina	Gleina		DE	51.2580	11.7203	41	906
 garlan	Garlan		FR	48.6016	-3.7574	69	906
@@ -12364,8 +12365,8 @@ ganj قلعه	Qal`eh Ganj		IR	27.5236	57.8811	24	0
 garmeh	Garmeh		IR	36.9870	56.2894	24	0
 torbole sul garda	Torbole sul Garda		IT	45.8695	10.8756	62	0
 praticello di gattatico	Praticello di Gattatico		IT	44.8049	10.4746	62	0
-rujm ash shami al gharbi رجم شامي غربي	Rujm ash Shami al Gharbi	رجم الشامي الغربي	JO	31.8369	36.0049	110	0
-ghawr al غور مزرعه	Ghawr al Mazra`ah	غور المزرعة	JO	31.2659	35.5167	110	0
+rujm ash shami gharbi رجم شامي غربي	Rujm ash Shami al Gharbi	رجم الشامي الغربي	JO	31.8369	36.0049	110	0
+ghawr غور مزرعه	Ghawr al Mazra`ah	غور المزرعة	JO	31.2659	35.5167	110	0
 gwanchon	Gwanchon		KR	35.6746	127.2707	11	0
 guryongpo	Guryongpo		KR	35.9899	129.5538	11	0
 gampo	Gampo		KR	35.8054	129.5011	11	0
@@ -12468,14 +12469,14 @@ grachevka	Grachevka		RU	52.9200	52.8703	97	0
 glubokoye	Glubokoye		RU	56.6089	29.0207	9	0
 glembochino	Glembochino		RU	56.1881	28.3796	9	0
 glushitsa	Bol'shaya Glushitsa		RU	52.3929	50.4713	119	0
-al giref gharb	Al Giref Gharb		SD	15.5672	32.5832	76	0
+giref gharb	Al Giref Gharb		SD	15.5672	32.5832	76	0
 garden city جاردن سيتي قاردن	Garden City	جاردن سيتي	SD	15.6108	32.5653	76	0
 guadalupe	Guadalupe		ST	0.3792	6.6375	281	0
 khirbat ghazalah خربه غزاله	Khirbat Ghazalah	خربة الغزالة	SY	32.7338	36.2045	71	0
-al ghandurah علكانه غندوره	Al Ghandurah	الغندورة	SY	36.6694	37.7325	71	0
+ghandurah علكانه غندوره	Al Ghandurah	الغندورة	SY	36.6694	37.7325	71	0
 ghabaghib غباغب	Ghabaghib	غباغب	SY	33.1823	36.2253	71	0
-al ghizlaniyah غزلانيه	Al Ghizlaniyah	الغزلانية	SY	33.3967	36.4549	71	0
-al ghariyah غاريه	Al Ghariyah	الغارية	SY	32.3933	36.6507	71	0
+ghizlaniyah غزلانيه	Al Ghizlaniyah	الغزلانية	SY	33.3967	36.4549	71	0
+ghariyah غاريه	Al Ghariyah	الغارية	SY	32.3933	36.6507	71	0
 ghonchi	Ghonchi		TJ	39.9624	69.1297	160	0
 ghafurov	Ghafurov		TJ	40.2157	69.7287	160	0
 goelcuek	Goelcuek		TR	38.2312	34.7767	2	0
@@ -12616,9 +12617,9 @@ go dau	Go Dau		VN	11.0885	106.2635	4	0
 gjong thanh	GJong Thanh		VN	10.8922	106.3061	4	0
 xa hoai gjuc	Xa Hoai GJuc		VN	11.7447	108.1469	4	0
 xa gja	Xa GJa K'Nang		VN	11.8936	108.1348	4	0
-al ghaylah غيله	Al Ghaylah	الغيلة	YE	14.5958	45.5833	77	0
-shaharat al ghis شهاره غيس	Shaharat al Ghis	شهارة	YE	16.1841	43.7023	77	0
-al ghayl غيل	Al Ghayl	الغيل	YE	16.1077	44.6801	77	0
+ghaylah غيله	Al Ghaylah	الغيلة	YE	14.5958	45.5833	77	0
+shaharat ghis شهاره غيس	Shaharat al Ghis	شهارة	YE	16.1841	43.7023	77	0
+ghayl غيل	Al Ghayl	الغيل	YE	16.1077	44.6801	77	0
 groblershoop	Groblershoop		ZA	-28.8953	21.9838	14	0
 ganyesa	Ganyesa		ZA	-26.5961	24.1761	14	0
 garies	Garies		ZA	-30.5622	17.9890	14	0

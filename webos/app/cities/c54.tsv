@@ -20,7 +20,7 @@ nabatiye et tahta نبطيه والطهطا و طهطا	Nabatiye et Tahta	الن
 talkha طلخا	Talkha	طلخا	EG	31.0539	31.3779	13	112851
 tima طما	Tima	طما	EG	26.9084	31.4347	13	101130
 talavera de la reina طلبيره	Talavera de la Reina	طلبيرة	ES	39.9635	-4.8308	42	88856
-al-tabqa ثوره طبقه	Al-Tabqa	ثورة	SY	35.8376	38.5483	71	87880
+tabqa ثوره طبقه	Al-Tabqa	ثورة	SY	35.8376	38.5483	71	87880
 toledo توليدو طليطله	Toledo	طليطلة	ES	39.8581	-4.0226	42	86526
 tan-tan طانطان	Tan-Tan	طانطان	MA	28.4380	-11.1032	40	79942
 turayf طريف	Turayf	طريف	SA	31.6720	38.6630	31	66014
@@ -41,7 +41,7 @@ ain taya عين طايه	Ain Taya	عين طاية	DZ	36.7933	3.2869	60	33575
 tafas طفس	Tafas	طفس	SY	32.7371	36.0665	71	31249
 tud طود	Tud	طود	EG	25.5828	32.5329	13	30780
 tebourba طبربه	Tebourba	طبربة	TN	36.8293	9.8393	158	29948
-tayyibat al imam طيبه امام	Tayyibat al Imam	طيبة الامام	SY	35.2659	36.7122	71	29259
+tayyibat imam طيبه امام	Tayyibat al Imam	طيبة الامام	SY	35.2659	36.7122	71	29259
 gibraltar جبل طارق محميه	Gibraltar	جبل طارق	GI	36.1447	-5.3526	303	26544
 at tafilah طفيله	At Tafilah	الطفيلة	JO	30.8375	35.6044	110	25429
 at taraf طرف	At Taraf	الطرف	SA	25.3623	49.7276	31	21386
@@ -68,7 +68,7 @@ thomson طومسون	Thomson	طومسون	US	33.4707	-82.5046	16	6689
 taqanak طاقانك	Taqanak	طاقانك	IR	32.2239	50.8390	24	6170
 tula طولا	Tula	طولا	IR	26.9789	56.2112	24	5874
 tarfaya طرفايه	Tarfaya	طرفاية	MA	27.9392	-12.9260	40	5615
-al khinzirah خنزيره طيبه-	Al Khinzirah	الطيبة- خنزيرة	JO	31.0506	35.6061	110	5231
+khinzirah خنزيره طيبه-	Al Khinzirah	الطيبة- خنزيرة	JO	31.0506	35.6061	110	5231
 taleb abad طالب اباد	Taleb abad	طالب آباد	IR	35.5013	51.5315	24	4850
 tasuj طسوج	Tasuj	طسوج	IR	29.2669	52.6995	24	4555
 gibraltar جبل طارق	Gibraltar	جبل طارق	US	42.0950	-83.1897	168	4531
@@ -105,7 +105,7 @@ tabaqat fahl طبقه فحل	Tabaqat Fahl	طبقة فحل	JO	32.4510	35.6090	110
 tuleh kola طوله كلا	Tuleh Kola	طوله كلا	IR	36.4893	52.4019	24	990
 taherabad طاهر اباد	Taherabad	طاهر آباد	IR	29.9522	56.5771	24	986
 tavilan-e sofla تلن طويلان	Tavilan-e Sofla		IR	34.7996	47.8699	24	927
-turah al gharbiyah طوره غربيه	Turah al Gharbiyah	طورة الغربية	PS	32.4688	35.1525	199	907
+turah gharbiyah طوره غربيه	Turah al Gharbiyah	طورة الغربية	PS	32.4688	35.1525	199	907
 taleqan tappeh طالقان	Taleqan Tappeh		IR	37.3426	55.3441	24	843
 ramattsvi ramat tsvi رمات تسفي طمره	RamatTsvi	رمات تسفي	IL	32.5920	35.4142	135	710
 tahuneh طاهونه	Tahuneh	طاهونه	IR	28.2944	55.1922	24	707
@@ -123,10 +123,10 @@ bazar-e talah bazar بازار تاله طلاه	Bazar-e Talah	بازار طلا
 north side جانب شمالي سمت شمال طرف خوا	North Side	الجانب الشمالي	AI	18.2292	-63.0440	370	0
 olta اولتا طا	Olta	أولتا	AR	-30.6302	-66.2667	242	0
 at tarmiyah طارميه	At Tarmiyah	الطارمية	IQ	33.6744	44.3958	23	0
-al taif طائف	Al Taif	الطائف	SD	15.5662	32.5708	76	0
+taif طائف	Al Taif	الطائف	SD	15.5662	32.5708	76	0
 at tawahin طواحين	At Tawahin	طواحين	SY	35.1275	36.2144	71	0
 at tawilah طويله	At Tawilah	الطويلة	YE	15.4939	43.7478	77	0
-al ال معوضه حكومه طفه	Al Ma`udah	الطفة	YE	14.2105	45.3873	77	0
+ال معوضه حكومه طفه	Al Ma`udah	الطفة	YE	14.2105	45.3873	77	0
 markaz bilad at مركز بلاد طعام	Markaz Bilad at Ta`am	مركز بلاد الطعام	YE	14.8336	43.5364	77	0
-tawr al bahah طور باحه	Tawr al Bahah	طور الباحة	YE	13.1818	44.2997	77	0
+tawr bahah طور باحه	Tawr al Bahah	طور الباحة	YE	13.1818	44.2997	77	0
 at talh طلح	At Talh	الطلح	YE	15.1560	47.3990	77	0

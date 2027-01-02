@@ -27,7 +27,7 @@ tel aviv تل ابيب يافا ربيع	Tel Aviv	تل أبيب	IL	32.0809	34.78
 rio branco ريو برانكو	Rio Branco	ريو برانكو	BR	-9.9747	-67.8100	202	419452
 rohtak روهتاك	Rohtak	روهتاك	IN	28.8945	76.5892	6	374292
 rustenburg روستنبرغ	Rustenburg	روستنبرغ	ZA	-25.6676	27.2421	14	373695
-ras al khaimah اlkhaymat راس خيمه	Ras Al Khaimah	راس الخيمة	AE	25.7895	55.9432	39	351943
+ras khaimah اlkhaymat راس خيمه	Ras Al Khaimah	راس الخيمة	AE	25.7895	55.9432	39	351943
 kosti ربك	Kosti	ربك	SD	13.1629	32.6635	76	345068
 randburg راندبورج راندبورغ	Randburg	راندبورغ	ZA	-26.0941	28.0012	14	337053
 roodepoort روديبورت	Roodepoort	روديبورت	ZA	-26.1625	27.8725	14	326416
@@ -41,7 +41,7 @@ reno رينو نوادا	Reno	رينو	US	39.5296	-119.8138	38	264165
 riobamba ريوبامبا	Riobamba	ريوبامبا	EC	-1.6651	-78.6589	49	264048
 bharatpur بهاراتبور راجستان	Bharatpur	بهاراتبور	IN	27.2173	77.4901	6	252838
 parana انتري ريوس	Parana		AR	-31.7327	-60.5290	70	247139
-al min ramadan 10 رمضان عاشر من مدينه	Al 'Ashir min Ramadan	العاشر من رمضان	EG	30.2964	31.7463	13	246148
+min ramadan 10 رمضان عاشر من مدينه	Al 'Ashir min Ramadan	العاشر من رمضان	EG	30.2964	31.7463	13	246148
 rivne روفنو	Rivne	روفنو	UA	50.6204	26.2370	46	243873
 thanh pho ba ria fw rya تهانه فو با ثان ريا	Thanh Pho Ba Ria	ثان فو با ريا	VN	10.4963	107.1685	4	235192
 rennes رن رين	Rennes	رين	FR	48.1111	-1.6743	69	227830
@@ -141,7 +141,7 @@ redwood city ردوود ريدوود	Redwood City	ريدوود	US	37.4852	-122.2
 rukban رقبان ركبان	Rukban	الرُّكبان	JO	33.3141	38.7034	110	85000
 repentigny ريبنتينيي	Repentigny	ريبنتينيي	CA	45.7422	-73.4501	48	84965
 rivera ريفيرا	Rivera	ريفيرا	UY	-30.9053	-55.5508	112	84775
-reef al fujairah city ريف فجيره	Reef Al Fujairah City	ريف الفجيرة	AE	25.1448	56.2476	39	82310
+reef fujairah city ريف فجيره	Reef Al Fujairah City	ريف الفجيرة	AE	25.1448	56.2476	39	82310
 maple ridge مابل ريدج	Maple Ridge	مابل ريدج	CA	49.2194	-122.6019	164	82256
 ratodero رتوديرو	Ratodero	رتوديرو	PK	27.8023	68.2890	5	81935
 presidencia roque saenz pena sdart saynz pnya بريسدنس روكي ساينز بينيا سائنز صدارت	Presidencia Roque Saenz Pena	بريسدنس روكي ساينز بينيا	AR	-26.7909	-60.4413	70	81879
@@ -360,7 +360,7 @@ ramsey رامسي	Ramsey	رامسي	US	45.2611	-93.4500	53	25828
 tall تل رفعت	Tall Rif`at	تل رفعت	SY	36.4723	37.0947	71	25658
 rustaq رستاق روستاق	Rustaq	روستاق	AF	37.1260	69.8304	33	25636
 rinteln رينتلن	Rinteln	رينتلن	DE	52.1860	9.0792	41	25602
-riyad al رياض خبراء	Riyad al Khabra'	رِياض الخَبراء	SA	26.0667	43.5534	31	25588
+riyad رياض خبراء	Riyad al Khabra'	رِياض الخَبراء	SA	26.0667	43.5534	31	25588
 reedley ريدلي	Reedley	ريدلي	US	36.5963	-119.4504	38	25569
 rottweil روتفايل	Rottweil	روتفايل	DE	48.1678	8.6272	41	25510
 reinbek راينبك	Reinbek	راينبك	DE	53.5177	10.2486	41	25261
@@ -374,7 +374,7 @@ radovis رادوفيس	Radovis	رادوفيس	MK	41.6383	22.4647	195	24984
 riverside ريفرسايد	Riverside	ريفرسايد	US	39.7798	-84.1241	16	24972
 rockledge روكليدج	Rockledge	روكليدج	US	28.3508	-80.7253	16	24926
 rudolstadt رودولشتات	Rudolstadt	رودولشتات	DE	50.7204	11.3405	41	24852
-ar ram wa dahiyat al barid رام وضاحيه بريد	Ar Ram wa Dahiyat al Barid	الرام وضاحية البريد	PS	31.8495	35.2342	199	24838
+ar ram wa dahiyat barid رام وضاحيه بريد	Ar Ram wa Dahiyat al Barid	الرام وضاحية البريد	PS	31.8495	35.2342	199	24838
 romainville رومن رومينفيل	Romainville	رومينفيل	FR	48.8854	2.4348	69	24772
 fontenay-aux-roses فونتنه-او-رز او روز	Fontenay-aux-Roses	فونتنه-او-رز	FR	48.7933	2.2927	69	24680
 rocinha روسينها	Rocinha	روسينها	BR	-22.9889	-43.2493	7	24543
@@ -977,7 +977,7 @@ risan ريزان	Risan	ريزان	ME	42.5150	18.6956	230	2083
 canete la real كانيتي لا ريال	Canete la Real	كانيتي لا ريال	ES	36.9515	-5.0244	42	2069
 rafat رافات	Rafat	رافات	PS	31.8710	35.1918	199	2061
 randa رنده	Randa	رندة	DJ	11.8469	42.6606	173	2055
-rumat al-hayb رمه هيب	Rumat al-Hayb	رمة الهيب	IL	32.7775	35.3046	135	2047
+rumat hayb رمه هيب	Rumat al-Hayb	رمة الهيب	IL	32.7775	35.3046	135	2047
 ridgetop ريدجتوب	Ridgetop	ريدجتوب	US	36.3950	-86.7794	53	2042
 ramin رامين	Ramin	رامين	PS	32.2852	35.1495	199	2040
 ranis رانيس	Ranis	رانيس	DE	50.6613	11.5691	41	2006
@@ -1161,7 +1161,7 @@ rineh رنه رهنه رينه	Rineh	رِهنِه	IR	35.8818	52.1700	24	982
 rudbar رودبار	Rudbar	رودبار	IR	36.5639	52.3648	24	972
 mustang ridge موستانج ريدج موستانغ موستانق	Mustang Ridge	موستانغ ريدج	US	30.0569	-97.6911	53	969
 rot-front رات-فرانت روت فرونت	Rot-Front	روت فرونت	KG	42.7207	75.1035	139	968
-bayt ar rush al fawqa بيت روش فوقا	Bayt ar Rush al Fawqa	بيت الروش الفوقا	PS	31.4520	34.9265	199	964
+bayt ar rush fawqa بيت روش فوقا	Bayt ar Rush al Fawqa	بيت الروش الفوقا	PS	31.4520	34.9265	199	964
 red cloud رد ريد كلاود	Red Cloud	ريد كلاود	US	40.0889	-98.5195	53	963
 green river غرين ريفر	Green River	غرين ريفر	US	38.9952	-110.1618	156	961
 rolling hills رولينج هيلز رولينغ	Rolling Hills	رولينغ هيلز	US	38.2826	-85.5744	174	959
@@ -1327,7 +1327,7 @@ rudbar اسلام اباد رودبار	Rudbar	اسلام آباد	IR	28.0290	57
 rey ري شهر	Rey	الري	IR	35.5935	51.4400	24	0
 umm ar rasas ام رصاص	Umm ar Rasas	أم الرصاص	JO	31.5123	35.9184	110	0
 samma ar rawsan سما روسان	Samma ar Rawsan	سما الروسان	JO	32.6379	35.8266	110	0
-rujm ash shami al gharbi رجم شامي غربي	Rujm ash Shami al Gharbi	رجم الشامي الغربي	JO	31.8369	36.0049	110	0
+rujm ash shami gharbi رجم شامي غربي	Rujm ash Shami al Gharbi	رجم الشامي الغربي	JO	31.8369	36.0049	110	0
 ar ruwayshid رويشد	Ar Ruwayshid	الرويشد	JO	32.5015	38.2041	110	0
 ar rusayfah رصيفه	Ar Rusayfah	الرصيفة	JO	32.0173	36.0327	110	0
 ar rishah ريشه	Ar Rishah	الريشة	JO	30.2244	35.2167	110	0
@@ -1337,12 +1337,12 @@ rissa ريسا	Rissa	ريسا	NO	63.5837	9.9599	127	0
 wadi razan وادي رزان	Wadi Razan	وادي رزان	SA	17.4724	42.8407	31	0
 riyadh رياض	Riyadh	الرياض	SD	15.5834	32.5677	76	0
 ar riqama رقاما رقامه	Ar Riqama	الرقامة	SY	34.5388	36.9191	71	0
-rasm al harmal رسم حرمل امام	Rasm al Harmal	رسم الحرمل	SY	36.2449	37.7161	71	0
-al راس عين	Ra's al `Ayn	رأس العين	SY	36.8503	40.0705	71	0
+rasm harmal رسم حرمل امام	Rasm al Harmal	رسم الحرمل	SY	36.2449	37.7161	71	0
+راس عين	Ra's al `Ayn	رأس العين	SY	36.8503	40.0705	71	0
 rankus رنكوس	Rankus	رنكوس	SY	33.7562	36.3883	71	0
 raju راجو	Raju	راجو	SY	36.6760	36.6641	71	0
 ربيعه كبليه كيبللي	Rabi`ah	كبلية	SY	35.7866	36.0382	71	0
-al khashufah راس خشوفه كشفه	Ra's al Khashufah	الكشفة	SY	34.8265	36.0517	71	0
+khashufah راس خشوفه كشفه	Ra's al Khashufah	الكشفة	SY	34.8265	36.0517	71	0
 junaynat raslan جنينه رسلان	Junaynat Raslan	جنينة رسلان	SY	34.9279	36.1240	71	0
 jubb ramlah جب رمله	Jubb Ramlah	جب رملة	SY	35.2092	36.4310	71	0
 ar جوبان بك راعي	Ar Ra`i	الراعي	SY	36.6118	37.4478	71	0

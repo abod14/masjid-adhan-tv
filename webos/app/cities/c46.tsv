@@ -62,7 +62,7 @@ doha دوحه	Doha	الدوحة	QA	25.2855	51.5310	217	344939
 dire dawa ديره داوا	Dire Dawa	ديرة داوا	ET	9.5931	41.8661	37	343000
 dihok دهوك	Dihok	دهوك	IQ	36.8661	42.9879	23	340900
 vina del mar فينيا ديل مار دل	Vina del Mar	فينيا ديل مار	CL	-33.0246	-71.5518	30	334248
-al diwaniyah ديوانيه	Al Diwaniyah	الديوانية	IQ	31.9929	44.9255	23	318801
+diwaniyah ديوانيه	Al Diwaniyah	الديوانية	IQ	31.9929	44.9255	23	318801
 damanhur دمنهور	Damanhur	دمنهور	EG	31.0341	30.4682	13	318207
 new delhi دلهي جديده نيودلهي	New Delhi	دلهي الجديدة	IN	28.6214	77.2148	6	317797
 denizli دنيزلي	Denizli	دنيزلي	TR	37.7742	29.0875	2	313238
@@ -250,7 +250,7 @@ dayr mawas دير مواس	Dayr Mawas	دير مواس	EG	27.6415	30.8501	13	6083
 dubna دوبنا	Dubna	دوبنا	RU	56.7405	37.1865	9	60604
 brandenburg an der havel ان در هاول	Brandenburg an der Havel		DE	52.4167	12.5500	41	59826
 den helder دن هلدر	Den Helder	دن هلدر	NL	52.9599	4.7593	142	59569
-dayr al balah دير بلح	Dayr al Balah	دير البلح	PS	31.4183	34.3493	207	59504
+dayr balah دير بلح	Dayr al Balah	دير البلح	PS	31.4183	34.3493	207	59504
 drummondville درومونفيل	Drummondville	درومونفيل	CA	45.8834	-72.4824	48	59489
 cerro de pasco syrw paskw سيرو دي باسكو ده	Cerro de Pasco	سيرو دي باسكو	PE	-10.6658	-76.2531	20	58899
 des plaines ديس بلينس	Des Plaines	ديس بلينس	US	42.0334	-87.8834	53	58677
@@ -268,7 +268,7 @@ elda دا	Elda	إلدا	ES	38.4778	-0.7916	42	55168
 dunfermline دمفرلين	Dunfermline	دمفرلين	GB	56.0716	-3.4589	15	54990
 derbendixan دربندخان دربنديخان	Derbendixan	دربندخان	IQ	35.1121	45.6866	23	54896
 san jose de las lajas dy lahas سان لاس لاهاس خوسه لاخاس خوسيه دي	San Jose de las Lajas	سان خوسيه دي لاس لاخاس	CU	22.9612	-82.1515	68	54847
-dumyat al jadidah دمياط جديده	Dumyat al Jadidah	دمياط الجديدة	EG	31.4348	31.6751	13	54508
+dumyat jadidah دمياط جديده	Dumyat al Jadidah	دمياط الجديدة	EG	31.4348	31.6751	13	54508
 eldorado دورادو	Eldorado	إلدورادو	AR	-26.4045	-54.6185	70	54189
 diffa ديفا	Diffa	ديفا	NE	13.3154	12.6113	107	54082
 neustadt an der weinstrasse ان در	Neustadt an der Weinstrasse		DE	49.3501	8.1389	41	53984
@@ -334,7 +334,7 @@ salon-de-provence سلون دو	Salon-de-Provence		FR	43.6423	5.0948	69	41397
 buchholz in der nordheide بوخهلتس در بوخهولتس ان نوردهايده	Buchholz in der Nordheide	بوخهولتس إن در نوردهايده	DE	53.3304	9.8660	41	40849
 durazno دورازنو دوراسنو	Durazno	دورازنو	UY	-33.3806	-56.5231	112	40279
 aldershot درشات درشوت	Aldershot	ألدرشوت	GB	51.2483	-0.7639	15	40160
-dumat al jandal دومه جندل	Dumat al Jandal	دومة الجندل	SA	29.8110	39.8680	31	40000
+dumat jandal دومه جندل	Dumat al Jandal	دومة الجندل	SA	29.8110	39.8680	31	40000
 granadilla de abona غراناديا دي ابونا	Granadilla de Abona	غراناديا دي أبونا	ES	28.1188	-16.5760	211	39993
 duncanville دانكنفيل	Duncanville	دانكنفيل	US	32.6518	-96.9083	53	39826
 dachau داخاو	Dachau	داخاو	DE	48.2600	11.4340	41	39740
@@ -420,7 +420,7 @@ eldersburg ديرسبورغ	Eldersburg	إلديرسبورغ	US	39.4037	-76.9503	
 dolores دولورس دولوريس	Dolores	دولوريس	AR	-36.3154	-57.6755	47	30372
 deland ديلاند	DeLand	ديلاند	US	29.0283	-81.3031	16	30195
 divnogorsk ديفنوغورسك	Divnogorsk	ديفنوغورسك	RU	55.9570	92.3780	126	30018
-dibba al-fujairah دبا فجيره	Dibba Al-Fujairah	دبا الفجيرة	AE	25.5925	56.2618	39	30000
+dibba fujairah دبا فجيره	Dibba Al-Fujairah	دبا الفجيرة	AE	25.5925	56.2618	39	30000
 delbrueck دلبروك	Delbrueck	دلبروك	DE	51.7650	8.5622	41	29884
 deinze دنز	Deinze	دنز	BE	50.9817	3.5310	131	29815
 dzyarzhynsk دزيارجينسك	Dzyarzhynsk	دزيارجينسك	BY	53.6848	27.1317	82	29607
@@ -456,11 +456,11 @@ dix hills ديكس هيلس	Dix Hills	ديكس هيلس	US	40.8048	-73.3362	16	2
 douglas دوغلاس	Douglas	دوغلاس	IE	51.8744	-8.4350	130	26883
 danvers دانفرز	Danvers	دانفرز	US	42.5751	-70.9300	16	26493
 lauf an der pegnitz لاوف ان در بغنيتز	Lauf an der Pegnitz	لاوف آن در بغنيتز	DE	49.5139	11.2825	41	26403
-dibba al-hisn دبا حصن	Dibba Al-Hisn	دبا الحصن	AE	25.6196	56.2729	39	26395
+dibba hisn دبا حصن	Dibba Al-Hisn	دبا الحصن	AE	25.6196	56.2729	39	26395
 dellys دلس	Dellys	دلّس	DZ	36.9172	3.9131	60	26384
 poldokhtar دختر	Poldokhtar		IR	33.1525	47.7101	24	26352
 bingen am rhein بينغن ان در راين	Bingen am Rhein	بينغن آن در راين	DE	49.9667	7.8992	41	26339
-al malikiyah ديريك كير ذيريك مالكيه	Al Malikiyah	المالكية	SY	37.1770	42.1401	71	26311
+malikiyah ديريك كير ذيريك مالكيه	Al Malikiyah	المالكية	SY	37.1770	42.1401	71	26311
 douglas دوغلاس	Douglas	دوغلاس	IM	54.1500	-4.4833	304	26218
 devonport دافنبورت	Devonport	دافنبورت	AU	-41.1769	146.3515	228	26150
 rosario de lerma rwsaryw lrma دل لرما روساريو دي ليرما	Rosario de Lerma	روساريو دي ليرما	AR	-24.9858	-65.5784	189	26086
@@ -474,7 +474,7 @@ diebougou ديبوغو	Diebougou	ديبوغو	BF	10.9621	-3.2497	57	25688
 shahedshahr شاهدشهر علياباد درازه اباد	Shahedshahr	شاهدشهر	IR	35.5729	51.0850	24	25544
 dongen دونجن	Dongen	دونجن	NL	51.6267	4.9389	142	25464
 diego martin دييغو مارتين martyn	Diego Martin	دييغو مارتين	TT	10.7208	-61.5662	273	25370
-daliyat al karmel daliati اlkarmil daliatu داليه كرمل	Daliyat al Karmel	دالية الكرمل	IL	32.6938	35.0469	135	25000
+daliyat karmel daliati اlkarmil daliatu داليه كرمل	Daliyat al Karmel	دالية الكرمل	IL	32.6938	35.0469	135	25000
 darreh shahr دره شهر شهرستان	Darreh Shahr	دره شهر	IR	33.1445	47.3799	24	24961
 daphne اباما ديفني	Daphne	ديفني	US	30.6035	-87.9036	53	24896
 dalandzadgad دالانزادجاد	Dalandzadgad	دالانزادجاد	MN	43.5708	104.4250	146	24863
@@ -549,7 +549,7 @@ hessisch oldendorf هسيش اولدندورف دندورف	Hessisch Oldendorf	�
 daran داران	Daran	داران	IR	32.9874	50.4108	24	20078
 ponta delgada pwnta بونتا ديلغادا	Ponta Delgada	بونتا ديلغادا	PT	37.7395	-25.6687	315	20056
 diinsoor دنسور	Diinsoor	دنسور	SO	2.4085	42.9771	55	20000
-ad dayer داير بني مالك	Ad Dayer	الداير	SA	17.3000	43.4000	31	20000
+ad dayer داير بني مالك	Ad Dayer	الداير	SA	17.3625	43.1900	31	20000
 debary ديباري	DeBary	ديباري	US	28.8831	-81.3087	16	19998
 dumbarton دامبرتون دمبارتون	Dumbarton	دمبارتون	GB	55.9443	-4.5706	15	19950
 dickinson ديكينسون	Dickinson	ديكينسون	US	29.4608	-95.0513	53	19895
@@ -638,7 +638,7 @@ duxbury دوكسبوري	Duxbury	دوكسبوري	US	42.0418	-70.6723	16	15059
 campo de criptana كامبو دي كرايبتانا	Campo de Criptana	كامبو دي كرايبتانا	ES	39.4046	-3.1249	42	15006
 dumas دوماس	Dumas	دوماس	US	35.8656	-101.9732	53	15001
 dubai sports city مدينه دبي رياضيه	Dubai Sports City	مدينة دبي الرياضية	AE	25.0388	55.2172	39	15000
-ad dawhah al jadidah دوحه جديده	Ad Dawhah al Jadidah	اَلدَّوْحَة اَلْجَدِيدَة	QA	25.2771	51.5329	217	15000
+ad dawhah jadidah دوحه جديده	Ad Dawhah al Jadidah	اَلدَّوْحَة اَلْجَدِيدَة	QA	25.2771	51.5329	217	15000
 dursley فيرنون درسلي	Dursley	فيرنون درسلي	GB	51.6814	-2.3533	15	14992
 coto de caza كوتو دي كازا د	Coto De Caza	كوتو دي كازا	US	33.6042	-117.5870	38	14866
 landau an der isar لانداو ان در ايزار	Landau an der Isar	لانداو آن در إيزار	DE	48.6725	12.6932	41	14801
@@ -799,7 +799,7 @@ punta del este بونتا دل ايستي استه	Punta del Este	بونتا د�
 stuarts draft درافت	Stuarts Draft		US	38.0301	-79.0336	16	9235
 alcacer do sal كاسر دو سال دوسال	Alcacer do Sal	الكاسر دو سال	PT	38.3733	-8.5144	190	9198
 dishu dary dyshw علاقه داري ديشو ده شو	'Alaqahdari Dishu	علاقه داري ديشو	AF	30.4321	63.2980	33	9196
-dayr al ghusun دير غصون	Dayr al Ghusun	دير الغصون	PS	32.3524	35.0769	199	9187
+dayr ghusun دير غصون	Dayr al Ghusun	دير الغصون	PS	32.3524	35.0769	199	9187
 markaz-e hukumat-e darweshan درويشان	Markaz-e Hukumat-e Darweshan		AF	31.1323	64.1934	33	9012
 detroit lakes ديترويت ليكس	Detroit Lakes	ديترويت ليكس	US	46.8172	-95.8453	53	9002
 dhuusamarreeb دوسامارب دوسمارب	Dhuusamarreeb	دوسمارب	SO	5.5360	46.3867	55	9000
@@ -920,7 +920,7 @@ dunlap دونلاب	Dunlap	دونلاب	US	41.6378	-85.9217	141	6235
 eldridge دريدج	Eldridge	إلدريدج	US	41.6581	-90.5846	53	6232
 dayr yusuf دير يوسف	Dayr Yusuf	دير يوسف	JO	32.4870	35.7963	110	6223
 mila doce دوس ميلا دوسي	Mila Doce	ميلا دوسي	US	26.2262	-97.9589	53	6222
-dayr al دير عصافير	Dayr al 'Asafir	دير العصافير	SY	33.4659	36.4204	71	6209
+dayr دير عصافير	Dayr al 'Asafir	دير العصافير	SY	33.4659	36.4204	71	6209
 zell im wiesental تسل در تسل-ام-فيزنتال	Zell im Wiesental	تسل-إم-فيزنتال	DE	47.7056	7.8525	41	6206
 bobov dol بوبوف دول	Bobov Dol	بوبوف دول	BG	42.3638	22.9983	121	6184
 qeshlaq-e قشلاق داود اباد محمد	Qeshlaq-e Pa'in	قشلاق داود آباد	IR	35.3968	51.5787	24	6177
@@ -1210,7 +1210,7 @@ juhr ad dik جحر ديك	Juhr ad Dik	جحر الديك	PS	31.4557	34.4372	207	2
 drumright درومرايت	Drumright	درومرايت	US	35.9884	-96.6011	53	2880
 dunstable دونستيبل	Dunstable	دونستيبل	US	42.6751	-71.4828	16	2878
 edinburgh of the seven seas d aww smndrwnw ادنبره سبعه بحار هفت د اوو سمندرونو سات سمندر	Edinburgh of the Seven Seas	إدنبرة السبعة بحار	SH	-37.0676	-12.3116	353	2860
-dura al دورا قرع	Dura al Qar'	دورا قرع	PS	31.9586	35.2271	199	2858
+dura دورا قرع	Dura al Qar'	دورا قرع	PS	31.9586	35.2271	199	2858
 decordova ديكوردوفا	DeCordova	ديكوردوفا	US	32.4299	-97.6950	53	2855
 dvinskoy دفينسكوي	Dvinskoy	دفينسكوي	RU	62.1519	45.1184	9	2845
 milton ميلتون دلاور	Milton	ميلتون	US	38.7776	-75.3099	16	2824
@@ -1298,7 +1298,7 @@ west dennis وست ويست دنيس	West Dennis	ويست دنيس	US	41.6646	-7
 canillas de aceituno كانياس دي اثيتونو	Canillas de Aceituno	كانياس دي أثيتونو	ES	36.8730	-4.0825	42	2241
 dry ridge دري ريدج	Dry Ridge	دري ريدج	US	38.6820	-84.5899	16	2205
 aiello del friuli دل	Aiello del Friuli		IT	45.8728	13.3604	62	2199
-dayr al hatab دير حطب	Dayr al Hatab	دير الحطب	PS	32.2173	35.3213	199	2194
+dayr hatab دير حطب	Dayr al Hatab	دير الحطب	PS	32.2173	35.3213	199	2194
 dohma دوما	Dohma	دوما	DE	50.9167	13.9333	41	2190
 townsend تاونسند دلاور	Townsend	تاونسند	US	39.3951	-75.6916	16	2177
 kirchdorf im wald دورف والد	Kirchdorf im Wald		DE	48.9105	13.2661	41	2176
@@ -1347,7 +1347,7 @@ south deerfield ساوت ساوث ديرفيلد	South Deerfield	ساوث دير
 alt duvenstedt الت دوفنشتت	Alt Duvenstedt	آلت دوفنشتت	DE	54.3591	9.6442	41	1875
 dorra دره	Dorra	درة	DJ	12.1503	42.4762	173	1873
 duchesne دوتشيسن	Duchesne	دوتشيسن	US	40.1633	-110.4029	156	1872
-dayr al fawqa دير عسل فوقا	Dayr al 'Asal al Fawqa	دير العسل الفوقا	PS	31.4683	34.9383	199	1859
+dayr fawqa دير عسل فوقا	Dayr al 'Asal al Fawqa	دير العسل الفوقا	PS	31.4683	34.9383	199	1859
 darien دارين	Darien	دارين	US	31.3702	-81.4340	16	1858
 25 de mayo دو	25 de Mayo		UY	-34.1892	-56.3394	112	1852
 25 de agosto دو	25 de Agosto		UY	-34.4117	-56.4022	112	1849
@@ -1599,7 +1599,7 @@ deh barm ده برم	Deh Barm	ده برم	IR	28.8665	52.4971	24	839
 frederica دلاور فريدريكا	Frederica	فريدريكا	US	39.0090	-75.4657	16	825
 agua dulce اجوا دولسي اغوا اقوا شهرستان	Agua Dulce	أغوا دولسي	US	27.7817	-97.9086	53	820
 dakota city داكوتا سيتي	Dakota City	داكوتا سيتي	US	42.7222	-94.1972	53	813
-ad duyuk al fawqa عين ديوك فوقا	'Ayn ad Duyuk al Fawqa	عين الديوك الفوقا	PS	31.8871	35.4272	199	810
+ad duyuk fawqa عين ديوك فوقا	'Ayn ad Duyuk al Fawqa	عين الديوك الفوقا	PS	31.8871	35.4272	199	810
 doaktown داكتاون	Doaktown	داكتاون	CA	46.5570	-66.1257	269	808
 dammeron valley دمرون	Dammeron Valley		US	37.3053	-113.6706	156	803
 umm ad daraj ام درج زويدين عرب كعابنه	Umm ad Daraj	أم الدرج	PS	31.4454	35.2007	199	801
@@ -1695,7 +1695,7 @@ dowlatabad دولت اباد	Dowlatabad	دولت آباد	IR	35.8309	50.6165	24	
 danalu دانالو	Danalu	دانالو	IR	37.4856	45.8421	24	551
 dar kuh در كوه	Dar Kuh	در كوه	IR	26.6412	55.3924	24	550
 umm dar ام دار	Umm Dar	أم دار	PS	32.4571	35.1366	199	550
-dayr al at tahta دير عسل تحتا	Dayr al 'Asal at Tahta	دير العسل التحتا	PS	31.4733	34.9446	199	547
+dayr at tahta دير عسل تحتا	Dayr al 'Asal at Tahta	دير العسل التحتا	PS	31.4733	34.9446	199	547
 leskova dolina ليسكوفا دولينا	Leskova Dolina	ليسكوفا دولينا	SI	45.6214	14.4606	225	539
 monte castello di vibio مونتي كاستيلو دي فيبيو	Monte Castello di Vibio	مونتي كاستيلو دي فيبيو	IT	42.8404	12.3524	62	538
 san giovanni di gerace سان جيوفاني دي جيراتشي	San Giovanni di Gerace	سان جيوفاني دي جيراتشي	IT	38.3651	16.2777	62	534
@@ -1810,7 +1810,7 @@ qeredagh قرداغ قره داغ	Qeredagh	قره داغ	IQ	35.3071	45.3906	23	0
 dukan دوكان	Dukan	دوكان	IQ	35.9292	44.9628	23	0
 dibis دبز دبس	Dibis	دبس	IQ	35.6748	44.0707	23	0
 derkar دركار عجم	Derkar	دركار عجم	IQ	37.1999	42.8236	23	0
-al khalis خالص ديلتاوه	Al Khalis	الخالص	IQ	33.8512	44.5205	23	0
+khalis خالص ديلتاوه	Al Khalis	الخالص	IQ	33.8512	44.5205	23	0
 ad dawr دور	Ad Dawr	الدور	IQ	34.4560	43.7934	23	0
 dare tu داراتو دارتو توو مركز	Dare Tu	داراتو	IQ	36.1263	44.0461	23	0
 dowlatabad دولت اباد	Dowlatabad	دولت آباد	IR	35.2822	59.5197	24	0
@@ -1818,11 +1818,11 @@ davarzan داورزن	Davarzan	داورزن	IR	36.3509	56.8755	24	0
 dayr دير علا	Dayr `Alla	دير علا	JO	32.1957	35.6216	110	0
 dayr abu دير ابو سعيد ابي	Dayr Abu Sa`id	دير أبي سعيد	JO	32.4982	35.6867	110	0
 ad disah ديسه	Ad Disah	الديسة	JO	29.6528	35.5112	110	0
-dayr al kahf دير كهف	Dayr al Kahf	دير الكهف	JO	32.2754	36.8395	110	0
+dayr kahf دير كهف	Dayr al Kahf	دير الكهف	JO	32.2754	36.8395	110	0
 beit ed dine بيت دين	Beit ed Dine	بيت الدين	LB	33.6942	35.5808	80	0
 dimitrovgrad ديميتروفغراد	Dimitrovgrad	ديميتروفغراد	RS	43.0142	22.7756	111	0
 despotovac ديسبوتوفاتس	Despotovac	ديسبوتوفاتس	RS	44.0925	21.4469	111	0
-burri al drayssah بري درايسه	Burri Al Drayssah	بري الدرايسة	SD	15.6037	32.5668	76	0
+burri drayssah بري درايسه	Burri Al Drayssah	بري الدرايسة	SD	15.6037	32.5668	76	0
 talldaww تل دو تلدو خربه ناصريه	Talldaww	تل دو	SY	34.8763	36.5240	71	0
 tall ad daman تل دامان ضمان	Tall ad Daman	تل ضمان	SY	35.8078	37.2538	71	0
 duwayr raslan دوير رسلان	Duwayr Raslan	دوير رسلان	SY	34.9491	36.1818	71	0

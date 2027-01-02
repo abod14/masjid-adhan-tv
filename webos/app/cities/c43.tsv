@@ -10,7 +10,7 @@ lanzhou لان جو لانتشو	Lanzhou	لانتشو	CN	36.0570	103.8399	0	4359
 fuzhou فو جو فوجو فوزهو	Fuzhou	فوزهو	CN	26.0614	119.3061	0	4094491
 jaipur جايبور	Jaipur	جايبور	IN	26.9196	75.7878	6	3046163
 algiers ئالجير جزائر عاصمه جزيره مدينه	Algiers	الجزائر	DZ	36.7323	3.0875	60	2364230
-al mawsil jadidah موصل جديده	Al Mawsil al Jadidah	الموصل الجديدة	IQ	36.3327	43.1056	23	2065597
+mawsil jadidah موصل جديده	Al Mawsil al Jadidah	الموصل الجديدة	IQ	36.3327	43.1056	23	2065597
 jilin جيلين	Jilin		CN	43.8465	126.5608	0	1895865
 abu dhabi ابو ظبي ابوظبي جزيره وجزر داخليه اخري	Abu Dhabi	أبوظبي	AE	24.4512	54.3970	39	1807000
 goiania جويانيا غويانيا	Goiania	غويانيا	BR	-16.6786	-49.2539	7	1536097
@@ -56,7 +56,7 @@ ganja جنجا كنجه	Ganja	كنجه	AZ	40.6816	46.3613	61	330663
 geita جيتا	Geita	جيتا	TZ	-2.8725	32.2325	29	318006
 new delhi دلهي جديده نيودلهي	New Delhi	دلهي الجديدة	IN	28.6214	77.2148	6	317797
 new cairo قاهره جديده	New Cairo	القاهرة الجديدة	EG	30.0300	31.4700	13	313139
-al qahirah jadidah قاهره جديده	Al Qahirah al Jadidah	القاهرة الجديدة	EG	30.0421	31.4445	13	313139
+qahirah jadidah قاهره جديده	Al Qahirah al Jadidah	القاهرة الجديدة	EG	30.0421	31.4445	13	313139
 kediri كديري جاوا	Kediri	كديري	ID	-7.8167	112.0167	17	301424
 tegal تيغال جاوا	Tegal	تيغال	ID	-6.8694	109.1402	17	297173
 batna باتنه جزائر ولايه	Batna	باتنة	DZ	35.5560	6.1741	60	289504
@@ -70,7 +70,7 @@ jersey city جيرسي سيتي	Jersey City	جيرسي سيتي	US	40.7282	-74.0
 zhytomyr جيتومير	Zhytomyr	جيتومير	UA	50.2623	28.6791	46	261624
 jimma جيما	Jimma	جيما	ET	7.6734	36.8344	37	250900
 gaborone جابورون	Gaborone	جابورون	BW	-24.6545	25.9086	229	246325
-al jubayl جبيل	Al Jubayl	الجبيل	SA	27.0174	49.6225	31	237274
+jubayl جبيل	Al Jubayl	الجبيل	SA	27.0174	49.6225	31	237274
 garland جارلاند غارلاند	Garland	غارلاند	US	32.9126	-96.6389	53	236897
 georgetown jarj gyana جارج جورج تاون توغن	Georgetown	جورج توغن	GY	6.8045	-58.1553	233	235017
 granada جرانادا جرينادا غرناطه	Granada	غرناطة	ES	37.1882	-3.6067	42	233532
@@ -92,7 +92,7 @@ jabalya جباليا	Jabalya	جباليا	PS	31.5272	34.4835	207	168568
 gjong xoai جيونج خوي	GJong Xoai	جيونج خوي	VN	11.5350	106.8832	4	168000
 jamalpur جمالبور	Jamalpur	جمالبور	BD	24.9197	89.9481	10	167900
 port-gentil بورت جنتيل	Port-Gentil	بورت جنتيل	GA	-0.7193	8.7815	144	164018
-al-junaynah جنينه	Al-Junaynah	الجنينة	SD	13.4526	22.4473	76	162981
+junaynah جنينه	Al-Junaynah	الجنينة	SD	13.4526	22.4473	76	162981
 san juan de los morros jwan lws mwrws سان جوان لوس موروس خوان دي	San Juan de los Morros	سان خوان دي لوس موروس	VE	9.9125	-67.3540	45	160868
 la gi لا جي	La Gi	لا جى	VN	10.6599	107.7721	4	160652
 george town جارج جرج تاون جورج تون جورجتون	George Town	جورج تون	MY	5.4112	100.3354	101	158336
@@ -109,7 +109,7 @@ gloucester جلوستر غلوستر	Gloucester	غلوستر	GB	51.8657	-2.2431	
 jijel جيجل	Jijel	جيجل	DZ	36.8210	5.7635	60	131513
 sakakah جوف سكاكا	Sakakah	سكاكا	SA	29.9697	40.2064	31	128332
 walbrzych واوب جيخ	Walbrzych	واوب جيخ	PL	50.7714	16.2843	84	127431
-al jadid جديد	Al Jadid	الجديد	LY	27.0500	14.4000	109	126386
+jadid جديد	Al Jadid	الجديد	LY	27.0500	14.4000	109	126386
 manas جلال اباد جلال-اباد	Manas	جلال آباد	KG	40.9450	72.9931	139	123239
 algeciras جزيره خضراء خيثيراس	Algeciras	الجزيرة الخضراء	ES	36.1333	-5.4505	42	121414
 zielona gora جلونا غورا	Zielona Gora	جلونا غورا	PL	51.9355	15.5064	84	118433
@@ -125,12 +125,12 @@ mascara معسكر جزائر	Mascara	معسكر	DZ	35.3966	0.1403	60	108629
 baghlan باغلان بغلان جديد	Baghlan	بغلان	AF	36.1307	68.7083	33	108449
 jizan جازان جيزان	Jizan	جازان	SA	16.8892	42.5511	31	105198
 zhezqazghan جيزقازغان قازغان	Zhezqazghan	جيزقازغان	KZ	47.7941	67.7063	75	104357
-al jumayl جميل	Al Jumayl	الجميل	LY	32.8529	12.0612	109	102000
+jumayl جميل	Al Jumayl	الجميل	LY	32.8529	12.0612	109	102000
 glazov جلازوف	Glazov	جلازوف	RU	58.1400	52.6562	119	100676
 torbat-e jam تربت جام	Torbat-e Jam	تربت جام	IR	35.2440	60.6225	24	100449
 jaramana جرمانا	Jaramana	جرمانا	SY	33.4862	36.3461	71	99999
 chanthaburi جنتابوري	Chanthaburi	جنتابوري	TH	12.6096	102.1045	18	99819
-al jammaliyah جماليه	Al Jammaliyah	الجمالية	EG	31.1806	31.8650	13	99641
+jammaliyah جماليه	Al Jammaliyah	الجمالية	EG	31.1806	31.8650	13	99641
 dschang جان	Dschang	جان	CM	5.4440	10.0533	105	99582
 saint-jean-sur-richelieu سان جان سور ريشليو	Saint-Jean-sur-Richelieu	سان جان سور ريشليو	CA	45.3071	-73.2626	48	98036
 jounieh جونيه	Jounieh	جونيه	LB	33.9808	35.6178	80	96315
@@ -182,7 +182,7 @@ givatayim جفعاتايم جيفعتايم غفعتايم غفعتاييم	Giva
 gardena جاردينا غاردينا	Gardena	غاردينا	US	33.8884	-118.3090	38	60447
 grand junction غراند جنكشن	Grand Junction	غراند جنكشن	US	39.0639	-108.5507	156	60358
 juan-les-pins جوان لي بان	Juan-les-Pins	جوان لي بان	FR	43.5695	7.1131	69	60000
-as salihiyah al jadidah صالحيه جديده	As Salihiyah al Jadidah	الصالحية الجديدة	EG	30.6315	31.9393	13	59320
+as salihiyah jadidah صالحيه جديده	As Salihiyah al Jadidah	الصالحية الجديدة	EG	30.6315	31.9393	13	59320
 ouled djellal اولاد جلال	Ouled Djellal	أولاد جلال	DZ	34.4300	5.0614	60	58481
 san pedro de jujuy سان بيدرو دي جوجوي د	San Pedro de Jujuy	سان بيدرو دي جوجوي	AR	-24.2313	-64.8661	227	58430
 goerlitz جورليتس غرلتس غرليتز غورلتس غورليتس	Goerlitz	غورلتس	DE	51.1552	14.9885	41	57751
@@ -190,7 +190,7 @@ jamrud جمرود	Jamrud	جمرود	PK	34.0015	71.3801	5	56642
 djemmal جمال	Djemmal	جمال	TN	35.6223	10.7570	158	55285
 saint-jerome سان جيروم	Saint-Jerome	سان جيروم	CA	45.7804	-74.0036	48	54948
 giurgiu جيورجيو	Giurgiu	جيورجيو	RO	43.8866	25.9627	81	54551
-dumyat al jadidah دمياط جديده	Dumyat al Jadidah	دمياط الجديدة	EG	31.4348	31.6751	13	54508
+dumyat jadidah دمياط جديده	Dumyat al Jadidah	دمياط الجديدة	EG	31.4348	31.6751	13	54508
 javanrud جوانرود	Javanrud	جوانرود	IR	34.8067	46.4913	24	54354
 san jose del guaviare gwwyar سان خوزه دل خوسيه ديل جوافيار	San Jose del Guaviare	سان خوسيه ديل جوافيار	CO	2.5680	-72.6397	21	52815
 jette جيتي	Jette	جيتي	BE	50.8731	4.3342	131	52490
@@ -208,8 +208,8 @@ civitavecchia تشيفيتافيكيا جبت بكه	Civitavecchia	جبت بكة
 jawhar جوهر	Jawhar	جوهر	SO	2.7809	45.5005	55	47086
 jeffersonville جفرسن جيفرسونفيلي	Jeffersonville	جيفرسونفيلي	US	38.2776	-85.7372	174	46960
 san jacinto سان جاسينتو	San Jacinto	سان جاسينتو	US	33.7839	-116.9586	38	46951
-al jubayhah جبيهه	Al Jubayhah	الجبيهة	JO	32.0107	35.8980	110	46834
-burj al jadidah برج عرب جديده	Burj al 'Arab al Jadidah	برج العرب الجديدة	EG	30.8852	29.5772	13	45865
+jubayhah جبيهه	Al Jubayhah	الجبيهة	JO	32.0107	35.8980	110	46834
+burj jadidah برج عرب جديده	Burj al 'Arab al Jadidah	برج العرب الجديدة	EG	30.8852	29.5772	13	45865
 nazerat ناتسرات ناصره عليا ناصيرات عيليت نتسرات نوف جليل هجليل هغليل	Nazerat 'Illit	الناصرة العليا	IL	32.7082	35.3247	135	45805
 gladstone جلادستون	Gladstone	جلادستون	AU	-23.8485	151.2577	50	45185
 gogrial جوقريال قوقريال	Gogrial	قوقريال	SS	8.5332	28.1004	197	44600
@@ -221,14 +221,14 @@ gifhorn جيفهورن غيفهورن	Gifhorn	غيفهورن	DE	52.4794	10.5522	
 jefferson city جفرسن سيتي جفرسون	Jefferson City	جفرسون سيتي	US	38.5767	-92.1735	53	42595
 jamjamal جمجمال	Jamjamal	جمجمال	IQ	35.5336	44.8343	23	42593
 goeycay جويجاي	Goeycay	جويجاي	AZ	40.6506	47.7422	61	42500
-al jawf جوف	Al Jawf	الجوف	LY	24.1989	23.2909	109	42079
+jawf جوف	Al Jawf	الجوف	LY	24.1989	23.2909	109	42079
 zhovti vody جوفتي فودي	Zhovti Vody	جوفتي فودي	UA	48.3452	33.4974	46	42052
 saint-germain-en-laye سن جرمن ان له	Saint-Germain-en-Laye	سن جرمن آن له	FR	48.8964	2.0904	69	41142
 lordegan لرد جن	Lordegan	لُرد جَن	IR	31.5134	50.8267	24	40528
 djenne جنه	Djenne	جنه	ML	13.9061	-4.5533	35	40489
 san gabriel سان جابريل غابريل	San Gabriel	سان غابريل	US	34.0961	-118.1058	38	40424
-dumat al jandal دومه جندل	Dumat al Jandal	دومة الجندل	SA	29.8110	39.8680	31	40000
-dhahran al janub ظهران جنوب	Dhahran al Janub	ظهران الجنوب	SA	17.6670	43.5170	31	40000
+dumat jandal دومه جندل	Dumat al Jandal	دومة الجندل	SA	29.8110	39.8680	31	40000
+dhahran janub ظهران جنوب	Dhahran al Janub	ظهران الجنوب	SA	17.6670	43.5170	31	40000
 cape girardeau كاب جيراردو	Cape Girardeau	كاب جيراردو	US	37.3059	-89.5182	53	39462
 jisr ash shughur جسر شغور	Jisr ash Shughur	جسر الشغور	SY	35.8142	36.3198	71	39311
 germantown جيرمانتاون	Germantown	جيرمانتاون	US	35.0868	-89.8101	53	39240
@@ -283,7 +283,7 @@ jalgaon jamod جامود	Jalgaon Jamod		IN	21.0519	76.5346	6	28276
 ganderbal جاندربل غاندربل	Ganderbal	غاندربل	IN	34.2262	74.7748	6	28233
 garfield heights جارفيلد هايتس غارفيلد	Garfield Heights	غارفيلد هايتس	US	41.4170	-81.6060	16	28097
 lake jackson لايك جاكسون	Lake Jackson	لايك جاكسون	US	29.0339	-95.4344	53	27533
-as sultah al jadidah سلطه جديده	As Sultah al Jadidah	اَلسّلطَة اَلْجَدِيدَة	QA	25.2604	51.5140	217	27432
+as sultah jadidah سلطه جديده	As Sultah al Jadidah	اَلسّلطَة اَلْجَدِيدَة	QA	25.2604	51.5140	217	27432
 jarash جرش	Jarash	جرش	JO	32.2808	35.8993	110	27046
 ريحانه عنه جديده مدينه	'Anah	مدينة عنة الجديدة	IQ	34.3686	41.9819	23	27000
 garden city جاردن سيتي غاردن قاردن	Garden City	غاردن سيتي	US	42.3256	-83.3310	168	26920
@@ -300,9 +300,9 @@ gros islet grws جروس ايسليت	Gros Islet	جروس إيسليت	LC	14.066
 jarabulus جرابلس	Jarabulus	جرابلس	SY	36.8175	38.0111	71	24997
 junction city جنكشن سيتي	Junction City	جنكشن سيتي	US	39.0286	-96.8314	53	24621
 goulburn جولبرن غولبرن ولز ساوت	Goulburn	غولبرن	AU	-34.7516	149.7209	26	24565
-al qassasin قصاصين جديده	Al Qassasin	القصاصين	EG	30.5641	31.9339	13	24364
+qassasin قصاصين جديده	Al Qassasin	القصاصين	EG	30.5641	31.9339	13	24364
 gampola جامبولا غامبولا	Gampola	غامبولا	LK	7.1643	80.5696	167	24283
-al جهرا جهراء	Al Jahra'	اَلْجَهْرَاء	KW	29.3375	47.6581	169	24281
+جهرا جهراء	Al Jahra'	اَلْجَهْرَاء	KW	29.3375	47.6581	169	24281
 marcos juarez ماركوس خوارس جوارز خوارز	Marcos Juarez	ماركوس خوارس	AR	-32.6978	-62.1067	70	24226
 gjirokaster جيروكاسترا	Gjirokaster	جيروكاسترا	AL	40.0758	20.1389	203	23437
 webster groves وبستر ويبستر جروفز غروفز	Webster Groves	ويبستر غروفز	US	38.5926	-90.3573	53	23177
@@ -310,7 +310,7 @@ jurm جرم	Jurm	جرم	AF	36.8648	70.8342	33	23064
 jacksonville beach جاكسونفيل بيتش	Jacksonville Beach	جاكسونفيل بيتش	US	30.2947	-81.3931	16	23064
 general villegas jnral جنرال فيليغاس جنرل	General Villegas	جنرال فيليغاس	AR	-35.0326	-63.0148	47	22474
 menzel jemil منزل جميل	Menzel Jemil	منزل جميل	TN	37.2362	9.9145	158	22231
-al jumum جموم	Al Jumum	الجموم	SA	21.6195	39.6966	31	22207
+jumum جموم	Al Jumum	الجموم	SA	21.6195	39.6966	31	22207
 jafaro جعفرو	Jafaro	جعفرو	MG	-24.9167	45.5167	104	22000
 san justo سان جوستو خوستو	San Justo	سان خوستو	AR	-30.7899	-60.5928	70	21809
 geneva جنيف	Geneva	جنيف	US	41.8875	-88.3054	53	21806
@@ -350,7 +350,7 @@ jorat جورات	Jorat	جورات	AZ	40.5718	49.7051	61	18500
 janub as surrah جنوب سره	Janub as Surrah	جَنُوب اَلسُّرَّة	KW	29.2692	47.9781	169	18496
 belle glade بل جليد غليد	Belle Glade	بل غليد	US	26.6845	-80.6676	16	18251
 arroyo grande ارويو جراندي غراندي	Arroyo Grande	أرويو غراندي	US	35.1186	-120.5907	38	18108
-al jurf جرف	Al Jurf	الجرف	AE	25.4181	55.5079	39	18000
+jurf جرف	Al Jurf	الجرف	AE	25.4181	55.5079	39	18000
 gamla uppsala جملا اوبسالا	Gamla Uppsala	جملا أوبسالا	SE	59.8982	17.6339	94	17973
 kampung jeli جلي	Kampung Jeli	جلي	MY	5.7000	101.8333	101	17734
 gorazde جوراجدي	Gorazde	جوراجدي	BA	43.6679	18.9756	157	17650
@@ -370,7 +370,7 @@ jisr ez zarqa جسر زرقاء	Jisr ez Zarqa	جِسْر الزَّرْقَاء	
 groves جروفز غروفز	Groves	غروفز	US	29.9483	-93.9171	53	15750
 general pinedo jnral jnrl جنرال بينيدو جنرل	General Pinedo	جنرال بينيدو	AR	-27.3253	-61.2810	70	15741
 pacific grove باسيفيك جروف غروف	Pacific Grove	باسيفيك غروف	US	36.6177	-121.9166	38	15674
-al عيون جواء	'Uyun al Jiwa'	عُيُون الجِواء	SA	26.4983	43.6312	31	15619
+عيون جواء	'Uyun al Jiwa'	عُيُون الجِواء	SA	26.4983	43.6312	31	15619
 saint-basile-le-grand سان باسيلي لي جراند	Saint-Basile-le-Grand	سان باسيلي لي جراند	CA	45.5334	-73.2825	48	15605
 bin jawwad بن جواد	Bin Jawwad	بن جواد	LY	30.8042	18.0772	109	15509
 jasper جاسبر	Jasper	جاسبر	US	38.3914	-86.9311	321	15451
@@ -381,7 +381,7 @@ general acha jnrl جنرال اتشا جنرل	General Acha	جنرال آتشا	
 jabal os saraj جبل سراج	Jabal os Saraj	جبل السراج	AF	35.1183	69.2378	33	15032
 gloversville جلوفرسفيل غلوفرسفيل	Gloversville	غلوفرسفيل	US	43.0528	-74.3438	16	15023
 el gouna جونه	El Gouna	الجونة	EG	27.3942	33.6782	13	15000
-ad dawhah al jadidah دوحه جديده	Ad Dawhah al Jadidah	اَلدَّوْحَة اَلْجَدِيدَة	QA	25.2771	51.5329	217	15000
+ad dawhah jadidah دوحه جديده	Ad Dawhah al Jadidah	اَلدَّوْحَة اَلْجَدِيدَة	QA	25.2771	51.5329	217	15000
 johnstown جونستاون	Johnstown	جونستاون	US	40.3369	-104.9122	156	14896
 jacksonville جاكسونفيل	Jacksonville	جاكسونفيل	US	31.9638	-95.2705	53	14884
 jackson جاكسون	Jackson	جاكسون	US	37.3823	-89.6662	53	14869
@@ -403,7 +403,7 @@ jesenice جيسينتسي	Jesenice	جيسينتسي	SI	46.4324	14.0623	225	13255
 glenpool جلينبول غلينبول	Glenpool	غلينبول	US	35.9554	-96.0089	53	13225
 geneva جنيف	Geneva	جنيف	US	42.8690	-76.9777	16	13062
 nova gorica نوا نوفا جوريتسا نووا	Nova Gorica	نوفا جوريتسا	SI	45.9560	13.6484	225	13031
-wadi al-joz وادي جوز	Wadi al-Joz	وادي الجوز	PS	31.7899	35.2366	199	13000
+wadi joz وادي جوز	Wadi al-Joz	وادي الجوز	PS	31.7899	35.2366	199	13000
 cey جي	Cey		TR	37.2621	44.0409	23	13000
 grass valley جراس فالي غراس	Grass Valley	غراس فالي	US	39.2191	-121.0611	38	12944
 garbahaarrey جربه هاره	Garbahaarrey	جربة	SO	3.3289	42.2209	55	12652
@@ -446,7 +446,7 @@ oak grove اوك جروف غروف	Oak Grove	أوك غروف	US	33.9809	-81.1429
 shapur jan جان	Shapur Jan		IR	29.5323	52.4668	24	10280
 jerez de los caballeros جيريز دي لوس كاباليروس	Jerez de los Caballeros	جيريز دي لوس كاباليروس	ES	38.3206	-6.7726	42	10237
 jefferson جيفرسون	Jefferson	جيفرسون	US	34.1170	-83.5724	16	10195
-al jazirah جزيره حمراء	Al Jazirah al Hamra'	الجزيرة الحمراء	AE	25.7091	55.8077	39	10190
+jazirah جزيره حمراء	Al Jazirah al Hamra'	الجزيرة الحمراء	AE	25.7091	55.8077	39	10190
 jaljulya جلجوليه	Jaljulya	جلجوليه	IL	32.1522	34.9553	135	10148
 glodeni جلودني	Glodeni	جلودني	MD	47.7747	27.5175	170	10146
 galion جاليون غاليون	Galion	غاليون	US	40.7337	-82.7899	16	10127
@@ -460,7 +460,7 @@ janna عين جنا جنه	`Ayn Janna	عين جنة	JO	32.3347	35.7637	110	9586
 juana diaz jwana جوانا خوانا دياز	Juana Diaz	خوانا دياز	PR	18.0525	-66.5066	204	9427
 greymouth جريماوث	Greymouth	جريماوث	NZ	-42.4667	171.2000	91	9419
 general la madrid jnral jnrl جنرال لا مدريد جنرل	General La Madrid	جنرال لا مدريد	AR	-37.2467	-61.2631	47	9400
-al mazar janubi مزار جنوبي	Al Mazar al Janubi	المزار الجنوبي	JO	31.0672	35.6949	110	9383
+mazar janubi مزار جنوبي	Al Mazar al Janubi	المزار الجنوبي	JO	31.0672	35.6949	110	9383
 gampaha جامباها	Gampaha	جامباها	LK	7.0897	79.9925	167	9350
 jeannette جانيت	Jeannette	جانيت	US	40.3281	-79.6153	16	9335
 samdrup jongkhar samdrwp سامدروب جونغخار	Samdrup Jongkhar	سامدروب جونغخار	BT	26.8007	91.5052	262	9325
@@ -482,7 +482,7 @@ myrtle grove مرتل ميرتل جروف غروف	Myrtle Grove	ميرتل غر�
 garrison جاريسون غاريسون	Garrison	غاريسون	US	39.4059	-76.7605	16	8823
 julfa جلفا	Julfa	جُلفا	IR	38.9379	45.6333	24	8810
 gig harbor جيج هاربور غيغ	Gig Harbor	غيغ هاربور	US	47.3293	-122.5801	38	8753
-al jafr جفر	Al Jafr	الجفر	SA	25.3774	49.7215	31	8715
+jafr جفر	Al Jafr	الجفر	SA	25.3774	49.7215	31	8715
 golden hills جولدن هيلز غولدن قلدن	Golden Hills	غولدن هيلز	US	35.1425	-118.4904	38	8656
 east grand forks ايسانت جراند فوركس ايست غراند قرند	East Grand Forks	إيست غراند فوركس	US	47.9300	-97.0245	53	8643
 port jervis بورت جيرفيس جرمن اورنج	Port Jervis	بورت جيرفيس	US	41.3751	-74.6927	16	8609
@@ -505,7 +505,7 @@ koni-djodjo كوني جوجو	Koni-Djodjo	كوني جوجو	KM	-12.2297	44.4817	
 chubin dar جوبين در اباد	Chubin Dar	جوبين در	IR	36.2284	49.9496	24	8083
 south san gabriel سان ساوث جابرييل غابرييل	South San Gabriel	ساوث سان غابرييل	US	34.0491	-118.0946	38	8070
 sant julia de loria jwlya lwrya سانت جوليا دي لوريا	Sant Julia de Loria	سانت جوليا دي لوريا	AD	42.4637	1.4913	313	8022
-al jubaylah جبيله	Al Jubaylah	الجبيلة	SA	24.9112	46.4465	31	8005
+jubaylah جبيله	Al Jubaylah	الجبيلة	SA	24.9112	46.4465	31	8005
 grand blanc جراند بلانك غراند	Grand Blanc	غراند بلانك	US	42.9275	-83.6299	168	7993
 jefferson جيفرسون	Jefferson	جيفرسون	US	43.0056	-88.8073	53	7941
 qeshlaq-e jitu قشلاق جيتو	Qeshlaq-e Jitu	قشلاق جيتو	IR	35.4476	51.6067	24	7909
@@ -542,7 +542,7 @@ black jack بلاك جاك	Black Jack	بلاك جاك	US	38.7934	-90.2673	53	694
 galax جالاكس	Galax	جالاكس	US	36.6612	-80.9240	16	6914
 jenah جناح فرامرزان	Jenah	جناح	IR	27.0202	54.2840	24	6910
 greenbrier جرينبرير غرينبرير	Greenbrier	غرينبرير	US	36.4275	-86.8047	53	6745
-jardas al جردس عبيد	Jardas al 'Abid	جردس العبيد	LY	32.3034	20.9861	109	6744
+jardas جردس عبيد	Jardas al 'Abid	جردس العبيد	LY	32.3034	20.9861	109	6744
 la gaude لا جاود	La Gaude	لا جاود	FR	43.7221	7.1530	69	6626
 zeliezovce جيليزوفتسي	Zeliezovce	جيليزوفتسي	SK	48.0508	18.6542	200	6588
 forest glen فورزت فورست جلان	Forest Glen	فورست جلان	US	39.0145	-77.0547	16	6582
@@ -563,7 +563,7 @@ sains-en-gohelle سينز ان جوهيل	Sains-en-Gohelle	سينز إن جوه�
 jordan جردن جوردان	Jordan	جوردان	US	44.6669	-93.6269	53	6076
 joshua جوشوا	Joshua	جوشوا	US	32.4615	-97.3881	53	6066
 geneva جنيف	Geneva	جنيف	US	41.8051	-80.9481	16	6051
-al jadidah عبسان جديده صغيره	'Abasan al Jadidah	عبسان الجديدة	PS	31.3416	34.3459	207	5984
+jadidah عبسان جديده صغيره	'Abasan al Jadidah	عبسان الجديدة	PS	31.3416	34.3459	207	5984
 svaety jur سفاتي جور	Svaety Jur	سفاتي جور	SK	48.2522	17.2154	200	5983
 gas city جاز سيتي غاز قس	Gas City	غاز سيتي	US	40.4873	-85.6130	141	5968
 glendale جلنديل غلنديل	Glendale	غلنديل	US	38.5959	-90.3771	53	5927
@@ -624,14 +624,14 @@ jonesboro جونزبورو	Jonesboro	جونزبورو	US	33.5215	-84.3538	16	474
 goddard جودارد غودارد	Goddard	غودارد	US	37.6597	-97.5753	53	4719
 georgetown جارج	Georgetown		US	40.7406	-86.5047	141	4705
 glen head جلان هيد قلن هد	Glen Head	جلان هيد	US	40.8354	-73.6237	16	4697
-al judayyidah جديده	Al Judayyidah	الجديدة	PS	32.3354	35.3011	199	4681
+judayyidah جديده	Al Judayyidah	الجديدة	PS	32.3354	35.3011	199	4681
 jackson جاكسون	Jackson	جاكسون	US	38.3488	-120.7741	38	4649
 gibraltar جبل طارق	Gibraltar	جبل طارق	US	42.0950	-83.1897	168	4531
-al jib جيب	Al Jib	الجيب	PS	31.8520	35.1845	199	4505
+jib جيب	Al Jib	الجيب	PS	31.8520	35.1845	199	4505
 geneva جنيفا اباما	Geneva	جنيفا	US	31.0330	-85.8638	53	4460
 georgetown جارج جورجتاون	Georgetown	جورجتاون	US	38.8645	-83.9041	16	4447
 jacksboro جاكسبورو	Jacksboro	جاكسبورو	US	33.2184	-98.1587	53	4424
-al jizah جيزه	Al Jizah	الجيزة	JO	31.6989	35.9553	110	4397
+jizah جيزه	Al Jizah	الجيزة	JO	31.6989	35.9553	110	4397
 cherry grove شيري جروف غروف	Cherry Grove	شيري غروف	US	39.0726	-84.3219	16	4378
 la joya لا جويا	La Joya	لا جويا	US	26.2470	-98.4814	53	4291
 jourdanton جوردانتون	Jourdanton	جوردانتون	US	28.9180	-98.5464	53	4275
@@ -667,17 +667,17 @@ grindelwald جريندلفالد	Grindelwald	جريندلفالد	CH	46.6240	8.0
 algood جود غود	Algood	ألغود	US	36.1959	-85.4486	53	3725
 granger جرانجر	Granger	جرانجر	US	46.3421	-120.1873	38	3695
 grand bay جراند بيه غراند قراند اباما	Grand Bay	غراند بيه	US	30.4763	-88.3422	53	3672
-al jiftlik جفتلك	Al Jiftlik	الجفتلك	PS	32.1407	35.4874	199	3666
+jiftlik جفتلك	Al Jiftlik	الجفتلك	PS	32.1407	35.4874	199	3666
 jomala جومالا	Jomala	جومالا	AX	60.1490	19.9510	332	3662
 jabuz جابوز خابوز	Jabuz	خابوز	IR	35.2341	58.0825	24	3639
 johnson جانسون جونسون	Johnson	جونسون	US	36.1329	-94.1655	53	3634
 bala jaddeh بالا جاده	Bala Jaddeh	بالا جاده	IR	36.7594	54.1765	24	3604
 jayuya جايويا	Jayuya	جايويا	PR	18.2186	-66.5916	204	3587
-al jafr جفر	Al Jafr	الجفر	JO	30.3184	36.1778	110	3557
+jafr جفر	Al Jafr	الجفر	JO	30.3184	36.1778	110	3557
 gibson جيبسون	Gibson	جيبسون	US	34.8843	-92.2357	53	3543
 gothenburg جوثينبيرج غوثينبورغ	Gothenburg	غوثينبورغ	US	40.9295	-100.1607	53	3514
-al-juwain جوين	Al-Juwain	الجوين	SA	17.5376	42.8504	31	3500
-kaff al-jaa كاف جاع	Kaff al-Jaa	كاف الجاع	SY	35.0864	36.2060	71	3500
+juwain جوين	Al-Juwain	الجوين	SA	17.5376	42.8504	31	3500
+kaff jaa كاف جاع	Kaff al-Jaa	كاف الجاع	SY	35.0864	36.2060	71	3500
 johnston city جونستون سيتي	Johnston City	جونستون سيتي	US	37.8206	-88.9276	53	3500
 granite falls جرانيت فولز غرانيت	Granite Falls	غرانيت فولز	US	48.0840	-121.9687	38	3493
 juno beach جونو بيتش	Juno Beach	جونو بيتش	US	26.8798	-80.0534	16	3474
@@ -737,7 +737,7 @@ girard جيرارد	Girard	جيرارد	US	37.5112	-94.8380	53	2760
 jaffrey جافري	Jaffrey	جافري	US	42.8140	-72.0231	16	2757
 glen raven جلان ريفن	Glen Raven	جلان ريفن	US	36.1190	-79.4840	16	2750
 grosse pointe shores جروس بوينت شورز غروس	Grosse Pointe Shores	غروس بوينت شورز	US	42.4367	-82.8769	168	2718
-badr al-janub بدر جنوب	Badr al-Janub	بدر الجنوب	SA	17.8853	43.7141	31	2709
+badr janub بدر جنوب	Badr al-Janub	بدر الجنوب	SA	17.8853	43.7141	31	2709
 gosnell جوسنيل غوسنيل قسنل	Gosnell	غوسنيل	US	35.9598	-89.9720	53	2689
 jalon جالون جلون خالن	Jalon	جالون	ES	38.7406	-0.0113	42	2683
 jesup جيسوب	Jesup	جيسوب	US	42.4755	-92.0638	53	2671
@@ -784,7 +784,7 @@ white river junction وايت ريفر جونكشن ورمانت	White River Jun
 junction city جنكشن سيتي	Junction City	جنكشن سيتي	US	37.5867	-84.7938	16	2283
 cabin john كابين جون	Cabin John	كابين جون	US	38.9754	-77.1580	16	2280
 jellico جيليكو	Jellico	جيليكو	US	36.5879	-84.1269	16	2262
-al jadidah مدحاء جديده	Madha' al Jadidah	مدحاء الجديدة	OM	25.2834	56.3328	152	2260
+jadidah مدحاء جديده	Madha' al Jadidah	مدحاء الجديدة	OM	25.2834	56.3328	152	2260
 jowkar جكر جو كار جوكال	Jowkar	جُو كار	IR	34.4326	48.6854	24	2258
 gonnehem جونيهيم	Gonnehem	جونيهيم	FR	50.5606	2.5728	69	2257
 janesville جاينسفيل	Janesville	جاينسفيل	US	44.1161	-93.7080	53	2254
@@ -817,13 +817,13 @@ zhadovka جادوفكا	Zhadovka	جادوفكا	RU	53.5746	46.9498	172	2098
 ganado جانادو غانادو	Ganado	غانادو	US	29.0405	-96.5136	53	2095
 zayta زيتا جماعين	Zayta Jamma'in	زيتا جماعين	PS	32.1370	35.1859	199	2092
 jinsafut جنصافوط	Jinsafut	جنصافوط	PS	32.1792	35.1304	199	2089
-al judayrah جديره	Al Judayrah	الجديرة	PS	31.8559	35.1971	199	2059
+judayrah جديره	Al Judayrah	الجديرة	PS	31.8559	35.1971	199	2059
 judson جادسون	Judson	جادسون	US	34.8332	-82.4276	16	2050
 jefferson جيفيرسون	Jefferson	جيفيرسون	US	32.7574	-94.3452	53	2048
 galesburg جاليسبورج غاليسبورغ	Galesburg	غاليسبورغ	US	42.2886	-85.4181	168	2043
 mount jackson مونت جاكسون	Mount Jackson	مونت جاكسون	US	38.7460	-78.6422	16	2042
 jusheqan-e estark جوشقان	Jusheqan-e Estark		IR	34.0453	51.2228	24	2035
-al jalamah جلمه	Al Jalamah	الجلمة	PS	32.5082	35.3132	199	2035
+jalamah جلمه	Al Jalamah	الجلمة	PS	32.5082	35.3132	199	2035
 jonestown جونز جونزتاون	Jonestown	جونزتاون	US	30.4955	-97.9233	53	2033
 galisteo جاليستيو	Galisteo	جاليستيو	ES	39.9764	-6.2678	42	2030
 judsonia جودسونيا	Judsonia	جودسونيا	US	35.2701	-91.6399	53	2027
@@ -853,7 +853,7 @@ jaerbo جاربو	Jaerbo	جاربو	SE	60.7167	16.6000	94	1813
 georgetown جارج جورجتاون	Georgetown	جورجتاون	US	41.2557	-73.4348	16	1805
 jamestown جيمستاون	Jamestown	جيمستاون	US	36.9848	-85.0630	53	1804
 gilbert جيلبرت	Gilbert	جيلبرت	US	47.4888	-92.4649	53	1792
-al jumayliyah جميليه	Al Jumayliyah	اَلْجُمَيْلِيَّة	QA	25.6107	51.0911	217	1788
+jumayliyah جميليه	Al Jumayliyah	اَلْجُمَيْلِيَّة	QA	25.6107	51.0911	217	1788
 chuzuk جورك جوريك	Chuzuk	جوريك	IR	36.3017	48.4335	24	1787
 zendeh jan زنده جان	Zendeh Jan	زنده جان	IR	35.2525	58.4057	24	1786
 akhavan جعفر اباد اخوان	Ja'farabad-e Akhavan	جعفر آباد اخوان	IR	35.3697	51.6382	24	1786
@@ -956,7 +956,7 @@ goodhue جودهو غودهو	Goodhue	غودهو	US	44.4005	-92.6238	53	1174
 jarrell جاريل	Jarrell	جاريل	US	30.8249	-97.6044	53	1171
 jahadabad تلمبه جهاد اباد جهاداباد	Jahadabad	جهاد آباد	IR	28.8704	52.4773	24	1159
 grand meadow جراند ميدون غراند قرند	Grand Meadow	غراند ميدون	US	43.7058	-92.5721	53	1149
-al janiyah جانيه	Al Janiyah	الجانية	PS	31.9385	35.1214	199	1147
+janiyah جانيه	Al Janiyah	الجانية	PS	31.9385	35.1214	199	1147
 jetut جتوط	Jetut	جتوط	IR	29.3568	51.1465	24	1143
 josephine جوزيفين	Josephine	جوزيفين	US	33.0612	-96.3072	53	1142
 fort gaines فورت جاينز	Fort Gaines	فورت جاينز	US	31.6092	-85.0493	16	1129
@@ -1016,7 +1016,7 @@ la grange لا جرانج غرانج قرنج	La Grange	لا غرانج	US	40.04
 hajji جانقور عبدال	Hajji 'Abdal	جانقور	IR	37.9827	46.4568	24	937
 gorabous جورابؤس جورابو غورابو قورابوس	Gorabous	غورابو	DJ	11.3043	42.2170	173	930
 delta junction دلتا جونكشن	Delta Junction	دلتا جونكشن	US	64.0378	-145.7322	223	929
-al jarushiyah جاروشيه	Al Jarushiyah	الجاروشية	PS	32.3470	35.0501	199	924
+jarushiyah جاروشيه	Al Jarushiyah	الجاروشية	PS	32.3470	35.0501	199	924
 calut جالوت	Calut	جالوت	AZ	41.0748	47.4264	61	918
 gayle mill جايل ميل غايل	Gayle Mill	غايل ميل	US	34.7021	-81.2401	16	913
 gazoros جازوروس سيرري	Gazoros	جازوروس	GR	41.0256	23.7757	162	912
@@ -1083,7 +1083,7 @@ garnavillo جارنافيلو غارنافيلو	Garnavillo	غارنافيلو	U
 guardia mitre جوارديا ميتر غوارديا	Guardia Mitre	غوارديا ميتر	AR	-40.4280	-63.6743	189	724
 juno ridge جونو ريدج	Juno Ridge	جونو ريدج	US	26.8481	-80.0623	16	718
 greenwood جرينوود	Greenwood	جرينوود	US	44.9150	-93.5533	53	718
-al jahalin عرب جهالين	'Arab al Jahalin	عرب الجهالين	PS	31.7593	35.2850	199	715
+jahalin عرب جهالين	'Arab al Jahalin	عرب الجهالين	PS	31.7593	35.2850	199	715
 jama kuh ال محله جما	Jama Kuh		IR	37.8393	48.9343	24	713
 seneca gardens سينيكا جاردينز غاردينز	Seneca Gardens	سينيكا غاردينز	US	38.2290	-85.6775	174	712
 shamjaran شمجاران شمع جاران	Shamjaran	شمع جاران	IR	36.6332	51.5367	24	710
@@ -1197,47 +1197,47 @@ jimsar جيمسار	Jimsar	جىمسار	CN	43.9975	89.1898	36	0
 jagistay جاغيستاي	Jagistay	جاغىستاي	CN	43.5781	81.2239	36	0
 djanet جانت	Djanet	جانت	DZ	24.5553	9.4850	60	0
 chwarta جوارتا جوارته	Chwarta	جوارتا	IQ	35.7206	45.5714	23	0
-al jabayish جبايش	Al Jabayish	الجبايش	IQ	30.9659	47.0020	23	0
+jabayish جبايش	Al Jabayish	الجبايش	IQ	30.9659	47.0020	23	0
 choman جومان مصطفي اغا	Choman	جومان مصطفى آغا	IQ	36.6367	44.8882	23	0
-umm al jimal ام جمال	Umm al Jimal	أم الجمال	JO	32.3286	36.3679	110	0
-ash shunah al janubiyah شونه جنوبيه	Ash Shunah al Janubiyah	الشونة الجنوبية	JO	31.8915	35.6178	110	0
+umm jimal ام جمال	Umm al Jimal	أم الجمال	JO	32.3286	36.3679	110	0
+ash shunah janubiyah شونه جنوبيه	Ash Shunah al Janubiyah	الشونة الجنوبية	JO	31.8915	35.6178	110	0
 juraynah جرينه	Juraynah	جرينة	JO	31.7600	35.7947	110	0
-al juwayyidah جويده	Al Juwayyidah	الجويدة	JO	31.8871	35.9314	110	0
-muthallath al bayt مثلث جامعه ال بيت	Muthallath Jami`at Al al Bayt	مثلث جامعة آل البيت	JO	32.3459	36.2335	110	0
+juwayyidah جويده	Al Juwayyidah	الجويدة	JO	31.8871	35.9314	110	0
+muthallath bayt مثلث جامعه ال بيت	Muthallath Jami`at Al al Bayt	مثلث جامعة آل البيت	JO	32.3459	36.2335	110	0
 joubb jannine جب جنين	Joubb Jannine	جب جنين	LB	33.6269	35.7842	80	0
 jezzine جزين	Jezzine	جزين	LB	33.5417	35.5844	80	0
 bent jbail بنت جبيل	Bent Jbail	بنت جبيل	LB	33.1186	35.4334	80	0
 jdaidet el matn جديده متن	Jdaidet el Matn	جديدة المتن	LB	33.8906	35.5664	80	0
 garden city جاردن سيتي قاردن	Garden City	جاردن سيتي	SD	15.6108	32.5653	76	0
-al جلاء مسلخه	Al Jala'	المسلّخة	SY	34.6335	40.8405	71	0
+جلاء مسلخه	Al Jala'	المسلّخة	SY	34.6335	40.8405	71	0
 bayt jinn مزرعه بيت جن	Mazra`at Bayt Jinn	مزرعة بيت جن	SY	33.3284	35.9214	71	0
 معدان معدن جديد	Ma`dan	معدن جديد	SY	35.7552	39.5984	71	0
 junaynat raslan جنينه رسلان	Junaynat Raslan	جنينة رسلان	SY	34.9279	36.1240	71	0
 jubb ramlah جب رمله	Jubb Ramlah	جب رملة	SY	35.2092	36.4310	71	0
-jubb al jarrah جب جراح	Jubb al Jarrah	جب الجرّاح	SY	34.8344	37.3240	71	0
-al jizah جيزا جيزه	Al Jizah	الجيزة	SY	32.5703	36.3154	71	0
+jubb jarrah جب جراح	Jubb al Jarrah	جب الجرّاح	SY	34.8344	37.3240	71	0
+jizah جيزا جيزه	Al Jizah	الجيزة	SY	32.5703	36.3154	71	0
 jawbat burghal جوبه برغال	Jawbat Burghal	جوبة برغال	SY	35.4900	36.1747	71	0
 ar جوبان بك راعي	Ar Ra`i	الراعي	SY	36.6118	37.4478	71	0
-al jarniyah جرنيه	Al Jarniyah	جرنية	SY	36.1605	38.2334	71	0
+jarniyah جرنيه	Al Jarniyah	جرنية	SY	36.1605	38.2334	71	0
 ash shaddadah جسر شدادي شداده	Ash Shaddadah	الشدادة	SY	36.0576	40.7348	71	0
-al jawadiyah جبل اغا جل جواديه ئاغا	Al Jawadiyah	الجوادية	SY	36.9866	41.8201	71	0
-al janudiyah جانوديه	Al Janudiyah	جانودية	SY	35.8847	36.2911	71	0
+jawadiyah جبل اغا جل جواديه ئاغا	Al Jawadiyah	الجوادية	SY	36.9866	41.8201	71	0
+janudiyah جانوديه	Al Janudiyah	جانودية	SY	35.8847	36.2911	71	0
 judaydah جديده سوق	Judaydah	سوق الجديدة	YE	15.0751	45.2996	77	0
-najd al نجد جماعي	Najd al Jama`i	نجد الجماعي	YE	13.9158	44.3245	77	0
+najd نجد جماعي	Najd al Jama`i	نجد الجماعي	YE	13.9158	44.3245	77	0
 dhi jalal ذي جلال	Dhi Jalal	ذي جلال	YE	13.6238	44.7075	77	0
-al jawl جول	Al Jawl	الجول	YE	14.4563	48.2807	77	0
+jawl جول	Al Jawl	الجول	YE	14.4563	48.2807	77	0
 juban جبن	Juban	جبن	YE	14.0116	44.8746	77	0
 jihanah جحانه	Jihanah	جحانة	YE	15.2263	44.4824	77	0
 jiblah جبله	Jiblah	جبلة	YE	13.9216	44.1467	77	0
 جعار	Ja`ar	جعار	YE	13.2230	45.3056	77	0
-habil al jabr حبيل جبر	Habil al Jabr	حبيل الجبر	YE	13.6042	44.9858	77	0
-as suq al jadid سوق جديد	As Suq al Jadid	السوق الجديد	YE	15.8250	44.0620	77	0
-al jurbah جربه	Al Jurbah	الجربة	YE	13.7915	45.1589	77	0
-al jarrahi جراحي	Al Jarrahi	الجراحي	YE	14.1325	43.3884	77	0
-al جمعه	Al Jum`ah	الجمعة	YE	14.7378	43.9649	77	0
-al jabin جبين	Al Jabin	الجبين	YE	14.7039	43.5992	77	0
-al jamimah جميمه	Al Jamimah	الجميمة	YE	16.0179	43.5965	77	0
+habil jabr حبيل جبر	Habil al Jabr	حبيل الجبر	YE	13.6042	44.9858	77	0
+as suq jadid سوق جديد	As Suq al Jadid	السوق الجديد	YE	15.8250	44.0620	77	0
+jurbah جربه	Al Jurbah	الجربة	YE	13.7915	45.1589	77	0
+jarrahi جراحي	Al Jarrahi	الجراحي	YE	14.1325	43.3884	77	0
+جمعه	Al Jum`ah	الجمعة	YE	14.7378	43.9649	77	0
+jabin جبين	Al Jabin	الجبين	YE	14.7039	43.5992	77	0
+jamimah جميمه	Al Jamimah	الجميمة	YE	16.0179	43.5965	77	0
 madghil مدغل جدعان	Madghil	مدغل	YE	15.5986	45.0401	77	0
-jawl al جول مجمع	Jawl al Majma'	جول المجمع	YE	14.9328	47.0276	77	0
-al husun حصون مركز ال جلال	Al Husun	الحصون	YE	15.4739	45.3669	77	0
+jawl جول مجمع	Jawl al Majma'	جول المجمع	YE	14.9328	47.0276	77	0
+husun حصون مركز ال جلال	Al Husun	الحصون	YE	15.4739	45.3669	77	0
 jayshan جيشان	Jayshan	جيشان	YE	14.2520	46.1790	77	0

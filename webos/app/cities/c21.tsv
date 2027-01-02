@@ -33,7 +33,7 @@ kharkiv خاركوف	Kharkiv	خاركوف	UA	49.9818	36.2548	46	1421125
 kananga كانانغا كنانجا	Kananga	كانانغا	CD	-5.8962	22.4166	63	1271704
 kalyan	Kalyan		IN	19.2437	73.1355	6	1262255
 kazan قازان كازان	Kazan	قازان	RU	55.7887	49.1221	9	1243500
-shubra al khaymah شبرا خيمه	Shubra al Khaymah	شبرا الخيمة	EG	30.1251	31.2505	13	1240289
+shubra khaymah شبرا خيمه	Shubra al Khaymah	شبرا الخيمة	EG	30.1251	31.2505	13	1240289
 karbala كربلاء مقدسه كهربالا	Karbala	كربلاء	IQ	32.6160	44.0249	23	1218732
 santiago de los caballeros dy lws kabalyrws سانتياغو دي لوس كابالييروس دلس	Santiago de los Caballeros	سانتياغو دي لوس كابالييروس	DO	19.4504	-70.6908	66	1200000
 hong kong island	Hong Kong Island		HK	22.2630	114.1842	22	1195529
@@ -64,7 +64,7 @@ khabarovsk خاباروفسك	Khabarovsk	خاباروفسك	RU	48.4620	135.0971	
 kawaguchi كاواغوتشي	Kawaguchi	كاواغوتشي	JP	35.8052	139.7107	12	607373
 kryvyy rih كريفي ريه	Kryvyy Rih	كريفي ريه	UA	47.9057	33.3940	46	603904
 kagoshima كاغوشيما	Kagoshima	كاغوشيما	JP	31.5667	130.5500	12	595049
-al mahallah kubra محله كبري	Al Mahallah al Kubra	المحلة الكبرى	EG	30.9706	31.1669	13	592573
+mahallah kubra محله كبري	Al Mahallah al Kubra	المحلة الكبرى	EG	30.9706	31.1669	13	592573
 new kingston	New Kingston		JM	18.0075	-76.7832	136	583958
 kerman كرمان	Kerman	كرمان	IR	30.2832	57.0788	24	577514
 kota bharu كوتا بهارو	Kota Bharu	كوتا بهارو	MY	6.1236	102.2433	101	568900
@@ -92,7 +92,7 @@ kampung larkin lama	Kampung Larkin Lama		MY	1.5024	103.7440	101	500000
 kota damansara	Kota Damansara		MY	3.1545	101.5802	101	500000
 karagandy قراغندا قراغنده	Karagandy	قراغندة	KZ	49.8019	73.1021	75	497777
 dera ghazi khan خان غازي	Dera Ghazi Khan		PK	30.0459	70.6403	5	494464
-al khusus	Al Khusus		EG	30.1529	31.3150	13	488904
+khusus	Al Khusus		EG	30.1529	31.3150	13	488904
 kurashiki اوكاياما	Kurashiki		JP	34.5833	133.7667	12	483576
 karabaglar	Karabaglar		TR	38.3820	27.1320	2	479338
 kansas city كانساس سيتي	Kansas City	كانساس سيتي	US	39.0997	-94.5786	53	475378
@@ -110,7 +110,7 @@ korhogo كوروغو	Korhogo	كوروغو	CI	9.4580	-5.6296	25	440926
 kashiwa كاشيوا	Kashiwa	كاشيوا	JP	35.8622	139.9773	12	433436
 kima kieza	Kima Kieza		AO	-8.8341	13.2952	51	428855
 kuala terengganu كوالا ترنغانو ترينجانو	Kuala Terengganu	كوالا ترنغانو	MY	5.3302	103.1408	101	426500
-al kharj خرج	Al Kharj	الخرج	SA	24.1554	47.3346	31	425300
+kharj خرج	Al Kharj	الخرج	SA	24.1554	47.3346	31	425300
 xalapa de enriquez khalapa anrykyz خالابا دي انريكيز د	Xalapa de Enriquez	خالابا دي انريكيز	MX	19.5312	-96.9159	8	424755
 korba	Korba		IN	22.3458	82.6963	6	419146
 kowloon city	Kowloon City		HK	22.3305	114.1922	22	418732
@@ -127,8 +127,9 @@ kakinada	Kakinada		IN	16.9604	82.2381	6	384182
 krugersdorp	Krugersdorp		ZA	-26.0858	27.7752	14	378821
 kollam	Kollam		IN	8.8811	76.5847	6	367107
 keelung كي لنغ	Keelung	كي لنغ	TW	25.1309	121.7409	19	362487
+abu kahsib	Abu al-Kahsib		IQ	30.4431	47.8780	23	357771
 kawagoe كاواغويه	Kawagoe	كاواغويه	JP	35.9086	139.4853	12	354571
-ras al khaimah اlkhaymat راس خيمه	Ras Al Khaimah	راس الخيمة	AE	25.7895	55.9432	39	351943
+ras khaimah اlkhaymat راس خيمه	Ras Al Khaimah	راس الخيمة	AE	25.7895	55.9432	39	351943
 kendari	Kendari		ID	-3.9778	122.5151	99	351085
 kalemyo	Kalemyo		MM	23.1901	94.0640	32	348573
 koshigaya كوشيغايا	Koshigaya	كوشيغايا	JP	35.8903	139.7892	12	345353
@@ -151,6 +152,7 @@ koriyama كورياما	Koriyama	كورياما	JP	37.4000	140.3833	12	327692
 kikuyu	Kikuyu		KE	-1.2463	36.6629	34	323881
 kluang	Kluang		MY	2.0305	103.3169	101	323762
 oeskemen kamynwgwrsk اوست-كامينوغورسك	OEskemen	أوست-كامينوغورسك	KZ	49.9714	82.6059	75	319067
+kut كوت	Al-Kut	الكوت	IQ	32.5128	45.8182	23	315162
 kingston upon hull	Kingston upon Hull		GB	53.7446	-0.3352	15	314018
 kurgan كورغان اوبلاست	Kurgan	كورغان	RU	55.4490	65.3434	97	309285
 kasugai كاسوغاي	Kasugai	كاسوغاي	JP	35.2476	136.9723	12	308681
@@ -181,7 +183,7 @@ khmelnytskyi	Khmelnytskyi		UA	49.4183	26.9794	46	274452
 kushinagar	Kushinagar		IN	26.7413	83.8869	6	274403
 kakogawacho-honmachi	Kakogawacho-honmachi		JP	34.7694	134.8290	12	271634
 kapar	Kapar		MY	3.1333	101.3833	101	269627
-shibin al kawm شبين كوم	Shibin al Kawm	شبين الكوم	EG	30.5526	31.0090	13	267945
+shibin kawm شبين كوم	Shibin al Kawm	شبين الكوم	EG	30.5526	31.0090	13	267945
 mirpur khas خاص	Mirpur Khas		PK	25.5276	69.0126	5	267833
 kibaha كيبها	Kibaha	كيبها	TZ	-6.7667	38.9167	29	265360
 karamay قاراماي	Karamay		CN	45.5847	84.8872	0	261445
@@ -231,7 +233,7 @@ kanggye كانجيه	Kanggye	كانجيه	KP	40.9695	126.5852	43	209530
 kon tum	Kon Tum		VN	14.3545	108.0076	4	205762
 kishiwada	Kishiwada		JP	34.4667	135.3667	12	205561
 karnaphuli	Karnaphuli		BD	22.6906	92.2347	10	203697
-al khums خمس مرقب	Al Khums	المرقب	LY	32.6486	14.2619	109	201943
+khums خمس مرقب	Al Khums	المرقب	LY	32.6486	14.2619	109	201943
 koronadal كورونادال	Koronadal	كورونادال	PH	6.5031	124.8469	44	201844
 thanh khe	Thanh Khe		VN	16.0706	108.1910	4	201240
 khandwa	Khandwa		IN	21.8243	76.3509	6	200738
@@ -580,11 +582,12 @@ kasserine قصرين	Kasserine	القصرين	TN	35.1676	8.8365	158	84365
 karakol قره قول	Karakol	قره قول	KG	42.4905	78.3920	139	84351
 komendantsky aerodrom	Komendantsky aerodrom		RU	60.0045	30.2752	9	84052
 kampung sungai kajang	Kampung Sungai Kajang		MY	3.4161	101.1730	101	84031
-al qanatir khayriyah قناطر خيريه	Al Qanatir al Khayriyah	القناطر الخيرية	EG	30.1933	31.1370	13	83568
+qanatir khayriyah قناطر خيريه	Al Qanatir al Khayriyah	القناطر الخيرية	EG	30.1933	31.1370	13	83568
 kisilevsk	Kisilevsk		RU	53.9962	86.6485	182	83431
 kafr az zayyat كفر زيات	Kafr az Zayyat	كفر الزيات	EG	30.8248	30.8180	13	83348
 kapiri mposhi	Kapiri Mposhi		ZM	-13.9715	28.6699	65	83211
-al kharjah خارجه	Al Kharjah	الخارجة	EG	25.4510	30.5465	13	83108
+kharjah خارجه	Al Kharjah	الخارجة	EG	25.4510	30.5465	13	83108
+kharijah	Al-Kharijah		EG	25.2500	30.5500	13	83108
 kimitsu كيميتسو	Kimitsu	كيميتسو	JP	35.3504	139.8703	12	83058
 kamigyo-ku	Kamigyo-ku		JP	35.0295	135.7567	12	83000
 karauli	Karauli		IN	26.4983	77.0276	6	82960
@@ -593,7 +596,7 @@ kelo	Kelo		TD	9.3086	15.8066	103	82677
 sidi kacem سدي قاسم	Sidi Kacem	سدي قاسم	MA	34.2215	-5.7077	40	82632
 budapest keruelet	Budapest VIII. keruelet		HU	47.4892	19.0701	83	82222
 kaspiysk	Kaspiysk		RU	42.8817	47.6392	9	81752
-al khankah	Al Khankah		EG	30.2103	31.3681	13	81646
+khankah	Al Khankah		EG	30.2103	31.3681	13	81646
 kasongo	Kasongo		CD	-4.4274	26.6666	63	81629
 an khe	An Khe		VN	13.9500	108.6550	4	81600
 kadi	Kadi		IN	23.2991	72.3336	6	81404
@@ -664,7 +667,7 @@ kotido	Kotido		UG	2.9806	34.1331	86	75700
 kanjia	Kanjia		CN	36.3723	119.5821	0	75669
 khadki	Khadki		IN	18.5635	73.8521	6	75654
 kita	Kita		ML	13.0389	-9.4882	35	75598
-al karama كرامه	Al Karama	الكرامة	AE	25.2400	55.3011	39	75560
+karama كرامه	Al Karama	الكرامة	AE	25.2400	55.3011	39	75560
 kanaker-zeytun	Kanaker-Zeytun		AM	40.2200	44.5383	122	75500
 kai	Kai		JP	35.6846	138.5098	12	75313
 east kilbride	East Kilbride		GB	55.7641	-4.1767	15	75310
@@ -884,7 +887,7 @@ klimovsk كليموفسك	Klimovsk	كليموفسك	RU	55.3635	37.5298	9	55206
 kalasin كالاسين	Kalasin	كالاسين	TH	16.4328	103.5066	18	55102
 kaga-bandoro كاغا باندورو	Kaga-Bandoro	كاغا باندورو	CF	6.9896	19.1874	148	55047
 kavanur	Kavanur		IN	12.9962	80.0751	6	54986
-al khafji خفجي	Al Khafji	الخفجي	SA	28.4391	48.4913	31	54857
+khafji خفجي	Al Khafji	الخفجي	SA	28.4391	48.4913	31	54857
 kandi	Kandi		IN	23.9595	88.0402	6	54848
 konan	Konan		JP	34.9992	136.0967	12	54607
 krasnokamensk كراسنوكامنسك	Krasnokamensk	كراسنوكامنسك	RU	50.0928	118.0322	216	54316
@@ -954,7 +957,7 @@ budapest keruelet	Budapest XXII. keruelet		HU	47.4270	19.0402	83	50499
 kyaukse	Kyaukse		MM	21.6056	96.1351	32	50480
 kirkcaldy	Kirkcaldy		GB	56.1168	-3.1600	15	50370
 khagrachhari	Khagrachhari		BD	23.1079	91.9701	10	50364
-al khaburah خابوره	Al Khaburah	الخابورة	OM	23.9714	57.0931	152	50223
+khaburah خابوره	Al Khaburah	الخابورة	OM	23.9714	57.0931	152	50223
 keighley	Keighley		GB	53.8679	-1.9066	15	50171
 kasaoka	Kasaoka		JP	34.5060	133.5039	12	50160
 kotka كوتكا	Kotka	كوتكا	FI	60.4664	26.9458	165	50157
@@ -1009,7 +1012,7 @@ koraput كورابوت	Koraput	كورابوت	IN	18.8120	82.7105	6	47468
 kunnamangalam	Kunnamangalam		IN	11.3046	75.8777	6	47396
 sebin karahisar قره حصار	Sebin Karahisar		TR	40.2883	38.4236	2	47360
 kifisia	Kifisia		GR	38.0744	23.8111	162	47332
-kafr al battikh كفر بطيخ	Kafr al Battikh	كفر البطيخ	EG	31.4040	31.7378	13	47198
+kafr battikh كفر بطيخ	Kafr al Battikh	كفر البطيخ	EG	31.4040	31.7378	13	47198
 karanganom	Karanganom		ID	-7.6489	110.6250	17	47179
 komalapuram	Komalapuram		IN	9.5419	76.3424	6	47126
 kongtan	Kongtan		CN	29.1441	104.6747	0	47125
@@ -1018,7 +1021,7 @@ kendraparha	Kendraparha		IN	20.5017	86.4223	6	47006
 kyela	Kyela		TZ	-9.5833	33.8500	29	47000
 kilmarnock	Kilmarnock		GB	55.6117	-4.4958	15	46970
 khemis el khechna	Khemis el Khechna		DZ	36.6500	3.3308	60	46965
-at tall al kabir تل كبير	At Tall al Kabir	التل الكبير	EG	30.5432	31.7850	13	46962
+at tall kabir تل كبير	At Tall al Kabir	التل الكبير	EG	30.5432	31.7850	13	46962
 kotli	Kotli		PK	33.5184	73.9022	5	46907
 kyustendil كيوستندال	Kyustendil	كيوستندال	BG	42.2831	22.6922	121	46856
 kuils river	Kuils River		ZA	-33.9421	18.7066	14	46685
@@ -1056,7 +1059,7 @@ bac kan	Bac Kan		VN	22.1470	105.8348	18	45036
 kanganpur	Kanganpur		PK	30.7647	74.1229	5	45000
 koysinceq كويسنجق كويه	Koysinceq	كويسنجق	IQ	36.0829	44.6287	23	44987
 kampung perak	Kampung Perak		MY	3.8682	102.5862	101	44964
-kafr al kurdi كردي كفر	Kafr al Kurdi	كفر الكردي	EG	31.1684	31.7655	13	44905
+kafr kurdi كردي كفر	Kafr al Kurdi	كفر الكردي	EG	31.1684	31.7655	13	44905
 kimje	Kimje		KR	35.8017	126.8889	11	44894
 si sa ket sy سي ساكيت سا	Si Sa Ket	سي ساكيت	TH	15.1148	104.3294	18	44751
 kesan	Kesan		TR	40.8552	26.6327	2	44644
@@ -1104,7 +1107,7 @@ kronstadt كرنشتات كرونستدت	Kronstadt	كرنشتات	RU	59.9920	29
 kalimpong	Kalimpong		IN	27.0346	88.6308	6	43000
 kottuvalli	Kottuvalli		IN	10.1112	76.2463	6	42922
 kundian كونديان	Kundian	كونديان	PK	32.4577	71.4789	5	42903
-khashm al qirbah خشم قربه	Khashm al Qirbah	خشم القربة	SD	14.9667	35.9167	76	42900
+khashm qirbah خشم قربه	Khashm al Qirbah	خشم القربة	SD	14.9667	35.9167	76	42900
 kakkodi	Kakkodi		IN	11.3197	75.8015	6	42866
 kakira	Kakira		UG	0.5083	33.2878	86	42854
 kyaukpadaung	Kyaukpadaung		MM	20.8416	95.1267	32	42817
@@ -1591,7 +1594,7 @@ kurunegala كورونيغالا	Kurunegala	كورونيغالا	LK	7.4839	80.368
 kartaly كارتالي	Kartaly	كارتالي	RU	53.0596	60.6412	97	28503
 sa kaeo سا كايو	Sa Kaeo	سا كايو	TH	13.8141	102.0722	18	28497
 kochubeyevskoye	Kochubeyevskoye		RU	44.6442	41.8453	9	28491
-al khurmah خرمه	Al Khurmah	الخرمة	SA	21.9115	42.0309	31	28491
+khurmah خرمه	Al Khurmah	الخرمة	SA	21.9115	42.0309	31	28491
 kinwat	Kinwat		IN	19.6256	78.1987	6	28454
 khust	Khust		UA	48.1719	23.2979	46	28424
 kungyangon	Kungyangon		MM	16.4426	96.0194	32	28352
@@ -1765,7 +1768,7 @@ kantai	Kantai		IN	26.2142	85.2975	6	25051
 kanigiri	Kanigiri		IN	15.4055	79.5069	6	25045
 kanbalu	Kanbalu		MM	23.2033	95.5169	32	25022
 kriens كرينز	Kriens	كرينز	CH	47.0311	8.2855	205	25010
-daliyat al karmel daliati اlkarmil daliatu داليه كرمل	Daliyat al Karmel	دالية الكرمل	IL	32.6938	35.0469	135	25000
+daliyat karmel daliati اlkarmil daliatu داليه كرمل	Daliyat al Karmel	دالية الكرمل	IL	32.6938	35.0469	135	25000
 kolasib	Kolasib		IN	24.2239	92.6787	6	25000
 knjazevac	Knjazevac		RS	43.5663	22.2570	111	25000
 kinoshita	Kinoshita		JP	35.9006	137.9878	12	24989
@@ -1846,7 +1849,7 @@ karatina	Karatina		KE	-0.4841	37.1266	34	23552
 santa cruz de el seibo krwz ayl sybw سانتا كروز ديل سيبو دل	Santa Cruz de El Seibo	سانتا كروز ديل سيبو	DO	18.7648	-69.0399	66	23547
 kax قاش	Kax	قاش	CN	43.6411	81.8700	36	23543
 kumher	Kumher		IN	27.3166	77.3708	6	23540
-al kiswah كسوه	Al Kiswah	الكسوة	SY	33.3581	36.2419	71	23526
+kiswah كسوه	Al Kiswah	الكسوة	SY	33.3581	36.2419	71	23526
 kiomboi	Kiomboi		TZ	-4.2667	34.3667	29	23519
 wu kai sha	Wu Kai Sha		HK	22.4302	114.2421	22	23511
 kaniv	Kaniv		UA	49.7519	31.4700	46	23503
@@ -1952,7 +1955,7 @@ kurono	Kurono		JP	35.4667	136.6333	12	22041
 kenmore كينمور	Kenmore	كينمور	US	47.7573	-122.2440	38	22030
 kingsview village-the westway	Kingsview Village-The Westway		CA	43.6990	-79.5479	48	22000
 kuri dulal	Kuri Dulal		PK	33.3844	73.2637	5	22000
-al kurum عين كروم	'Ayn al Kurum	عين الكروم	SY	35.3528	36.2643	71	22000
+kurum عين كروم	'Ayn al Kurum	عين الكروم	SY	35.3528	36.2643	71	22000
 kigumba	Kigumba		UG	1.8084	32.0050	86	22000
 great kills	Great Kills		US	40.5543	-74.1515	16	22000
 kreuzlingen كروزلينغن	Kreuzlingen	كروزلينغن	CH	47.6505	9.1750	205	21997
@@ -2204,7 +2207,7 @@ khariar road	Khariar Road		IN	20.8987	82.5089	6	18967
 kunnimangalam	Kunnimangalam		IN	12.0735	75.2412	6	18965
 kharsia	Kharsia		IN	21.9895	83.1048	6	18939
 khilchipur	Khilchipur		IN	24.0394	76.5780	6	18928
-al khawr خور و والدخيره	Al Khawr	الخور	QA	25.6839	51.5058	217	18923
+khawr خور و والدخيره	Al Khawr	الخور	QA	25.6839	51.5058	217	18923
 kansapur	Kansapur		IN	30.1455	77.2663	6	18909
 kampung baru ulu melaka	Kampung Baru Ulu Melaka		MY	6.3520	99.7879	101	18898
 koath	Koath		IN	25.3264	84.2598	6	18890
@@ -2261,7 +2264,7 @@ konstantynow lodzki	Konstantynow Lodzki		PL	51.7478	19.3256	84	18335
 kakori	Kakori		IN	26.8680	80.7857	6	18332
 kanaishima	Kanaishima		JP	35.3441	139.1175	12	18329
 kisinga	Kisinga		UG	0.0768	29.8683	86	18300
-ribat al khayr	Ribat Al Khayr		MA	33.8152	-4.4072	40	18278
+ribat khayr	Ribat Al Khayr		MA	33.8152	-4.4072	40	18278
 krapkowice	Krapkowice		PL	50.4751	17.9654	84	18275
 kinross	Kinross		ZA	-26.4166	29.0867	14	18266
 kriel	Kriel		ZA	-26.2500	29.2600	14	18255
@@ -2277,7 +2280,7 @@ kariapatti	Kariapatti		IN	9.6751	78.0999	6	18191
 kisvarda	Kisvarda		HU	48.2167	22.0833	83	18190
 kierspe كيرشبه	Kierspe	كيرشبة	DE	51.1340	7.5907	41	18188
 krasnovishersk	Krasnovishersk		RU	60.4073	57.0829	97	18185
-al kabirah عبسان كبيره	'Abasan al Kabirah	عبسان الكبيرة	PS	31.3191	34.3400	207	18163
+kabirah عبسان كبيره	'Abasan al Kabirah	عبسان الكبيرة	PS	31.3191	34.3400	207	18163
 koipadi	Koipadi		IN	12.5930	74.9626	6	18121
 kafr كفر سعد	Kafr Sa'd	كفر سعد	EG	31.3557	31.6848	13	18120
 koungou كونغو	Koungou	كونغو	YT	-12.7336	45.2042	279	18118
@@ -2967,7 +2970,7 @@ karlin	Karlin		CZ	50.0927	14.4471	118	12261
 kyo kone west	Kyo Kone West		MM	16.8733	96.1131	32	12256
 koshksaray كشك كغك كوشك	Koshksaray		IR	38.4584	45.5671	24	12250
 komusan il-tong	Komusan Il-tong		KP	42.1101	129.6992	43	12242
-al khawaneej 1	Al Khawaneej 1		AE	25.2488	55.4855	39	12241
+khawaneej 1	Al Khawaneej 1		AE	25.2488	55.4855	39	12241
 kampong bakai	Kampong Bakai		MY	5.5333	100.7333	101	12235
 kalajoki	Kalajoki		FI	64.2500	23.9500	165	12231
 kasumkent	Kasumkent		RU	41.6775	48.1518	9	12225
@@ -3356,7 +3359,7 @@ kantagi	Kantagi		KZ	43.5279	68.5829	75	10186
 kumbalgod	Kumbalgod		IN	12.8791	77.4464	6	10178
 kvareli	Kvareli		GE	41.9549	45.8172	106	10177
 kudowa-zdroj	Kudowa-Zdroj		PL	50.4430	16.2440	84	10176
-al kawa	Al Kawa		SD	13.7463	32.4996	76	10167
+kawa	Al Kawa		SD	13.7463	32.4996	76	10167
 kormilovka	Kormilovka		RU	55.0026	74.1028	117	10166
 kyomendao	Kyomendao		JP	34.8833	132.4333	12	10163
 kingston	Kingston		AU	-42.9764	147.3035	228	10154
@@ -3397,7 +3400,7 @@ klyuchi	Klyuchi		RU	56.3203	160.8454	241	10000
 king abdullah city مدينه ملك عبدالله اقتصاديه	King Abdullah City	مدينة الملك عبدالله الاقتصادية	SA	22.4463	39.1245	31	10000
 ounianga kebir اونيانقا كبير	Ounianga Kebir	أونيانقا كبير	TD	19.0526	20.4889	103	10000
 kisasa	Kisasa		TZ	-6.1753	35.7927	29	10000
-al kamil كامل	Al Kamil	الكامل	SA	22.2300	39.5500	31	10000
+kamil كامل	Al Kamil	الكامل	SA	22.2640	39.7982	31	10000
 krasnyy	Krasnyy Oktyabr'		RU	56.1167	38.8833	9	9999
 khadro	Khadro		PK	26.1471	68.7178	5	9997
 kargahia purab	Kargahia Purab		IN	26.7887	84.5298	6	9995
@@ -3442,7 +3445,7 @@ ulu kinta	Ulu Kinta		MY	4.6667	101.2167	101	9799
 khodzha-maston	Khodzha-Maston		TJ	38.7446	68.6270	160	9781
 khera khurd	Khera Khurd		IN	28.7755	77.0997	6	9777
 koloniya	Koloniya		UA	46.7506	36.8140	46	9776
-al kiremit	Al Kiremit al `Arakiyyin		SD	14.3476	32.9437	76	9775
+kiremit	Al Kiremit al `Arakiyyin		SD	14.3476	32.9437	76	9775
 kobelyaky	Kobelyaky		UA	49.1494	34.2019	46	9772
 kavani	Kavani		YT	-12.7845	45.2230	279	9740
 kresttsy	Kresttsy		RU	58.2478	32.5180	9	9737
@@ -3521,7 +3524,7 @@ kyun ka lay	Kyun Ka Lay		MM	17.0851	96.1984	32	9411
 nagri kalan	Nagri Kalan		IN	23.8164	86.3437	6	9410
 kirchberg	Kirchberg		DE	50.6219	12.5245	41	9400
 kibi	Kibi		GH	6.1649	-0.5538	56	9399
-al karamah كرامه	Al Karamah	الكرامة	JO	31.9544	35.5803	110	9384
+karamah كرامه	Al Karamah	الكرامة	JO	31.9544	35.5803	110	9384
 kundiawa كونديوا	Kundiawa	كونديوا	PG	-6.0197	144.9692	224	9383
 staryi krym	Staryi Krym		UA	45.0289	35.0917	185	9370
 karak	Karak		MY	3.4000	102.0333	101	9362
@@ -3600,7 +3603,7 @@ kamien pomorski	Kamien Pomorski		PL	53.9685	14.7726	84	9036
 kenduadih	Kenduadih		IN	23.7360	86.3740	6	9032
 kodivalasa	Kodivalasa		IN	13.2547	79.4249	6	9024
 krivodanovka	Krivodanovka		RU	55.0881	82.6551	89	9006
-al khadir خضر	Al Khadir	الخضر	PS	31.6941	35.1668	199	9003
+khadir خضر	Al Khadir	الخضر	PS	31.6941	35.1668	199	9003
 kampung umbai	Kampung Umbai		MY	2.1586	102.3475	101	8989
 kozova	Kozova		UA	49.4321	25.1455	46	8989
 kitimat كيتيمات	Kitimat	كيتيمات	CA	54.0524	-128.6534	164	8987
@@ -4230,7 +4233,7 @@ kareli	Kareli		GE	42.0215	43.8955	106	6746
 kimberly	Kimberly		US	44.2722	-88.3390	53	6744
 kuttasat	Kuttasat		KH	13.5867	102.7632	90	6741
 kampung batu lima	Kampung Batu Lima		MY	5.7934	100.6894	101	6739
-al khabaisi خبيصي	Al Khabaisi	الخبيصي	AE	25.2663	55.3338	39	6737
+khabaisi خبيصي	Al Khabaisi	الخبيصي	AE	25.2663	55.3338	39	6737
 kinross	Kinross		AU	-31.7187	115.7384	59	6736
 keperra	Keperra		AU	-27.4138	152.9470	50	6735
 neue kolonie westhausen	Neue Kolonie Westhausen		DE	51.5500	7.3667	41	6735
@@ -4416,7 +4419,7 @@ koro	Koro		CI	8.5550	-7.4635	25	6219
 kanakpur i	Kanakpur I		IN	24.7950	92.8061	6	6219
 konigsfeld im schwarzwald	Konigsfeld im Schwarzwald		DE	48.1381	8.4197	41	6212
 kamennogorsk كامينوغورسك	Kamennogorsk	كامينوغورسك	RU	60.9545	29.1339	9	6208
-saham al kaffarat سحم كفارات	Saham al Kaffarat	سحم الكفارات	JO	32.6985	35.7744	110	6203
+saham kaffarat سحم كفارات	Saham al Kaffarat	سحم الكفارات	JO	32.6985	35.7744	110	6203
 karacasu	Karacasu		TR	37.7282	28.6057	2	6201
 lai kok estate	Lai Kok Estate		HK	22.3323	114.1569	22	6200
 green knoll نول	Green Knoll		US	40.6001	-74.6121	16	6200
@@ -4630,7 +4633,7 @@ kybartai	Kybartai		LT	54.6386	22.7632	186	5631
 kehychivka	Kehychivka		UA	49.2866	35.7615	46	5628
 kalyny	Kalyny		UA	48.1440	23.8739	46	5627
 karaivalimadappur	Karaivalimadappur		IN	11.0675	77.1593	6	5626
-al kittah كته	Al Kittah	الكتة	JO	32.2769	35.8411	110	5626
+kittah كته	Al Kittah	الكتة	JO	32.2769	35.8411	110	5626
 kozare	Kozare		AL	40.8308	19.9006	203	5622
 kornhill garden	Kornhill Garden		HK	22.2853	114.2160	22	5619
 korand كرند	Korand	كرند	IR	37.9592	55.5171	24	5616
@@ -4796,7 +4799,7 @@ kenderes	Kenderes		HU	47.2500	20.6833	83	5243
 kumana	Kumana		ZA	-24.7503	31.2211	14	5235
 kuttigen	Kuttigen		CH	47.4148	8.0498	205	5234
 kolo	Kolo		LS	-29.6888	27.6875	213	5233
-al khinzirah خنزيره طيبه-	Al Khinzirah	الطيبة- خنزيرة	JO	31.0506	35.6061	110	5231
+khinzirah خنزيره طيبه-	Al Khinzirah	الطيبة- خنزيرة	JO	31.0506	35.6061	110	5231
 sdach kong khang cheung	Sdach Kong Khang Cheung		KH	10.6059	104.5534	90	5228
 koukoguhe	Koukoguhe		CI	6.9106	-6.5657	25	5226
 kayapinar	Kayapinar		TR	37.5576	41.1623	2	5226
@@ -4837,7 +4840,7 @@ karabash	Karabash		RU	54.6930	52.5836	9	5149
 gornyye klyuchi	Gornyye Klyuchi		RU	45.2449	133.5002	176	5146
 komorniki	Komorniki		PL	52.3387	16.8106	84	5144
 kedrovyy	Kedrovyy		RU	56.2823	91.5376	126	5142
-kharbatha al misbah خربثا مصباح	Kharbatha al Misbah	خربثا المصباح	PS	31.8855	35.0718	199	5141
+kharbatha misbah خربثا مصباح	Kharbatha al Misbah	خربثا المصباح	PS	31.8855	35.0718	199	5141
 kiti	Kiti		CY	34.8490	33.5752	237	5136
 komorow	Komorow		PL	52.1456	20.8157	84	5136
 kusel كوزل	Kusel	كوزل	DE	49.5377	7.4047	41	5134
@@ -5492,7 +5495,7 @@ kushoky	Kushoky		KZ	50.2309	73.4015	75	3920
 kyaik htaw north	Kyaik Htaw North		MM	16.5176	95.8600	32	3918
 kurttila	Kurttila		FI	60.1781	24.6031	165	3917
 kaijonharju	Kaijonharju		FI	65.0599	25.4805	165	3916
-kafr al labad كفر لبد	Kafr al Labad	كفر اللبد	PS	32.2997	35.1095	199	3915
+kafr labad كفر لبد	Kafr al Labad	كفر اللبد	PS	32.2997	35.1095	199	3915
 kirchheim	Kirchheim		DE	50.8333	9.5667	41	3913
 kembs	Kembs		FR	47.6895	7.5032	69	3909
 ka lung court	Ka Lung Court		HK	22.2495	114.1387	22	3906
@@ -5618,7 +5621,7 @@ kenevist	Kenevist		IR	36.2934	59.8232	24	3695
 klembivka	Klembivka		UA	48.3873	28.4100	46	3692
 key center سنتر	Key Center		US	47.3406	-122.7454	38	3692
 kamenice nad lipou	Kamenice nad Lipou		CZ	49.3030	15.0752	118	3687
-al karmil كرمل	Al Karmil	الكرمل	PS	31.4230	35.1328	199	3685
+karmil كرمل	Al Karmil	الكرمل	PS	31.4230	35.1328	199	3685
 king city كينغ سيتي اورقن	King City	كينغ سيتي	US	45.3910	-122.8158	38	3680
 kirchdorf	Kirchdorf		DE	48.0767	10.1263	41	3679
 kafr bara كفر برا	Kafr Bara		IL	32.1312	34.9706	135	3678
@@ -5742,7 +5745,7 @@ la isla km 10	La Isla Km 10		MX	20.6068	-97.4995	8	3500
 krasne	Krasne		PL	50.0563	22.0864	84	3500
 klaj	Klaj		PL	49.9925	20.2990	84	3500
 kroscienko nad dunajcem	Kroscienko nad Dunajcem		PL	49.4408	20.4262	84	3500
-kaff al-jaa كاف جاع	Kaff al-Jaa	كاف الجاع	SY	35.0864	36.2060	71	3500
+kaff jaa كاف جاع	Kaff al-Jaa	كاف الجاع	SY	35.0864	36.2060	71	3500
 klis	Klis		HR	43.5594	16.5194	163	3496
 kangly	Kangly		RU	44.2544	43.0308	9	3494
 iii kaupunginosa	III kaupunginosa		FI	60.4440	22.2665	165	3492
@@ -6122,7 +6125,7 @@ kozlowo	Kozlowo		PL	53.3065	20.2910	84	3000
 kolbiel	Kolbiel		PL	52.0643	21.4815	84	3000
 kunice zarskie	Kunice Zarskie		PL	51.5994	15.1649	84	3000
 kostino	Kostino		RU	56.0333	37.9167	9	3000
-kafr musa al-hmidiya ارض خربه كفر موسي	Kafr Musa Al-Hmidiya	أرض خربة كفر موسى	SY	34.5829	36.5339	71	3000
+kafr musa hmidiya ارض خربه كفر موسي	Kafr Musa Al-Hmidiya	أرض خربة كفر موسى	SY	34.5829	36.5339	71	3000
 kalkan	Kalkan		TR	36.2651	29.4137	2	3000
 kyzyldzhar	Kyzyldzhar		UZ	41.5667	70.0167	74	3000
 khimar خمار - معمع	Khimar	خمار	YE	14.3198	46.7392	77	3000
@@ -6541,6 +6544,7 @@ kayhador	Kayhador		UA	44.9640	35.3558	185	2572
 khlibodarske	Khlibodarske		UA	46.4845	30.5937	46	2570
 koperagui	Koperagui		CI	5.7923	-6.6617	25	2569
 kabuynan	Kabuynan		PH	11.0806	125.0247	44	2569
+kum	al-Kum		PS	31.5312	34.9606	199	2568
 kurtulus	Kurtulus		TR	39.7104	43.0466	2	2567
 krouson	Krouson		GR	35.2306	24.9829	162	2564
 kirchheim	Kirchheim		DE	48.1749	10.4746	41	2563
@@ -8215,7 +8219,7 @@ kutkivtsi	Kutkivtsi		UA	49.1325	26.3709	46	1392
 kloten horainli	Kloten / Horainli		CH	47.4540	8.5831	205	1391
 kellmunz	Kellmunz		DE	48.1216	10.1281	41	1391
 koua	Koua		KM	-11.4051	43.3471	272	1391
-khallat al mayyah خله ميه	Khallat al Mayyah	خلة المية	PS	31.4422	35.1429	199	1391
+khallat mayyah خله ميه	Khallat al Mayyah	خلة المية	PS	31.4422	35.1429	199	1391
 kondrokro	Kondrokro		CI	6.9797	-4.8389	25	1390
 kamyanka	Kamyanka		UA	46.6353	30.2412	46	1390
 kloten balsberg	Kloten / Balsberg		CH	47.4423	8.5750	205	1389
@@ -8927,6 +8931,7 @@ kizilcasehir	Kizilcasehir		TR	36.5660	32.0906	2	1100
 kermenchyk	Kermenchyk		UA	47.7101	36.9402	46	1100
 kryvushi	Kryvushi		UA	49.0931	33.3482	46	1100
 knox	Knox		US	41.2345	-79.5373	16	1100
+khasha upper خشعه عليا	AL-khasha upper	الخشعة العليا	YE	14.3404	46.7137	77	1100
 kokory	Kokory		CZ	49.4948	17.3754	118	1099
 kluesserath	Kluesserath		DE	49.8450	6.8509	41	1099
 khankuk	Khankuk		IR	34.0314	58.1103	24	1099
@@ -10023,6 +10028,7 @@ barglow koscielny	Barglow Koscielny		PL	53.7737	22.8229	84	800
 kosorowice	Kosorowice		PL	50.5712	18.0464	84	800
 kobiele wielkie	Kobiele Wielkie		PL	51.0382	19.6231	84	800
 kluki	Kluki		PL	51.3419	19.2394	84	800
+khasha lower خشعه سفلي	AL-khasha Lower	الخشعة السفلى	YE	14.3470	46.7312	77	800
 konankro	Konankro		CI	7.3877	-5.3384	25	799
 brodek u konice	Brodek u Konice		CZ	49.5487	16.8329	118	799
 kergloff	Kergloff		FR	48.2746	-3.6197	69	799
@@ -10252,7 +10258,7 @@ kalinowo	Kalinowo		PL	53.8745	22.6724	84	750
 kosakowo	Kosakowo		PL	54.5893	18.4848	84	750
 kuepluece	Kuepluece		TR	36.8125	39.0217	2	750
 kayatepe	Kayatepe		TR	37.5184	40.9270	2	750
-qaryat al kudshi	Qaryat Al kudshi al Ra'inah		YE	13.6905	43.8720	77	750
+qaryat kudshi	Qaryat Al kudshi al Ra'inah		YE	13.6905	43.8720	77	750
 kfarbinnun kfar bin nun	KfarBinNun		IL	31.8620	34.9476	135	749
 kornowac	Kornowac		PL	50.0718	18.3285	84	749
 kachyn	Kachyn		UA	51.4952	24.7989	46	749
@@ -11208,7 +11214,7 @@ pila koscielecka	Pila Koscielecka		PL	50.1317	19.4628	84	572
 kadioglu	Kadioglu		TR	41.4188	32.0184	2	572
 kujavy	Kujavy		CZ	49.7033	17.9725	118	571
 korvekuela	Korvekuela		EE	58.4242	26.7822	209	571
-khallat al luzah خله لوزه	Khallat al Luzah	خلة اللوزة	PS	31.6737	35.2027	199	571
+khallat luzah خله لوزه	Khallat al Luzah	خلة اللوزة	PS	31.6737	35.2027	199	571
 koskovce	Koskovce		SK	49.0473	21.9547	200	571
 kizseki	Kizseki		TR	40.7374	35.9728	2	571
 kongwekoro	Kongwekoro		CI	8.3122	-7.8691	25	570
@@ -11640,7 +11646,7 @@ kutinska slatina	Kutinska Slatina		HR	45.5167	16.7833	163	508
 kelemen	Kelemen		HR	46.2567	16.4353	163	508
 kedarnath	Kedarnath		IN	30.7202	79.0683	6	508
 kaeo	Kaeo		NZ	-35.1000	173.7833	91	508
-umm al khayr ام خير فقير	Umm al Khayr	أم الخير	PS	31.4254	35.1957	199	508
+umm khayr ام خير فقير	Umm al Khayr	أم الخير	PS	31.4254	35.1957	199	508
 donja konjusa	Donja Konjusa		RS	43.2229	21.4142	111	508
 kizildam	Kizildam		TR	37.5289	35.4811	2	508
 kye tha	Kye Tha Yauk(Sun Par)		MM	27.1081	96.3741	32	507
@@ -11667,7 +11673,7 @@ kozachi laheri	Kozachi Laheri		UA	46.9432	34.0476	46	504
 krnsko	Krnsko		CZ	50.3724	14.8630	118	503
 kavrochori	Kavrochori		GR	35.3081	25.0465	162	503
 karavostamo	Karavostamo		GR	37.6300	26.2206	162	503
-al khuljan خلجان	Al Khuljan	الخلجان	PS	32.4543	35.1443	199	503
+khuljan خلجان	Al Khuljan	الخلجان	PS	32.4543	35.1443	199	503
 kavsit	Kavsit		TR	37.6580	28.1222	2	503
 komendantivka	Komendantivka		UA	49.0652	33.8667	46	503
 kemmenau	Kemmenau		DE	50.3500	7.7500	41	502
@@ -11906,7 +11912,7 @@ kickeshausen	Kickeshausen		DE	50.0667	6.2500	41	36
 kirkja	Kirkja		FO	62.3185	-6.3165	327	31
 keppeshausen	Keppeshausen		DE	49.9667	6.1667	41	25
 krc bosiljevski	Krc Bosiljevski		HR	45.4058	15.2756	163	22
-al khaniq خانق	Al Khaniq	الخانق	YE	15.5025	44.1816	77	2
+khaniq خانق	Al Khaniq	الخانق	YE	15.5025	44.1816	77	2
 klepece selo	Klepece Selo		HR	45.4943	14.9502	163	1
 zor kot zwr زور كوت	Zor Kot	زور كوت	AF	33.5415	69.7345	33	0
 aq kupruk اق قبرق	Aq Kupruk	آق قبرق	AF	36.0835	66.8403	33	0
@@ -13665,7 +13671,7 @@ krajan	Krajan		ID	-8.1953	113.1997	17	0
 kelod	Kelod		ID	-8.2768	114.9984	99	0
 kampungsawah	Kampungsawah		ID	-6.3107	105.9903	17	0
 dumai kota	Dumai Kota		ID	1.6782	101.4436	17	0
-al khushniyah خشنيه	Al Khushniyah	الخشنية	IL	32.9994	35.8108	135	0
+khushniyah خشنيه	Al Khushniyah	الخشنية	IL	32.9994	35.8108	135	0
 kirkmichael	Kirkmichael		IM	54.2856	-4.5875	304	0
 kirk braddan	Kirk Braddan		IM	54.1667	-4.5167	304	0
 kruketi	Kalimpong, Kruketi		IN	27.0562	88.4621	6	0
@@ -13673,14 +13679,14 @@ kamjong	Kamjong		IN	24.8585	94.5155	6	0
 khliehriat	Khliehriat		IN	25.3578	92.3664	6	0
 khanpur	Khanpur		IN	23.2835	73.6815	6	0
 kani masi كاني ماسي	Kani Masi	كاني ماسي	IQ	37.2278	43.4373	23	0
-al khalis خالص ديلتاوه	Al Khalis	الخالص	IQ	33.8512	44.5205	23	0
-abi al khasib ابو خصيب ابي	Abi al Khasib	ابو الخصيب	IQ	30.4464	47.9781	23	0
-ibrahim al khalil ئيبراهيم ابراهيم خليل	Ibrahim al Khalil	ابراهيم الخليل	IQ	37.1396	42.5699	23	0
+khalis خالص ديلتاوه	Al Khalis	الخالص	IQ	33.8512	44.5205	23	0
+abi khasib ابو خصيب ابي	Abi al Khasib	ابو الخصيب	IQ	30.4464	47.9781	23	0
+ibrahim khalil ئيبراهيم ابراهيم خليل	Ibrahim al Khalil	ابراهيم الخليل	IQ	37.1396	42.5699	23	0
 kalat-e naderi	Kalat-e Naderi		IR	36.9953	59.7647	24	0
 khvajeh قلعه خواجه بالا	Qal`eh-ye Khvajeh	قلعه خواجه بالا	IR	32.2062	49.4453	24	0
 kufrinjah كفرنجه	Kufrinjah	كفرنجة	JO	32.2976	35.7021	110	0
-al khalidiyah خالديه	Al Khalidiyah	الخالدية	JO	32.1790	36.3033	110	0
-dayr al kahf دير كهف	Dayr al Kahf	دير الكهف	JO	32.2754	36.8395	110	0
+khalidiyah خالديه	Al Khalidiyah	الخالدية	JO	32.1790	36.3033	110	0
+dayr kahf دير كهف	Dayr al Kahf	دير الكهف	JO	32.2754	36.8395	110	0
 kofu	Kofu		JP	35.6976	138.5882	12	0
 kuroishi	Kuroishi		JP	40.6444	140.6227	12	0
 kawanishi	Kawanishi		JP	34.8811	135.3986	12	0
@@ -13727,7 +13733,7 @@ koun mom	Koun Mom		KH	13.5777	106.7729	90	0
 chi kraeng	Chi Kraeng		KH	13.1223	104.3463	90	0
 kogonwon	Kogonwon		KP	42.6631	130.2018	43	0
 kwirak	Kwirak		KP	42.4932	130.3205	43	0
-mubarak al kabir مبارك كبير	Mubarak al Kabir	مبارك الكبير	KW	29.1898	48.0872	169	0
+mubarak kabir مبارك كبير	Mubarak al Kabir	مبارك الكبير	KW	29.1898	48.0872	169	0
 little cayman kymn كايمان صغري	Little Cayman	كايمان الصغرى	KY	19.6611	-80.1098	299	0
 karatobe	Karatobe		KZ	49.6891	53.5100	220	0
 koshi	Koshi		KZ	50.9708	71.3531	75	0
@@ -13833,22 +13839,22 @@ kaybitsy	Bol'shiye Kaybitsy		RU	55.4033	48.1855	9	0
 khonuu	Khonuu		RU	66.4554	143.2229	266	0
 kedrovyy	Kedrovyy		RU	56.2357	92.3295	126	0
 khaybar خيبر	Khaybar	خيبر	SA	25.7134	39.2803	31	0
-al karamah فطسه ثيب كرامه	Al Karamah	فطسة الثيب	SY	35.8687	39.2780	71	0
+karamah فطسه ثيب كرامه	Al Karamah	فطسة الثيب	SY	35.8687	39.2780	71	0
 kuwayris sharqi كويرس شرقي	Kuwayris Sharqi	كويرس شرقي	SY	36.1668	37.5382	71	0
 kurnaz كرناز	Kurnaz	كرناز	SY	35.3897	36.4877	71	0
 kinnsibba كنسبا	Kinnsibba	كنّسبّا	SY	35.7441	36.1640	71	0
 khusham خشام	Khusham	خشام	SY	35.3009	40.2892	71	0
 khirbat tin nur خربه تين نور	Khirbat Tin Nur	خربة تين نور	SY	34.7012	36.5566	71	0
-khirbat al خربه معزه	Khirbat al Ma`azzah	خربة معزة	SY	34.8045	36.0008	71	0
+khirbat خربه معزه	Khirbat al Ma`azzah	خربة معزة	SY	34.8045	36.0008	71	0
 khirbat ghazalah خربه غزاله	Khirbat Ghazalah	خربة الغزالة	SY	32.7338	36.2045	71	0
 khanasir خناصر	Khanasir	خناصر	SY	35.7816	37.4992	71	0
 khan arnabah خان ارنبه ارينبه	Khan Arnabah	خان أرنبة	SY	33.1838	35.8916	71	0
-al khafsah خفسه	Al Khafsah	خفسة	SY	36.2311	38.0217	71	0
+khafsah خفسه	Al Khafsah	خفسة	SY	36.2311	38.0217	71	0
 kassab كسب	Kassab	كسب	SY	35.9264	35.9897	71	0
-al khashufah راس خشوفه كشفه	Ra's al Khashufah	الكشفة	SY	34.8265	36.0517	71	0
-al karimah كرتو كريمه	Al Karimah	كرتو	SY	34.6694	36.0755	71	0
+khashufah راس خشوفه كشفه	Ra's al Khashufah	الكشفة	SY	34.8265	36.0517	71	0
+karimah كرتو كريمه	Al Karimah	كرتو	SY	34.6694	36.0755	71	0
 kafr batna كفر بطنا	Kafr Batna	كفر بطنا	SY	33.5117	36.3727	71	0
-al kasrah كسرا كسره	Al Kasrah	الكسرا	SY	35.5674	39.9202	71	0
+kasrah كسرا كسره	Al Kasrah	الكسرا	SY	35.5674	39.9202	71	0
 yan ta khao	Yan Ta Khao		TH	7.3862	99.6669	18	0
 phrom khiri	Phrom Khiri		TH	8.5233	99.8227	18	0
 phran kratai	Phran Kratai		TH	16.6651	99.5889	18	0
@@ -14175,11 +14181,11 @@ khawr maksar خور مكسر	Khawr Maksar	خور مكسر	YE	12.8123	45.0334	77	
 khawrah خوره	Khawrah	خورة	YE	14.4320	46.1544	77	0
 khamir خمر	Khamir	خمر	YE	15.9879	43.9536	77	0
 kirsh كرش	Kirsh	كرش	YE	13.3647	44.4905	77	0
-al khawkhah خوخه	Al Khawkhah	الخوخة	YE	13.8071	43.2493	77	0
+khawkhah خوخه	Al Khawkhah	الخوخة	YE	13.8071	43.2493	77	0
 kusmah كسمه	Kusmah	كسمة	YE	14.5817	43.6368	77	0
-al khamis خميس بني سعد	Al Khamis	خميس بني سعد	YE	15.1853	43.5112	77	0
-al khirab خراب مراشي	Al Khirab	خراب المراشي	YE	16.5544	44.2905	77	0
+khamis خميس بني سعد	Al Khamis	خميس بني سعد	YE	15.1853	43.5112	77	0
+khirab خراب مراشي	Al Khirab	خراب المراشي	YE	16.5544	44.2905	77	0
 kushar كشر	Kushar	كشر	YE	16.1552	43.4210	77	0
-suq al khamis سوق خميس	Suq al Khamis	سوق الخميس	YE	17.1813	43.2881	77	0
-al kharab خراب	Al Kharab	الخراب	YE	16.9913	43.3389	77	0
+suq khamis سوق خميس	Suq al Khamis	سوق الخميس	YE	17.1813	43.2881	77	0
+kharab خراب	Al Kharab	الخراب	YE	16.9913	43.3389	77	0
 khayran خيران	Khayran	خيران	YE	16.0219	43.3786	77	0

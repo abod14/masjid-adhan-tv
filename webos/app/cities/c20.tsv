@@ -5,7 +5,7 @@ jinan جنان جينان	Jinan	جينان	CN	36.6683	116.9972	0	8352574
 rio de janeiro ريو دي جانيرو دو	Rio de Janeiro	ريو دي جانيرو	BR	-22.9064	-43.1822	7	6747815
 jeddah جده	Jeddah	جدة	SA	21.4901	39.1862	31	4697000
 jaipur جايبور	Jaipur	جايبور	IN	26.9196	75.7878	6	3046163
-al mawsil jadidah موصل جديده	Al Mawsil al Jadidah	الموصل الجديدة	IQ	36.3327	43.1056	23	2065597
+mawsil jadidah موصل جديده	Al Mawsil al Jadidah	الموصل الجديدة	IQ	36.3327	43.1056	23	2065597
 jieyang	Jieyang		CN	23.5418	116.3658	0	1899394
 jilin جيلين	Jilin		CN	43.8465	126.5608	0	1895865
 jiading	Jiading		CN	31.3858	121.2446	0	1886100
@@ -80,7 +80,7 @@ benito juarez	Benito Juarez		MX	19.3984	-99.1577	8	355017
 sao jose dos pinhais ساو خوزه دوس	Sao Jose dos Pinhais		BR	-25.5302	-49.2084	7	349880
 san jose سان جوز خوزه خوسيه	San Jose	سان خوسيه	CR	9.9339	-84.0849	219	335007
 junagadh	Junagadh		IN	21.5197	70.4598	6	319462
-al qahirah jadidah قاهره جديده	Al Qahirah al Jadidah	القاهرة الجديدة	EG	30.0421	31.4445	13	313139
+qahirah jadidah قاهره جديده	Al Qahirah al Jadidah	القاهرة الجديدة	EG	30.0421	31.4445	13	313139
 jardim angela	Jardim Angela		BR	-23.7164	-46.7687	7	311432
 ciudad benito juarez	Ciudad Benito Juarez		MX	25.6466	-100.0914	123	308285
 juazeiro do norte	Juazeiro do Norte		BR	-7.2131	-39.3153	58	305531
@@ -102,7 +102,7 @@ jimeta	Jimeta		NG	9.2795	12.4582	3	248148
 juliaca	Juliaca		PE	-15.5000	-70.1333	20	245675
 jessore	Jessore		BD	23.1697	89.2137	10	243987
 jiyuan	Jiyuan		CN	35.0891	112.5881	0	242143
-al jubayl جبيل	Al Jubayl	الجبيل	SA	27.0174	49.6225	31	237274
+jubayl جبيل	Al Jubayl	الجبيل	SA	27.0174	49.6225	31	237274
 georgetown jarj gyana جارج جورج تاون توغن	Georgetown	جورج توغن	GY	6.8045	-58.1553	233	235017
 jiayuguan	Jiayuguan		CN	39.8112	98.2862	0	231853
 jose paz sy خوسه خوسيه سي باز	Jose C. Paz	خوسيه سي باز	AR	-34.5154	-58.7681	47	230208
@@ -120,7 +120,7 @@ loa janan	Loa Janan		ID	-0.5829	117.0950	99	212816
 jaragua	Jaragua		BR	-23.4408	-46.7377	7	211610
 nangloi jat	Nangloi Jat		IN	28.6796	77.0680	6	205596
 sao jose	Sao Jose		BR	-28.2134	-49.1638	7	200000
-sale al jadida	Sale Al Jadida		MA	33.9972	-6.7405	40	200000
+sale jadida	Sale Al Jadida		MA	33.9972	-6.7405	40	200000
 bukit jalil	Bukit Jalil		MY	3.0491	101.6804	101	200000
 jaragua do sul	Jaragua do Sul		BR	-26.4861	-49.0667	7	199519
 bhalswa jahangirpur	Bhalswa Jahangirpur		IN	28.7356	77.1668	6	197148
@@ -138,6 +138,7 @@ jabalya جباليا	Jabalya	جباليا	PS	31.5272	34.4835	207	168568
 jamalpur جمالبور	Jamalpur	جمالبور	BD	24.9197	89.9481	10	167900
 jind	Jind		IN	29.3158	76.3150	6	167592
 jomvu	Jomvu		KE	-3.9862	39.6082	34	163415
+junaynah جنينه	Al-Junaynah	الجنينة	SD	13.4526	22.4473	76	162981
 san juan de los morros jwan lws mwrws سان جوان لوس موروس خوان دي	San Juan de los Morros	سان خوان دي لوس موروس	VE	9.9125	-67.3540	45	160868
 jamuria	Jamuria		IN	23.7047	87.0787	6	160242
 jalapa	Jalapa		GT	14.6354	-89.9911	133	159840
@@ -180,7 +181,7 @@ jinfeng	Jinfeng		CN	28.2385	116.6005	0	127076
 jorhat	Jorhat		IN	26.7575	94.2031	6	126736
 jingzhi	Jingzhi		CN	36.3100	119.3875	0	126703
 jombang	Jombang		ID	-7.5460	112.2331	17	126465
-al jadid جديد	Al Jadid	الجديد	LY	27.0500	14.4000	109	126386
+jadid جديد	Al Jadid	الجديد	LY	27.0500	14.4000	109	126386
 jagdalpur	Jagdalpur		IN	19.0814	82.0213	6	125463
 jagadhri	Jagadhri		IN	30.1672	77.3037	6	124894
 jiupu	Jiupu		CN	41.0667	122.9500	0	123843
@@ -212,14 +213,14 @@ jagtial	Jagtial		IN	18.7947	78.9166	6	103930
 jahanabad	Jahanabad		IN	25.2137	84.9871	6	103202
 jishou	Jishou		CN	28.3193	109.7335	0	102332
 japeri	Japeri		BR	-22.6431	-43.6533	7	102171
-al jumayl جميل	Al Jumayl	الجميل	LY	32.8529	12.0612	109	102000
+jumayl جميل	Al Jumayl	الجميل	LY	32.8529	12.0612	109	102000
 jolo سولو	Jolo		PH	6.0522	121.0022	44	101002
 juan diaz	Juan Diaz		PA	9.0406	-79.4408	208	100636
 torbat-e jam تربت جام	Torbat-e Jam	تربت جام	IR	35.2440	60.6225	24	100449
 jaffa يافا	Jaffa	يافا	IL	32.0504	34.7522	135	100000
 raja jang راجا راجه	Raja Jang		PK	31.2208	74.2548	5	100000
 jaramana جرمانا	Jaramana	جرمانا	SY	33.4862	36.3461	71	99999
-al jammaliyah جماليه	Al Jammaliyah	الجمالية	EG	31.1806	31.8650	13	99641
+jammaliyah جماليه	Al Jammaliyah	الجمالية	EG	31.1806	31.8650	13	99641
 jharsuguda	Jharsuguda		IN	21.8553	84.0070	6	97730
 jiudian	Jiudian		CN	36.9918	120.2041	0	97604
 jeremie	Jeremie		HT	18.6500	-74.1167	114	97503
@@ -316,7 +317,7 @@ juan-les-pins جوان لي بان	Juan-les-Pins	جوان لي بان	FR	43.5695
 jiangkou	Jiangkou		CN	25.4869	119.1983	0	59902
 jacunda	Jacunda		BR	-4.4470	-49.1156	96	59842
 jaitpur	Jaitpur		IN	28.5065	77.3298	6	59330
-as salihiyah al jadidah صالحيه جديده	As Salihiyah al Jadidah	الصالحية الجديدة	EG	30.6315	31.9393	13	59320
+as salihiyah jadidah صالحيه جديده	As Salihiyah al Jadidah	الصالحية الجديدة	EG	30.6315	31.9393	13	59320
 panlongcheng jingji kaifaqu	Panlongcheng Jingji Kaifaqu		CN	30.6931	114.2707	0	59207
 jixian	Jixian		CN	46.7259	131.1331	0	59160
 jose rizal	Jose Rizal		PH	8.8772	117.5041	44	59040
@@ -342,7 +343,7 @@ jelgava يلجافا	Jelgava	يلجافا	LV	56.6500	23.7128	155	54834
 jaguaquara	Jaguaquara		BR	-13.5306	-39.9708	52	54673
 san josecito	San Josecito		VE	7.6611	-72.2201	45	54669
 jafarabad	Jafarabad		IN	28.6787	77.2712	6	54601
-dumyat al jadidah دمياط جديده	Dumyat al Jadidah	دمياط الجديدة	EG	31.4348	31.6751	13	54508
+dumyat jadidah دمياط جديده	Dumyat al Jadidah	دمياط الجديدة	EG	31.4348	31.6751	13	54508
 jinka	Jinka		ET	5.6500	36.6500	37	54400
 jagueey grande	Jagueey Grande		CU	22.5263	-81.1286	68	54363
 javanrud جوانرود	Javanrud	جوانرود	IR	34.8067	46.4913	24	54354
@@ -395,7 +396,7 @@ jawhar جوهر	Jawhar	جوهر	SO	2.7809	45.5005	55	47086
 jeffersonville جفرسن جيفرسونفيلي	Jeffersonville	جيفرسونفيلي	US	38.2776	-85.7372	174	46960
 san jacinto سان جاسينتو	San Jacinto	سان جاسينتو	US	33.7839	-116.9586	38	46951
 jaervenpaeae يارفنبا	Jaervenpaeae	يارفنبا	FI	60.4737	25.0899	165	46942
-al jubayhah جبيهه	Al Jubayhah	الجبيهة	JO	32.0107	35.8980	110	46834
+jubayhah جبيهه	Al Jubayhah	الجبيهة	JO	32.0107	35.8980	110	46834
 joao pinheiro	Joao Pinheiro		BR	-17.7425	-46.1725	7	46801
 jamner	Jamner		IN	20.8095	75.7777	6	46762
 joda	Joda		IN	22.0170	85.4220	6	46631
@@ -403,7 +404,7 @@ jablonec nad nisou	Jablonec nad Nisou		CZ	50.7243	15.1711	118	46209
 jacobo hunter	Jacobo Hunter		PE	-16.4408	-71.5533	20	46092
 jammalamadugu	Jammalamadugu		IN	14.8468	78.3831	6	46069
 joal	Joal		SN	14.1731	-16.8493	54	45903
-burj al jadidah برج عرب جديده	Burj al 'Arab al Jadidah	برج العرب الجديدة	EG	30.8852	29.5772	13	45865
+burj jadidah برج عرب جديده	Burj al 'Arab al Jadidah	برج العرب الجديدة	EG	30.8852	29.5772	13	45865
 jardinopolis	Jardinopolis		BR	-21.0178	-47.7639	7	45282
 jaragua	Jaragua		BR	-15.7569	-49.3344	7	45223
 taman permas jaya	Taman Permas Jaya		MY	1.5110	103.8198	101	45000
@@ -432,7 +433,7 @@ jajpur	Jajpur		IN	20.8485	86.3373	6	42157
 jora	Jora		IN	26.3421	77.8092	6	42153
 jangseong	Jangseong		KR	35.2978	126.7844	11	42129
 nueve de julio nwywy jwlyw نوه د نويفي دي خوليو	Nueve de Julio	نويفي دي خوليو	AR	-35.4439	-60.8846	47	42098
-al jawf جوف	Al Jawf	الجوف	LY	24.1989	23.2909	109	42079
+jawf جوف	Al Jawf	الجوف	LY	24.1989	23.2909	109	42079
 jhingergacha	Jhingergacha		BD	23.1113	89.0906	10	41957
 santa maria de jetiba	Santa Maria de Jetiba		BR	-20.0275	-40.7434	7	41636
 jaxaay parcelle niakoul rap	Jaxaay Parcelle Niakoul Rap		SN	14.7747	-17.2802	54	41570
@@ -447,8 +448,8 @@ san javier	San Javier		CL	-35.5952	-71.7292	30	40189
 juwana	Juwana		ID	-6.7150	111.1514	17	40177
 san juan del cesar	San Juan del Cesar		CO	10.7711	-73.0031	21	40069
 johns	St. Johns		US	30.0815	-81.5477	16	40000
-dumat al jandal دومه جندل	Dumat al Jandal	دومة الجندل	SA	29.8110	39.8680	31	40000
-dhahran al janub ظهران جنوب	Dhahran al Janub	ظهران الجنوب	SA	17.6670	43.5170	31	40000
+dumat jandal دومه جندل	Dumat al Jandal	دومة الجندل	SA	29.8110	39.8680	31	40000
+dhahran janub ظهران جنوب	Dhahran al Janub	ظهران الجنوب	SA	17.6670	43.5170	31	40000
 xicotepec de juarez	Xicotepec de Juarez		MX	20.2761	-97.9611	8	39803
 jaen	Jaen		PH	15.3275	120.9192	44	39700
 jalalabad	Jalalabad		IN	30.6062	74.2573	6	39525
@@ -543,7 +544,7 @@ jujuvadi	Jujuvadi		IN	12.7679	77.7918	6	32474
 jagdispur	Jagdispur		IN	25.4681	84.4194	6	32447
 jaten	Jaten		ID	-7.5772	110.8975	17	32378
 jayrud جيرود	Jayrud	جيرود	SY	33.8071	36.7386	71	32352
-bani suwayf al jadidah	Bani Suwayf al Jadidah		EG	29.0330	31.1141	13	32278
+bani suwayf jadidah	Bani Suwayf al Jadidah		EG	29.0330	31.1141	13	32278
 ja ela	Ja Ela		LK	7.0744	79.8919	167	32175
 jora khurd	Jora Khurd		IN	26.4893	77.9758	6	32087
 sant joan despi	Sant Joan Despi		ES	41.3672	2.0574	42	32030
@@ -610,7 +611,7 @@ sao jose do norte	Sao Jose do Norte		BR	-32.0147	-52.0417	7	27721
 lake jackson لايك جاكسون	Lake Jackson	لايك جاكسون	US	29.0339	-95.4344	53	27533
 jiladiguda	Jiladiguda		IN	17.3320	78.5255	6	27461
 jaszbereny	Jaszbereny		HU	47.5000	19.9167	83	27439
-as sultah al jadidah سلطه جديده	As Sultah al Jadidah	اَلسّلطَة اَلْجَدِيدَة	QA	25.2604	51.5140	217	27432
+as sultah jadidah سلطه جديده	As Sultah al Jadidah	اَلسّلطَة اَلْجَدِيدَة	QA	25.2604	51.5140	217	27432
 jardim	Jardim		BR	-7.5817	-39.2835	58	27411
 juquitiba	Juquitiba		BR	-23.9317	-47.0683	7	27404
 jiasi	Jiasi		CN	29.1157	106.4469	0	27327
@@ -709,7 +710,7 @@ general villegas jnral جنرال فيليغاس جنرل	General Villegas	جن�
 san jose de barlovento	San Jose de Barlovento		VE	10.3012	-65.9905	45	22352
 candeias do jamari	Candeias do Jamari		BR	-8.8097	-63.6956	183	22310
 menzel jemil منزل جميل	Menzel Jemil	منزل جميل	TN	37.2362	9.9145	158	22231
-al jumum جموم	Al Jumum	الجموم	SA	21.6195	39.6966	31	22207
+jumum جموم	Al Jumum	الجموم	SA	21.6195	39.6966	31	22207
 sao joao da madeira	Sao Joao da Madeira		PT	40.9007	-8.4902	190	22079
 silva jardim	Silva Jardim		BR	-22.6508	-42.3917	7	22026
 bom jesus dos perdoes	Bom Jesus dos Perdoes		BR	-23.1350	-46.4653	7	22006
@@ -720,7 +721,7 @@ san justo سان جوستو خوستو	San Justo	سان خوستو	AR	-30.7899	-
 santa maria de jesus	Santa Maria de Jesus		GT	14.4945	-90.7104	133	21795
 jainagar	Jainagar		IN	26.5905	86.1379	6	21782
 jirapur	Jirapur		IN	24.0214	76.3764	6	21724
-al jazeera aba	Al Jazeera Aba		SD	13.3193	32.6132	76	21683
+jazeera aba	Al Jazeera Aba		SD	13.3193	32.6132	76	21683
 jinlong	Jinlong		CN	29.5136	106.0606	0	21665
 el jem	El Jem		TN	35.3000	10.7167	158	21544
 jiangnan	Jiangnan		CN	29.7931	107.0371	0	21509
@@ -831,7 +832,7 @@ jaguaretama	Jaguaretama		BR	-5.6128	-38.7669	58	18147
 jalq خوشاب	Jalq	خوشاب	IR	27.6029	62.7102	24	18098
 jhalida	Jhalida		IN	23.3654	85.9764	6	18057
 sao joao do rio peixe	Sao Joao do Rio do Peixe		BR	-6.7292	-38.4489	58	18026
-al jurf جرف	Al Jurf	الجرف	AE	25.4181	55.5079	39	18000
+jurf جرف	Al Jurf	الجرف	AE	25.4181	55.5079	39	18000
 jadcherla	Jadcherla		IN	16.7738	78.1367	6	17958
 jocotenango	Jocotenango		GT	14.5781	-90.7380	133	17918
 jozefow	Jozefow		PL	52.1371	21.2359	84	17910
@@ -847,6 +848,7 @@ juniata park	Juniata Park		US	40.0085	-75.1088	16	17643
 jiayi	Jiayi		CN	36.8548	81.6355	36	17612
 jarwal	Jarwal		IN	27.1629	81.5418	6	17576
 jatara	Jatara		IN	25.0096	79.0487	6	17499
+minya jadidah	Al-Minya al-Jadidah		EG	28.0864	30.8146	13	17470
 joaquim gomes	Joaquim Gomes		BR	-9.1333	-35.7483	128	17386
 jianshan	Jianshan		CN	31.4340	108.8953	0	17334
 jalalpore	Jalalpore		IN	20.9490	72.8983	6	17325
@@ -919,7 +921,7 @@ jebel	Jebel		TM	39.6310	54.2376	129	15056
 jabal os saraj جبل سراج	Jabal os Saraj	جبل السراج	AF	35.1183	69.2378	33	15032
 jamaica	Jamaica		CU	22.9756	-82.1685	68	15000
 san jose village kly سان خوزه قريه خوسيه	San Jose Village	قرية سان خوسيه	MP	14.9682	145.6200	284	15000
-ad dawhah al jadidah دوحه جديده	Ad Dawhah al Jadidah	اَلدَّوْحَة اَلْجَدِيدَة	QA	25.2771	51.5329	217	15000
+ad dawhah jadidah دوحه جديده	Ad Dawhah al Jadidah	اَلدَّوْحَة اَلْجَدِيدَة	QA	25.2771	51.5329	217	15000
 sao joao do triunfo	Sao Joao do Triunfo		BR	-25.6833	-50.2972	7	14996
 benito juarez	Benito Juarez		MX	22.2026	-97.8401	8	14990
 joselandia	Joselandia		BR	-4.9875	-44.6953	58	14924
@@ -950,7 +952,7 @@ junction area	Junction Area		CA	43.6679	-79.4714	48	14366
 paracuellos de jarama	Paracuellos de Jarama		ES	40.5035	-3.5278	42	14329
 jinqiao	Jinqiao		CN	29.0483	106.8851	0	14212
 jalpa	Jalpa		MX	21.6324	-102.9791	8	14199
-jawf al maqbabah	Jawf al Maqbabah		YE	13.8378	45.8349	77	14175
+jawf maqbabah	Jawf al Maqbabah		YE	13.8378	45.8349	77	14175
 sao jose do cedro	Sao Jose do Cedro		BR	-26.4550	-53.4942	7	14167
 jefferson valley-yorktown	Jefferson Valley-Yorktown		US	41.3180	-73.8007	16	14142
 jaleshwar	Jaleshwar		BD	23.8500	90.2667	10	14139
@@ -1005,6 +1007,7 @@ joure يوره	Joure	يوره	NL	52.9657	5.8030	142	13090
 jhinkpani	Jhinkpani		IN	22.4218	85.7462	6	13068
 james bay	James Bay		CA	48.4167	-123.3833	164	13055
 jinjang	Jinjang		MY	3.2088	101.6562	101	13000
+wadi joz وادي جوز	Wadi al-Joz	وادي الجوز	PS	31.7899	35.2366	199	13000
 jimboomba	Jimboomba		AU	-27.8312	153.0274	50	12981
 justice	Justice		US	41.7445	-87.8378	53	12968
 san julian	San Julian		MX	21.0103	-102.1797	8	12949
@@ -1154,7 +1157,7 @@ jerez de los caballeros جيريز دي لوس كاباليروس	Jerez de los C
 sao jose de areal	Sao Jose de Areal		IN	15.2546	74.0146	6	10229
 salto do jacui	Salto do Jacui		BR	-29.0883	-53.2125	7	10203
 jefferson جيفرسون	Jefferson	جيفرسون	US	34.1170	-83.5724	16	10195
-al jazirah جزيره حمراء	Al Jazirah al Hamra'	الجزيرة الحمراء	AE	25.7091	55.8077	39	10190
+jazirah جزيره حمراء	Al Jazirah al Hamra'	الجزيرة الحمراء	AE	25.7091	55.8077	39	10190
 sao jose do jacuipe	Sao Jose do Jacuipe		BR	-11.5039	-40.0222	52	10187
 jurbarkas	Jurbarkas		LT	55.0756	22.7642	186	10186
 sao joao	Sao Joao		BR	-25.8278	-52.7253	7	10181
@@ -1222,7 +1225,7 @@ jiraun kasba	Jiraun Kasba		IN	25.1210	78.6560	6	9426
 jat min chuen	Jat Min Chuen		HK	22.3761	114.1914	22	9424
 general la madrid jnral jnrl جنرال لا مدريد جنرل	General La Madrid	جنرال لا مدريد	AR	-37.2467	-61.2631	47	9400
 japura	Japura		BR	-1.8261	-66.5989	64	9397
-al mazar janubi مزار جنوبي	Al Mazar al Janubi	المزار الجنوبي	JO	31.0672	35.6949	110	9383
+mazar janubi مزار جنوبي	Al Mazar al Janubi	المزار الجنوبي	JO	31.0672	35.6949	110	9383
 sao jorge	Sao Jorge d'Oeste		BR	-25.7056	-52.9183	7	9378
 jagodno	Jagodno		PL	51.0516	17.0587	84	9355
 jeannette جانيت	Jeannette	جانيت	US	40.3281	-79.6153	16	9335
@@ -1248,13 +1251,13 @@ juanacatlan	Juanacatlan		MX	20.5087	-103.1676	8	9133
 jiquilisco	Jiquilisco		SV	13.3167	-88.5833	188	9129
 junin	Junin		EC	-0.9278	-80.2058	49	9128
 jiajinlong	Jiajinlong		CN	22.5473	113.9062	0	9126
-al jubayl	Al Jubayl		SA	25.4000	49.6500	31	9108
+jubayl	Al Jubayl		SA	25.4000	49.6500	31	9108
 la penita de jaltemba	La Penita de Jaltemba		MX	21.0383	-105.2502	150	9102
 san juan de betulia	San Juan de Betulia		CO	9.2735	-75.2410	21	9092
 galaxia bonito jalisco	Galaxia Bonito Jalisco		MX	20.5050	-103.2047	8	9082
 jumla	Jumla		NP	29.2747	82.1838	102	9073
 old jeswang	Old Jeswang		GM	13.4586	-16.6633	218	9064
-um jar al gharbiyya	Um Jar Al Gharbiyya		SD	13.8013	32.4078	76	9038
+um jar gharbiyya	Um Jar Al Gharbiyya		SD	13.8013	32.4078	76	9038
 las juntas	Las Juntas		MX	20.7003	-105.2433	8	9035
 jorethang	Jorethang		IN	27.1070	88.3233	6	9009
 santa maria jalapa del marques	Santa Maria Jalapa del Marques		MX	16.4399	-95.4437	8	8996
@@ -1269,7 +1272,7 @@ jeffries point	Jeffries Point		US	42.3654	-71.0328	16	8823
 julfa جلفا	Julfa	جُلفا	IR	38.9379	45.6333	24	8810
 san jeronimo de tunan	San Jeronimo De Tunan		PE	-11.9559	-75.2841	20	8772
 saint james	Saint James		KY	19.2671	-81.2889	299	8735
-al jafr جفر	Al Jafr	الجفر	SA	25.3774	49.7215	31	8715
+jafr جفر	Al Jafr	الجفر	SA	25.3774	49.7215	31	8715
 frankton junction	Frankton Junction		NZ	-37.8000	175.2667	91	8710
 sao jose do cerrito	Sao Jose do Cerrito		BR	-27.6631	-50.5800	7	8708
 jalukie	Jalukie		IN	25.6467	93.6609	6	8706
@@ -1329,7 +1332,7 @@ jauru	Jauru		BR	-15.3419	-58.8664	177	8076
 mount joy	Mount Joy		US	40.1098	-76.5033	16	8071
 sant julia de loria jwlya lwrya سانت جوليا دي لوريا	Sant Julia de Loria	سانت جوليا دي لوريا	AD	42.4637	1.4913	313	8022
 juyom	Juyom		IR	28.2548	53.9811	24	8010
-al jubaylah جبيله	Al Jubaylah	الجبيلة	SA	24.9112	46.4465	31	8005
+jubaylah جبيله	Al Jubaylah	الجبيلة	SA	24.9112	46.4465	31	8005
 governador jorge teixeira	Governador Jorge Teixeira		BR	-10.5250	-62.6439	183	8001
 jasrasar	Jasrasar		IN	27.7070	73.8128	6	8000
 jhulasan	Jhulasan		IN	23.3286	72.4731	6	8000
@@ -1400,7 +1403,7 @@ jelin	Jelin		IR	36.8543	54.5379	24	7417
 joshua tree جاشوا جوشوا تري	Joshua Tree	جوشوا تري	US	34.1347	-116.3131	38	7414
 jakhal	Jakhal		IN	29.7963	75.8239	6	7411
 justiniano posse	Justiniano Posse		AR	-32.8834	-62.6797	70	7406
-al jaradiyah	Al Jaradiyah		SA	16.5795	42.9124	31	7396
+jaradiyah	Al Jaradiyah		SA	16.5795	42.9124	31	7396
 jussiape	Jussiape		BR	-13.5167	-41.5925	52	7379
 jamunamukh	Jamunamukh		IN	26.1015	92.7426	6	7377
 jiribam	Jiribam		IN	24.8043	93.1215	6	7343
@@ -1473,7 +1476,7 @@ jimbaran	Jimbaran		ID	-7.9500	110.7667	17	6778
 san joaquin coapango	San Joaquin Coapango		MX	19.5411	-98.8305	8	6774
 sao joao	Sao Joao		PT	40.8680	-8.6067	190	6762
 santa maria jajalpa	Santa Maria Jajalpa		MX	19.1117	-99.5358	8	6755
-jardas al جردس عبيد	Jardas al 'Abid	جردس العبيد	LY	32.3034	20.9861	109	6744
+jardas جردس عبيد	Jardas al 'Abid	جردس العبيد	LY	32.3034	20.9861	109	6744
 san juan tehuixtitlan	San Juan Tehuixtitlan		MX	19.0548	-98.7695	8	6743
 juti	Juti		BR	-22.8606	-54.6028	138	6729
 jesus maria garza	Jesus Maria Garza		MX	16.3967	-93.2937	8	6724
@@ -1576,7 +1579,7 @@ jujo-nakahara	Jujo-nakahara		JP	35.7681	139.7190	12	6006
 james island	James Island		US	32.7237	-79.9628	16	6000
 san jose poaquil	San Jose Poaquil		GT	14.8181	-90.9125	133	5987
 jose boiteux	Jose Boiteux		BR	-26.9583	-49.6281	7	5985
-al jadidah عبسان جديده صغيره	'Abasan al Jadidah	عبسان الجديدة	PS	31.3416	34.3459	207	5984
+jadidah عبسان جديده صغيره	'Abasan al Jadidah	عبسان الجديدة	PS	31.3416	34.3459	207	5984
 svaety jur سفاتي جور	Svaety Jur	سفاتي جور	SK	48.2522	17.2154	200	5983
 jarikaba	Jarikaba		SR	5.8078	-55.3270	235	5963
 sao joao do sabugi	Sao Joao do Sabugi		BR	-6.7183	-37.2006	58	5956
@@ -1793,7 +1796,7 @@ jablon dabrowa	Jablon Dabrowa		PL	52.9104	22.6967	84	4736
 jaervenperae	Jaervenperae		FI	60.2417	24.7136	165	4726
 san pedro jicayan	San Pedro Jicayan		MX	16.4514	-98.0143	8	4710
 joondanna	Joondanna		AU	-31.9077	115.8423	59	4691
-al judayyidah جديده	Al Judayyidah	الجديدة	PS	32.3354	35.3011	199	4681
+judayyidah جديده	Al Judayyidah	الجديدة	PS	32.3354	35.3011	199	4681
 moeciu de jos	Moeciu de Jos		RO	45.4833	25.3167	81	4680
 jakovo	Jakovo		RS	44.7537	20.2601	111	4656
 jakhri	Jakhri		IN	31.4899	77.6968	6	4655
@@ -1818,7 +1821,7 @@ san jose	San Jose		PH	17.8927	121.8713	44	4533
 jonzac	Jonzac		FR	45.4464	-0.4349	69	4524
 san juan de abajo	San Juan de Abajo		MX	21.0555	-101.6340	8	4514
 japaraiba	Japaraiba		BR	-20.1414	-45.5033	7	4506
-al jib جيب	Al Jib	الجيب	PS	31.8520	35.1845	199	4505
+jib جيب	Al Jib	الجيب	PS	31.8520	35.1845	199	4505
 jerumenha	Jerumenha		BR	-7.0878	-43.5097	58	4497
 san joaquin	San Joaquin		PH	12.1670	124.4300	44	4497
 jessup	Jessup		US	41.4687	-75.5621	16	4495
@@ -1849,7 +1852,7 @@ jacala	Jacala		MX	21.0084	-99.1918	8	4415
 jianshan	Jianshan		CN	33.0280	104.8553	0	4413
 jefferson	Jefferson		US	33.4493	-83.3115	16	4411
 jasien	Jasien		PL	51.7514	15.0142	84	4398
-al jizah جيزه	Al Jizah	الجيزة	JO	31.6989	35.9553	110	4397
+jizah جيزه	Al Jizah	الجيزة	JO	31.6989	35.9553	110	4397
 sao joao da varjota	Sao Joao da Varjota		BR	-6.9151	-41.8642	58	4383
 jundrov	Jundrov		CZ	49.2088	16.5528	118	4379
 lo de juarez	Lo de Juarez		MX	20.7683	-101.3411	8	4378
@@ -2034,7 +2037,7 @@ san miguel jaltocan	San Miguel Jaltocan		MX	19.7231	-99.0503	8	3681
 mosty u jablunkova	Mosty u Jablunkova		CZ	49.5274	18.7542	118	3667
 jessnitz	Jessnitz		DE	51.6831	12.2999	41	3667
 juelsminde	Juelsminde		DK	55.7088	10.0167	120	3667
-al jiftlik جفتلك	Al Jiftlik	الجفتلك	PS	32.1407	35.4874	199	3666
+jiftlik جفتلك	Al Jiftlik	الجفتلك	PS	32.1407	35.4874	199	3666
 janahyr	Janahyr		TM	38.9728	56.2274	129	3664
 jomala جومالا	Jomala	جومالا	AX	60.1490	19.9510	332	3662
 jablonowo pomorskie	Jablonowo Pomorskie		PL	53.3914	19.1551	84	3658
@@ -2059,7 +2062,7 @@ lopez jaena	Lopez Jaena		PH	8.5528	123.7615	44	3575
 benito juarez	Benito Juarez		MX	16.4275	-93.3219	8	3567
 jaloxtoc	Jaloxtoc		MX	18.7193	-98.9012	8	3566
 jagershoef	Jagershoef		NL	51.4733	5.4672	142	3560
-al jafr جفر	Al Jafr	الجفر	JO	30.3184	36.1778	110	3557
+jafr جفر	Al Jafr	الجفر	JO	30.3184	36.1778	110	3557
 san jose atlan	San Jose Atlan		MX	20.3385	-99.6711	8	3557
 juziers	Juziers		FR	48.9914	1.8476	69	3545
 san jose tzal	San Jose Tzal		MX	20.8229	-89.6606	115	3543
@@ -2071,6 +2074,8 @@ juan aldama	Juan Aldama		MX	17.6088	-93.0278	8	3501
 jouques	Jouques		FR	43.6371	5.6367	69	3500
 jersey farm	Jersey Farm		GB	51.7700	-0.2955	15	3500
 jemielnica	Jemielnica		PL	50.5457	18.3781	84	3500
+juwain جوين	Al-Juwain	الجوين	SA	17.5376	42.8504	31	3500
+kaff jaa كاف جاع	Kaff al-Jaa	كاف الجاع	SY	35.0864	36.2060	71	3500
 johnston city جونستون سيتي	Johnston City	جونستون سيتي	US	37.8206	-88.9276	53	3500
 san jose	San Jose		BZ	18.1958	-88.5712	274	3499
 san joaquin	San Joaquin		PH	14.0470	121.2186	44	3498
@@ -2275,7 +2280,7 @@ juan marcos jose	Juan Marcos (San Jose Buenavista)		MX	19.7292	-97.1967	8	2777
 jacinto arauz	Jacinto Arauz		AR	-38.0855	-63.4303	189	2773
 san jacinto	San Jacinto		PH	15.5450	120.6696	44	2771
 justvik	Justvik		NO	58.1969	8.0311	127	2770
-al jaghbub	Al Jaghbub		LY	29.7426	24.5168	109	2768
+jaghbub	Al Jaghbub		LY	29.7426	24.5168	109	2768
 juchique de ferrer	Juchique de Ferrer		MX	19.8398	-96.6946	8	2766
 jaffrey جافري	Jaffrey	جافري	US	42.8140	-72.0231	16	2757
 josselin	Josselin		FR	47.9561	-2.5480	69	2756
@@ -2293,6 +2298,7 @@ san jose el saladillo	San Jose el Saladillo (El Saladillo)		MX	22.6850	-102.0378
 ain jemaa	Ain Jemaa		MA	34.0259	-5.7935	40	2717
 benito juarez	Benito Juarez		MX	16.0431	-92.8191	8	2715
 janoshida	Janoshida		HU	47.3833	20.0667	83	2709
+badr janub بدر جنوب	Badr al-Janub	بدر الجنوب	SA	17.8853	43.7141	31	2709
 jarreng	Jarreng		GM	13.6167	-15.1833	218	2705
 rizos de la joya del	Rizos de la Joya (Rizos del Saucillo)		MX	21.1486	-101.7619	8	2694
 juneau	Juneau		US	43.4055	-88.7051	53	2692
@@ -2478,7 +2484,7 @@ joaquim egidio	Joaquim Egidio		BR	-22.8878	-46.9431	7	2264
 novo jardim	Novo Jardim		BR	-11.8199	-46.6256	221	2263
 jellico جيليكو	Jellico	جيليكو	US	36.5879	-84.1269	16	2262
 ribeira de juliao	Ribeira de Juliao		CV	16.8631	-24.9839	252	2261
-al jadidah مدحاء جديده	Madha' al Jadidah	مدحاء الجديدة	OM	25.2834	56.3328	152	2260
+jadidah مدحاء جديده	Madha' al Jadidah	مدحاء الجديدة	OM	25.2834	56.3328	152	2260
 jowkar جكر جو كار جوكال	Jowkar	جُو كار	IR	34.4326	48.6854	24	2258
 juan gil preciado	Juan Gil Preciado		MX	20.3727	-103.7276	8	2258
 jonesville	Jonesville		US	36.2393	-80.8445	16	2257
@@ -2499,7 +2505,7 @@ jagodje	Jagodje		SI	45.5284	13.6472	225	2225
 moieciu de jos	Moieciu de Jos		RO	45.5031	25.3372	81	2222
 janqur جانقور	Janqur	جانقور	IR	38.1499	46.8998	24	2221
 jonesville	Jonesville		US	41.9842	-84.6619	168	2220
-jamao al norte	Jamao al Norte		DO	19.6355	-70.4466	66	2216
+jamao norte	Jamao al Norte		DO	19.6355	-70.4466	66	2216
 jablonica	Jablonica		SK	48.6060	17.4217	200	2215
 stanley jzayr جزائر ستانلي	Stanley	ستانلي	FK	-51.6938	-57.8570	369	2213
 san juan tecuaco	San Juan Tecuaco		GT	14.0836	-90.2665	133	2210
@@ -2580,7 +2586,7 @@ san jose casas caidas	San Jose Casas Caidas		MX	20.4211	-102.4407	8	2067
 jalpilla	Jalpilla		MX	20.7322	-100.7204	8	2065
 jurumleri	Jurumleri		MK	41.9672	21.5569	195	2061
 san jose chapayal	San Jose Chapayal		MX	17.3006	-92.8903	8	2059
-al judayrah جديره	Al Judayrah	الجديرة	PS	31.8559	35.1971	199	2059
+judayrah جديره	Al Judayrah	الجديرة	PS	31.8559	35.1971	199	2059
 san juan	San Juan		PH	11.0006	124.5392	44	2056
 janovice	Janovice		CZ	49.6214	18.4060	118	2052
 jemelle	Jemelle		BE	50.1632	5.2671	131	2050
@@ -2596,7 +2602,7 @@ jablonna	Jablonna		PL	51.0887	22.5936	84	2041
 jacuizinho	Jacuizinho		BR	-29.0322	-53.0633	7	2040
 jiuwei	Jiuwei		CN	22.6504	113.8568	0	2040
 jusheqan-e estark جوشقان	Jusheqan-e Estark		IR	34.0453	51.2228	24	2035
-al jalamah جلمه	Al Jalamah	الجلمة	PS	32.5082	35.3132	199	2035
+jalamah جلمه	Al Jalamah	الجلمة	PS	32.5082	35.3132	199	2035
 tatarastii de jos	Tatarastii de Jos		RO	44.3750	25.1772	81	2034
 jonestown جونز جونزتاون	Jonestown	جونزتاون	US	30.4955	-97.9233	53	2033
 janschwalde	Janschwalde		DE	51.8607	14.4981	41	2031
@@ -2766,7 +2772,7 @@ san jose	San Jose		HN	14.9024	-88.7206	143	1789
 san jeronimo	San Jeronimo		HN	14.6267	-87.6067	143	1789
 jopala	Jopala		MX	20.1635	-97.6929	8	1789
 jiquilpan	Jiquilpan		MX	19.7800	-103.7771	8	1789
-al jumayliyah جميليه	Al Jumayliyah	اَلْجُمَيْلِيَّة	QA	25.6107	51.0911	217	1788
+jumayliyah جميليه	Al Jumayliyah	اَلْجُمَيْلِيَّة	QA	25.6107	51.0911	217	1788
 jemez pueblo	Jemez Pueblo		US	35.6142	-106.7283	156	1788
 jingili	Jingili		AU	-12.3889	130.8728	251	1787
 san juan mazatlan	San Juan Mazatlan		MX	17.0299	-95.4461	8	1787
@@ -2941,7 +2947,7 @@ joanna	Joanna		US	34.4149	-81.8124	16	1539
 juan lopez abajo	Juan Lopez Abajo		DO	19.4333	-70.5000	66	1535
 san juan ahuehueco	San Juan Ahuehueco		MX	21.0417	-98.9069	8	1535
 janov nad nisou	Janov nad Nisou		CZ	50.7720	15.1691	118	1531
-san jacopo al girone	San Jacopo al Girone		IT	43.7696	11.3403	62	1531
+san jacopo girone	San Jacopo al Girone		IT	43.7696	11.3403	62	1531
 san joaquin	San Joaquin		BZ	18.3527	-88.4420	274	1528
 san jose ozumba	San Jose Ozumba		MX	19.2331	-97.7283	8	1528
 san juan	San Juan		PE	-8.3228	-74.6041	20	1528
@@ -3322,7 +3328,7 @@ jicarero	Jicarero		MX	18.6144	-99.2234	8	1151
 jerusalen	Jerusalen		MX	17.3681	-92.0608	8	1151
 san jose del torreon	San Jose del Torreon		MX	21.4744	-101.4706	8	1149
 jvari	Jvari		GE	42.7169	42.0520	106	1148
-al janiyah جانيه	Al Janiyah	الجانية	PS	31.9385	35.1214	199	1147
+janiyah جانيه	Al Janiyah	الجانية	PS	31.9385	35.1214	199	1147
 jinzhu	Jinzhu		CN	29.9611	108.4593	0	1145
 jezero	Jezero		BA	44.8646	17.3943	157	1144
 san juan tezongo	San Juan Tezongo		MX	19.8447	-97.3639	8	1144
@@ -3651,7 +3657,7 @@ vichova nad jizerou	Vichova nad Jizerou		CZ	50.6301	15.4877	118	925
 huiloteapan jose	Huiloteapan (San Jose Huiloteapan)		MX	19.3854	-99.3473	8	925
 san jose la costa	San Jose la Costa		MX	19.4317	-99.6433	8	925
 jose maria morelos	Jose Maria Morelos		MX	20.2157	-97.5450	8	924
-al jarushiyah جاروشيه	Al Jarushiyah	الجاروشية	PS	32.3470	35.0501	199	924
+jarushiyah جاروشيه	Al Jarushiyah	الجاروشية	PS	32.3470	35.0501	199	924
 jerzens	Jerzens		AT	47.1512	10.7469	85	923
 jezainville	Jezainville		FR	48.8721	6.0412	69	923
 jrashen	Jrashen		AM	40.0861	44.0195	122	918
@@ -4047,7 +4053,7 @@ santiago jalahui	Santiago Jalahui		MX	17.4547	-95.7708	8	717
 paso del jiote	Paso del Jiote		MX	16.2164	-97.9591	8	716
 javrezac	Javrezac		FR	45.7015	-0.3583	69	715
 el jardin	El Jardin		MX	16.9700	-91.5311	8	715
-al jahalin عرب جهالين	'Arab al Jahalin	عرب الجهالين	PS	31.7593	35.2850	199	715
+jahalin عرب جهالين	'Arab al Jahalin	عرب الجهالين	PS	31.7593	35.2850	199	715
 san jose de la palma	San Jose de la Palma		MX	21.0942	-100.9481	8	714
 jama kuh ال محله جما	Jama Kuh		IR	37.8393	48.9343	24	713
 san juan de las tablas	San Juan de las Tablas		MX	19.6729	-99.4220	8	713
@@ -5781,11 +5787,11 @@ jati	Jati		ID	-7.1876	107.8924	17	0
 jombang	Jombang		ID	-8.2572	113.3416	17	0
 jurby	Jurby		IM	54.3594	-4.5220	304	0
 jaoli	Jaoli		IN	17.9482	73.6217	6	0
-al jabayish جبايش	Al Jabayish	الجبايش	IQ	30.9659	47.0020	23	0
-umm al jimal ام جمال	Umm al Jimal	أم الجمال	JO	32.3286	36.3679	110	0
-ash shunah al janubiyah شونه جنوبيه	Ash Shunah al Janubiyah	الشونة الجنوبية	JO	31.8915	35.6178	110	0
+jabayish جبايش	Al Jabayish	الجبايش	IQ	30.9659	47.0020	23	0
+umm jimal ام جمال	Umm al Jimal	أم الجمال	JO	32.3286	36.3679	110	0
+ash shunah janubiyah شونه جنوبيه	Ash Shunah al Janubiyah	الشونة الجنوبية	JO	31.8915	35.6178	110	0
 juraynah جرينه	Juraynah	جرينة	JO	31.7600	35.7947	110	0
-al juwayyidah جويده	Al Juwayyidah	الجويدة	JO	31.8871	35.9314	110	0
+juwayyidah جويده	Al Juwayyidah	الجويدة	JO	31.8871	35.9314	110	0
 jeongok	Jeongok		KR	38.0260	127.0702	11	0
 jinjam	Jinjam		KR	36.3003	127.3172	11	0
 jido	Jido		KR	35.0613	126.2075	11	0
@@ -5883,12 +5889,12 @@ sao joao dos angolares	Sao Joao dos Angolares		ST	0.1342	6.6494	281	0
 bayt jinn مزرعه بيت جن	Mazra`at Bayt Jinn	مزرعة بيت جن	SY	33.3284	35.9214	71	0
 junaynat raslan جنينه رسلان	Junaynat Raslan	جنينة رسلان	SY	34.9279	36.1240	71	0
 jubb ramlah جب رمله	Jubb Ramlah	جب رملة	SY	35.2092	36.4310	71	0
-jubb al jarrah جب جراح	Jubb al Jarrah	جب الجرّاح	SY	34.8344	37.3240	71	0
-al jizah جيزا جيزه	Al Jizah	الجيزة	SY	32.5703	36.3154	71	0
+jubb jarrah جب جراح	Jubb al Jarrah	جب الجرّاح	SY	34.8344	37.3240	71	0
+jizah جيزا جيزه	Al Jizah	الجيزة	SY	32.5703	36.3154	71	0
 jawbat burghal جوبه برغال	Jawbat Burghal	جوبة برغال	SY	35.4900	36.1747	71	0
-al jarniyah جرنيه	Al Jarniyah	جرنية	SY	36.1605	38.2334	71	0
-al jawadiyah جبل اغا جل جواديه ئاغا	Al Jawadiyah	الجوادية	SY	36.9866	41.8201	71	0
-al janudiyah جانوديه	Al Janudiyah	جانودية	SY	35.8847	36.2911	71	0
+jarniyah جرنيه	Al Jarniyah	جرنية	SY	36.1605	38.2334	71	0
+jawadiyah جبل اغا جل جواديه ئاغا	Al Jawadiyah	الجوادية	SY	36.9866	41.8201	71	0
+janudiyah جانوديه	Al Janudiyah	جانودية	SY	35.8847	36.2911	71	0
 jondor shaharchasi	Jondor Shaharchasi		UZ	39.7417	64.1796	178	0
 san juan de manapiare	San Juan de Manapiare		VE	5.3266	-66.0540	45	0
 san juan de los cayos	San Juan de los Cayos		VE	11.1720	-68.4128	45	0
@@ -5900,17 +5906,17 @@ san juan de payara	San Juan de Payara		VE	7.6464	-67.6072	45	0
 el junko	El Junko		VE	10.4725	-67.0836	45	0
 judaydah جديده سوق	Judaydah	سوق الجديدة	YE	15.0751	45.2996	77	0
 dhi jalal ذي جلال	Dhi Jalal	ذي جلال	YE	13.6238	44.7075	77	0
-al jawl جول	Al Jawl	الجول	YE	14.4563	48.2807	77	0
+jawl جول	Al Jawl	الجول	YE	14.4563	48.2807	77	0
 juban جبن	Juban	جبن	YE	14.0116	44.8746	77	0
 jihanah جحانه	Jihanah	جحانة	YE	15.2263	44.4824	77	0
 jiblah جبله	Jiblah	جبلة	YE	13.9216	44.1467	77	0
-habil al jabr حبيل جبر	Habil al Jabr	حبيل الجبر	YE	13.6042	44.9858	77	0
-as suq al jadid سوق جديد	As Suq al Jadid	السوق الجديد	YE	15.8250	44.0620	77	0
-al jurbah جربه	Al Jurbah	الجربة	YE	13.7915	45.1589	77	0
-al jarrahi جراحي	Al Jarrahi	الجراحي	YE	14.1325	43.3884	77	0
-al jabin جبين	Al Jabin	الجبين	YE	14.7039	43.5992	77	0
-al jamimah جميمه	Al Jamimah	الجميمة	YE	16.0179	43.5965	77	0
-jawl al جول مجمع	Jawl al Majma'	جول المجمع	YE	14.9328	47.0276	77	0
+habil jabr حبيل جبر	Habil al Jabr	حبيل الجبر	YE	13.6042	44.9858	77	0
+as suq jadid سوق جديد	As Suq al Jadid	السوق الجديد	YE	15.8250	44.0620	77	0
+jurbah جربه	Al Jurbah	الجربة	YE	13.7915	45.1589	77	0
+jarrahi جراحي	Al Jarrahi	الجراحي	YE	14.1325	43.3884	77	0
+jabin جبين	Al Jabin	الجبين	YE	14.7039	43.5992	77	0
+jamimah جميمه	Al Jamimah	الجميمة	YE	16.0179	43.5965	77	0
+jawl جول مجمع	Jawl al Majma'	جول المجمع	YE	14.9328	47.0276	77	0
 jayshan جيشان	Jayshan	جيشان	YE	14.2520	46.1790	77	0
 jozini	Jozini		ZA	-27.4296	32.0666	14	0
 jane furse	Jane Furse		ZA	-24.7602	29.8699	14	0

@@ -31,7 +31,7 @@ vladivostok فلاديفوستوك	Vladivostok	فلاديفوستوك	RU	43.1056
 porto velho بورتو فاليو فيليو	Porto Velho	بورتو فاليو	BR	-8.7619	-63.9039	183	548952
 vilnius فيلنيوس	Vilnius	فيلنيوس	LT	54.6892	25.2798	186	542366
 fresno فرزنو فريسنو	Fresno	فريسنو	US	36.7477	-119.7724	38	542107
-al fayyum استان فيوم محافظه	Al Fayyum	الفيوم	EG	29.3100	30.8418	13	519047
+fayyum استان فيوم محافظه	Al Fayyum	الفيوم	EG	29.3100	30.8418	13	519047
 florianopolis فلوريانوبوليس	Florianopolis	فلوريانوبوليس	BR	-27.5967	-48.5492	7	508826
 vereeniging فيرينجنغ فيرينخن	Vereeniging	فيرينخن	ZA	-26.6731	27.9261	14	474681
 virginia beach فرجينيا بيتش	Virginia Beach	فرجينيا بيتش	US	36.8529	-75.9780	16	454808
@@ -90,7 +90,7 @@ vancouver فانكوفر	Vancouver	فانكوفر	US	45.6387	-122.6615	38	196442
 taguatinga قطاع فدرالي	Taguatinga		BR	-15.8333	-48.0551	7	193367
 fuenlabrada فوينلابرادا	Fuenlabrada	فوينلابرادا	ES	40.2842	-3.7942	42	190496
 cam pha كام فا	Cam Pha	كام فا	VN	21.0100	107.2734	18	190232
-al fallujah فلوجه	Al Fallujah	الفلوجة	IQ	33.3491	43.7860	23	190159
+fallujah فلوجه	Al Fallujah	الفلوجة	IQ	33.3491	43.7860	23	190159
 fort lauderdale فورت لاودردال	Fort Lauderdale	فورت لاودردال	US	26.1223	-80.1434	16	183146
 skikda سكيكده فيليبفيل ولايه سعيده	Skikda	سكيكدة	DZ	36.8762	6.9092	60	182903
 spring valley نوادا سبرينج فالي سبرينغ	Spring Valley	سبرينغ فالي	US	36.1080	-115.2450	38	178395
@@ -131,12 +131,12 @@ fujairah فجيره مدينه	Fujairah	الفجيرة	AE	25.1164	56.3414	39	118
 fargo فارغو	Fargo	فارغو	US	46.8772	-96.7898	53	118523
 faqus فاقوس	Faqus	فاقوس	EG	30.7282	31.7970	13	116945
 vlore فلوره ولوره	Vlore	فلوره	AL	40.4696	19.4838	203	115261
-al fashn فشن	Al Fashn	الفشن	EG	28.8231	30.8990	13	112999
+fashn فشن	Al Fashn	الفشن	EG	28.8231	30.8990	13	112999
 fairfield فيرفيلد	Fairfield	فيرفيلد	US	38.2494	-122.0400	38	112970
 winterthur فينترتور ونترتور	Winterthur	فينترتور	CH	47.5056	8.7241	205	111840
 funchal فونشال	Funchal	فونشال	PT	32.6657	-16.9255	260	105795
 wichita falls ويتشيتا فولز فالز	Wichita Falls	ويتشيتا فولز	US	33.9137	-98.4934	53	104710
-al faw فاو	Al Faw	الفاو	IQ	29.9742	48.4731	23	104569
+faw فاو	Al Faw	الفاو	IQ	29.9742	48.4731	23	104569
 viseu فيسيو	Viseu	فيسيو	PT	40.6617	-7.9090	190	103502
 francistown فرانسس فرانسستاون فرانسيستاون بوتسوانا	Francistown	فرانسيستاون	BW	-21.1700	27.5078	229	103417
 parsabad فارس اباد	Parsabad	فارس آباد	IR	39.6482	47.9174	24	102996
@@ -168,7 +168,7 @@ fort smith فورت سميث	Fort Smith	فورت سميث	US	35.3859	-94.3986	53
 velbert فلبرت	Velbert	فلبرت	DE	51.3354	7.0435	41	87669
 santa fe سانتا فيه	Santa Fe	سانتا فيه	US	35.6870	-105.9378	156	87505
 fulham فولام	Fulham	فولام	GB	51.4803	-0.1993	15	87161
-al farwaniyah فروانيه	Al Farwaniyah	اَلْفَرْوَانِيَّة	KW	29.2775	47.9586	169	86525
+farwaniyah فروانيه	Al Farwaniyah	اَلْفَرْوَانِيَّة	KW	29.2775	47.9586	169	86525
 flensburg فلنسبورغ	Flensburg	فلنسبورغ	DE	54.7880	9.4372	41	85838
 vwawa فوافا ووافا	Vwawa	فوافا	TZ	-9.1081	32.9347	29	85000
 dien bien phu ديان بيان فو	Dien Bien Phu	ديان بيان فو	VN	21.3860	103.0230	18	84672
@@ -177,7 +177,7 @@ wilhelmshaven فيلهلمسهافن	Wilhelmshaven	فيلهلمسهافن	DE	53.
 feni فيني	Feni	فيني	BD	23.0144	91.3966	10	84028
 fayetteville فايتفيل	Fayetteville	فايتفيل	US	36.0626	-94.1574	53	82830
 lake forest لاك فوريست	Lake Forest	لاك فوريست	US	33.6470	-117.6892	38	82492
-reef al fujairah city ريف فجيره	Reef Al Fujairah City	ريف الفجيرة	AE	25.1448	56.2476	39	82310
+reef fujairah city ريف فجيره	Reef Al Fujairah City	ريف الفجيرة	AE	25.1448	56.2476	39	82310
 villingen-schwenningen فيلينغن-شفنينغن	Villingen-Schwenningen	فيلينغن-شفنينغن	DE	48.0623	8.4936	41	81770
 bur بور فؤاد	Bur Fu'ad	بور فؤاد	EG	31.2441	32.3195	13	81591
 farmington hills فارمنجتون هيلز فارمنغتون	Farmington Hills	فارمنغتون هيلز	US	42.4853	-83.3772	168	81330
@@ -215,7 +215,7 @@ frederick فريدريك	Frederick	فريدريك	US	39.4143	-77.4105	16	69479
 villa carlos paz فيلا كارلوس باز	Villa Carlos Paz	فيلا كارلوس باز	AR	-31.4183	-64.4901	70	69451
 mount vernon مانت ماونت فيرنون مونت	Mount Vernon	ماونت فيرنون	US	40.9126	-73.8371	16	68628
 framingham فرامينغهام	Framingham	فرامينغهام	US	42.2793	-71.4162	16	68318
-al fahahil فحاحيل فحيحيل	Al Fahahil	اَلْفُحَيْحِيل	KW	29.0825	48.1303	169	68290
+fahahil فحاحيل فحيحيل	Al Fahahil	اَلْفُحَيْحِيل	KW	29.0825	48.1303	169	68290
 victoria فيكتوريا	Victoria	فيكتوريا	US	28.8053	-97.0036	53	67574
 south san francisco سوت سان سووث فرانسيسكو	South San Francisco	سووث سان فرانسيسكو	US	37.6547	-122.4077	38	67271
 focsani فوكساني	Focsani	فوكساني	RO	45.7000	27.1833	81	66648
@@ -396,7 +396,7 @@ six-fours-les-plages فور	Six-Fours-les-Plages		FR	43.0917	5.8247	69	34779
 nakhon phanom ناخون فانوم	Nakhon Phanom	ناخون فانوم	TH	17.4108	104.7786	18	34595
 victoriaville فيكتوريا فيل	Victoriaville	فيكتوريا فيل	CA	46.0501	-71.9658	48	34426
 ferdowsiyeh برات اباد فردوس	Ferdowsiyeh	برات آباد	IR	35.6011	51.0645	24	34221
-bayt al faqih بيت فقيه	Bayt al Faqih	بيت الفقيه	YE	14.5163	43.3245	77	34204
+bayt faqih بيت فقيه	Bayt al Faqih	بيت الفقيه	YE	14.5163	43.3245	77	34204
 fereydun kenar فريدون كنار فريدونكنار	Fereydun Kenar	فريدون كنار	IR	36.6849	52.5192	24	34097
 mount vernon مونت فيرنون	Mount Vernon	مونت فيرنون	US	48.4212	-122.3341	38	34053
 fatehpur فتح	Fatehpur		IN	27.1728	81.2106	6	34010
@@ -408,7 +408,7 @@ foster city فوزتر فوستر سيتي فوستير	Foster City	فوستير
 fairborn فيربورن	Fairborn	فيربورن	US	39.8209	-84.0194	16	33452
 voznesensk فوزنيسينسك	Voznesensk	فوزنيسينسك	UA	47.5622	31.3360	46	33442
 farij kulayb فريج كليب	Farij Kulayb	فريج كليب	QA	25.3131	51.4929	217	33263
-farij al amir فريج امير	Farij al Amir	فريج الأمير	QA	25.2873	51.4714	217	33263
+farij amir فريج امير	Farij al Amir	فريج الأمير	QA	25.2873	51.4714	217	33263
 foothill farms فوت	Foothill Farms		US	38.6788	-121.3511	38	33121
 prey veng wyng بري فينج وينج	Prey Veng	بري فينج	KH	11.4868	105.3253	90	33079
 ventspils فنتسبيلس	Ventspils	فنتسبيلس	LV	57.3948	21.5612	155	32723
@@ -441,7 +441,7 @@ forchheim فورشهايم	Forchheim	فورشهايم	DE	49.7175	11.0588	41	3044
 waltrop فالتروب	Waltrop	فالتروب	DE	51.6213	7.4024	41	30220
 vernier فيرناير	Vernier	فيرناير	CH	46.2170	6.0850	205	30086
 fatehpur sikri فتح	Fatehpur Sikri		IN	27.0937	77.6600	6	30026
-dibba al-fujairah دبا فجيره	Dibba Al-Fujairah	دبا الفجيرة	AE	25.5925	56.2618	39	30000
+dibba fujairah دبا فجيره	Dibba Al-Fujairah	دبا الفجيرة	AE	25.5925	56.2618	39	30000
 friedberg فريدبرغ	Friedberg	فريدبرغ	DE	48.3569	10.9846	41	29953
 فيفاء	Fayfa'	فيفاء	SA	17.2806	43.1373	31	29793
 villa general san martin wila jnrl فيلا جنرال سان مارتين ولا جنرل	Villa General San Martin	فيلا جنرال سان مارتين	AR	-31.4396	-68.5205	253	29789
@@ -527,7 +527,7 @@ visby فيسبي	Visby	فيسبي	SE	57.6409	18.2960	94	23402
 pfaffenhofen an der ilm بفافنهوفن ان در الم فافنهوفن	Pfaffenhofen an der Ilm	بفافنهوفن أن در إلم	DE	48.5305	11.5050	41	23192
 vicksburg فيكسبيرغ	Vicksburg	فيكسبيرغ	US	32.3526	-90.8779	53	23131
 van buren فان بيورين ون بورن	Van Buren	فان بيورين	US	35.4368	-94.3483	53	23081
-al fintas فنطاس	Al Fintas	اَلْفِنْطَاس	KW	29.1739	48.1211	169	23071
+fintas فنطاس	Al Fintas	اَلْفِنْطَاس	KW	29.1739	48.1211	169	23071
 voinjama فوينجاما ووئنجاما ووينجاما	Voinjama	فوينجاما	LR	8.4219	-9.7478	93	23051
 faversham فاورشام	Faversham	فاورشام	GB	51.3148	0.8886	15	23024
 victoria فيكتوريا	Victoria	فيكتوريا	SC	-4.6200	55.4550	309	22881
@@ -603,7 +603,7 @@ sun valley سان نوادا سن فالي	Sun Valley	سن فالي	US	39.5963	-
 alfeld فلد	Alfeld	آلفلد	DE	51.9838	9.8199	41	19138
 point fortin fwrtyn بوينت فورتين فورتن	Point Fortin	بوينت فورتين	TT	10.1741	-61.6841	273	19056
 finsterwalde فينسترفالده	Finsterwalde	فينسترفالده	DE	51.6339	13.7066	41	18922
-al fuhays فحيص	Al Fuhays	الفحيص	JO	32.0047	35.7809	110	18916
+fuhays فحيص	Al Fuhays	الفحيص	JO	32.0047	35.7809	110	18916
 fairmont فيرمونت	Fairmont	فيرمونت	US	39.4851	-80.1426	16	18733
 fairhope فيرهوب اباما	Fairhope	فيرهوب	US	30.5230	-87.9033	53	18730
 wieliczka فياليتشكا	Wieliczka	فياليتشكا	PL	49.9874	20.0647	84	18677
@@ -904,7 +904,7 @@ friendly فريندلي	Friendly	فريندلي	US	38.7518	-76.9786	16	9250
 grosse pointe farms جروس بوينت فارمز غروس	Grosse Pointe Farms	غروس بوينت فارمز	US	42.4092	-82.8919	168	9232
 general alvear جنرال فير جنرل	General Alvear	جنرال ألفير	AR	-36.0217	-60.0145	47	9209
 versailles فرسايليس	Versailles	فرسايليس	US	38.0526	-84.7300	16	9146
-mukharram al fawqani مخرم فوقاني	Mukharram al Fawqani	مخرم الفوقاني	SY	34.8152	37.0868	71	9112
+mukharram fawqani مخرم فوقاني	Mukharram al Fawqani	مخرم الفوقاني	SY	34.8152	37.0868	71	9112
 florentino ameghino amygynw فلورنتينو اميغينو	Florentino Ameghino	فلورنتينو أميغينو	AR	-34.8441	-62.4670	47	9099
 vrcin فرتشين	Vrcin	فرتشين	RS	44.6684	20.5933	111	9088
 rock falls روك فولز	Rock Falls	روك فولز	US	41.7797	-89.6890	53	9087
@@ -952,7 +952,7 @@ franklin فرانكلين	Franklin	فرانكلين	US	43.4442	-71.6473	16	8450
 glens falls north قلنز فالز	Glens Falls North		US	43.3351	-73.6825	16	8443
 vallegrande فاليجراند	Vallegrande	فاليجراند	BO	-18.4889	-64.1083	72	8422
 vrhnika فرهنيكا	Vrhnika	فرهنيكا	SI	45.9635	14.2948	225	8413
-fariq al hitmi فريق هتمي	Fariq al Hitmi	فريق الهتمي	QA	25.2863	51.5326	217	8386
+fariq hitmi فريق هتمي	Fariq al Hitmi	فريق الهتمي	QA	25.2863	51.5326	217	8386
 golden valley جولدن فالي غولدن قلدن	Golden Valley	غولدن فالي	US	35.2233	-114.2230	88	8370
 rio vista ريو فيستا	Rio Vista	ريو فيستا	US	38.1639	-121.6958	38	8348
 fairview فيرفيو	Fairview	فيرفيو	US	35.9820	-87.1214	53	8331
@@ -1149,7 +1149,7 @@ canal fulton كانال فولتون	Canal Fulton	كانال فولتون	US	40.
 lake alfred ليك فريد	Lake Alfred	ليك ألفريد	US	28.0920	-81.7234	16	5475
 wake village واك فيليج	Wake Village	واك فيليج	US	33.4268	-94.1063	53	5471
 florenville فلوران	Florenville		BE	49.6998	5.3074	131	5464
-al fukhkhari فخاري	Al Fukhkhari	الفخاري	PS	31.2928	34.3306	207	5464
+fukhkhari فخاري	Al Fukhkhari	الفخاري	PS	31.2928	34.3306	207	5464
 velyki kopani فيليكي كيرسونسكا	Velyki Kopani		UA	46.4894	32.9721	46	5464
 vail فيل	Vail	فيل	US	39.6403	-106.3742	156	5461
 bilma بيلما فور درومار	Bilma	بيلما	NE	18.6853	12.9164	107	5435
@@ -1374,7 +1374,7 @@ san francisco del monte de oro fransskw awrw سان اورو فرانسيسكو 
 lenart v slovenskih goricah lynart wy slwwnsky لنارت و لينارت في سلوفينسكي جوريتساه	Lenart v Slovenskih Goricah	لينارت في سلوفينسكي جوريتساه	SI	46.5768	15.8317	225	3285
 fridingen an der donau فريدينغن ان در دانوب	Fridingen an der Donau	فريدينغن آن در دانوب	DE	48.0196	8.9232	41	3276
 venta فينتا ونتا	Venta	فينتا	LT	56.1916	22.6953	186	3270
-al fandaqumiyah فتدقوميه	Al Fandaqumiyah	الفتدقومية	PS	32.3206	35.2033	199	3266
+fandaqumiyah فتدقوميه	Al Fandaqumiyah	الفتدقومية	PS	32.3206	35.2033	199	3266
 philippi فيلبي	Philippi	فيلبي	US	39.1523	-80.0404	16	3256
 meadow vista ميدو فيستا	Meadow Vista	ميدو فيستا	US	39.0010	-121.0219	38	3217
 fatis فاتيس	Fatis	فاتيس	DZ	29.7335	0.6585	60	3209
@@ -1497,7 +1497,7 @@ futaleufu فيوتاليوفيو	Futaleufu	فيوتاليوفيو	CL	-43.1849	-7
 ramales de la victoria راماليس دي لا فيكتوريا	Ramales de la Victoria	راماليس دي لا فيكتوريا	ES	43.2572	-3.4652	42	2294
 panorama village بانوراما فيليج	Panorama Village	بانوراما فيليج	US	30.3810	-95.4935	53	2293
 vojnik فويينيك	Vojnik	فويينيك	SI	46.2933	15.3036	225	2292
-al faqaa فقع	Al Faqaa	الفقع	AE	24.7124	55.6705	39	2291
+faqaa فقع	Al Faqaa	الفقع	AE	24.7124	55.6705	39	2291
 la victoria لا فيكتوريا	La Victoria	لا فيكتوريا	ES	37.6813	-4.8520	42	2284
 fitzwilliam فيتزويليام	Fitzwilliam	فيتزويليام	US	42.7806	-72.1418	16	2280
 mount vernon ماونت فيرنون مونت	Mount Vernon	ماونت فيرنون	US	32.1785	-82.5946	16	2276
@@ -1580,13 +1580,13 @@ forsyth فورسيث مونتانا	Forsyth	فورسيث	US	46.2664	-106.6778	15
 velden فلدن ان در	Velden	فلدن	DE	49.6139	11.5101	41	1887
 vinita park فينيتا بارك	Vinita Park	فينيتا بارك	US	38.6900	-90.3426	53	1886
 fern prairie فرن	Fern Prairie		US	45.6365	-122.3987	38	1884
-al funaytis فنيطيس	Al Funaytis	اَلْفُنَيْطِيس	KW	29.2253	48.1017	169	1878
+funaytis فنيطيس	Al Funaytis	اَلْفُنَيْطِيس	KW	29.2253	48.1017	169	1878
 vysotsk فيسوتسك	Vysotsk	فيسوتسك	RU	60.6253	28.5681	9	1873
 volga فولجا فولغا	Volga	فولغا	US	44.3236	-96.9265	53	1865
 valleyview فاليفيو برتا	Valleyview	فاليفيو	CA	55.0667	-117.2858	108	1863
 fakhrabad فخر اباد	Fakhrabad	فخر آباد	IR	32.4157	51.5756	24	1862
 farsijin فارسيجين	Farsijin	فارسيجين	IR	36.0278	49.4237	24	1860
-dayr al fawqa دير عسل فوقا	Dayr al 'Asal al Fawqa	دير العسل الفوقا	PS	31.4683	34.9383	199	1859
+dayr fawqa دير عسل فوقا	Dayr al 'Asal al Fawqa	دير العسل الفوقا	PS	31.4683	34.9383	199	1859
 roman forest رومان فورست رومن	Roman Forest	رومان فورست	US	30.1791	-95.1624	53	1847
 foum el oued فم واد	Foum el Oued	فم الواد	EH	27.1736	-13.3989	239	1844
 van vleck فان فيلك	Van Vleck	فان فيلك	US	29.0177	-95.8894	53	1844
@@ -1763,7 +1763,7 @@ bet alfa فا	Bet Alfa		IL	32.5161	35.4307	135	1075
 forest park فورزت فورست بارك	Forest Park	فورست بارك	US	35.5042	-97.4462	53	1074
 flammersfeld فلامرسفلد	Flammersfeld	فلامرسفلد	DE	50.6471	7.5271	41	1068
 hill country village هيل كاونتي فيلدج	Hill Country Village	هيل كاونتي فيلدج	US	29.5825	-98.4908	53	1067
-al fasayil فصايل	Al Fasayil	الفصايل	PS	32.0251	35.4435	199	1064
+fasayil فصايل	Al Fasayil	الفصايل	PS	32.0251	35.4435	199	1064
 willow valley ويلو فالي	Willow Valley	ويلو فالي	US	34.9119	-114.6066	88	1062
 cova figueira كوفا فيجويرا	Cova Figueira	كوفا فيجويرا	CV	14.8905	-24.2934	252	1052
 faragheh فراغه	Faragheh	فراغه	IR	31.0518	53.0295	24	1040
@@ -1793,7 +1793,7 @@ falls city فالز اورقن فولز سيتي	Falls City	فولز سيتي	US
 chateauneuf-villevieille تشاتياونيوف فيليفيل	Chateauneuf-Villevieille	تشاتياونيوف فيليفيل	FR	43.8085	7.2966	69	971
 rot-front رات-فرانت روت فرونت	Rot-Front	روت فرونت	KG	42.7207	75.1035	139	968
 saint-jean-le-vieux سان جون لو فيو	Saint-Jean-le-Vieux	سان جون لو فيو	FR	43.1653	-1.1939	69	965
-bayt ar rush al fawqa بيت روش فوقا	Bayt ar Rush al Fawqa	بيت الروش الفوقا	PS	31.4520	34.9265	199	964
+bayt ar rush fawqa بيت روش فوقا	Bayt ar Rush al Fawqa	بيت الروش الفوقا	PS	31.4520	34.9265	199	964
 varniai فارنياي	Varniai	فارنياي	LT	55.7443	22.3725	186	961
 funaesdalen فوناسالن	Funaesdalen	فوناسالن	SE	62.5461	12.5428	94	956
 foreman فورمان فورمن	Foreman	فورمان	US	33.7218	-94.3969	53	951
@@ -1836,7 +1836,7 @@ la roquette-sur-var لا روكويت سور فار	La Roquette-sur-Var	لا ر�
 ridge farm ريدج فارم	Ridge Farm	ريدج فارم	US	39.8956	-87.6520	53	853
 sohran سهران سهرن فاماست	Sohran	سَهرَن	IR	34.0345	48.4813	24	852
 vabalninkas فابالنينكاس	Vabalninkas	فابالنينكاس	LT	55.9815	24.7483	186	852
-bayt al fawqa بيت عور فوقا	Bayt 'Ur al Fawqa	بيت عور الفوقا	PS	31.8853	35.1153	199	852
+bayt fawqa بيت عور فوقا	Bayt 'Ur al Fawqa	بيت عور الفوقا	PS	31.8853	35.1153	199	852
 alflen فلن	Alflen	الفلن	DE	50.1768	7.0395	41	850
 fincastle فينكاسل	Fincastle	فينكاسل	US	38.3079	-85.5422	174	848
 fountain city فاونتن سيتي	Fountain City	فاونتن سيتي	US	44.1319	-91.7188	53	848
@@ -1853,7 +1853,7 @@ fordland فوردلاند	Fordland	فوردلاند	US	37.1576	-92.9407	53	815
 flordell hills فلورديل هلز فوردل	Flordell Hills	فلورديل هلز	US	38.7176	-90.2657	53	814
 vanosc فانوسك	Vanosc	فانوسك	FR	45.2244	4.5504	69	812
 hilshire village هيلشاير فيلدج	Hilshire Village	هيلشاير فيلدج	US	29.7908	-95.4891	53	811
-ad duyuk al fawqa عين ديوك فوقا	'Ayn ad Duyuk al Fawqa	عين الديوك الفوقا	PS	31.8871	35.4272	199	810
+ad duyuk fawqa عين ديوك فوقا	'Ayn ad Duyuk al Fawqa	عين الديوك الفوقا	PS	31.8871	35.4272	199	810
 vransko فرانسكو وران	Vransko	فرانسكو	SI	46.2444	14.9510	225	808
 rushford village راشفورد روشفورد فيليج	Rushford Village	روشفورد فيليج	US	43.8066	-91.7915	53	808
 jaber-e ansar جابر انصار فراهان اباد فرهاد فرهان	Jaber-e Ansar	فراهان آباد انصار	IR	32.9580	47.4355	24	806
@@ -1877,7 +1877,7 @@ meadow vale مدوو ميدو فال	Meadow Vale	ميدو فال	US	38.2831	-85.
 fawn lake forest فان فورست	Fawn Lake Forest		US	41.5084	-75.0643	16	755
 fadous fadaaous fadaouss fadouss فدعوس	Fadous		LB	34.2283	35.6558	80	750
 cammack village كاماك فيليج	Cammack Village	كاماك فيليج	US	34.7781	-92.3490	53	748
-al funduq فندق	Al Funduq	الفندق	PS	32.1906	35.1371	199	747
+funduq فندق	Al Funduq	الفندق	PS	32.1906	35.1371	199	747
 victor فيكتور مونتانا	Victor	فيكتور	US	46.4166	-114.1501	156	745
 vilviestre del pinar فيلفيستري ديل باينار	Vilviestre del Pinar	فيلفيستري ديل باينار	ES	41.9503	-3.0780	42	742
 flint creek فلينت كريك	Flint Creek	فلينت كريك	US	36.1773	-94.7408	53	732
@@ -1962,7 +1962,7 @@ vanganel فانجانل فانغانل	Vanganel	فانغانل	SI	45.5172	13.775
 fort yukon فورت يوكون	Fort Yukon	فورت يوكون	US	66.5647	-145.2739	223	570
 fort white فورت وايت	Fort White	فورت وايت	US	29.9233	-82.7137	16	566
 vanderbilt فاندربيلت	Vanderbilt	فاندربيلت	US	45.1428	-84.6603	168	564
-al furayjat عرب فريجات	'Arab al Furayjat	عرب الفريجات	PS	31.3564	34.9207	199	563
+furayjat عرب فريجات	'Arab al Furayjat	عرب الفريجات	PS	31.3564	34.9207	199	563
 lakewood village ليكوود فيليج	Lakewood Village	ليكوود فيليج	US	33.1426	-96.9694	53	560
 au sable forks ايه يو سابل فوركس	Au Sable Forks	إيه يو سابل فوركس	US	44.4417	-73.6746	16	559
 oingt اوئن فرانسه	Oingt	اوئن	FR	45.9488	4.5833	69	557
@@ -2002,7 +2002,7 @@ castrillo del val كاستيلريلو ديل فال	Castrillo del Val	كاست�
 four lakes فور	Four Lakes		US	47.5613	-117.5941	38	512
 friant فرينت	Friant	فرينت	US	36.9877	-119.7118	38	509
 febvin-palfart فيبفين بالفارت	Febvin-Palfart	فيبفين بالفارت	FR	50.5383	2.3153	69	508
-umm al khayr ام خير فقير	Umm al Khayr	أم الخير	PS	31.4254	35.1957	199	508
+umm khayr ام خير فقير	Umm al Khayr	أم الخير	PS	31.4254	35.1957	199	508
 pine forest باين فوريست	Pine Forest	باين فوريست	US	30.1813	-94.0343	53	506
 mount vernon ماونت فيرنون مونت اورقن	Mount Vernon	ماونت فيرنون	US	44.4177	-119.1136	38	506
 floresta فلورستا	Floresta	فلورستا	IT	37.9878	14.9110	62	505
@@ -2050,15 +2050,15 @@ vallfogona de riucorb د فالفوغونا دي ريوكرب	Vallfogona de Riuc
 fiq فيق	Fiq	فيق	IL	32.7794	35.7003	135	0
 firuzeh بزغان فيروزه	Firuzeh	فيروزه	IR	36.2864	58.5859	24	0
 fardis فرديس ورديش	Fardis	وَرديش	IR	35.7292	50.9848	24	0
-al faysaliyah فيصليه	Al Faysaliyah	الفيصلية	JO	31.7491	35.7692	110	0
+faysaliyah فيصليه	Al Faysaliyah	الفيصلية	JO	31.7491	35.7692	110	0
 فقوع	Fuqu`	فقوع	JO	31.3681	35.7022	110	0
 vlasotince فلاسوتينسي	Vlasotince	فلاسوتينسي	RS	42.9670	22.1340	111	0
 vladicin han فلاديتشين هان	Vladicin Han	فلاديتشين هان	RS	42.7078	22.0633	111	0
 veliko gradiste فيليكو غراديشتي	Veliko Gradiste	فيليكو غراديشتي	RS	44.7633	21.5165	111	0
 velika plana فيليكا بلانا	Velika Plana	فيليكا بلانا	RS	44.3339	21.0768	111	0
 fokino فوكينو استان	Fokino	فوكينو	RU	53.4547	34.4134	9	0
-al-fulah فوله	Al-Fulah	الفولة	SD	11.7119	28.3462	76	0
-al karamah فطسه ثيب كرامه	Al Karamah	فطسة الثيب	SY	35.8687	39.2780	71	0
-al furqlus فرقلس	Al Furqlus	فرقلس	SY	34.6064	37.0874	71	0
-al fakhurah فاخوره	Al Fakhurah	الفاخورة	SY	35.4985	36.0095	71	0
-al fijah عين فيجه	`Ayn al Fijah	عين الفيجة	SY	33.6153	36.1829	71	0
+fulah فوله	Al-Fulah	الفولة	SD	11.7119	28.3462	76	0
+karamah فطسه ثيب كرامه	Al Karamah	فطسة الثيب	SY	35.8687	39.2780	71	0
+furqlus فرقلس	Al Furqlus	فرقلس	SY	34.6064	37.0874	71	0
+fakhurah فاخوره	Al Fakhurah	الفاخورة	SY	35.4985	36.0095	71	0
+fijah عين فيجه	`Ayn al Fijah	عين الفيجة	SY	33.6153	36.1829	71	0

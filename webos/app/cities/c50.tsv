@@ -403,7 +403,7 @@ aulnay-sous-bois اولنه سو بوا اولنيه	Aulnay-sous-Bois	أولني
 somerville سومرفيل	Somerville	سومرفيل	US	42.3876	-71.0995	16	80318
 drobeta-turnu severin اتلا ترنو دروبتا-تورنو دروبيتا تورنو سيفرين سيفيرين	Drobeta-Turnu Severin	دروبيتا تورنو سيفيرين	RO	44.6269	22.6529	81	79865
 southall ساوتهال	Southall	ساوتهال	GB	51.5090	-0.3713	15	78253
-sirs al layyanah سرس ليانه	Sirs al Layyanah	سرس الليانة	EG	30.4428	30.9698	13	78168
+sirs layyanah سرس ليانه	Sirs al Layyanah	سرس الليانة	EG	30.4428	30.9698	13	78168
 springdale سبرينغدل	Springdale	سبرينغدل	US	36.1867	-94.1288	53	77859
 suva سوفا سووا	Suva	سوفا	FJ	-18.1368	178.4253	267	77366
 santa cruz de barahona krwz dy سانتا كروز دي باراهونا دباراهونا	Santa Cruz de Barahona	سانتا كروز دي باراهونا	DO	18.2086	-71.1007	66	77160
@@ -450,7 +450,7 @@ saint charles سنت	Saint Charles		US	38.7839	-90.4812	53	65794
 san clemente سان كليمينتي	San Clemente	سان كليمينتي	US	33.4270	-117.6120	38	65526
 schenectady سكنيكتادي	Schenectady	سكنيكتادي	US	42.8142	-73.9396	16	65305
 sinnar سنار	Sinnar	سنار	IN	19.8451	73.9987	6	65299
-sumusta al waqf سمسطا وقف	Sumusta al Waqf	سمسطا الوقف	EG	28.9210	30.8537	13	64965
+sumusta waqf سمسطا وقف	Sumusta al Waqf	سمسطا الوقف	EG	28.9210	30.8537	13	64965
 skokie سكوكي	Skokie	سكوكي	US	42.0334	-87.7334	53	64821
 celina سيلنيا	Celina	سيلنيا	US	33.3246	-96.7844	53	64427
 bandar seri begawan باندار بندر سري بكاوان	Bandar Seri Begawan	بندر سري بكاوان	BN	4.8903	114.9401	275	64409
@@ -697,7 +697,7 @@ as sadd سد	As Sadd	اَلسَّدّ	QA	25.2862	51.5007	217	36077
 cegled سغليد	Cegled	سغليد	HU	47.1727	19.7995	83	35959
 san jose de mayo سان جوسه خوزه خوسيه دي مايو ماجو	San Jose de Mayo	سان خوسيه دي مايو	UY	-34.3390	-56.7134	112	35883
 oregon city اوريغون سيتي	Oregon City	أوريغون سيتي	US	45.3573	-122.6068	38	35831
-saddat al hindiyah سده هنديه ناحيه	Saddat al Hindiyah	ناحية سدة الهندية	IQ	32.7156	44.2786	23	35720
+saddat hindiyah سده هنديه ناحيه	Saddat al Hindiyah	ناحية سدة الهندية	IQ	32.7156	44.2786	23	35720
 dieppe دييب سنه	Dieppe	دييب	FR	49.9216	1.0777	69	35707
 sosa سوسا	Sosa	سوسا	JP	35.7154	140.5531	12	35674
 سان مارتان ديريس سن مرتن در	Saint-Martin-d'Heres	سان مارتان ديريس	FR	45.1787	5.7628	69	35528
@@ -843,7 +843,7 @@ champs-sur-marne شام سور مرن	Champs-sur-Marne	شام سور مرن	FR	4
 saratoga springs ساراتوغا سبرينغس ساراتوقا	Saratoga Springs	ساراتوغا سبرينغس	US	43.0831	-73.7846	16	27765
 san carlos سان كارلوس اوروغواي سن	San Carlos	سان كارلوس	UY	-34.7912	-54.9182	112	27471
 sestao سيستاو	Sestao	سيستاو	ES	43.3098	-3.0072	42	27445
-as sultah al jadidah سلطه جديده	As Sultah al Jadidah	اَلسّلطَة اَلْجَدِيدَة	QA	25.2604	51.5140	217	27432
+as sultah jadidah سلطه جديده	As Sultah al Jadidah	اَلسّلطَة اَلْجَدِيدَة	QA	25.2604	51.5140	217	27432
 soroca سوروكا	Soroca	سوروكا	MD	48.1566	28.2849	170	27423
 syracuse سيراكيوز	Syracuse	سيراكيوز	US	41.0894	-112.0647	156	27395
 mason city ماسون سيتي	Mason City	ماسون سيتي	US	43.1536	-93.2010	53	27366
@@ -1398,7 +1398,7 @@ suipacha سويباتشا	Suipacha	سويباتشا	AR	-34.7688	-59.6868	47	9609
 jeyranbatan باتان سرانباتان	Jeyranbatan	سرانباتان	AZ	40.5419	49.6607	61	9600
 nowra بلده ناورا نوورا ولز ساوت	Nowra	بلدة ناورا	AU	-34.8842	150.6004	26	9598
 rainbow city رينبو سيتي اباما	Rainbow City	رينبو سيتي	US	33.9548	-86.0419	53	9580
-silat al harithiyah سيله حارثيه	Silat al Harithiyah	سيلة الحارثية	PS	32.5085	35.2275	199	9557
+silat harithiyah سيله حارثيه	Silat al Harithiyah	سيلة الحارثية	PS	32.5085	35.2275	199	9557
 saldus سالدوس	Saldus	سالدوس	LV	56.6636	22.4881	155	9553
 as sanad سند	As Sanad	السند	TN	34.4628	9.2640	158	9533
 saint-amable سان كيبك	Saint-Amable		CA	45.6501	-73.2992	48	9486
@@ -1667,7 +1667,7 @@ seymour سيمور	Seymour	سيمور	AU	-37.0266	145.1392	28	6235
 salem سالم	Salem	سالم	US	38.6056	-86.1011	141	6217
 steilacoom ستيلاكوم	Steilacoom	ستيلاكوم	US	47.1698	-122.6026	38	6211
 toormina ساوت ولز	Toormina		AU	-30.3538	153.0884	26	6210
-saham al kaffarat سحم كفارات	Saham al Kaffarat	سحم الكفارات	JO	32.6985	35.7744	110	6203
+saham kaffarat سحم كفارات	Saham al Kaffarat	سحم الكفارات	JO	32.6985	35.7744	110	6203
 sains-en-gohelle سينز ان جوهيل	Sains-en-Gohelle	سينز إن جوهيل	FR	50.4451	2.6830	69	6196
 satsuma ساتسوما	Satsuma	ساتسوما	US	30.8532	-88.0561	53	6182
 schuyler سشويلير	Schuyler	سشويلير	US	41.4472	-97.0595	53	6171
@@ -2795,7 +2795,7 @@ buire-le-sec بيوري لي سيك	Buire-le-Sec	بيوري لي سيك	FR	50.38
 starse استارسه ستارسي	Starse	ستارسي	SI	46.4658	15.7672	225	803
 chaykhansar سر	Chaykhansar		IR	37.0385	50.4486	24	802
 mackinaw city ماكيناو سيتي	Mackinaw City	ماكيناو سيتي	US	45.7777	-84.7298	168	802
-al-khasha lower خشعه سفلي	AL-khasha Lower	الخشعة السفلى	YE	14.3470	46.7312	77	800
+khasha lower خشعه سفلي	AL-khasha Lower	الخشعة السفلى	YE	14.3470	46.7312	77	800
 stannards استنارد ستاناردز	Stannards	ستاناردز	US	42.0865	-77.9222	16	798
 south arm ساوث	South Arm		AU	-43.0260	147.4220	228	796
 sarraltroff سارالترف	Sarraltroff	سارالترف	FR	48.7761	7.0603	69	791
@@ -3031,7 +3031,7 @@ siguees سيغويس	Siguees	سيغويس	ES	42.6303	-1.0121	42	170
 ana v goricah slww gwrchah سانت انا في غوريتسي سنت ون سلوو	Sv. Ana v Slov. Goricah	سانت آنا في غوريتسي	SI	46.6492	15.8442	225	155
 sottunga سوتونغا	Sottunga	سوتونغا	AX	60.1302	20.6668	332	144
 susqueda سوسكيدا	Susqueda	سوسكيدا	ES	41.9778	2.5165	42	115
-al برط عنان سوق	Al `Inan	سوق العنان	YE	16.7219	44.3125	77	100
+برط عنان سوق	Al `Inan	سوق العنان	YE	16.7219	44.3125	77	100
 samamea ساماميا	Samamea	ساماميا	WS	-13.9337	-171.5312	289	89
 cabezon de la sierra كابيزون دي لا سايرا د	Cabezon de la Sierra	كابيزون دي لا سايرا	ES	41.9343	-3.2415	42	64
 saqayn ساقين	Saqayn	ساقين	YE	16.8770	43.5250	77	41
@@ -3111,7 +3111,7 @@ as biyar سبع ابار بيار	As Sab` Biyar	السبع آبار	SY	33.7797	3
 sabbah سبه عين تينه	Sabbah	عين التينة	SY	34.9029	36.2371	71	0
 as sukhnah سخنه	As Sukhnah	السخنة	SY	34.8853	38.8711	71	0
 as sisniyah سيسنيه	As Sisniyah	سيسنية	SY	34.7811	36.1430	71	0
-al سجن مزرعه	Al Mazra`ah	السجن	SY	32.7815	36.4784	71	0
+سجن مزرعه	Al Mazra`ah	السجن	SY	32.7815	36.4784	71	0
 as sawda سودا سوداء سوده	As Sawda	السوداء	SY	34.9815	35.9441	71	0
 as sabkhah سبخه	As Sabkhah	السبخة	SY	35.8118	39.2627	71	0
 as سعن	As Si`in	السعن	SY	35.2638	37.3740	71	0
@@ -3129,16 +3129,16 @@ shihan as sufla شحن سفلي	Shihan as Sufla	شحن السفلى	YE	17.7700	5
 sayhut سيحوت	Sayhut	سيحوت	YE	15.2106	51.2456	77	0
 sah ساه	Sah	ساه	YE	15.5772	48.8506	77	0
 as salasil سلاسل	As Salasil	السلاسل	YE	16.4796	48.8315	77	0
-as suq al jadid سوق جديد	As Suq al Jadid	السوق الجديد	YE	15.8250	44.0620	77	0
+as suq jadid سوق جديد	As Suq al Jadid	السوق الجديد	YE	15.8250	44.0620	77	0
 as sudah سوده	As Sudah	السودة	YE	15.9586	43.7808	77	0
 as sayyani سياني	As Sayyani	السياني	YE	13.8427	44.1739	77	0
 as sawadiyah سواديه	As Sawadiyah	السوادية	YE	14.3011	45.2215	77	0
 as saddah سده	As Saddah	السدة	YE	14.1221	44.4214	77	0
 as sukhnah سخنه	As Sukhnah	السخنة	YE	14.7941	43.4362	77	0
-al khamis خميس بني سعد	Al Khamis	خميس بني سعد	YE	15.1853	43.5112	77	0
+khamis خميس بني سعد	Al Khamis	خميس بني سعد	YE	15.1853	43.5112	77	0
 hisn bani حصن بني سعد	Hisn Bani Sa`d	حصن بني سعد	YE	16.2729	44.4773	77	0
-suq al khamis سوق خميس	Suq al Khamis	سوق الخميس	YE	17.1813	43.2881	77	0
-al qurayshiyah ساه قريشيه	Al Qurayshiyah	القريشية	YE	14.5122	44.8536	77	0
+suq khamis سوق خميس	Suq al Khamis	سوق الخميس	YE	17.1813	43.2881	77	0
+qurayshiyah ساه قريشيه	Al Qurayshiyah	القريشية	YE	14.5122	44.8536	77	0
 suq sibah سوق سباح	Suq Sibah	سوق سباح	YE	13.8144	45.3923	77	0
 baqim as suq باقم سوق	Baqim as Suq	باقم السوق	YE	17.3971	43.4774	77	0
 sirar سرار	Sirar	سرار	YE	13.6378	45.3137	77	0

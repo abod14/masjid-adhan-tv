@@ -36,7 +36,7 @@ halifax هاليفاكس	Halifax	هاليفاكس	CA	44.6427	-63.5769	196	471559
 honolulu هونولولو	Honolulu	هونولولو	US	21.3069	-157.8583	215	350964
 holguin هولغوين	Holguin	هولغوين	CU	20.8872	-76.2631	68	319102
 qods شهر قدس شهرك قلعه حسن خان هسن كرج	Qods	شهر قدس	IR	35.7214	51.1090	24	309605
-al hufuf احساء هفوف	Al Hufuf	الهفوف	SA	25.3647	49.5876	31	293179
+hufuf احساء هفوف	Al Hufuf	الهفوف	SA	25.3647	49.5876	31	293179
 henderson هندرسون نوادا	Henderson	هندرسون	US	36.0397	-114.9819	38	285667
 hakodate هاكوداته	Hakodate	هاكوداته	JP	41.7758	140.7367	12	275730
 ha long ها هالونج lang	Ha Long	هالونج	VN	20.9505	107.0734	18	270054
@@ -78,7 +78,7 @@ hollywood هوليوود	Hollywood	هوليوود	US	26.0112	-80.1495	16	149728
 huddersfield هدرسفيلد	Huddersfield	هدرسفيلد	GB	53.6490	-1.7842	15	149017
 heidelberg هايدلبرغ	Heidelberg	هايدلبرغ	DE	49.4077	8.6908	41	143345
 alto hospicio تو هوسبيكيو	Alto Hospicio	ألتو هوسبيكيو	CL	-20.2687	-70.1049	30	142086
-al hindiyah هنديه	Al Hindiyah	الهندية	IQ	32.5419	44.2247	23	139578
+hindiyah هنديه	Al Hindiyah	الهندية	IQ	32.5419	44.2247	23	139578
 haldwani هالدواني	Haldwani	هالدوانى	IN	29.2225	79.5286	6	139497
 hampton هامبتون	Hampton	هامبتون	US	37.0299	-76.3452	16	137148
 hinthada هنثادا	Hinthada	هنثادا	MM	17.6494	95.4570	32	134947
@@ -107,7 +107,7 @@ hanamaki هاناماكي	Hanamaki	هاناماكي	JP	39.3833	141.1167	12	94691
 harlow هارلو	Harlow	هارلو	GB	51.7766	0.1116	15	93300
 hesperia هيسبيريا	Hesperia	هيسبيريا	US	34.4264	-117.3009	38	93295
 hastings هيستنغس	Hastings	هيستنغس	GB	50.8557	0.5801	15	92855
-al harithah هارثه	Al Harithah	الهارثة	IQ	30.5848	47.7611	23	92395
+harithah هارثه	Al Harithah	الهارثة	IQ	30.5848	47.7611	23	92395
 hradec kralove هرادتس كرالوفه krawlw	Hradec Kralove	هرادتس كرالوفه	CZ	50.2092	15.8328	118	90596
 hongseong هونغسيونغ	Hongseong	هونغسيونغ	KR	36.6016	126.6614	11	89174
 harrogate هاروغيت	Harrogate	هاروغيت	GB	53.9908	-1.5373	15	89060
@@ -118,7 +118,7 @@ hounde هوندي	Hounde	هوندي	BF	11.5000	-3.5167	57	87151
 citrus heights سيتروس هيايتس	Citrus Heights	سيتروس هيايتس	US	38.7071	-121.2811	38	87056
 alhambra هامبرا	Alhambra	ألهامبرا	US	34.0953	-118.1270	38	85551
 hoover هوفر اباما	Hoover	هوفر	US	33.4054	-86.8114	53	84848
-hawr al هور عنز	Hawr al 'Anz	هور العنز	AE	25.2774	55.3368	39	84661
+hawr هور عنز	Hawr al 'Anz	هور العنز	AE	25.2774	55.3368	39	84661
 higashiyamato هيغاشي ياماتو	Higashiyamato	هيغاشي ياماتو	JP	35.7630	139.4458	12	83901
 hemet هيميت	Hemet	هيميت	US	33.7476	-116.9731	38	83861
 hilversum هيلفرسوم	Hilversum	هيلفرسوم	NL	52.2233	5.1764	142	83640
@@ -246,7 +246,7 @@ hovsan هؤوسان هوسان	Hovsan	هوسان	AZ	40.3744	50.0853	61	36293
 west hollywood وست ويسانت هوليووود ويست هوليوود	West Hollywood	ويست هوليوود	US	34.0900	-118.3617	38	36222
 hato mayor del rey هاتو مايور ديل ري mayr ry	Hato Mayor del Rey	هاتو مايور ديل ري	DO	18.7658	-69.2558	66	35999
 linton hall لينتون هال	Linton Hall	لينتون هال	US	38.7598	-77.5750	16	35725
-saddat al hindiyah سده هنديه ناحيه	Saddat al Hindiyah	ناحية سدة الهندية	IQ	32.7156	44.2786	23	35720
+saddat hindiyah سده هنديه ناحيه	Saddat al Hindiyah	ناحية سدة الهندية	IQ	32.7156	44.2786	23	35720
 harper هاربر	Harper	هاربر	LR	4.3782	-7.7108	93	35503
 hillerod هيليرود	Hillerod	هيليرود	DK	55.9279	12.3008	120	35357
 hoddesdon هودسدون	Hoddesdon	هودسدون	GB	51.7615	-0.0114	15	35174
@@ -453,8 +453,8 @@ humble هامبل	Humble	هامبل	US	29.9988	-95.2622	53	15665
 west ham وست هام	West Ham	وست هام	GB	51.5333	0.0167	15	15551
 hernando هيرناندو	Hernando	هيرناندو	US	34.8240	-89.9937	53	15503
 hurricane هوريكان	Hurricane	هوريكان	US	37.1753	-113.2900	156	15501
-al hilal gharbiyah هلال غربيه	Al Hilal al Gharbiyah	اَلْهِلاَل اَلْغَرْبِيَّة	QA	25.2586	51.5310	217	15461
-al hilal ash sharqiyah هلال شرقيه	Al Hilal ash Sharqiyah	اَلْهِلاَل اَلشَّرْقِيَّة	QA	25.2604	51.5463	217	15461
+hilal gharbiyah هلال غربيه	Al Hilal al Gharbiyah	اَلْهِلاَل اَلْغَرْبِيَّة	QA	25.2586	51.5310	217	15461
+hilal ash sharqiyah هلال شرقيه	Al Hilal ash Sharqiyah	اَلْهِلاَل اَلشَّرْقِيَّة	QA	25.2604	51.5463	217	15461
 avocado heights افوكادو هايهتس	Avocado Heights	أفوكادو هايهتس	US	34.0361	-117.9912	38	15411
 henderson هندرسون	Henderson	هندرسون	US	36.3296	-78.3992	16	15271
 hereford هيرفورد	Hereford	هيرفورد	US	34.8152	-102.3993	53	15021
@@ -483,7 +483,7 @@ halawa هالاوا	Halawa	هالاوا	US	21.3794	-157.9217	215	14014
 holliston هوليستون	Holliston	هوليستون	US	42.2001	-71.4245	16	14010
 hall in tirol هال ان	Hall in Tirol		AT	47.2833	11.5167	85	13985
 hutchinson هوتشينسون	Hutchinson	هوتشينسون	US	44.8877	-94.3697	53	13913
-al hayathim هياثم	Al Hayathim	الهياثم	SA	24.1655	47.2376	31	13893
+hayathim هياثم	Al Hayathim	الهياثم	SA	24.1655	47.2376	31	13893
 hoechstadt an der aisch هواشتات ان در هوشتات ايش	Hoechstadt an der Aisch	هوشتات أن در آيش	DE	49.7062	10.8133	41	13867
 harper woods هاربر وودز	Harper Woods	هاربر وودز	US	42.4331	-82.9241	168	13836
 hendersonville هينديرسونفيل	Hendersonville	هينديرسونفيل	US	35.3187	-82.4609	16	13814
@@ -627,8 +627,8 @@ haledon هالدون	Haledon	هالدون	US	40.9357	-74.1863	16	8451
 perry heights بيري هايهتس	Perry Heights	بيري هايهتس	US	40.7953	-81.4734	16	8441
 hoquiam هوكويام	Hoquiam	هوكويام	US	46.9809	-123.8893	38	8405
 harrodsburg هارودسبورغ	Harrodsburg	هارودسبورغ	US	37.7623	-84.8433	16	8394
-al hitmi هتمي	Al Hitmi	اَلْهِتْمِي	QA	25.2849	51.5461	217	8386
-fariq al hitmi فريق هتمي	Fariq al Hitmi	فريق الهتمي	QA	25.2863	51.5326	217	8386
+hitmi هتمي	Al Hitmi	اَلْهِتْمِي	QA	25.2849	51.5461	217	8386
+fariq hitmi فريق هتمي	Fariq al Hitmi	فريق الهتمي	QA	25.2863	51.5326	217	8386
 hornell هورنيل	Hornell	هورنيل	US	42.3278	-77.6611	16	8336
 humboldt هامبوولت همبولت	Humboldt	همبولت	US	35.8198	-88.9159	53	8313
 cedar hills سدار اورقن سيدار هيلز	Cedar Hills	سيدار هيلز	US	45.5048	-122.7984	38	8300
@@ -663,7 +663,7 @@ hubbard هوبارد	Hubbard	هوبارد	US	41.1564	-80.5692	16	7650
 halifax هالفيكس	Halifax	هالفيكس	US	41.9912	-70.8620	16	7631
 hood river هود هوود ريفير	Hood River	هوود ريفير	US	45.7054	-121.5215	38	7624
 houdain هوداين	Houdain	هوداين	FR	50.4504	2.5378	69	7622
-al hiyar شعبيه هير	Sha'biyyat Al Hiyar	شعبية الهير	AE	24.5824	55.7467	39	7610
+hiyar شعبيه هير	Sha'biyyat Al Hiyar	شعبية الهير	AE	24.5824	55.7467	39	7610
 holly springs هولي سبرينغز	Holly Springs	هولي سبرينغز	US	34.7676	-89.4487	53	7610
 hollabrunn هولابرون	Hollabrunn	هولابرون	AT	48.5500	16.0833	85	7600
 hillcrest هيلكريست	Hillcrest	هيلكريست	US	41.1279	-74.0410	16	7558
@@ -702,7 +702,7 @@ liptovsky hradok ليبتوفسكي هرادوك	Liptovsky Hradok	ليبتوفس
 huron هورون	Huron	هورون	US	41.3950	-82.5552	16	7022
 colonial heights كولونيال هايهتس	Colonial Heights	كولونيال هايهتس	US	36.4851	-82.5032	16	6934
 haslach im kinzigtal هازلاخ	Haslach im Kinzigtal	هازلاخ	DE	48.2777	8.0894	41	6893
-al hada هدا	Al Hada	الهدا	SA	21.3590	40.2803	31	6885
+hada هدا	Al Hada	الهدا	SA	21.3590	40.2803	31	6885
 huron هورون	Huron	هورون	US	36.2027	-120.1029	38	6836
 horstmar هورستمار	Horstmar	هورستمار	DE	52.0810	7.3054	41	6822
 hewlett هيولت	Hewlett	هيولت	US	40.6432	-73.6957	16	6819
@@ -1123,7 +1123,7 @@ valley hill فالي هيل	Valley Hill	فالي هيل	US	35.2985	-82.4832	16	2
 oakwood hills اوك وود هيلز	Oakwood Hills	أوك وود هيلز	US	42.2464	-88.2429	53	2063
 hettingen هتينغن	Hettingen	هتينغن	DE	48.2160	9.2317	41	2059
 holderness هولديرنيس	Holderness	هولديرنيس	US	43.7320	-71.5884	16	2056
-rumat al-hayb رمه هيب	Rumat al-Hayb	رمة الهيب	IL	32.7775	35.3046	135	2047
+rumat hayb رمه هيب	Rumat al-Hayb	رمة الهيب	IL	32.7775	35.3046	135	2047
 hesamabad حسام اباد كلون هيسام	Hesamabad	حِسام آباد	IR	34.7382	48.0068	24	2045
 hamlin هاملن	Hamlin	هاملن	US	32.8848	-100.1265	53	2042
 howard lake هاوارد هوارد ليك	Howard Lake	هوارد ليك	US	45.0608	-94.0733	53	2039
@@ -1329,7 +1329,7 @@ hagatna هاغاتنيا	Hagatna	هاغاتنيا	GU	13.4757	144.7489	286	1051
 shelter island heights شلتر شيلتر ايلاند هايهتس	Shelter Island Heights	شيلتر آيلاند هايهتس	US	41.0840	-72.3559	16	1048
 hart هارت	Hart	هارت	US	34.3851	-102.1157	53	1044
 hammerdal هامردال	Hammerdal	هامردال	SE	63.5761	15.3652	94	1043
-al hashimiyah هاشميه	Al Hashimiyah	الهاشمية	PS	32.4639	35.2194	199	1038
+hashimiyah هاشميه	Al Hashimiyah	الهاشمية	PS	32.4639	35.2194	199	1038
 humansville هيومانزفيل	Humansville	هيومانزفيل	US	37.7945	-93.5780	53	1038
 datta khel dth دته هذا يكفي	Datta Khel	هذا يكفي	PK	32.9085	69.7448	5	1037
 mount hermon ماونت هرمون	Mount Hermon	ماونت هرمون	US	37.0511	-122.0586	38	1037
@@ -1567,13 +1567,13 @@ hendon هندون لندن	Hendon	هندون	GB	51.6000	-0.2167	15	0
 hammersmith هامرسميث	Hammersmith	هامرسميث	GB	51.4938	-0.2288	15	0
 east ham هام	East Ham		GB	51.5333	0.0500	15	0
 hiran مركز ناحيه خوشان هيران	Hiran	مركز ناحية خوشان	IQ	36.2763	44.4943	23	0
-al hashimiyah هاشميه	Al Hashimiyah	الهاشمية	IQ	32.3635	44.6601	23	0
+hashimiyah هاشميه	Al Hashimiyah	الهاشمية	IQ	32.3635	44.6601	23	0
 halshaw شو هلشو	Halshaw	هلشو	IQ	36.2068	45.2727	23	0
 nahiyat hiran ناحيه هيران	Nahiyat Hiran	ناحية هيران	IQ	36.2790	44.4881	23	0
 hayraw هيرو	Hayraw	هيرو	IQ	36.1268	45.2828	23	0
-al hashimiyah هاشميه	Al Hashimiyah	الهاشمية	JO	32.1290	36.1213	110	0
+hashimiyah هاشميه	Al Hashimiyah	الهاشمية	JO	32.1290	36.1213	110	0
 hioki هيوكي	Hioki	هيوكي	JP	31.5833	130.3500	12	0
 vladicin han فلاديتشين هان	Vladicin Han	فلاديتشين هان	RS	42.7078	22.0633	111	0
-al hadir حاضر هادر	Al Hadir	الهادر	SY	35.9902	37.0509	71	0
-al hinadi هنادي	Al Hinadi	الهنادي	SY	35.5132	35.8744	71	0
-al hijrah هجره	Al Hijrah	الهجرة	YE	17.2979	43.3872	77	0
+hadir حاضر هادر	Al Hadir	الهادر	SY	35.9902	37.0509	71	0
+hinadi هنادي	Al Hinadi	الهنادي	SY	35.5132	35.8744	71	0
+hijrah هجره	Al Hijrah	الهجرة	YE	17.2979	43.3872	77	0

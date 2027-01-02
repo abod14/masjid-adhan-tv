@@ -64,7 +64,7 @@ cuiaba كويابا	Cuiaba	كويابا	BR	-15.5961	-56.0967	177	618124
 kawaguchi كاواغوتشي	Kawaguchi	كاواغوتشي	JP	35.8052	139.7107	12	607373
 kryvyy rih كريفي ريه	Kryvyy Rih	كريفي ريه	UA	47.9057	33.3940	46	603904
 kagoshima كاغوشيما	Kagoshima	كاغوشيما	JP	31.5667	130.5500	12	595049
-al mahallah kubra محله كبري	Al Mahallah al Kubra	المحلة الكبرى	EG	30.9706	31.1669	13	592573
+mahallah kubra محله كبري	Al Mahallah al Kubra	المحلة الكبرى	EG	30.9706	31.1669	13	592573
 kerman كرمان	Kerman	كرمان	IR	30.2832	57.0788	24	577514
 calamba كالامبا	Calamba	كالامبا	PH	14.2117	121.1653	44	575046
 kota bharu كوتا بهارو	Kota Bharu	كوتا بهارو	MY	6.1236	102.2433	101	568900
@@ -123,7 +123,7 @@ koriyama كورياما	Koriyama	كورياما	JP	37.4000	140.3833	12	327692
 cordoba قرطبه كوردوبا	Cordoba	قرطبة	ES	37.8916	-4.7728	42	325708
 constanta قسطنطه كونستانتسا	Constanta	كونستانتسا	RO	44.1807	28.6343	81	317832
 corpus christi كوربوس كريستي	Corpus Christi	كوربوس كريستي	US	27.8006	-97.3964	53	316239
-al-kut كوت	Al-Kut	الكوت	IQ	32.5128	45.8182	23	315162
+kut كوت	Al-Kut	الكوت	IQ	32.5128	45.8182	23	315162
 catania كاتانيا	Catania	كاتانيا	IT	37.4922	15.0704	62	311584
 qods شهر قدس شهرك قلعه حسن خان هسن كرج	Qods	شهر قدس	IR	35.7214	51.1090	24	309605
 kurgan كورغان اوبلاست	Kurgan	كورغان	RU	55.4490	65.3434	97	309285
@@ -142,7 +142,7 @@ cluj-napoca كلوج نابوكا	Cluj-Napoca	كلوج نابوكا	RO	46.7667	2
 karlsruhe كارلسروه محل	Karlsruhe	كارلسروه	DE	49.0094	8.4044	41	283799
 quang ngai كوانج نجاي	Quang Ngai	كوانج نجاي	VN	15.1205	108.7923	4	278496
 kostroma كوستروما	Kostroma	كوستروما	RU	57.7664	40.9283	9	277280
-shibin al kawm شبين كوم	Shibin al Kawm	شبين الكوم	EG	30.5526	31.0090	13	267945
+shibin kawm شبين كوم	Shibin al Kawm	شبين الكوم	EG	30.5526	31.0090	13	267945
 sao carlos ساو كارلوس	Sao Carlos	ساو كارلوس	BR	-22.0175	-47.8908	7	266427
 kibaha كيبها	Kibaha	كيبها	TZ	-6.7667	38.9167	29	265360
 quilmes كويلمس	Quilmes	كويلمس	AR	-34.7206	-58.2545	47	262379
@@ -404,7 +404,7 @@ karwar كروار	Karwar	كَرْوار	IN	14.8136	74.1297	6	77139
 caledon كاليدون	Caledon	كاليدون	CA	43.8654	-79.9932	48	76581
 camden كامدن	Camden	كامدن	US	39.9260	-75.1196	16	76119
 kalamazoo كالامازو	Kalamazoo	كالامازو	US	42.2917	-85.5872	168	76041
-al karama كرامه	Al Karama	الكرامة	AE	25.2400	55.3011	39	75560
+karama كرامه	Al Karama	الكرامة	AE	25.2400	55.3011	39	75560
 krusevac اجه حصار كروشيفاتس	Krusevac	كروشيفاتس	RS	43.5800	21.3339	111	75256
 kampong chhnang kmpwng كامبونج تشهنانج	Kampong Chhnang	كامبونج تشهنانج	KH	12.2500	104.6667	90	75244
 pedro juan caballero jwan kabalyrw بيدرو خوان كابالييرو جوان	Pedro Juan Caballero	بيدرو خوان كابالييرو	PY	-22.5493	-55.7387	98	75109
@@ -545,8 +545,8 @@ kurganinsk كورغاننسك	Kurganinsk	كورغاننسك	RU	44.8845	40.5889	9
 belaya kalitva بيلايا كاليتفا	Belaya Kalitva	بيلايا كاليتفا	RU	48.1793	40.7792	9	47521
 koraput كورابوت	Koraput	كورابوت	IN	18.8120	82.7105	6	47468
 castres كاستر	Castres	كاستر	FR	43.6053	2.2409	69	47275
-kafr al battikh كفر بطيخ	Kafr al Battikh	كفر البطيخ	EG	31.4040	31.7378	13	47198
-at tall al kabir تل كبير	At Tall al Kabir	التل الكبير	EG	30.5432	31.7850	13	46962
+kafr battikh كفر بطيخ	Kafr al Battikh	كفر البطيخ	EG	31.4040	31.7378	13	47198
+at tall kabir تل كبير	At Tall al Kabir	التل الكبير	EG	30.5432	31.7850	13	46962
 cagnes-sur-mer كاجنيس سور مير مرن	Cagnes-sur-Mer	كاجنيس سور مير	FR	43.6635	7.1479	69	46923
 kyustendil كيوستندال	Kyustendil	كيوستندال	BG	42.2831	22.6922	121	46856
 columbus كولومبوس	Columbus	كولومبوس	US	39.2014	-85.9214	141	46690
@@ -562,7 +562,7 @@ karlovy vary كارلوفي فاري	Karlovy Vary	كارلوفي فاري	CZ	50.
 cutler bay كوتلر باي	Cutler Bay	كوتلر باي	US	25.5783	-80.3377	16	45425
 koysinceq كويسنجق كويه	Koysinceq	كويسنجق	IQ	36.0829	44.6287	23	44987
 cleveland heights كليفلاند هايتس	Cleveland Heights	كليفلاند هايتس	US	41.5200	-81.5562	16	44962
-kafr al kurdi كردي كفر	Kafr al Kurdi	كفر الكردي	EG	31.1684	31.7655	13	44905
+kafr kurdi كردي كفر	Kafr al Kurdi	كفر الكردي	EG	31.1684	31.7655	13	44905
 coachella كواتشيلا	Coachella	كواتشيلا	US	33.6803	-116.1739	38	44635
 kafr saqr كفر صقر	Kafr Saqr	كفر صقر	EG	30.7934	31.6258	13	44529
 kolobrzeg كووبجك	Kolobrzeg	كووبجك	PL	54.1756	15.5834	84	44377
@@ -800,7 +800,7 @@ kankakee كانكاكي	Kankakee	كانكاكي	US	41.1200	-87.8611	53	26676
 cartago كارتاغو	Cartago	كارتاغو	CR	9.8637	-83.9195	219	26594
 cobija كوبيخا	Cobija	كوبيخا	BO	-11.0267	-68.7692	72	26585
 carbondale كاربوندال	Carbondale	كاربوندال	US	37.7273	-89.2168	53	26399
-al malikiyah ديريك كير ذيريك مالكيه	Al Malikiyah	المالكية	SY	37.1770	42.1401	71	26311
+malikiyah ديريك كير ذيريك مالكيه	Al Malikiyah	المالكية	SY	37.1770	42.1401	71	26311
 kokopo كوكوبو	Kokopo	كوكوبو	PG	-4.3432	152.2687	224	26273
 kingsville كينغزفيل	Kingsville	كينغزفيل	US	27.5159	-97.8561	53	26225
 carrollton كارولتون	Carrollton	كارولتون	US	33.5801	-85.0766	16	26203
@@ -822,7 +822,7 @@ colleyville كوليفيل	Colleyville	كوليفيل	US	32.8810	-97.1550	53	254
 markkleeberg مارك كليبرغ	Markkleeberg	مارك كليبرغ	DE	51.2755	12.3691	41	25331
 clinton كلينتون	Clinton	كلينتون	US	32.3415	-90.3218	53	25254
 kriens كرينز	Kriens	كرينز	CH	47.0311	8.2855	205	25010
-daliyat al karmel daliati اlkarmil daliatu داليه كرمل	Daliyat al Karmel	دالية الكرمل	IL	32.6938	35.0469	135	25000
+daliyat karmel daliati اlkarmil daliatu داليه كرمل	Daliyat al Karmel	دالية الكرمل	IL	32.6938	35.0469	135	25000
 cave spring كيف سبرينج سبرينغ	Cave Spring	كيف سبرينغ	US	37.2276	-80.0128	16	24922
 coronado كورونادو	Coronado	كورونادو	US	32.6859	-117.1831	38	24812
 collinsville كلينسفيل	Collinsville	كلينسفيل	US	38.6703	-89.9845	53	24754
@@ -846,7 +846,7 @@ calw كالف	Calw	كالف	DE	48.7142	8.7403	41	23740
 baileys crossroads بيلي اس كروسروادس	Baileys Crossroads	بيلي إس كروسروادس	US	38.8504	-77.1297	16	23643
 kulgam كلغام كولجام كولغام	Kulgam	كولغام	IN	33.6446	75.0192	6	23584
 santa cruz de el seibo krwz ayl sybw سانتا كروز ديل سيبو دل	Santa Cruz de El Seibo	سانتا كروز ديل سيبو	DO	18.7648	-69.0399	66	23547
-al kiswah كسوه	Al Kiswah	الكسوة	SY	33.3581	36.2419	71	23526
+kiswah كسوه	Al Kiswah	الكسوة	SY	33.3581	36.2419	71	23526
 kingston كينغستون	Kingston	كينغستون	US	41.9270	-73.9974	16	23436
 pedro carbo بيدرو كاربو	Pedro Carbo	بيدرو كاربو	EC	-1.8162	-80.2343	49	23372
 calp كالبي	Calp	كالبي	ES	38.6447	0.0445	42	23326
@@ -880,7 +880,7 @@ kingsville كينغسفيل	Kingsville	كينغسفيل	CA	42.1001	-82.7331	48	2
 kushima كوشيما	Kushima	كوشيما	JP	31.4862	131.2421	12	22102
 kalispell كاليسبيل مونتانا	Kalispell	كاليسبيل	US	48.1958	-114.3129	156	22052
 kenmore كينمور	Kenmore	كينمور	US	47.7573	-122.2440	38	22030
-al kurum عين كروم	'Ayn al Kurum	عين الكروم	SY	35.3528	36.2643	71	22000
+kurum عين كروم	'Ayn al Kurum	عين الكروم	SY	35.3528	36.2643	71	22000
 kreuzlingen كروزلينغن	Kreuzlingen	كروزلينغن	CH	47.6505	9.1750	205	21997
 converse كونفيرس	Converse	كونفيرس	US	29.5180	-98.3161	53	21987
 christiansburg كريستيانسبورغ	Christiansburg	كريستيانسبورغ	US	37.1298	-80.4089	16	21943
@@ -967,7 +967,7 @@ creve coeur كريف كوير	Creve Coeur	كريف كوير	US	38.6609	-90.4226	
 crimmitschau كريميتشاو	Crimmitschau	كريميتشاو	DE	50.8164	12.3904	41	18272
 kronach كروناخ	Kronach	كروناخ	DE	50.2396	11.3331	41	18248
 kierspe كيرشبه	Kierspe	كيرشبة	DE	51.1340	7.5907	41	18188
-al kabirah عبسان كبيره	'Abasan al Kabirah	عبسان الكبيرة	PS	31.3191	34.3400	207	18163
+kabirah عبسان كبيره	'Abasan al Kabirah	عبسان الكبيرة	PS	31.3191	34.3400	207	18163
 five corners فايف كورنيرس	Five Corners	فايف كورنيرس	US	45.6846	-122.5751	38	18159
 kafr كفر سعد	Kafr Sa'd	كفر سعد	EG	31.3557	31.6848	13	18120
 koungou كونغو	Koungou	كونغو	YT	-12.7336	45.2042	279	18118
@@ -1267,7 +1267,7 @@ clinton كلينتون	Clinton	كلينتون	US	36.1034	-84.1319	16	10049
 tarinkot tryn ترين كوت طرين	Tarinkot	طرين كوت	AF	32.6300	65.8781	33	10000
 kays kys كيس قلعه	Kays Qal'ah	كيس قلعة	IQ	36.6301	43.3038	23	10000
 ounianga kebir اونيانقا كبير	Ounianga Kebir	أونيانقا كبير	TD	19.0526	20.4889	103	10000
-al kamil كامل	Al Kamil	الكامل	SA	22.2300	39.5500	31	10000
+kamil كامل	Al Kamil	الكامل	SA	22.2640	39.7982	31	10000
 cottage grove كولتاج جروف كولتاغ غروف اورقن	Cottage Grove	كولتاغ غروف	US	43.7976	-123.0595	38	9969
 carroll كارول	Carroll	كارول	US	42.0658	-94.8669	53	9968
 kozarska dubica kwzarska كوزارسكا دوبيتسا	Kozarska Dubica	كوزارسكا دوبيتسا	BA	45.1767	16.8094	157	9959
@@ -1299,7 +1299,7 @@ kulhudhuffushi كول هود فوشي	Kulhudhuffushi	كول هود فوشي	MV	6
 saint-amable سان كيبك	Saint-Amable		CA	45.6501	-73.2992	48	9486
 clarksville كلاركسفيل	Clarksville	كلاركسفيل	US	35.4715	-93.4666	53	9433
 kearney كيرني	Kearney	كيرني	US	39.3678	-94.3622	53	9423
-al karamah كرامه	Al Karamah	الكرامة	JO	31.9544	35.5803	110	9384
+karamah كرامه	Al Karamah	الكرامة	JO	31.9544	35.5803	110	9384
 kundiawa كونديوا	Kundiawa	كونديوا	PG	-6.0197	144.9692	224	9383
 kirchen كيرشن	Kirchen	كيرشن	DE	50.8085	7.8863	41	9342
 kendall park كيندال بارك	Kendall Park	كيندال بارك	US	40.4209	-74.5607	16	9339
@@ -1515,7 +1515,7 @@ columbia كولومبيا	Columbia	كولومبيا	US	31.2518	-89.8376	53	6229
 kingston كينغستون	Kingston	كينغستون	US	42.9365	-71.0534	16	6225
 kamennogorsk كامينوغورسك	Kamennogorsk	كامينوغورسك	RU	60.9545	29.1339	9	6208
 courcelles-les-lens كورسيليس ليه لينس	Courcelles-les-Lens	كورسيليس ليه لينس	FR	50.4167	3.0167	69	6205
-saham al kaffarat سحم كفارات	Saham al Kaffarat	سحم الكفارات	JO	32.6985	35.7744	110	6203
+saham kaffarat سحم كفارات	Saham al Kaffarat	سحم الكفارات	JO	32.6985	35.7744	110	6203
 keene كين	Keene	كين	US	32.3968	-97.3239	53	6181
 killingworth كيلينغورث	Killingworth	كيلينغورث	US	41.3582	-72.5637	16	6174
 kitzscher كيتسشر	Kitzscher	كيتسشر	DE	51.1644	12.5526	41	6152
@@ -1548,7 +1548,7 @@ bayt kahil بيت كاحل	Bayt Kahil	بيت كاحل	PS	31.5701	35.0650	199	566
 covington كوفينغتون	Covington	كوفينغتون	US	37.7935	-79.9939	16	5658
 comandante fontana fwntana فرمانده فونتانا كوماندانتي	Comandante Fontana	كوماندانتي فونتانا	AR	-25.3354	-59.6825	70	5655
 kerema كيريما	Kerema	كيريما	PG	-7.9603	145.7728	224	5646
-al kittah كته	Al Kittah	الكتة	JO	32.2769	35.8411	110	5626
+kittah كته	Al Kittah	الكتة	JO	32.2769	35.8411	110	5626
 quebradillas كبرادييس	Quebradillas	كبرادييس	PR	18.4738	-66.9385	204	5620
 korand كرند	Korand	كرند	IR	37.9592	55.5171	24	5616
 cabeza del buey كابيزا ديل بي	Cabeza del Buey	كابيزا ديل بي	ES	38.7223	-5.2195	42	5590
@@ -1717,7 +1717,7 @@ west columbia وست ويسانت كولومبيا ويست	West Columbia	ويس
 bad koestritz باد كوستريتس	Bad Koestritz	باد كوستريتس	DE	50.9303	12.0100	41	3924
 corovode كوروفودا	Corovode	كوروفودا	AL	40.5042	20.2272	203	3918
 alexandria كسندريا اباما	Alexandria	ألكسندريا	US	33.7740	-85.8855	53	3917
-kafr al labad كفر لبد	Kafr al Labad	كفر اللبد	PS	32.2997	35.1095	199	3915
+kafr labad كفر لبد	Kafr al Labad	كفر اللبد	PS	32.2997	35.1095	199	3915
 karbinci كاربنتسي	Karbinci	كاربنتسي	MK	41.8177	22.2325	195	3900
 carmel-by-the-sea كارميل بي ثي سي كارميل-بي-ثي-سي	Carmel-by-the-Sea	كارميل-بي-ثي-سي	US	36.5552	-121.9233	38	3897
 crane كران	Crane	كران	US	31.3974	-102.3501	53	3895
@@ -1747,7 +1747,7 @@ kula كولا	Kula	كولا	BG	43.8879	22.5224	121	3738
 krasnoznamensk كراسنوزنامينسك	Krasnoznamensk	كراسنوزنامينسك	RU	54.9422	22.4897	194	3724
 kiel كييل	Kiel	كييل	US	43.9125	-88.0357	53	3719
 khojavend نوفي كارانلوغ	Khojavend	نوفي كارانلوغ	AZ	39.7950	47.1117	61	3700
-al karmil كرمل	Al Karmil	الكرمل	PS	31.4230	35.1328	199	3685
+karmil كرمل	Al Karmil	الكرمل	PS	31.4230	35.1328	199	3685
 clifton كليفتون	Clifton	كليفتون	US	33.0509	-109.2962	88	3685
 king city كينغ سيتي اورقن	King City	كينغ سيتي	US	45.3910	-122.8158	38	3680
 kafr bara كفر برا	Kafr Bara		IL	32.1312	34.9706	135	3678
@@ -1772,7 +1772,7 @@ kubar كوبر	Kubar	كوبر	PS	31.9872	35.1579	199	3546
 khusheh mehr-e khujeh mir خواجه امير خوشه مهر خوشمهر خوجه كوشه	Khusheh Mehr-e Khujeh Mir	خوشِه مِهر	IR	37.3097	46.1400	24	3528
 blahodatne دونيتس كا	Blahodatne		UA	47.8812	38.4838	46	3512
 camden كامدن دلاور	Camden	كامدن	US	39.1135	-75.5419	16	3505
-kaff al-jaa كاف جاع	Kaff al-Jaa	كاف الجاع	SY	35.0864	36.2060	71	3500
+kaff jaa كاف جاع	Kaff al-Jaa	كاف الجاع	SY	35.0864	36.2060	71	3500
 kock كوك	Kock	كوك	PL	51.6400	22.4439	84	3484
 konce كونتسه	Konce	كونتسه	MK	41.4953	22.3855	195	3475
 west end-cobb town وست اباما ويست اند كوب تاون اند-كوب	West End-Cobb Town	ويست إند-كوب تاون	US	33.6525	-85.8742	53	3465
@@ -1843,7 +1843,7 @@ koenigstein كونيغشتاين	Koenigstein	كونيغشتاين	DE	50.9157	14.
 campora san giovanni كامبورا سان جوفاني	Campora San Giovanni	كامبورا سان جوفاني	IT	39.0680	16.0957	62	3002
 cut bank كت بانك مونتانا	Cut Bank	كت بانك	US	48.6330	-112.3262	156	3002
 kaisersesch كايزرزيش	Kaisersesch	كايزرزيش	DE	50.2315	7.1386	41	3001
-kafr musa al-hmidiya ارض خربه كفر موسي	Kafr Musa Al-Hmidiya	أرض خربة كفر موسى	SY	34.5829	36.5339	71	3000
+kafr musa hmidiya ارض خربه كفر موسي	Kafr Musa Al-Hmidiya	أرض خربة كفر موسى	SY	34.5829	36.5339	71	3000
 coventry lake كوفنتري لاك	Coventry Lake	كوفنتري لاك	US	41.7723	-72.3326	16	2990
 calais كاليس	Calais	كاليس	US	45.1838	-67.2766	16	2980
 kingwood كينغوود	Kingwood	كينغوود	US	39.4718	-79.6834	16	2959
@@ -2533,7 +2533,7 @@ crofton كروفتون	Crofton	كروفتون	US	42.7289	-97.4956	53	691
 colton كولتون	Colton	كولتون	US	43.7861	-96.9276	53	690
 clyde كلايد	Clyde	كلايد	US	39.5911	-97.3989	53	689
 clio كليو	Clio	كليو	US	34.5796	-79.5464	16	689
-al كعابنه تجمع بدوي	Al Ka'abinah (Tajammu' Badawi)	الكعابنه تجمع بدوي	PS	31.8072	35.3277	199	688
+كعابنه تجمع بدوي	Al Ka'abinah (Tajammu' Badawi)	الكعابنه تجمع بدوي	PS	31.8072	35.3277	199	688
 cardwell كاردويل	Cardwell	كاردويل	US	36.0470	-90.2929	53	687
 kress كريس	Kress	كريس	US	34.3665	-101.7485	53	687
 kuujjuarapik كوجوارابيك	Kuujjuarapik	كوجوارابيك	CA	55.2759	-77.7624	48	686
@@ -2725,24 +2725,24 @@ camaleno كامالينيو	Camaleno	كامالينيو	ES	43.1508	-4.6938	42	0
 cabezon de liebana كابيزون دي يبانا	Cabezon de Liebana	كابيزون دي يبانا	ES	43.1344	-4.5763	42	0
 castrillon كاستريون	Castrillon	كاستريون	ES	43.5479	-5.9938	42	0
 kani masi كاني ماسي	Kani Masi	كاني ماسي	IQ	37.2278	43.4373	23	0
-al كحلاء	Al Kahla'	الكحلاء	IQ	31.6679	47.2945	23	0
+كحلاء	Al Kahla'	الكحلاء	IQ	31.6679	47.2945	23	0
 kufrinjah كفرنجه	Kufrinjah	كفرنجة	JO	32.2976	35.7021	110	0
-dayr al kahf دير كهف	Dayr al Kahf	دير الكهف	JO	32.2754	36.8395	110	0
+dayr kahf دير كهف	Dayr al Kahf	دير الكهف	JO	32.2754	36.8395	110	0
 kathwana كاثوانا	Kathwana	كاثوانا	KE	-0.3314	37.8686	34	0
-mubarak al kabir مبارك كبير	Mubarak al Kabir	مبارك الكبير	KW	29.1898	48.0872	169	0
+mubarak kabir مبارك كبير	Mubarak al Kabir	مبارك الكبير	KW	29.1898	48.0872	169	0
 little cayman kymn كايمان صغري	Little Cayman	كايمان الصغرى	KY	19.6611	-80.1098	299	0
 kurumul كورومول	Kurumul	كورومول	PG	-5.8550	144.6311	224	0
-al karamah فطسه ثيب كرامه	Al Karamah	فطسة الثيب	SY	35.8687	39.2780	71	0
+karamah فطسه ثيب كرامه	Al Karamah	فطسة الثيب	SY	35.8687	39.2780	71	0
 kuwayris sharqi كويرس شرقي	Kuwayris Sharqi	كويرس شرقي	SY	36.1668	37.5382	71	0
 kurnaz كرناز	Kurnaz	كرناز	SY	35.3897	36.4877	71	0
 kinnsibba كنسبا	Kinnsibba	كنّسبّا	SY	35.7441	36.1640	71	0
 ربيعه كبليه كيبللي	Rabi`ah	كبلية	SY	35.7866	36.0382	71	0
 kassab كسب	Kassab	كسب	SY	35.9264	35.9897	71	0
-al khashufah راس خشوفه كشفه	Ra's al Khashufah	الكشفة	SY	34.8265	36.0517	71	0
-al karimah كرتو كريمه	Al Karimah	كرتو	SY	34.6694	36.0755	71	0
+khashufah راس خشوفه كشفه	Ra's al Khashufah	الكشفة	SY	34.8265	36.0517	71	0
+karimah كرتو كريمه	Al Karimah	كرتو	SY	34.6694	36.0755	71	0
 kafr batna كفر بطنا	Kafr Batna	كفر بطنا	SY	33.5117	36.3727	71	0
-al تل كوجك صغير كوشك يعربيه	Al Ya`rubiyah	اليعربية	SY	36.8114	42.0621	71	0
-al kasrah كسرا كسره	Al Kasrah	الكسرا	SY	35.5674	39.9202	71	0
+تل كوجك صغير كوشك يعربيه	Al Ya`rubiyah	اليعربية	SY	36.8114	42.0621	71	0
+kasrah كسرا كسره	Al Kasrah	الكسرا	SY	35.5674	39.9202	71	0
 kuhlan كحلان عفار	Kuhlan `Affar	كحلان عفار	YE	15.7331	43.7190	77	0
 كعيدنه	Ku`aydinah	كعيدنة	YE	15.8210	43.3372	77	0
 crater صيره كريتر	Crater	كريتر	YE	12.7752	45.0386	77	0

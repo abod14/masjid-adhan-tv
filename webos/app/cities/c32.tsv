@@ -1248,7 +1248,7 @@ valbonne فالبوني	Valbonne	فالبوني	FR	43.6329	6.9991	69	12633
 vangani	Vangani		IN	19.0924	73.2971	6	12628
 vavol	Vavol		IN	23.2252	72.6209	6	12628
 valentigney	Valentigney		FR	47.4639	6.8317	69	12608
-san vito al tagliamento	San Vito al Tagliamento		IT	45.9168	12.8595	62	12599
+san vito tagliamento	San Vito al Tagliamento		IT	45.9168	12.8595	62	12599
 viota	Viota		CO	4.4371	-74.5216	21	12589
 vasylivka فاسيليفكا	Vasylivka	فاسيليفكا	UA	47.4422	35.2821	46	12567
 vaires-sur-marne	Vaires-sur-Marne		FR	48.8765	2.6398	69	12547
@@ -1629,7 +1629,7 @@ vadakkankulam	Vadakkankulam		IN	8.2588	77.6084	6	9220
 vaucluse	Vaucluse		AU	-33.8555	151.2775	26	9205
 valavandankottai	Valavandankottai		IN	10.7607	78.8371	6	9202
 verdejante	Verdejante		BR	-7.9256	-38.9717	87	9169
-san sebastiano al vesuvio	San Sebastiano al Vesuvio		IT	40.8434	14.3643	62	9167
+san sebastiano vesuvio	San Sebastiano al Vesuvio		IT	40.8434	14.3643	62	9167
 visbek	Visbek		DE	52.8363	8.3112	41	9164
 versailles فرسايليس	Versailles	فرسايليس	US	38.0526	-84.7300	16	9146
 vettweiss	Vettweiss		DE	50.7333	6.6000	41	9116
@@ -1904,7 +1904,7 @@ villa rica	Villa Rica		PE	-10.7394	-75.2697	20	7448
 vengambur	Vengambur		IN	11.1053	77.8783	6	7443
 villongo	Villongo		IT	45.6694	9.9308	62	7436
 venkatapuram	Venkatapuram		IN	12.5344	78.2020	6	7430
-vedano al lambro	Vedano al Lambro		IT	45.6088	9.2678	62	7426
+vedano lambro	Vedano al Lambro		IT	45.6088	9.2678	62	7426
 major vieira	Major Vieira		BR	-26.3678	-50.3281	7	7425
 vrutky فورتكي	Vrutky	فورتكي	SK	49.1133	18.9171	200	7424
 vidra	Vidra		RO	45.9167	26.9000	81	7423
@@ -2508,7 +2508,7 @@ milton village	Milton Village		US	42.2668	-71.0717	16	5123
 vaggeryd	Vaggeryd		SE	57.4981	14.1484	94	5122
 jose pedro varela	Jose Pedro Varela		UY	-33.4545	-54.5359	112	5118
 la voulte-sur-rhone لا	La Voulte-sur-Rhone		FR	44.7996	4.7793	69	5108
-montorio al vomano	Montorio al Vomano		IT	42.5812	13.6372	62	5107
+montorio vomano	Montorio al Vomano		IT	42.5812	13.6372	62	5107
 vladimirovac	Vladimirovac		RS	45.0312	20.8657	111	5106
 villa de leyva	Villa de Leyva		CO	5.6341	-73.5244	21	5103
 san andres villa seca	San Andres Villa Seca		GT	14.5780	-91.5854	133	5102
@@ -5343,7 +5343,7 @@ velayat rud ولاترود رود	Velayat Rud	وَلاترود	IR	36.0805	51.381
 villigen	Villigen		CH	47.5268	8.2149	205	1381
 vinicne sumice	Vinicne Sumice		CZ	49.2136	16.8254	118	1381
 velbivka	Velbivka		UA	50.3492	34.0332	46	1381
-san vito al mantico	San Vito al Mantico		IT	45.4716	10.8924	62	1380
+san vito mantico	San Vito al Mantico		IT	45.4716	10.8924	62	1380
 victoria	Victoria		RO	47.6102	27.1673	81	1380
 vallieres	Vallieres		FR	45.9004	5.9386	69	1378
 villers-sur-coudun	Villers-sur-Coudun		FR	49.4831	2.8046	69	1377
@@ -6002,7 +6002,7 @@ vernerice	Vernerice		CZ	50.6611	14.3011	118	1083
 vorwerk	Vorwerk		DE	53.1904	9.1528	41	1083
 villeneuve-les-bouloc	Villeneuve-les-Bouloc		FR	43.7690	1.4256	69	1083
 rocchetta a volturno	Rocchetta a Volturno		IT	41.6258	14.0890	62	1083
-san vito al torre	San Vito al Torre		IT	45.8959	13.3759	62	1083
+san vito torre	San Vito al Torre		IT	45.8959	13.3759	62	1083
 vidalengo	Vidalengo		IT	45.5224	9.6413	62	1083
 san vicente	San Vicente		MX	20.4280	-102.6552	8	1083
 cuza voda	Cuza Voda		RO	45.3902	27.4484	81	1083
@@ -9039,7 +9039,7 @@ villa	Villa d'Oneta		IT	45.8707	9.8193	62	302
 alagna valsesia	Alagna Valsesia		IT	45.8518	7.9375	62	301
 vilamacolum	Vilamacolum		ES	42.1962	3.0566	42	299
 valdefuentes de sangusin	Valdefuentes de Sangusin		ES	40.4658	-5.8329	42	297
-cerro al volturno	Cerro al Volturno		IT	41.6542	14.1032	62	297
+cerro volturno	Cerro al Volturno		IT	41.6542	14.1032	62	297
 villanueva de alcoron	Villanueva de Alcoron		ES	40.6796	-2.2515	42	296
 veganzones	Veganzones		ES	41.1931	-3.9933	42	296
 daya vieja	Daya Vieja		ES	38.1048	-0.7380	42	295

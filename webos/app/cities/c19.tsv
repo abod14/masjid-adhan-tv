@@ -170,7 +170,7 @@ iida اييدا	Iida	إييدا	JP	35.5196	137.8207	12	101536
 isulan سلطان قدرت	Isulan		PH	6.6294	124.6050	44	101455
 itaim bibi	Itaim Bibi		BR	-23.5858	-46.6824	7	101452
 ijok	Ijok		MY	3.3167	101.4000	101	100899
-nahiyat al iskandariyah اسكندريه ناحيه	Nahiyat al Iskandariyah	ناحية الإسكندرية	IQ	32.8873	44.3462	23	100600
+nahiyat iskandariyah اسكندريه ناحيه	Nahiyat al Iskandariyah	ناحية الإسكندرية	IQ	32.8873	44.3462	23	100600
 itarsi	Itarsi		IN	22.6148	77.7622	6	100574
 izumisano	Izumisano		JP	34.4167	135.3167	12	100131
 inda silase	Inda Silase		ET	14.1031	38.2829	37	100100
@@ -210,7 +210,7 @@ isiolo	Isiolo		KE	0.3546	37.5822	34	78650
 circoiscrizione i	Circoiscrizione I		IT	45.0664	7.6868	62	78523
 ilioupoli	Ilioupoli		GR	37.9315	23.7678	162	78153
 ipiales	Ipiales		CO	0.8250	-77.6397	21	77729
-itay al barud ايتاي بارود	Itay al Barud	إيتاي البارود	EG	30.8870	30.6672	13	77606
+itay barud ايتاي بارود	Itay al Barud	إيتاي البارود	EG	30.8870	30.6672	13	77606
 inowroclaw	Inowroclaw		PL	52.7989	18.2639	84	77597
 itapetinga	Itapetinga		BR	-15.2489	-40.2478	52	76795
 electronic city phase i	Electronic City Phase I		IN	12.8549	77.6633	6	76348
@@ -235,7 +235,7 @@ inaruwa	Inaruwa		NP	26.6068	87.1478	102	70093
 indang	Indang		PH	14.1953	120.8769	44	70092
 imola	Imola		IT	44.3592	11.7132	62	69953
 izmayil	Izmayil		UA	45.3506	28.8375	46	69932
-ihnasya al madinah	Ihnasya al Madinah		EG	29.0895	30.9432	13	68976
+ihnasya madinah	Ihnasya al Madinah		EG	29.0895	30.9432	13	68976
 inongo اينونجو	Inongo	إينونجو	CD	-1.9275	18.2881	1	68852
 ito اتو	Ito	إتو	JP	34.9667	139.0833	12	68773
 itapecuru mirim	Itapecuru Mirim		BR	-3.3925	-44.3586	58	68723
@@ -293,7 +293,7 @@ islampur	Islampur		IN	26.2654	88.1898	6	55691
 barrow in furness	Barrow in Furness		GB	54.1109	-3.2276	15	55489
 idappadi	Idappadi		IN	11.5862	77.8389	6	54823
 iwade	Iwade		JP	34.2500	135.3167	12	53967
-al ibrahimiyah ابراهيميه	Al Ibrahimiyah	الإبراهيمية	EG	30.7188	31.5630	13	53791
+ibrahimiyah ابراهيميه	Al Ibrahimiyah	الإبراهيمية	EG	30.7188	31.5630	13	53791
 inada	Inada		JP	36.4333	140.5167	12	53502
 ilo	Ilo		PE	-17.6319	-71.3411	20	53476
 itabirito	Itabirito		BR	-20.2533	-43.8014	7	53365
@@ -495,7 +495,7 @@ santa isabel	Santa Isabel		MX	32.6307	-115.5704	79	29311
 inca	Inca		ES	39.7211	2.9109	42	29308
 iuna	Iuna		BR	-20.3458	-41.5358	7	29290
 el putxet i farro	el Putxet i el Farro		ES	41.4069	2.1439	42	29278
-tayyibat al imam طيبه امام	Tayyibat al Imam	طيبة الامام	SY	35.2659	36.7122	71	29259
+tayyibat imam طيبه امام	Tayyibat al Imam	طيبة الامام	SY	35.2659	36.7122	71	29259
 la verneda i pau	la Verneda i la Pau		ES	41.4240	2.2030	42	29250
 irinjalakuda	Irinjalakuda		IN	10.3424	76.2112	6	29208
 ilula	Ilula		TZ	-7.6766	36.0366	29	29193
@@ -705,7 +705,7 @@ itapiuna	Itapiuna		BR	-4.5644	-38.9222	58	20520
 ile-des-soeurs	Ile-des-Soeurs		CA	45.4603	-73.5482	48	20461
 itatira	Itatira		BR	-4.5289	-39.6222	58	20424
 itajuipe	Itajuipe		BR	-14.6781	-39.3750	52	20398
-timayy al imdid تمي امديد	Timayy al Imdid	تمي الإمديد	EG	30.9438	31.5293	13	20389
+timayy imdid تمي امديد	Timayy al Imdid	تمي الإمديد	EG	30.9438	31.5293	13	20389
 itororo	Itororo		BR	-15.1169	-40.0703	52	20388
 iisalmi ايسلمي	Iisalmi	إيسلمي	FI	63.5592	27.1907	165	20330
 haldensleben i هالدنسلبن	Haldensleben I	هالدنسلبن	DE	52.2891	11.4098	41	20294
@@ -1852,7 +1852,7 @@ schonach im schwarzwald	Schonach im Schwarzwald		DE	48.1423	8.2029	41	4259
 bowen island	Bowen Island		CA	49.3847	-123.3362	164	4256
 itacambira	Itacambira		BR	-17.0647	-43.3089	7	4252
 isla verde	Isla Verde		AR	-33.2389	-62.4034	70	4245
-oog in al	Oog in Al		NL	52.0864	5.0847	142	4235
+oog in	Oog in Al		NL	52.0864	5.0847	142	4235
 itatskiy	Itatskiy		RU	56.0700	89.0369	182	4235
 iroquois falls	Iroquois Falls		CA	48.7669	-80.6831	48	4232
 ipswich	Ipswich		US	42.6793	-70.8412	16	4222
@@ -2188,7 +2188,7 @@ san ignacio	San Ignacio		CL	-36.7997	-72.0315	30	2990
 igan	Igan		MY	2.8228	111.7079	193	2989
 san isidro	San Isidro		PH	13.7686	121.2308	44	2980
 oteoa i	Oteoa I		CI	6.2568	-6.3613	25	2978
-al ittihad اتحاد بيتللو	Al Ittihad	الاتحاد	PS	31.9755	35.1159	199	2978
+ittihad اتحاد بيتللو	Al Ittihad	الاتحاد	PS	31.9755	35.1159	199	2978
 rankin inlet ان نناوت	Rankin Inlet		CA	62.8091	-92.0853	362	2975
 inza	Inza		CO	2.5545	-76.0672	21	2972
 abra de ilog	Abra de Ilog		PH	13.4437	120.7291	44	2971
@@ -2346,7 +2346,7 @@ maloye isakovo	Maloye Isakovo		RU	54.7327	20.5841	194	2563
 imabetsu	Imabetsu		JP	41.1750	140.4844	12	2562
 inobulan	Inobulan		PH	8.8864	124.7947	44	2561
 israelandia	Israelandia		BR	-16.3178	-50.9081	7	2560
-masakin shirkat abu al wafa lil muqawalat wa istithmar مساكن شركه ابو وفا للمقاولات و استثمار عقاري	Masakin Shirkat Abu al Wafa lil Muqawalat wa al Istithmar al 'Aqari	مساكن شركة ابو الوفا للمقاولات و الإستثمار العقاري	EG	30.0325	31.2963	13	2560
+masakin shirkat abu wafa lil muqawalat wa istithmar مساكن شركه ابو وفا للمقاولات و استثمار عقاري	Masakin Shirkat Abu al Wafa lil Muqawalat wa al Istithmar al 'Aqari	مساكن شركة ابو الوفا للمقاولات و الإستثمار العقاري	EG	30.0325	31.2963	13	2560
 buch in tirol	Buch in Tirol		AT	47.3745	11.7540	85	2548
 ileanda	Ileanda		RO	47.3333	23.6333	81	2546
 iggingen	Iggingen		DE	48.8317	9.8789	41	2545
@@ -4497,7 +4497,7 @@ indrapuri	Indrapuri		ID	5.4770	95.4174	17	0
 mata ie	Mata Ie		ID	5.5278	95.3347	17	0
 sungai iyu	Sungai Iyu		ID	4.4051	98.1325	17	0
 ilaga	Ilaga		ID	-3.9500	137.4000	206	0
-ibrahim al khalil ئيبراهيم ابراهيم خليل	Ibrahim al Khalil	ابراهيم الخليل	IQ	37.1396	42.5699	23	0
+ibrahim khalil ئيبراهيم ابراهيم خليل	Ibrahim al Khalil	ابراهيم الخليل	IQ	37.1396	42.5699	23	0
 ikata-cho	Ikata-cho		JP	33.4883	132.3542	12	0
 inuotose	Inuotose		JP	40.6018	141.3266	12	0
 ichikawa-minami	Ichikawa-minami		JP	35.7263	139.9039	12	0

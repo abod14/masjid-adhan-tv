@@ -34,7 +34,7 @@ rio branco ريو برانكو	Rio Branco	ريو برانكو	BR	-9.9747	-67.810
 rajamahendravaram	Rajamahendravaram		IN	17.0052	81.7778	6	376333
 rohtak روهتاك	Rohtak	روهتاك	IN	28.8945	76.5892	6	374292
 rustenburg روستنبرغ	Rustenburg	روستنبرغ	ZA	-25.6676	27.2421	14	373695
-ras al khaimah اlkhaymat راس خيمه	Ras Al Khaimah	راس الخيمة	AE	25.7895	55.9432	39	351943
+ras khaimah اlkhaymat راس خيمه	Ras Al Khaimah	راس الخيمة	AE	25.7895	55.9432	39	351943
 ribeirao das neves	Ribeirao das Neves		BR	-19.7669	-44.0867	7	346971
 west raleigh	West Raleigh		US	35.7868	-78.6639	16	338759
 randburg راندبورج راندبورغ	Randburg	راندبورغ	ZA	-26.0941	28.0012	14	337053
@@ -61,7 +61,7 @@ rishon letsiyyon	Rishon LeTsiyyon		IL	31.9710	34.7894	135	259275
 sao jose de ribamar	Sao Jose de Ribamar		BR	-2.5557	-44.0599	58	259164
 rugao	Rugao		CN	32.3704	120.5765	0	257400
 richards bay	Richards Bay		ZA	-28.7830	32.0377	14	252968
-al min ramadan 10 رمضان عاشر من مدينه	Al 'Ashir min Ramadan	العاشر من رمضان	EG	30.2964	31.7463	13	246148
+min ramadan 10 رمضان عاشر من مدينه	Al 'Ashir min Ramadan	العاشر من رمضان	EG	30.2964	31.7463	13	246148
 rivne روفنو	Rivne	روفنو	UA	50.6204	26.2370	46	243873
 ramagundam	Ramagundam		IN	18.7550	79.4740	6	242979
 rio verde	Rio Verde		BR	-17.7981	-50.9281	7	241494
@@ -274,7 +274,7 @@ piet retief	Piet Retief		ZA	-27.0071	30.8132	14	84349
 reinickendorf	Reinickendorf		DE	52.5639	13.3355	41	83972
 la villa del rosario	La Villa del Rosario		VE	10.3258	-72.3134	45	82766
 rutshuru	Rutshuru		CD	-1.1867	29.4467	63	82680
-reef al fujairah city ريف فجيره	Reef Al Fujairah City	ريف الفجيرة	AE	25.1448	56.2476	39	82310
+reef fujairah city ريف فجيره	Reef Al Fujairah City	ريف الفجيرة	AE	25.1448	56.2476	39	82310
 maple ridge مابل ريدج	Maple Ridge	مابل ريدج	CA	49.2194	-122.6019	164	82256
 tres rios	Tres Rios		BR	-22.1167	-43.2092	7	82142
 ratodero رتوديرو	Ratodero	رتوديرو	PK	27.8023	68.2890	5	81935
@@ -910,7 +910,7 @@ rustaq رستاق روستاق	Rustaq	روستاق	AF	37.1260	69.8304	33	25636
 ridgewood	Ridgewood		US	40.9793	-74.1165	16	25621
 white river	White River		ZA	-25.3318	31.0117	14	25607
 rinteln رينتلن	Rinteln	رينتلن	DE	52.1860	9.0792	41	25602
-riyad al رياض خبراء	Riyad al Khabra'	رِياض الخَبراء	SA	26.0667	43.5534	31	25588
+riyad رياض خبراء	Riyad al Khabra'	رِياض الخَبراء	SA	26.0667	43.5534	31	25588
 rhawnhurst	Rhawnhurst		US	40.0618	-75.0557	16	25581
 reedley ريدلي	Reedley	ريدلي	US	36.5963	-119.4504	38	25569
 rottweil روتفايل	Rottweil	روتفايل	DE	48.1678	8.6272	41	25510
@@ -942,11 +942,11 @@ rockledge روكليدج	Rockledge	روكليدج	US	28.3508	-80.7253	16	24926
 renhe	Renhe		CN	26.4167	101.0167	0	24903
 costa rica	Costa Rica		MX	24.5907	-107.3899	150	24874
 rudolstadt رودولشتات	Rudolstadt	رودولشتات	DE	50.7204	11.3405	41	24852
-ar ram wa dahiyat al barid رام وضاحيه بريد	Ar Ram wa Dahiyat al Barid	الرام وضاحية البريد	PS	31.8495	35.2342	199	24838
+ar ram wa dahiyat barid رام وضاحيه بريد	Ar Ram wa Dahiyat al Barid	الرام وضاحية البريد	PS	31.8495	35.2342	199	24838
 santa rita do passa quatro	Santa Rita do Passa Quatro		BR	-21.7103	-47.4781	7	24833
 eagle river	Eagle River		US	61.3214	-149.5678	223	24793
 romainville رومن رومينفيل	Romainville	رومينفيل	FR	48.8854	2.4348	69	24772
-rahad al bardi	Rahad al Bardi		SD	11.3000	23.8833	76	24768
+rahad bardi	Rahad al Bardi		SD	11.3000	23.8833	76	24768
 nowa ruda	Nowa Ruda		PL	50.5801	16.5016	84	24753
 reading	Reading		US	42.5256	-71.0953	16	24747
 zumpango del rio	Zumpango del Rio		MX	17.6544	-99.5272	8	24719
@@ -1211,7 +1211,7 @@ rufino	Rufino		AR	-34.2624	-62.7113	70	18361
 ronchin	Ronchin		FR	50.5988	3.0906	69	18331
 ramjibanpur	Ramjibanpur		IN	22.8282	87.6089	6	18318
 riachao do dantas	Riachao do Dantas		BR	-11.0689	-37.7250	128	18313
-ribat al khayr	Ribat Al Khayr		MA	33.8152	-4.4072	40	18278
+ribat khayr	Ribat Al Khayr		MA	33.8152	-4.4072	40	18278
 cinco ranch سينكو رانش	Cinco Ranch	سينكو رانش	US	29.7388	-95.7580	53	18274
 rikuzen-takata	Rikuzen-Takata		JP	39.0203	141.6542	12	18262
 rhoon	Rhoon		NL	51.8575	4.4222	142	18250
@@ -2284,7 +2284,7 @@ gold river قولد	Gold River		US	38.6263	-121.2466	38	7912
 terra roxa	Terra Roxa		BR	-20.7889	-48.3297	7	7904
 north rocks	North Rocks		AU	-33.7722	151.0172	26	7899
 rampur	Rampur		IN	20.1981	83.5205	6	7892
-al ritchie	Al Ritchie		CA	50.4425	-104.5850	226	7890
+ritchie	Al Ritchie		CA	50.4425	-104.5850	226	7890
 three rivers	Three Rivers		CA	46.1845	-62.5679	196	7883
 rosto de cao	Rosto de Cao		PT	37.7445	-25.6405	315	7880
 serra ricco	Serra Ricco		IT	44.5107	8.9381	62	7879
@@ -4137,7 +4137,7 @@ rottenbach	Rottenbach		DE	49.1500	11.0333	41	2890
 three rivers	Three Rivers		US	42.1812	-72.3606	16	2890
 candido rodrigues	Candido Rodrigues		BR	-21.3253	-48.6308	7	2889
 rozay-en-brie	Rozay-en-Brie		FR	48.6833	2.9582	69	2887
-san rocco al porto	San Rocco al Porto		IT	45.0820	9.6972	62	2883
+san rocco porto	San Rocco al Porto		IT	45.0820	9.6972	62	2883
 lomas de rio medio cuatro	Lomas de Rio Medio Cuatro		MX	19.1933	-96.2106	8	2882
 richgrove	Richgrove		US	35.7966	-119.1079	38	2882
 ramnicelu	Ramnicelu		RO	45.3638	27.1112	81	2880
@@ -4277,7 +4277,7 @@ roelofarendsveen	Roelofarendsveen		NL	52.2033	4.6333	142	2710
 reynoldsville	Reynoldsville		US	41.0970	-78.8886	16	2710
 colonia san luis rey	Colonia San Luis Rey		MX	20.9356	-100.7361	8	2707
 pine ridge	Pine Ridge		US	41.1460	-74.9912	16	2707
-al raafah	Al Raafah		AE	25.5507	55.6862	39	2704
+raafah	Al Raafah		AE	25.5507	55.6862	39	2704
 rosita south	Rosita South		US	28.6238	-100.4284	53	2704
 amuco de la reforma	Amuco de la Reforma		MX	18.2936	-100.6397	8	2703
 riacho da cruz	Riacho da Cruz		BR	-5.9364	-37.9464	58	2701
@@ -4893,7 +4893,7 @@ raskovice	Raskovice		CZ	49.6198	18.4729	118	2062
 rafat رافات	Rafat	رافات	PS	31.8710	35.1918	199	2061
 reynolds heights	Reynolds Heights		US	41.3451	-80.3942	16	2061
 rest	Pilgrim's Rest		ZA	-24.9050	30.7533	14	2061
-al rashaydeh	Al Rashaydeh		PS	31.7529	35.3474	199	2060
+rashaydeh	Al Rashaydeh		PS	31.7529	35.3474	199	2060
 rotunda	Rotunda		RO	47.4875	26.5247	81	2060
 rutland	Rutland		US	42.8789	-89.3501	53	2060
 rivarolo mantovano	Rivarolo Mantovano		IT	45.0727	10.4371	62	2059
@@ -4911,7 +4911,7 @@ randvaal	Randvaal		ZA	-26.4336	28.0927	14	2049
 ribeira da barca	Ribeira da Barca		CV	15.1374	-23.7595	252	2048
 rantsila	Rantsila		FI	64.5061	25.6645	165	2048
 robertsbridge	Robertsbridge		GB	50.9857	0.4725	15	2047
-rumat al-hayb رمه هيب	Rumat al-Hayb	رمة الهيب	IL	32.7775	35.3046	135	2047
+rumat hayb رمه هيب	Rumat al-Hayb	رمة الهيب	IL	32.7775	35.3046	135	2047
 richmond	Richmond		JM	18.2548	-76.8880	136	2046
 ridgetop ريدجتوب	Ridgetop	ريدجتوب	US	36.3950	-86.7794	53	2042
 la roquebrussanne	La Roquebrussanne		FR	43.3403	5.9760	69	2041
@@ -6769,7 +6769,7 @@ royalton	Royalton		US	40.1873	-76.7300	16	1023
 reichenfels	Reichenfels		AT	47.0072	14.7442	85	1022
 rez	Rez		CZ	50.1773	14.3573	118	1022
 rudinska	Rudinska		SK	49.3150	18.7176	200	1022
-sesto al reghena	Sesto al Reghena		IT	45.8494	12.8130	62	1021
+sesto reghena	Sesto al Reghena		IT	45.8494	12.8130	62	1021
 rians	Rians		FR	47.1788	2.6136	69	1020
 colonia rafael corrales ayala	Colonia Rafael Corrales Ayala		MX	20.9019	-101.5161	8	1020
 robert lee	Robert Lee		US	31.8924	-100.4848	53	1020
@@ -6960,7 +6960,7 @@ rovate	Rovate		IT	45.7104	8.8457	62	965
 rio	Rio		US	27.2195	-80.2392	16	965
 castellfollit de la roca	Castellfollit de la Roca		ES	42.2197	2.5495	42	964
 la reforma	La Reforma		MX	17.9476	-96.0709	8	964
-bayt ar rush al fawqa بيت روش فوقا	Bayt ar Rush al Fawqa	بيت الروش الفوقا	PS	31.4520	34.9265	199	964
+bayt ar rush fawqa بيت روش فوقا	Bayt ar Rush al Fawqa	بيت الروش الفوقا	PS	31.4520	34.9265	199	964
 ramsele	Ramsele		SE	64.0667	19.5500	94	964
 reurieth	Reurieth		DE	50.4500	10.6500	41	963
 los reyes	Los Reyes		MX	18.6706	-97.0429	8	963
@@ -8119,7 +8119,7 @@ roscani	Roscani		RO	47.4558	27.4002	81	683
 radisne	Radisne		UA	46.4923	30.5736	46	683
 ravelsbach	Ravelsbach		AT	48.5500	15.8500	85	682
 rochefort-en-terre	Rochefort-en-Terre		FR	47.6995	-2.3370	69	682
-sogliano al rubicone	Sogliano al Rubicone		IT	44.0050	12.3012	62	682
+sogliano rubicone	Sogliano al Rubicone		IT	44.0050	12.3012	62	682
 ryzha	Ryzha		UA	47.9751	25.0493	46	682
 roux-miroir	Roux-Miroir		BE	50.7086	4.7827	131	681
 rageleje	Rageleje		DK	56.0981	12.1654	120	681
@@ -9775,7 +9775,7 @@ valtablado del rio	Valtablado del Rio		ES	40.7142	-2.4022	42	20
 rongelap رونجيلاب	Rongelap	رونجيلاب	MH	11.1635	166.8941	305	19
 rimella	Rimella		IT	45.9081	8.1822	62	15
 ribordone	Ribordone		IT	45.4325	7.5023	62	15
-scalo romagnano al monte	Scalo Romagnano al Monte		IT	40.6103	15.4477	62	11
+scalo romagnano monte	Scalo Romagnano al Monte		IT	40.6103	15.4477	62	11
 roascio	Roascio		IT	44.4171	8.0223	62	4
 raska	Raska		RS	43.2872	20.6153	111	4
 ru-ye sang sng	Ru-ye Sang		AF	35.3200	67.6339	33	0
@@ -10290,7 +10290,7 @@ rudbar اسلام اباد رودبار	Rudbar	اسلام آباد	IR	28.0290	57
 rey ري شهر	Rey	الري	IR	35.5935	51.4400	24	0
 umm ar rasas ام رصاص	Umm ar Rasas	أم الرصاص	JO	31.5123	35.9184	110	0
 samma ar rawsan سما روسان	Samma ar Rawsan	سما الروسان	JO	32.6379	35.8266	110	0
-rujm ash shami al gharbi رجم شامي غربي	Rujm ash Shami al Gharbi	رجم الشامي الغربي	JO	31.8369	36.0049	110	0
+rujm ash shami gharbi رجم شامي غربي	Rujm ash Shami al Gharbi	رجم الشامي الغربي	JO	31.8369	36.0049	110	0
 ar ruwayshid رويشد	Ar Ruwayshid	الرويشد	JO	32.5015	38.2041	110	0
 ar rusayfah رصيفه	Ar Rusayfah	الرصيفة	JO	32.0173	36.0327	110	0
 ar rishah ريشه	Ar Rishah	الريشة	JO	30.2244	35.2167	110	0
@@ -10406,7 +10406,7 @@ wadi razan وادي رزان	Wadi Razan	وادي رزان	SA	17.4724	42.8407	31	
 riyadh رياض	Riyadh	الرياض	SD	15.5834	32.5677	76	0
 ronninge	Ronninge		SE	59.2000	17.7333	94	0
 ar riqama رقاما رقامه	Ar Riqama	الرقامة	SY	34.5388	36.9191	71	0
-rasm al harmal رسم حرمل امام	Rasm al Harmal	رسم الحرمل	SY	36.2449	37.7161	71	0
+rasm harmal رسم حرمل امام	Rasm al Harmal	رسم الحرمل	SY	36.2449	37.7161	71	0
 rankus رنكوس	Rankus	رنكوس	SY	33.7562	36.3883	71	0
 raju راجو	Raju	راجو	SY	36.6760	36.6641	71	0
 junaynat raslan جنينه رسلان	Junaynat Raslan	جنينة رسلان	SY	34.9279	36.1240	71	0

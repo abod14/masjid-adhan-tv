@@ -14,7 +14,7 @@ shaoxing شاوكسينج	Shaoxing	شاوكسينج	CN	30.0024	120.5786	0	230000
 sharjah اماره شارقه شارجه مدينه	Sharjah	إمارة الشارقة	AE	25.3342	55.4122	39	1800000
 xinyang شينيانج	Xinyang	شينيانج	CN	32.1228	114.0656	0	1416800
 shiraz شيراز	Shiraz	شيراز	IR	29.6103	52.5311	24	1249942
-shubra al khaymah شبرا خيمه	Shubra al Khaymah	شبرا الخيمة	EG	30.1251	31.2505	13	1240289
+shubra khaymah شبرا خيمه	Shubra al Khaymah	شبرا الخيمة	EG	30.1251	31.2505	13	1240289
 shymkent شيمكنت	Shymkent	شيمكنت	KZ	42.3099	69.6004	75	1200000
 yerevan شهر يريفان	Yerevan	يريفان	AM	40.1776	44.5126	122	1144700
 guatemala city شهر مدينه غواتيمالا	Guatemala City	مدينة غواتيمالا	GT	14.6407	-90.5133	133	994938
@@ -37,7 +37,7 @@ chanda شاندرابور	Chanda	شاندرابور	IN	19.9508	79.2952	6	328351
 shahriar شهريار	Shahriar	شهريار	IR	35.6588	51.0577	24	309607
 qods شهر قدس شهرك قلعه حسن خان هسن كرج	Qods	شهر قدس	IR	35.7214	51.1090	24	309605
 khomeyni shahr شهر سده	Khomeyni Shahr	سده	IR	32.6856	51.5361	24	277334
-shibin al kawm شبين كوم	Shibin al Kawm	شبين الكوم	EG	30.5526	31.0090	13	267945
+shibin kawm شبين كوم	Shibin al Kawm	شبين الكوم	EG	30.5526	31.0090	13	267945
 shimonoseki شيمونوسكي	Shimonoseki	شيمونوسكي	JP	33.9555	130.9371	12	265684
 chingola شينغولا	Chingola	شينغولا	ZM	-12.5290	27.8838	65	256560
 winston-salem كارولاينا شماليه	Winston-Salem		US	36.0999	-80.2442	16	241218
@@ -94,7 +94,7 @@ eslamabad-e gharb اسلام اباد غرب شاه	Eslamabad-e Gharb	اسلام
 sharurah شروره	Sharurah	شرورة	SA	17.4830	47.1170	31	90000
 fulad shahr فولاد شهر	Fulad Shahr	فولاد شهر	IR	32.4866	51.3967	24	88426
 sugar land شوجر لاند	Sugar Land	شوجر لاند	US	29.6197	-95.6350	53	88156
-al marj شعبيه مرج	Al Marj	شعبية المرج	LY	32.4926	20.8291	109	85315
+marj شعبيه مرج	Al Marj	شعبية المرج	LY	32.4926	20.8291	109	85315
 mehestan شهر مهستان	Mehestan		IR	35.9891	50.7451	24	85200
 monte chingolo مونته مونتي شينجولو شينغولو	Monte Chingolo	مونتي شينغولو	AR	-34.7296	-58.3542	47	85060
 chiguayante شيغوانتي	Chiguayante	شيغوانتي	CL	-36.9256	-73.0284	30	84718
@@ -106,11 +106,11 @@ shibukawa شيبوكاوا	Shibukawa	شيبوكاوا	JP	36.4833	139.0000	12	760
 shirbin شربين مصر	Shirbin	شربين	EG	31.1969	31.5243	13	76081
 ash شهداء	Ash Shuhada'	الشهداء	EG	30.5968	30.8993	13	76071
 schaumburg شامبورغ	Schaumburg	شامبورغ	US	42.0334	-88.0834	53	74693
-shibin al qanatir شبين قناطر	Shibin al Qanatir	شبين القناطر	EG	30.3127	31.3202	13	73711
+shibin qanatir شبين قناطر	Shibin al Qanatir	شبين القناطر	EG	30.3127	31.3202	13	73711
 shostka شوستاكا	Shostka	شوستاكا	UA	51.8643	33.4728	46	73197
 shumen شومن	Shumen	شومن	BG	43.2706	26.9229	121	72342
 ash shafa شفا	Ash Shafa	الشفا	SA	21.0727	40.3184	31	72190
-al ghanayim غنايم شرقيه	Al Ghanayim	الغنايم	EG	26.8752	31.3296	13	70884
+ghanayim غنايم شرقيه	Al Ghanayim	الغنايم	EG	26.8752	31.3296	13	70884
 sherwood park شيروود بارك	Sherwood Park	شيروود بارك	CA	53.5168	-113.3187	108	70618
 sheki شكي	Sheki	شكي	AZ	41.1919	47.1706	61	68400
 sanlucar de barrameda شلوقه	Sanlucar de Barrameda	شلوقة	ES	36.7781	-6.3515	42	68037
@@ -122,7 +122,7 @@ shiroi شيروي	Shiroi	شيروي	JP	35.8000	140.0667	12	62441
 kogon شهر	Kogon		UZ	39.7275	64.5547	178	62300
 sopron شوبرون	Sopron	شوبرون	HU	47.6850	16.5905	83	62246
 lar شهر لار	Lar	لار	IR	27.6834	54.3417	24	62045
-al shamkhah city مدينه شامخه	Al Shamkhah City	مدينة الشامخة	AE	24.3927	54.7078	39	61710
+shamkhah city مدينه شامخه	Al Shamkhah City	مدينة الشامخة	AE	24.3927	54.7078	39	61710
 chambery شامبيري	Chambery	شامبيري	FR	45.5663	5.9208	69	61640
 schwaebisch gmuend شفايبيش غموند	Schwaebisch Gmuend	شفايبيش غموند	DE	48.7995	9.7981	41	61216
 shuya شوايا	Shuya	شوايا	RU	56.8486	41.3869	9	60705
@@ -140,7 +140,7 @@ schweinfurt شفاينفورت	Schweinfurt	شفاينفورت	DE	50.0494	10.2218
 bandar-e torkaman بندر شاه	Bandar-e Torkaman	بَندَرِ شاه	IR	36.9012	54.0720	24	53970
 chateauroux شاتورو شتورو	Chateauroux	شاتورو	FR	46.8125	1.6936	69	53301
 cholet شوله فرانسه	Cholet	شوله	FR	47.0589	-0.8797	69	53160
-muadamiyat al-sham معضميه شام شيح شيخ	Muadamiyat al-Sham	معضمية	SY	33.4647	36.2017	71	52738
+muadamiyat sham معضميه شام شيح شيخ	Muadamiyat al-Sham	معضمية	SY	33.4647	36.2017	71	52738
 sherman oaks شرمن	Sherman Oaks		US	34.1511	-118.4493	38	52677
 segovia شقوبيه	Segovia	شقوبية	ES	40.9481	-4.1184	42	51683
 shahr-e babak شهر	Shahr-e Babak		IR	30.1165	55.1186	24	51620
@@ -307,7 +307,7 @@ shahrak شهرك	Shahrak	شهرك	AF	34.1074	64.3052	33	15967
 chateau-thierry شتو	Chateau-Thierry		FR	49.0464	3.4030	69	15938
 shively شيفلي	Shively	شيفلي	US	38.2001	-85.8227	174	15713
 schwarzenberg شفارتسنبرغ	Schwarzenberg	شفارتسنبرغ	DE	50.5379	12.7852	41	15475
-al hilal ash sharqiyah هلال شرقيه	Al Hilal ash Sharqiyah	اَلْهِلاَل اَلشَّرْقِيَّة	QA	25.2604	51.5463	217	15461
+hilal ash sharqiyah هلال شرقيه	Al Hilal ash Sharqiyah	اَلْهِلاَل اَلشَّرْقِيَّة	QA	25.2604	51.5463	217	15461
 schwechat شوخات	Schwechat	شوخات	AT	48.1400	16.4770	85	15373
 straelen اشترلن شتريلن	Straelen	شتريلن	DE	51.4419	6.2664	41	15325
 shal شال	Shal	شال	IR	35.8981	49.7691	24	15290
@@ -315,7 +315,7 @@ shelbyville شيلبيفيل	Shelbyville	شيلبيفيل	US	38.2120	-85.2236	16
 new territory شوقر	New Territory		US	29.5941	-95.6808	53	15186
 schwyz اشووتس شوائز شويز	Schwyz	شويز	CH	47.0208	8.6541	205	15181
 schwarzenbek شفارتسينبك	Schwarzenbek	شفارتسينبك	DE	53.5051	10.4823	41	14832
-al azraq ash shamali ازرق شمالي	Al Azraq ash Shamali	الأزرق الشمالي	JO	31.8821	36.8302	110	14800
+azraq ash shamali ازرق شمالي	Al Azraq ash Shamali	الأزرق الشمالي	JO	31.8821	36.8302	110	14800
 shahba شهبا	Shahba	شهبا	SY	32.8524	36.6285	71	14784
 stadtbergen شتاتبرغن	Stadtbergen	شتاتبرغن	DE	48.3664	10.8464	41	14705
 imanshahr اشترجان شهر	Imanshahr	اشترجان	IR	32.4735	51.4770	24	14633
@@ -432,7 +432,7 @@ shahr شهر	Qal'ah-ye Shahr		AF	35.5473	65.5676	33	7756
 qaryat manarat shabak جميل حمد قريه مناره شبك	Qaryat Manarat Shabak	قرية منارة شبك	IQ	36.3170	43.3310	23	7745
 schweich شفايش	Schweich	شفايش	DE	49.8222	6.7526	41	7643
 shorewood شوروود	Shorewood	شوروود	US	44.9008	-93.5891	53	7614
-al hiyar شعبيه هير	Sha'biyyat Al Hiyar	شعبية الهير	AE	24.5824	55.7467	39	7610
+hiyar شعبيه هير	Sha'biyyat Al Hiyar	شعبية الهير	AE	24.5824	55.7467	39	7610
 chibougamau شيبوغامو	Chibougamau	شيبوغامو	CA	49.9168	-74.3659	48	7563
 sharur city شارور	Sharur City	شارور	AZ	39.5530	44.9799	61	7500
 ash shamaliyah عصيره شماليه	'Asirah ash Shamaliyah	عصيرة الشمالية	PS	32.2512	35.2672	199	7475
@@ -463,7 +463,7 @@ schwarzenfeld شوارتسنفلد	Schwarzenfeld	شوارتسنفلد	DE	49.3877
 cherry valley شيري فالي	Cherry Valley	شيري فالي	US	33.9725	-116.9772	38	6362
 chaat شعت شعث	Chaat	شعث	LB	34.1422	36.2311	80	6322
 stolpen شتولبن	Stolpen	شتولبن	DE	51.0490	14.0794	41	6284
-umm al sheif ام شيف	Umm Al Sheif	ام الشيف	AE	25.1323	55.2057	39	6263
+umm sheif ام شيف	Umm Al Sheif	ام الشيف	AE	25.1323	55.2057	39	6263
 shrewsbury شروزبري	Shrewsbury	شروزبري	US	38.5903	-90.3368	53	6254
 manzanares el real مانزاناريس ش ريال	Manzanares el Real	مانزاناريس ش ريال	ES	40.7263	-3.8626	42	6231
 chillicothe شيليكوث	Chillicothe	شيليكوث	US	40.9223	-89.4862	53	6226
@@ -475,7 +475,7 @@ ash shuqayri شقيري	Ash Shuqayri	الشقيري	SA	17.1311	42.8267	31	6069
 spangenberg شبانغنبرغ	Spangenberg	شبانغنبرغ	DE	51.1164	9.6627	41	6039
 sheridan شيريدان	Sheridan	شيريدان	US	39.6469	-105.0253	156	6039
 schaan شاان شان	Schaan	شاان	LI	47.1650	9.5087	350	5998
-shibli-umm al-ghanam شبلي - ام غنم	Shibli-Umm al-Ghanam	الشبلي - أم الغنم	IL	32.6910	35.4010	135	5995
+shibli-umm ghanam شبلي - ام غنم	Shibli-Umm al-Ghanam	الشبلي - أم الغنم	IL	32.6910	35.4010	135	5995
 cherryville شيريفيل	Cherryville	شيريفيل	US	35.3787	-81.3790	16	5974
 schoeppenstedt شوبنشتيت	Schoeppenstedt	شوبنشتيت	DE	52.1431	10.7745	41	5961
 shenkursk شنكورسك	Shenkursk	شنكورسك	RU	62.1090	42.9006	9	5893
@@ -543,7 +543,7 @@ west bay shore وست شور ويست باي	West Bay Shore	ويست باي شو
 shahr deraz شهردراز	Shahr Deraz	شهردراز	IR	27.1833	60.7258	24	4618
 shelbyville شيلبيفيل	Shelbyville	شيلبيفيل	US	39.4064	-88.7901	53	4599
 east palestine ايسانت باليستاين دوغو شرق فلسطين	East Palestine	شرق فلسطين	US	40.8340	-80.5404	16	4576
-al ash sharqiyah مزرعه شرقيه	Al Mazra'ah ash Sharqiyah	المزرعة الشرقية	PS	32.0002	35.2815	199	4435
+ash sharqiyah مزرعه شرقيه	Al Mazra'ah ash Sharqiyah	المزرعة الشرقية	PS	32.0002	35.2815	199	4435
 shingle springs شينغلي سبرينغز	Shingle Springs	شينغلي سبرينغز	US	38.6657	-120.9261	38	4432
 novi seher شهر	Novi Seher		BA	44.5103	18.0262	157	4416
 winslow شائر	Winslow		GB	51.9428	-0.8813	15	4407
@@ -639,13 +639,13 @@ sheykh shaban شيخ شبان	Sheykh Shaban	شيخ شبان	IR	32.5899	50.6039	2
 dayr sharaf دير شرف	Dayr Sharaf	دير شرف	PS	32.2533	35.1889	199	2681
 sciara شارا	Sciara	شارا	IT	37.9151	13.7618	62	2623
 shamsabad شمس اباد	Shamsabad	شمس آباد	IR	32.1664	50.8535	24	2609
-masakin shirkat abu al wafa lil muqawalat wa istithmar مساكن شركه ابو وفا للمقاولات و استثمار عقاري	Masakin Shirkat Abu al Wafa lil Muqawalat wa al Istithmar al 'Aqari	مساكن شركة ابو الوفا للمقاولات و الإستثمار العقاري	EG	30.0325	31.2963	13	2560
+masakin shirkat abu wafa lil muqawalat wa istithmar مساكن شركه ابو وفا للمقاولات و استثمار عقاري	Masakin Shirkat Abu al Wafa lil Muqawalat wa al Istithmar al 'Aqari	مساكن شركة ابو الوفا للمقاولات و الإستثمار العقاري	EG	30.0325	31.2963	13	2560
 shallowater شالووتر	Shallowater	شالووتر	US	33.6890	-101.9982	53	2555
 شجاع	Shoja'	شجاع	IR	38.9003	45.6435	24	2538
 schoenau im schwarzwald شونا شوارتزوالد شوناو ام شفارتسفالد	Schoenau im Schwarzwald	شوناو إم شفارتسفالد	DE	47.7862	7.8944	41	2525
 chokurdakh شوكورداخ	Chokurdakh	شوكورداخ	RU	70.6183	147.8969	266	2506
 midway شهرستان	Midway		US	36.3001	-82.4237	16	2491
-al lubban ash sharqiyah لبن شرقيه	Al Lubban ash Sharqiyah	اللبن الشرقية	PS	32.0701	35.2403	199	2439
+lubban ash sharqiyah لبن شرقيه	Al Lubban ash Sharqiyah	اللبن الشرقية	PS	32.0701	35.2403	199	2439
 schwanebeck شفاننبك	Schwanebeck	شفاننبك	DE	51.9679	11.1239	41	2435
 shepherd شيفيرد	Shepherd	شيفيرد	US	30.4980	-94.9966	53	2418
 shahrestan شهرستان	Shahrestan	شهرستان	IR	37.4209	49.8111	24	2385
@@ -717,7 +717,7 @@ maydanshakhr mydan ميدان شهر	Maydanshakhr	ميدان شهر	AF	34.3956	6
 cherokee شيروكي	Cherokee	شيروكي	US	36.7545	-98.3567	53	1560
 choctaw lake شوكتو لاك	Choctaw Lake	شوكتو لاك	US	39.9601	-83.4849	16	1546
 charouine شروين	Charouine	شروين	DZ	29.0150	-0.2644	60	1536
-shuyukh al شيوخ عروب	Shuyukh al 'Arrub	شيوخ العروب	PS	31.6173	35.1437	199	1527
+shuyukh شيوخ عروب	Shuyukh al 'Arrub	شيوخ العروب	PS	31.6173	35.1437	199	1527
 do shakhkharat دو شخراط	Do Shakhkharat	دو شخّراط	IR	33.1487	50.4463	24	1526
 ghana town شهر غنا	Ghana Town	شهر غنا	GM	13.3840	-16.7660	218	1500
 an nazlah ash sharqiyah نزله شرقيه	An Nazlah ash Sharqiyah	النزلة الشرقية	PS	32.4107	35.1092	199	1500
@@ -901,15 +901,15 @@ nahiyat ali ash sharqi علي شرقي ناحيه	Nahiyat Ali ash Sharqi	ناح�
 shir gah شير	Shir Gah		IR	36.2987	52.8902	24	0
 shahr قائم شهر	Qa'em Shahr	قائم شهر	IR	36.4822	52.8869	24	0
 rey ري شهر	Rey	الري	IR	35.5935	51.4400	24	0
-ash shunah al janubiyah شونه جنوبيه	Ash Shunah al Janubiyah	الشونة الجنوبية	JO	31.8915	35.6178	110	0
-rujm ash shami al gharbi رجم شامي غربي	Rujm ash Shami al Gharbi	رجم الشامي الغربي	JO	31.8369	36.0049	110	0
+ash shunah janubiyah شونه جنوبيه	Ash Shunah al Janubiyah	الشونة الجنوبية	JO	31.8915	35.6178	110	0
+rujm ash shami gharbi رجم شامي غربي	Rujm ash Shami al Gharbi	رجم الشامي الغربي	JO	31.8369	36.0049	110	0
 ash shunah shamaliyah شونه شماليه	Ash Shunah ash Shamaliyah	الشونة الشمالية	JO	32.6202	35.6145	110	0
-al mazar ash shamali مزار شمالي	Al Mazar ash Shamali	المزار الشمالي	JO	32.4704	35.7969	110	0
-burri al shreef بري شريف	Burri Al Shreef	بري الشريف	SD	15.6041	32.5813	76	0
+mazar ash shamali مزار شمالي	Al Mazar ash Shamali	المزار الشمالي	JO	32.4704	35.7969	110	0
+burri shreef بري شريف	Burri Al Shreef	بري الشريف	SD	15.6041	32.5813	76	0
 sirrin ash shamaliyah سرين شماليه صرين	Sirrin ash Shamaliyah	صرين الشمالية	SY	36.5884	38.2979	71	0
 shuyukh tahtani شيوخ تحتاني	Shuyukh Tahtani	شيوخ تحتاني	SY	36.7506	38.0768	71	0
 shin شين	Shin	شين	SY	34.7786	36.4237	71	0
-shaykh al hadid شيخ حديد	Shaykh al Hadid	شيخ الحديد	SY	36.5007	36.5994	71	0
+shaykh hadid شيخ حديد	Shaykh al Hadid	شيخ الحديد	SY	36.5007	36.5994	71	0
 sharan شران شرانلي	Sharan	شرانلي	SY	36.6234	36.9366	71	0
 kuwayris sharqi كويرس شرقي	Kuwayris Sharqi	كويرس شرقي	SY	36.1668	37.5382	71	0
 barri ash sharqi بري شرقي	Barri ash Sharqi	برّي الشرقي	SY	34.9810	37.2010	71	0
@@ -926,10 +926,10 @@ shihan as sufla شحن سفلي	Shihan as Sufla	شحن السفلى	YE	17.7700	5
 shibam شبام	Shibam	شبام	YE	15.5094	43.9044	77	0
 ash sharyah شريه	Ash Sharyah	الشرية	YE	14.3566	45.0224	77	0
 sharas شرس	Sharas	شرس	YE	15.7123	43.6493	77	0
-shaharat al ghis شهاره غيس	Shaharat al Ghis	شهارة	YE	16.1841	43.7023	77	0
+shaharat ghis شهاره غيس	Shaharat al Ghis	شهارة	YE	16.1841	43.7023	77	0
 ash shaykh شيخ عثمان	Ash Shaykh `Uthman	الشيخ عثمان	YE	12.8768	44.9931	77	0
 ash shatt ام شط	Ash Shatt	أم شط	YE	12.8936	44.0357	77	0
 ash shahil شاهل	Ash Shahil	الشاهل	YE	15.8666	43.4049	77	0
 ash shaghadirah شغادره	Ash Shaghadirah	الشغادرة	YE	15.6200	43.5206	77	0
 ad dis ash sharqiyah ديس شرقيه	Ad Dis ash Sharqiyah	الديس الشرقية	YE	14.9084	49.9485	77	0
-al shiruj شروج	Al Shiruj	الشروج	YE	14.6853	47.7693	77	0
+shiruj شروج	Al Shiruj	الشروج	YE	14.6853	47.7693	77	0

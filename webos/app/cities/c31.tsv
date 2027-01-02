@@ -113,7 +113,7 @@ ualog	Ualog		PH	10.5740	123.3933	44	60548
 umm el fahm auma اlfahm biaumi اlnuwr ام فحم بام نور	Umm el Fahm	أم الفحم	IL	32.5176	35.1540	135	60209
 uki	Uki		JP	32.6222	130.6618	12	59928
 ullal	Ullal		IN	12.8057	74.8606	6	59116
-umm al quwain city ام قيوين مدينه	Umm Al Quwain City	أم القيوين	AE	25.5647	55.5552	39	59098
+umm quwain city ام قيوين مدينه	Umm Al Quwain City	أم القيوين	AE	25.5647	55.5552	39	59098
 upleta	Upleta		IN	21.7401	70.2826	6	58775
 una	Una		IN	20.8232	71.0379	6	58528
 uzlovaya اوزلوفايا	Uzlovaya	أوزلوفايا	RU	53.9839	38.1598	9	58458
@@ -537,7 +537,7 @@ urucania	Urucania		BR	-20.3508	-42.7394	7	10600
 union city يونيون سيتي	Union City	يونيون سيتي	US	36.4242	-89.0570	53	10573
 ustyuzhna اوستيوجنا	Ustyuzhna	أوستيوجنا	RU	58.8394	36.4321	9	10566
 unterfoehring	Unterfoehring		DE	48.1925	11.6429	41	10500
-umm al aranib ام ارانب	Umm al Aranib	ام الارانب	LY	26.1339	14.7372	109	10493
+umm aranib ام ارانب	Umm al Aranib	ام الارانب	LY	26.1339	14.7372	109	10493
 uzda	Uzda		BY	53.4627	27.2137	82	10474
 ulft	Ulft		NL	51.8900	6.3778	142	10440
 ujezd nad lesy	Ujezd nad Lesy		CZ	50.0765	14.6595	118	10429
@@ -579,7 +579,7 @@ upper mount gravatt	Upper Mount Gravatt		AU	-27.5613	153.0845	50	9144
 umbuzeiro	Umbuzeiro		BR	-7.6956	-35.6636	58	9124
 ujalaiwadi	Ujalaiwadi		IN	16.6654	74.2711	6	9075
 usmate-velate	Usmate-Velate		IT	45.6480	9.3625	62	9059
-um jar al gharbiyya	Um Jar Al Gharbiyya		SD	13.8013	32.4078	76	9038
+um jar gharbiyya	Um Jar Al Gharbiyya		SD	13.8013	32.4078	76	9038
 union de tula	Union de Tula		MX	19.9565	-104.2681	8	9035
 unterhausen	Unterhausen		DE	48.4298	9.2550	41	9030
 kampung umbai	Kampung Umbai		MY	2.1586	102.3475	101	8989
@@ -704,7 +704,7 @@ untergriesbach	Untergriesbach		DE	48.5743	13.6672	41	6294
 underwood	Underwood		AU	-27.6089	153.1113	50	6285
 ulldecona	Ulldecona		ES	40.5973	0.4472	42	6273
 uluyol	Uluyol		TR	39.5475	44.0769	2	6264
-umm al sheif ام شيف	Umm Al Sheif	ام الشيف	AE	25.1323	55.2057	39	6263
+umm sheif ام شيف	Umm Al Sheif	ام الشيف	AE	25.1323	55.2057	39	6263
 urmary	Urmary		RU	55.6789	47.9440	9	6256
 rejon ulicy kleczkowskiej	Rejon ulicy Kleczkowskiej		PL	51.1297	17.0338	84	6223
 nova uniao	Nova Uniao		BR	-10.9042	-62.5611	183	6200
@@ -870,7 +870,7 @@ verkhniy uslon	Verkhniy Uslon		RU	55.7680	48.9776	9	4265
 ummendorf	Ummendorf		DE	48.0667	9.8333	41	4254
 urusha	Urusha		RU	54.0514	122.8845	232	4252
 university gardens يونيفرستي غاردينس	University Gardens	يونيفرستي غاردينس	US	40.7773	-73.7226	16	4226
-umm al qittayn ام قطين	Umm al Qittayn	أم القطّين	JO	32.3145	36.6283	110	4225
+umm qittayn ام قطين	Umm al Qittayn	أم القطّين	JO	32.3145	36.6283	110	4225
 unirea	Unirea		RO	44.1500	23.1833	81	4225
 ussana	Ussana		IT	39.3937	9.0750	62	4216
 urozhaynoye	Urozhaynoye		RU	44.7883	44.9228	9	4215
@@ -1609,7 +1609,7 @@ u of s lands south management area	U of S Lands South Management Area		CA	52.127
 urique	Urique		MX	27.2118	-107.9158	137	1102
 ursa	Ursa		RO	43.7878	24.6379	81	1102
 uda-clocociov	Uda-Clocociov		RO	43.8879	24.7144	81	1102
-al-khasha upper خشعه عليا	AL-khasha upper	الخشعة العليا	YE	14.3404	46.7137	77	1100
+khasha upper خشعه عليا	AL-khasha upper	الخشعة العليا	YE	14.3404	46.7137	77	1100
 la union	La Union		MX	17.8992	-88.8809	140	1099
 uch tappeh	Uch Tappeh		IR	34.5999	48.9874	24	1096
 unanov	Unanov		CZ	48.9008	16.0635	118	1093
@@ -2230,7 +2230,7 @@ unterschuetzen	Unterschuetzen		AT	47.3189	16.2037	85	509
 utendorf	Utendorf		DE	50.6167	10.4333	41	509
 el porvenir numero uno	El Porvenir Numero Uno		MX	20.3897	-97.2981	8	509
 bolsa de tosalibampo uno	Bolsa de Tosalibampo Uno		MX	26.1112	-109.1734	150	509
-umm al khayr ام خير فقير	Umm al Khayr	أم الخير	PS	31.4254	35.1957	199	508
+umm khayr ام خير فقير	Umm al Khayr	أم الخير	PS	31.4254	35.1957	199	508
 unterfriesach	Unterfriesach		AT	47.1667	15.3333	85	507
 uspenivka	Uspenivka		UA	48.1999	37.0203	46	507
 ulignano	Ulignano		IT	43.5055	11.0816	62	506
@@ -2465,8 +2465,8 @@ ullong	Ullong		ID	-1.3708	133.9131	206	0
 ulu siau	Ulu Siau		ID	2.7314	125.4082	99	0
 feletto umberto	Feletto Umberto		IT	46.1032	13.2220	62	0
 umm ar rasas ام رصاص	Umm ar Rasas	أم الرصاص	JO	31.5123	35.9184	110	0
-umm al jimal ام جمال	Umm al Jimal	أم الجمال	JO	32.3286	36.3679	110	0
-umm al basatin ام بساتين	Umm al Basatin	أم البساتين	JO	31.8245	35.8779	110	0
+umm jimal ام جمال	Umm al Jimal	أم الجمال	JO	32.3286	36.3679	110	0
+umm basatin ام بساتين	Umm al Basatin	أم البساتين	JO	31.8245	35.8779	110	0
 usa	Usa		JP	33.4395	131.3367	12	0
 ureshino	Ureshino		JP	33.1352	130.0572	12	0
 uch-terek	Uch-Terek		KG	41.7622	73.2003	139	0

@@ -459,7 +459,7 @@ marburg an der lahn	Marburg an der Lahn		DE	50.8090	8.7707	41	78895
 cam le	Cam Le		VN	16.0177	108.2038	4	78837
 lins	Lins		BR	-21.6786	-49.7425	7	78503
 linping	Linping		CN	30.4225	120.2972	0	78180
-sirs al layyanah سرس ليانه	Sirs al Layyanah	سرس الليانة	EG	30.4428	30.9698	13	78168
+sirs layyanah سرس ليانه	Sirs al Layyanah	سرس الليانة	EG	30.4428	30.9698	13	78168
 lulea لولئو لوليا لوليو	Lulea	لوليو	SE	65.5841	22.1547	94	77832
 linkou	Linkou		CN	45.2762	130.2733	0	77754
 campo limpo paulista	Campo Limpo Paulista		BR	-23.2055	-46.7838	7	77632
@@ -495,7 +495,7 @@ padre las casas	Padre Las Casas		CL	-38.7608	-72.5982	30	72892
 lanxi	Lanxi		CN	46.2577	126.2806	0	72528
 licheng	Licheng		CN	31.4281	119.4835	0	72276
 larnaca لارنكا	Larnaca	لارنكا	CY	34.9221	33.6279	237	72000
-al lith ليث	Al Lith	الليث	SA	20.1480	40.2722	31	72000
+lith ليث	Al Lith	الليث	SA	20.1480	40.2722	31	72000
 lynwood لينووود	Lynwood	لينووود	US	33.9303	-118.2115	38	71989
 la paz	La Paz		PH	15.4413	120.7286	44	71978
 le bardo باردو	Le Bardo	باردو	TN	36.8106	10.1348	158	71961
@@ -2517,7 +2517,7 @@ la puebla de cazalla	La Puebla de Cazalla		ES	37.2216	-5.3115	42	11033
 largs	Largs		GB	55.7963	-4.8634	15	11030
 little chute ليتل تشوت	Little Chute	ليتل تشوت	US	44.2800	-88.3184	53	11026
 le gros-morne	Le Gros-Morne		MQ	14.7000	-61.0000	268	11025
-al lagowa	Al Lagowa		SD	11.4000	29.1333	76	11024
+lagowa	Al Lagowa		SD	11.4000	29.1333	76	11024
 loano	Loano		IT	44.1278	8.2574	62	11014
 lokhvytsya	Lokhvytsya		UA	50.3644	33.2715	46	11014
 la tuque لاتاك	La Tuque	لاتاك	CA	47.4334	-72.7824	48	11001
@@ -3330,7 +3330,7 @@ lemoore station	Lemoore Station		US	36.2633	-119.9048	38	7438
 lugoff لوغوف	Lugoff	لوغوف	US	34.2274	-80.6893	16	7434
 le canet	Le Canet		FR	43.3261	5.3723	69	7431
 lulaman لولمان بست	Lulaman	لولمان	IR	37.2556	49.8163	24	7426
-vedano al lambro	Vedano al Lambro		IT	45.6088	9.2678	62	7426
+vedano lambro	Vedano al Lambro		IT	45.6088	9.2678	62	7426
 round lake park	Round Lake Park		US	42.3570	-88.0768	53	7426
 lapovo	Lapovo		RS	44.1842	21.0973	111	7422
 le plessis-bouchard	Le Plessis-Bouchard		FR	49.0000	2.2333	69	7420
@@ -3535,7 +3535,7 @@ ladrawan	Ladrawan		IN	28.7866	76.9365	6	6905
 sao thome das letras	Sao Thome das Letras		BR	-21.7222	-44.9853	7	6904
 vallo della lucania	Vallo della Lucania		IT	40.2279	15.2663	62	6899
 litchfield ليتشفيلد	Litchfield	ليتشفيلد	US	39.1753	-89.6543	53	6897
-san colombano al lambro	San Colombano al Lambro		IT	45.1832	9.4903	62	6896
+san colombano lambro	San Colombano al Lambro		IT	45.1832	9.4903	62	6896
 lalman	Lalman		IN	26.6981	88.3512	6	6894
 lalogo	Lalogo		CI	8.8333	-6.3566	25	6893
 sant lluis سان لويس	Sant Lluis	سان لويس	ES	39.8494	4.2582	42	6892
@@ -3702,7 +3702,7 @@ sevilla la nueva	Sevilla La Nueva		ES	40.3477	-4.0273	42	6445
 leedon park	Leedon Park		SG	1.3169	103.7942	27	6440
 la libertad	La Libertad		GT	15.5142	-91.8694	133	6439
 landing	Landing		US	40.9051	-74.6652	16	6436
-licey al medio	Licey al Medio		DO	19.4333	-70.6000	66	6435
+licey medio	Licey al Medio		DO	19.4333	-70.6000	66	6435
 la verriere لا	La Verriere		FR	48.7520	1.9465	69	6427
 lesquin	Lesquin		FR	50.5823	3.1190	69	6424
 whitmore lake وايتمور لاك	Whitmore Lake	وايتمور لاك	US	42.4397	-83.7453	168	6423
@@ -5062,7 +5062,7 @@ logobia	Logobia		CI	6.1853	-5.7887	25	3917
 lychen لوشن	Lychen	لوشن	DE	53.2109	13.3156	41	3917
 lake of the pines	Lake of the Pines		US	39.0396	-121.0566	38	3917
 lege	Lege		FR	46.8852	-1.5988	69	3916
-kafr al labad كفر لبد	Kafr al Labad	كفر اللبد	PS	32.2997	35.1095	199	3915
+kafr labad كفر لبد	Kafr al Labad	كفر اللبد	PS	32.2997	35.1095	199	3915
 lokosovo	Lokosovo		RU	61.1333	74.8167	97	3915
 lawrence park	Lawrence Park		US	40.3456	-76.8008	16	3915
 shishkin les	Shishkin Les		RU	55.4126	37.1887	9	3913
@@ -5745,7 +5745,7 @@ santa ana la ladera	Santa Ana la Ladera		MX	19.5958	-99.8700	8	3208
 lesogorskiy	Lesogorskiy		RU	61.0455	28.9294	9	3208
 lambermont	Lambermont		BE	50.5904	5.8324	131	3206
 lonzo	Lonzo		CI	10.0357	-5.3974	25	3204
-san zenone al lambro	San Zenone al Lambro		IT	45.3268	9.3560	62	3203
+san zenone lambro	San Zenone al Lambro		IT	45.3268	9.3560	62	3203
 lungaog	Lungaog		PH	7.5294	125.6878	44	3203
 lorette	Lorette		FR	45.5110	4.5824	69	3202
 lecousse	Lecousse		FR	48.3673	-1.2181	69	3202
@@ -6550,7 +6550,7 @@ lake meade لاك ميد	Lake Meade	لاك ميد	US	39.9851	-77.0372	16	2563
 leutasch	Leutasch		AT	47.3689	11.1440	85	2562
 muzza di cornegliano laudense	Muzza di Cornegliano Laudense		IT	45.2846	9.4717	62	2562
 liberta pal	Liberta		AG	17.0414	-61.7905	282	2560
-masakin shirkat abu al wafa lil muqawalat wa istithmar مساكن شركه ابو وفا للمقاولات و استثمار عقاري	Masakin Shirkat Abu al Wafa lil Muqawalat wa al Istithmar al 'Aqari	مساكن شركة ابو الوفا للمقاولات و الإستثمار العقاري	EG	30.0325	31.2963	13	2560
+masakin shirkat abu wafa lil muqawalat wa istithmar مساكن شركه ابو وفا للمقاولات و استثمار عقاري	Masakin Shirkat Abu al Wafa lil Muqawalat wa al Istithmar al 'Aqari	مساكن شركة ابو الوفا للمقاولات و الإستثمار العقاري	EG	30.0325	31.2963	13	2560
 loutra aidhipsou	Loutra Aidhipsou		GR	38.8569	23.0474	162	2560
 leger	Leger		CA	53.4580	-113.5763	108	2559
 le plan-de-la-tour	Le Plan-de-la-Tour		FR	43.3333	6.5500	69	2558
@@ -6615,7 +6615,7 @@ laucha	Laucha		DE	51.2242	11.6799	41	2517
 le cailar	Le Cailar		FR	43.6759	4.2362	69	2517
 lens-sur-geer	Lens-sur-Geer		BE	50.7216	5.3509	131	2516
 le conquet	Le Conquet		FR	48.3605	-4.7709	69	2516
-al lusayli	Al Lusayli		AE	24.9314	55.4753	39	2514
+lusayli	Al Lusayli		AE	24.9314	55.4753	39	2514
 pedro laurentino	Pedro Laurentino		BR	-8.0683	-42.2850	58	2514
 lagunillas	Lagunillas		MX	20.4593	-100.2931	8	2513
 llutxent	Llutxent		ES	38.9333	-0.3500	42	2512
@@ -6726,7 +6726,7 @@ lechbruck	Lechbruck		DE	47.7016	10.7949	41	2442
 lucino	Lucino		IT	45.7835	9.0434	62	2441
 leppaekorpi	Leppaekorpi		FI	60.3627	25.0935	165	2440
 lancefield	Lancefield		AU	-37.2773	144.7360	28	2439
-al lubban ash sharqiyah لبن شرقيه	Al Lubban ash Sharqiyah	اللبن الشرقية	PS	32.0701	35.2403	199	2439
+lubban ash sharqiyah لبن شرقيه	Al Lubban ash Sharqiyah	اللبن الشرقية	PS	32.0701	35.2403	199	2439
 el llano	El Llano		DO	18.8167	-71.6333	66	2438
 lavrica	Lavrica		SI	46.0000	14.5573	225	2438
 lynchburg لينشبرغ لينشبورج	Lynchburg	لينشبرغ	US	34.9620	-90.1030	53	2437
@@ -6824,7 +6824,7 @@ langpas	Langpas		PH	5.9750	120.9490	44	2378
 lomas de san juan	Lomas de San Juan		MX	16.9852	-99.8038	8	2377
 la playosa	La Playosa		AR	-32.0993	-63.0318	70	2376
 lamoni لاموني لووا	Lamoni	لاموني	US	40.6228	-93.9341	53	2376
-cerro al lambro	Cerro al Lambro		IT	45.3300	9.3391	62	2373
+cerro lambro	Cerro al Lambro		IT	45.3300	9.3391	62	2373
 hacienda la cruz	Hacienda la Cruz [Fraccionamiento]		MX	20.6333	-100.2628	8	2373
 lutana	Lutana		AU	-42.8347	147.3115	228	2372
 lucianopolis	Lucianopolis		BR	-22.4311	-49.5225	7	2372
@@ -7735,7 +7735,7 @@ la esperanza	La Esperanza		PA	8.4061	-82.7901	208	1890
 liubech	Liubech		UA	51.7022	30.6602	46	1890
 los alamos لس اموس	Los Alamos	لس آلاموس	US	34.7444	-120.2782	38	1890
 salvatierra de los barros	Salvatierra de los Barros		ES	38.4909	-6.6842	42	1889
-qaryat al lakk قريه لك	Qaryat al Lakk	قرية اللك	IQ	36.3016	43.2626	23	1889
+qaryat lakk قريه لك	Qaryat al Lakk	قرية اللك	IQ	36.3016	43.2626	23	1889
 lozove	Lozove		UA	44.9011	34.1599	185	1889
 la martella	La Martella		IT	40.6625	16.5355	62	1888
 lendrum place	Lendrum Place		CA	53.4950	-113.5221	108	1887
@@ -8012,7 +8012,7 @@ la pimienta	La Pimienta		MX	17.1411	-92.7622	8	1755
 geovillas laureles del campanario	Geovillas Laureles del Campanario		MX	21.3306	-101.9236	8	1755
 la rotta	La Rotta		IT	43.6585	10.6784	62	1754
 lunz am see	Lunz am See		AT	47.8612	15.0300	85	1753
-longone al segrino	Longone al Segrino		IT	45.8143	9.2514	62	1753
+longone segrino	Longone al Segrino		IT	45.8143	9.2514	62	1753
 la murette	La Murette		FR	45.3789	5.5420	69	1752
 lintgen	Lintgen		LU	49.7224	6.1302	271	1752
 la sidra	La Sidra		MX	18.9337	-97.0797	8	1752
@@ -8762,7 +8762,7 @@ lihula	Lihula		EE	58.6814	23.8453	209	1457
 le mayet-de-montagne	Le Mayet-de-Montagne		FR	46.0709	3.6667	69	1457
 la concepcion	La Concepcion		MX	22.5158	-102.2649	8	1457
 nuevo leon	Nuevo Leon		MX	25.7193	-103.2951	123	1456
-al lubban gharbi لبن غربي	Al Lubban al Gharbi	اللبن الغربي	PS	32.0350	35.0393	199	1456
+lubban gharbi لبن غربي	Al Lubban al Gharbi	اللبن الغربي	PS	32.0350	35.0393	199	1456
 liljendal	Liljendal		FI	60.5735	26.0526	165	1455
 luson - luesen	Luson		IT	46.7462	11.7610	62	1455
 santa luzia	Santa Luzia		PT	37.1022	-7.6620	190	1455
@@ -9218,7 +9218,7 @@ lochovice	Lochovice		CZ	49.8532	13.9813	118	1322
 llano de la puerta	Llano de la Puerta		MX	16.7428	-99.5268	8	1322
 linggi	Linggi		MY	2.4857	102.0096	101	1322
 saint lucia	Saint Lucia		ZA	-28.3762	32.4118	14	1322
-san lorenzo al mare	San Lorenzo al Mare		IT	43.8538	7.9641	62	1321
+san lorenzo mare	San Lorenzo al Mare		IT	43.8538	7.9641	62	1321
 lazaro cardenas	Lazaro Cardenas		MX	15.7178	-92.2550	115	1321
 ledi	Ledi		CI	8.2495	-3.1245	25	1320
 la selle-la-forge	La Selle-la-Forge		FR	48.7330	-0.5410	69	1320
@@ -9659,7 +9659,7 @@ lebedinyy	Lebedinyy		RU	58.4884	125.4942	232	1213
 la gleize	La Gleize		BE	50.4107	5.8470	131	1212
 lac-connelly	Lac-Connelly		CA	45.8979	-73.9723	48	1212
 san vicente de la sonsierra	San Vicente de la Sonsierra		ES	42.5632	-2.7607	42	1212
-calceranica al lago	Calceranica al Lago		IT	46.0046	11.2437	62	1212
+calceranica lago	Calceranica al Lago		IT	46.0046	11.2437	62	1212
 la reforma	La Reforma		MX	21.0744	-98.8698	8	1212
 la presa	La Presa		MX	22.3434	-105.3941	150	1212
 la panadera	La Panadera		MX	21.8656	-102.6934	8	1212
@@ -11056,7 +11056,7 @@ lesjoefors	Lesjoefors		SE	59.9759	14.1826	94	948
 lakeview	Lakeview		US	32.5232	-93.8294	53	948
 la mata	La Mata		ES	39.9412	-4.4382	42	947
 landos	Landos		FR	44.8429	3.8318	69	947
-spinone al lago	Spinone al Lago		IT	45.7648	9.9216	62	947
+spinone lago	Spinone al Lago		IT	45.7648	9.9216	62	947
 lupoaia	Lupoaia		RO	44.8145	22.9613	81	947
 lissaro	Lissaro		IT	45.4607	11.7456	62	946
 galliate lombardo	Galliate Lombardo		IT	45.7849	8.7704	62	946
@@ -12079,7 +12079,7 @@ seccion la toma	Seccion la Toma		MX	14.9625	-92.1636	8	800
 lubiszyn	Lubiszyn		PL	52.7807	14.9479	84	800
 locusteni	Locusteni		RO	43.9746	23.9975	81	800
 tatranska lomnica	Tatranska Lomnica		SK	49.1662	20.2813	200	800
-al-khasha lower خشعه سفلي	AL-khasha Lower	الخشعة السفلى	YE	14.3470	46.7312	77	800
+khasha lower خشعه سفلي	AL-khasha Lower	الخشعة السفلى	YE	14.3470	46.7312	77	800
 manganeses de la polvorosa	Manganeses de la Polvorosa		ES	42.0356	-5.7469	42	799
 ejido de la concepcion los banos primero	Ejido de la Concepcion de los Banos Primero		MX	19.6959	-99.8586	8	799
 lutzhorn	Lutzhorn		DE	53.8250	9.7691	41	798
@@ -13557,7 +13557,7 @@ lebrade	Lebrade		DE	54.2173	10.4215	41	640
 lanciego lantziego	Lanciego		ES	42.5625	-2.5134	42	640
 limony	Limony		FR	45.3520	4.7578	69	640
 lit	Lit		IN	31.8041	75.7695	6	640
-zibido al lambro	Zibido al Lambro		IT	45.2793	9.2739	62	640
+zibido lambro	Zibido al Lambro		IT	45.2793	9.2739	62	640
 la mestiza	La Mestiza		MX	18.9913	-96.5717	8	640
 la caldera	La Caldera		MX	19.5001	-97.8691	8	640
 las cruces	Las Cruces		MX	21.0227	-103.1127	8	640
@@ -14368,7 +14368,7 @@ la magdalena cuaxixtla	La Magdalena Cuaxixtla		MX	18.8792	-97.9581	8	571
 cubiri de la maquina	Cubiri de la Maquina		MX	25.8161	-108.2844	150	571
 los naranjos seccion	Los Naranjos 2da. Seccion		MX	17.8758	-93.3831	8	571
 lindeberg	Lindeberg		NO	60.0383	11.1242	127	571
-khallat al luzah خله لوزه	Khallat al Luzah	خلة اللوزة	PS	31.6737	35.2027	199	571
+khallat luzah خله لوزه	Khallat al Luzah	خلة اللوزة	PS	31.6737	35.2027	199	571
 park lake	Park Lake		US	38.3451	-85.4733	16	571
 languira	Languira		CI	7.6767	-4.6807	25	570
 ledrada	Ledrada		ES	40.4688	-5.7204	42	570
@@ -14645,7 +14645,7 @@ lanvellec	Lanvellec		FR	48.6198	-3.5378	69	551
 lisolaj	Lisolaj		MK	41.1483	21.3025	195	551
 la palma	La Palma		MX	20.4106	-97.7525	8	551
 de los santos	De los Santos		MX	18.0614	-93.3708	8	551
-santa clara al lienzo	Santa Clara (Camino al Lienzo Charro)		MX	18.9156	-96.9642	8	551
+santa clara lienzo	Santa Clara (Camino al Lienzo Charro)		MX	18.9156	-96.9642	8	551
 lunca mare	Lunca Mare		RO	45.1993	25.7452	81	551
 liiceni	Liiceni		RO	44.1234	24.2762	81	551
 leitersdorf bei hartberg	Leitersdorf bei Hartberg		AT	47.1500	16.0333	85	550
@@ -18003,7 +18003,7 @@ lukino	Lukino		RU	56.8593	28.4643	9	0
 lukhovitsy	Lukhovitsy		RU	54.9418	39.0250	9	0
 laptevo	Laptevo		RU	56.7426	28.8344	9	0
 la passe لا باس	La Passe	لا باس	SC	-4.3481	55.8327	309	0
-burri al lamab بري لاماب	Burri Al Lamab	بري اللاماب	SD	15.6012	32.5751	76	0
+burri lamab بري لاماب	Burri Al Lamab	بري اللاماب	SD	15.6012	32.5751	76	0
 st lars	St Lars		SE	55.6857	13.1805	94	0
 lughaye	Lughaye		SO	10.6857	43.9440	55	0
 lam thap	Lam Thap		TH	8.0723	99.2922	18	0
@@ -18151,4 +18151,4 @@ cu lao dung	Cu Lao Dung		VN	9.5930	106.2060	4	0
 quan lap vo	Quan Lap Vo		VN	10.3555	105.5812	4	0
 huyen bao lam	Huyen Bao Lam		VN	11.6996	107.7625	4	0
 lawdar لودر	Lawdar	لودر	YE	13.8828	45.8686	77	0
-al luhayyah لحيه	Al Luhayyah	اللحية	YE	15.7031	42.6909	77	0
+luhayyah لحيه	Al Luhayyah	اللحية	YE	15.7031	42.6909	77	0

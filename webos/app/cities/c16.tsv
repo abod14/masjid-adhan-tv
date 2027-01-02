@@ -20,7 +20,7 @@ frankfurt am main فرانكفورت	Frankfurt am Main	فرانكفورت	DE	50.
 feira de santana	Feira de Santana		BR	-12.2667	-38.9667	52	616272
 fresno فرزنو فريسنو	Fresno	فريسنو	US	36.7477	-119.7724	38	542107
 juiz de fora	Juiz de Fora		BR	-21.7642	-43.3503	7	540756
-al fayyum استان فيوم محافظه	Al Fayyum	الفيوم	EG	29.3100	30.8418	13	519047
+fayyum استان فيوم محافظه	Al Fayyum	الفيوم	EG	29.3100	30.8418	13	519047
 florianopolis فلوريانوبوليس	Florianopolis	فلوريانوبوليس	BR	-27.5967	-48.5492	7	508826
 fukuyama	Fukuyama		JP	34.4833	133.3667	12	468812
 fujisawa فوجيساوا	Fujisawa	فوجيساوا	JP	35.3493	139.4767	12	439728
@@ -69,7 +69,7 @@ favoriten	Favoriten		AT	48.1612	16.3823	85	201882
 fengcheng	Fengcheng		CN	40.4536	124.0717	0	195700
 fuding	Fuding		CN	27.3273	120.2140	0	192352
 fuenlabrada فوينلابرادا	Fuenlabrada	فوينلابرادا	ES	40.2842	-3.7942	42	190496
-al fallujah فلوجه	Al Fallujah	الفلوجة	IQ	33.3491	43.7860	23	190159
+fallujah فلوجه	Al Fallujah	الفلوجة	IQ	33.3491	43.7860	23	190159
 nova friburgo	Nova Friburgo		BR	-22.2819	-42.5311	7	189939
 santa anita - los ficus	Santa Anita - Los Ficus		PE	-12.0505	-76.9733	20	184614
 fort lauderdale فورت لاودردال	Fort Lauderdale	فورت لاودردال	US	26.1223	-80.1434	16	183146
@@ -87,7 +87,7 @@ francisco morato	Francisco Morato		BR	-23.2817	-46.7453	7	165139
 floridsdorf	Floridsdorf		AT	48.2500	16.4000	85	162779
 fengcheng	Fengcheng		CN	34.7039	116.5872	0	161850
 tra vinh fw تان فو ترا ثانه فين	Tra Vinh	ثانه فو ترا فين	VN	9.9472	106.3423	4	160310
-fes al bali	Fes al Bali		MA	34.0701	-4.9547	40	156000
+fes bali	Fes al Bali		MA	34.0701	-4.9547	40	156000
 frisco فريسكو	Frisco	فريسكو	US	33.1507	-96.8236	53	154407
 fyzabad	Fyzabad		IN	26.7755	82.1502	6	153047
 fazenda rio grande	Fazenda Rio Grande		BR	-25.6575	-49.3081	7	148873
@@ -125,10 +125,10 @@ forli	Forli		IT	44.2218	12.0414	62	116696
 formosa	Formosa		BR	-15.5372	-47.3344	7	115901
 simoes filho	Simoes Filho		BR	-12.7844	-38.4039	52	114559
 fujimino	Fujimino		JP	35.9020	139.5249	12	113597
-al fashn فشن	Al Fashn	الفشن	EG	28.8231	30.8990	13	112999
+fashn فشن	Al Fashn	الفشن	EG	28.8231	30.8990	13	112999
 fairfield فيرفيلد	Fairfield	فيرفيلد	US	38.2494	-122.0400	38	112970
 faridpur	Faridpur		BD	23.6061	89.8406	10	112187
-al fqih ben calah	Al Fqih Ben Calah		MA	32.5021	-6.6877	40	111402
+fqih ben calah	Al Fqih Ben Calah		MA	32.5021	-6.6877	40	111402
 firozpur	Firozpur		IN	30.9257	74.6131	6	110313
 coronel fabriciano	Coronel Fabriciano		BR	-19.5186	-42.6289	7	108708
 baia farta	Baia Farta		AO	-12.6042	13.1967	51	107841
@@ -137,7 +137,7 @@ funchal فونشال	Funchal	فونشال	PT	32.6657	-16.9255	260	105795
 riacho fundo ii	Riacho Fundo II		BR	-15.8981	-48.0467	7	105210
 san francisco de borja	San Francisco De Borja		PE	-12.0891	-76.9988	20	105076
 wichita falls ويتشيتا فولز فالز	Wichita Falls	ويتشيتا فولز	US	33.9137	-98.4934	53	104710
-al faw فاو	Al Faw	الفاو	IQ	29.9742	48.4731	23	104569
+faw فاو	Al Faw	الفاو	IQ	29.9742	48.4731	23	104569
 francistown فرانسس فرانسستاون فرانسيستاون بوتسوانا	Francistown	فرانسيستاون	BW	-21.1700	27.5078	229	103417
 francisco beltrao	Francisco Beltrao		BR	-26.0811	-53.0550	7	102312
 niagara falls نياجارا فولز فالز	Niagara Falls	نياجارا فولز	CA	43.1001	-79.0663	48	99818
@@ -166,7 +166,7 @@ faridkot	Faridkot		IN	30.6740	74.7558	6	87695
 santa fe سانتا فيه	Santa Fe	سانتا فيه	US	35.6870	-105.9378	156	87505
 fulham فولام	Fulham	فولام	GB	51.4803	-0.1993	15	87161
 hacienda santa fe	Hacienda Santa Fe		MX	20.5181	-103.3806	8	86935
-al farwaniyah فروانيه	Al Farwaniyah	اَلْفَرْوَانِيَّة	KW	29.2775	47.9586	169	86525
+farwaniyah فروانيه	Al Farwaniyah	اَلْفَرْوَانِيَّة	KW	29.2775	47.9586	169	86525
 flensburg فلنسبورغ	Flensburg	فلنسبورغ	DE	54.7880	9.4372	41	85838
 fnidek	Fnidek		MA	35.8491	-5.3575	40	84558
 feni فيني	Feni	فيني	BD	23.0144	91.3966	10	84028
@@ -177,7 +177,7 @@ fort abbas	Fort Abbas		PK	29.1934	72.8552	5	83192
 san fernando سان لا	San Fernando		PH	16.6159	120.3166	44	83003
 fayetteville فايتفيل	Fayetteville	فايتفيل	US	36.0626	-94.1574	53	82830
 lake forest لاك فوريست	Lake Forest	لاك فوريست	US	33.6470	-117.6892	38	82492
-reef al fujairah city ريف فجيره	Reef Al Fujairah City	ريف الفجيرة	AE	25.1448	56.2476	39	82310
+reef fujairah city ريف فجيره	Reef Al Fujairah City	ريف الفجيرة	AE	25.1448	56.2476	39	82310
 fatsa	Fatsa		TR	41.0289	37.4998	2	82160
 farmington hills فارمنجتون هيلز فارمنغتون	Farmington Hills	فارمنغتون هيلز	US	42.4853	-83.3772	168	81330
 fatehjang	Fatehjang		PK	33.5649	72.6428	5	81321
@@ -226,7 +226,7 @@ fuefuki	Fuefuki		JP	35.6353	138.6385	12	69463
 frontera	Frontera		MX	26.9281	-101.4521	123	69462
 feodosiya	Feodosiya		UA	45.0320	35.3815	185	68562
 framingham فرامينغهام	Framingham	فرامينغهام	US	42.2793	-71.4162	16	68318
-al fahahil فحاحيل فحيحيل	Al Fahahil	اَلْفُحَيْحِيل	KW	29.0825	48.1303	169	68290
+fahahil فحاحيل فحيحيل	Al Fahahil	اَلْفُحَيْحِيل	KW	29.0825	48.1303	169	68290
 formiga	Formiga		BR	-20.4644	-45.4264	7	68248
 san fernando	San Fernando		PE	-8.3982	-74.5377	20	67844
 forest hills	Forest Hills		US	40.7162	-73.8501	16	67714
@@ -443,7 +443,7 @@ felling	Felling		GB	54.9530	-1.5715	15	34355
 formigine	Formigine		IT	44.5727	10.8474	62	34328
 franconville	Franconville		FR	48.9833	2.2333	69	34284
 ferdowsiyeh برات اباد فردوس	Ferdowsiyeh	برات آباد	IR	35.6011	51.0645	24	34221
-bayt al faqih بيت فقيه	Bayt al Faqih	بيت الفقيه	YE	14.5163	43.3245	77	34204
+bayt faqih بيت فقيه	Bayt al Faqih	بيت الفقيه	YE	14.5163	43.3245	77	34204
 fuso	Fuso		JP	35.3578	136.9098	12	34133
 fereydun kenar فريدون كنار فريدونكنار	Fereydun Kenar	فريدون كنار	IR	36.6849	52.5192	24	34097
 fatehpur فتح	Fatehpur		IN	27.1728	81.2106	6	34010
@@ -461,7 +461,7 @@ fairborn فيربورن	Fairborn	فيربورن	US	39.8209	-84.0194	16	33452
 barra funda	Barra Funda		BR	-23.5212	-46.6741	7	33436
 francavilla fontana	Francavilla Fontana		IT	40.5312	17.5852	62	33415
 farij kulayb فريج كليب	Farij Kulayb	فريج كليب	QA	25.3131	51.4929	217	33263
-farij al amir فريج امير	Farij al Amir	فريج الأمير	QA	25.2873	51.4714	217	33263
+farij amir فريج امير	Farij al Amir	فريج الأمير	QA	25.2873	51.4714	217	33263
 fujishiro	Fujishiro		JP	35.9167	140.1167	12	33148
 foothill farms فوت	Foothill Farms		US	38.6788	-121.3511	38	33121
 farafenni	Farafenni		GM	13.5667	-15.6000	218	32883
@@ -503,12 +503,14 @@ chak five hundred seventy-five	Chak Five Hundred Seventy-five		PK	31.5451	73.828
 fagaras	Fagaras		RO	45.8500	24.9667	81	30714
 fort erie فورت ايري	Fort Erie	فورت إيري	CA	42.9001	-78.9329	48	30710
 franklin فرانكلين	Franklin	فرانكلين	US	42.0834	-71.3967	16	30636
+faw	Al-Faw		SD	14.1078	34.0920	76	30629
 fallbrook	Fallbrook		US	33.3764	-117.2511	38	30534
 farsan فارسان	Farsan	فارسان	IR	32.2569	50.5609	24	30504
 pau dos ferros	Pau dos Ferros		BR	-6.1092	-38.2044	58	30479
 post falls بوسانت فولز بوست	Post Falls	بوست فولز	US	47.7180	-116.9516	38	30453
 forchheim فورشهايم	Forchheim	فورشهايم	DE	49.7175	11.0588	41	30442
 fatehpur sikri فتح	Fatehpur Sikri		IN	27.0937	77.6600	6	30026
+dibba fujairah دبا فجيره	Dibba Al-Fujairah	دبا الفجيرة	AE	25.5925	56.2618	39	30000
 fuyuan	Fuyuan		CN	48.3635	134.2984	0	30000
 eagle foothills	Eagle Foothills		US	43.7401	-116.3879	231	30000
 friedberg فريدبرغ	Friedberg	فريدبرغ	DE	48.3569	10.9846	41	29953
@@ -577,8 +579,8 @@ fedj	Fedj M'Zala		DZ	36.4094	5.9446	60	26176
 fukagawa فوكاغاوا	Fukagawa	فوكاغاوا	JP	43.7081	142.0392	12	26152
 four corners	Four Corners		US	28.3329	-81.6474	16	26116
 fischeln	Fischeln		DE	51.3035	6.5884	41	26030
-al fulah	Al Fulah		SD	11.7329	28.3579	76	26020
-al furjan	Al Furjan		AE	25.0265	55.1457	39	26000
+fulah	Al Fulah		SD	11.7329	28.3579	76	26020
+furjan	Al Furjan		AE	25.0265	55.1457	39	26000
 falconara marittima	Falconara Marittima		IT	43.6256	13.3995	62	25948
 forest hills	Forest Hills		US	42.9595	-85.4898	168	25867
 formosa do rio preto	Formosa do Rio Preto		BR	-11.0483	-45.1931	52	25857
@@ -645,7 +647,7 @@ fabriano	Fabriano		IT	43.3394	12.9033	62	23230
 santa fe de antioquia	Santa Fe de Antioquia		CO	6.5569	-75.8281	21	23216
 feira grande	Feira Grande		BR	-9.9003	-36.6775	128	23191
 governador nunes freire	Governador Nunes Freire		BR	-2.1258	-45.8853	58	23128
-al fintas فنطاس	Al Fintas	اَلْفِنْطَاس	KW	29.1739	48.1211	169	23071
+fintas فنطاس	Al Fintas	اَلْفِنْطَاس	KW	29.1739	48.1211	169	23071
 faversham فاورشام	Faversham	فاورشام	GB	51.3148	0.8886	15	23024
 forst فرست فورست	Forst	فورست	DE	51.7354	14.6397	41	22843
 fatehnagar	Fatehnagar		IN	24.8149	74.0950	6	22812
@@ -688,7 +690,7 @@ farkhor	Farkhor		TJ	37.4922	69.4036	160	21736
 feraoun فرعون	Feraoun	فرعون	DZ	36.5604	4.8545	60	21700
 ferunabad فرون اباد فرن فروان	Ferunabad	فَروان آباد	IR	35.5156	51.6232	24	21682
 fronan	Fronan		CI	8.2149	-5.1255	25	21579
-nahiyat al fuhud	Nahiyat al Fuhud		IQ	30.9697	46.7228	23	21551
+nahiyat fuhud	Nahiyat al Fuhud		IQ	30.9697	46.7228	23	21551
 alta floresta	Alta Floresta d'Oeste		BR	-11.9681	-61.9542	183	21494
 fort john فورت سانت جون سنت جان	Fort St. John	فورت سانت جون	CA	56.2499	-120.8529	311	21465
 franzoesisch buchholz	Franzoesisch Buchholz		DE	52.6024	13.4302	41	21449
@@ -699,7 +701,8 @@ fairfield heights	Fairfield Heights		US	39.8286	-86.3822	141	21285
 follonica	Follonica		IT	42.9278	10.7645	62	21163
 olho das flores	Olho d'Agua das Flores		BR	-9.5361	-37.2939	128	21132
 furano فورانو	Furano	فورانو	JP	43.3500	142.3833	12	21131
-francavilla al mare	Francavilla al Mare		IT	42.4216	14.2822	62	21095
+fashaqah	Al-Fashaqah		SD	14.3973	35.8667	76	21106
+francavilla mare	Francavilla al Mare		IT	42.4216	14.2822	62	21095
 fleury-les-aubrais لزوبره	Fleury-les-Aubrais		FR	47.9333	1.9181	69	21085
 ferguson فيرجسون فيرغسون	Ferguson	فيرغسون	US	38.7442	-90.3054	53	21059
 freguesia do ribeirao da ilha	Freguesia do Ribeirao da Ilha		BR	-27.7177	-48.5627	7	21000
@@ -767,7 +770,7 @@ friedrichshagen	Friedrichshagen		DE	52.4505	13.6246	41	19009
 fanipol	Fanipol		BY	53.7500	27.3334	82	19006
 filiasi	Filiasi		RO	44.5500	23.5167	81	18995
 finsterwalde فينسترفالده	Finsterwalde	فينسترفالده	DE	51.6339	13.7066	41	18922
-al fuhays فحيص	Al Fuhays	الفحيص	JO	32.0047	35.7809	110	18916
+fuhays فحيص	Al Fuhays	الفحيص	JO	32.0047	35.7809	110	18916
 lagoa formosa	Lagoa Formosa		BR	-18.7786	-46.4075	7	18904
 fakfak	Fakfak		ID	-2.9248	132.2981	206	18900
 frankston south	Frankston South		AU	-38.1660	145.1364	28	18801
@@ -831,7 +834,7 @@ frankenberg فرانكنبرغ	Frankenberg	فرانكنبرغ	DE	51.0589	8.8008	
 naushahro firoz	Naushahro Firoz		PK	26.8401	68.1226	5	17631
 fiddlesticks	Fiddlesticks		CA	43.3948	-80.2874	48	17576
 sagrada familia	Sagrada Familia		CL	-34.9992	-71.3842	30	17569
-al mizhar first	Al Mizhar First		AE	25.2480	55.4413	39	17498
+mizhar first	Al Mizhar First		AE	25.2480	55.4413	39	17498
 firuzkuh فيروزكوه	Firuzkuh	فيروزكوه	IR	35.7567	52.7706	24	17453
 flers	Flers		FR	48.7372	-0.5747	69	17430
 san giovanni in fiore	San Giovanni in Fiore		IT	39.2545	16.6970	62	17358
@@ -1092,7 +1095,7 @@ fuguo	Fuguo		CN	29.6995	106.0472	0	12161
 foya	Foya		CN	33.4378	105.2733	0	12155
 freeport فريبورت	Freeport	فريبورت	US	28.9541	-95.3597	53	12154
 salgado de sao felix	Salgado de Sao Felix		BR	-7.3569	-35.4406	58	12131
-al twar first	Al Twar First		AE	25.2715	55.3616	39	12114
+twar first	Al Twar First		AE	25.2715	55.3616	39	12114
 fung tak estate	Fung Tak Estate		HK	22.3443	114.2009	22	12066
 festus فيستوس	Festus	فيستوس	US	38.2206	-90.3959	53	12065
 faruj فاروج	Faruj	فاروج	IR	37.2312	58.2190	24	12061
@@ -1331,7 +1334,7 @@ falan	Falan		CO	5.1238	-74.9518	21	9204
 firuraq	Firuraq		IR	38.5800	44.8359	24	9190
 fullview garden	Fullview Garden		HK	22.2625	114.2519	22	9175
 san francisco	San Francisco		HN	14.1167	-88.3667	143	9146
-mukharram al fawqani مخرم فوقاني	Mukharram al Fawqani	مخرم الفوقاني	SY	34.8152	37.0868	71	9112
+mukharram fawqani مخرم فوقاني	Mukharram al Fawqani	مخرم الفوقاني	SY	34.8152	37.0868	71	9112
 falaise	Falaise		FR	48.8922	-0.1953	69	9107
 forest	Forest		US	37.3638	-79.2897	16	9106
 florentino ameghino amygynw فلورنتينو اميغينو	Florentino Ameghino	فلورنتينو أميغينو	AR	-34.8441	-62.4670	47	9099
@@ -1406,7 +1409,7 @@ freshwater	Freshwater		AU	-33.7787	151.2857	26	8584
 ferny hills	Ferny Hills		AU	-27.3959	152.9374	50	8563
 freystadt فرايشتات	Freystadt	فرايشتات	DE	49.2001	11.3303	41	8555
 fengwang	Fengwang		CN	34.6384	105.9886	0	8540
-bayta al fawqa	Bayta al Fawqa		PS	32.1426	35.2877	199	8535
+bayta fawqa	Bayta al Fawqa		PS	32.1426	35.2877	199	8535
 fonde elimane	Fonde Elimane		MR	16.3168	-13.9191	116	8500
 franklin فرانكلين	Franklin	فرانكلين	US	36.6776	-76.9225	16	8490
 frignano	Frignano		IT	40.9981	14.1791	62	8487
@@ -1419,7 +1422,7 @@ franklin فرانكلين	Franklin	فرانكلين	US	43.4442	-71.6473	16	8450
 glens falls north قلنز فالز	Glens Falls North		US	43.3351	-73.6825	16	8443
 finkenstein am faaker see	Finkenstein am Faaker See		AT	46.5608	13.8712	85	8406
 fino mornasco	Fino Mornasco		IT	45.7429	9.0500	62	8398
-fariq al hitmi فريق هتمي	Fariq al Hitmi	فريق الهتمي	QA	25.2863	51.5326	217	8386
+fariq hitmi فريق هتمي	Fariq al Hitmi	فريق الهتمي	QA	25.2863	51.5326	217	8386
 floris	Floris		US	38.9371	-77.4128	16	8375
 friesdorf	Friesdorf		DE	50.6961	7.1287	41	8373
 fairview فيرفيو	Fairview	فيرفيو	US	35.9820	-87.1214	53	8331
@@ -1879,7 +1882,7 @@ forbach	Forbach		DE	48.6833	8.3500	41	5477
 fulnek	Fulnek		CZ	49.7124	17.9032	118	5472
 fischbachau	Fischbachau		DE	47.7195	11.9508	41	5471
 florenville فلوران	Florenville		BE	49.6998	5.3074	131	5464
-al fukhkhari فخاري	Al Fukhkhari	الفخاري	PS	31.2928	34.3306	207	5464
+fukhkhari فخاري	Al Fukhkhari	الفخاري	PS	31.2928	34.3306	207	5464
 fuente obejuna	Fuente Obejuna		ES	38.2667	-5.4167	42	5451
 fort washington	Fort Washington		US	40.1418	-75.2091	16	5446
 fundeni	Fundeni		RO	44.3833	26.3500	81	5443
@@ -1933,7 +1936,7 @@ floral city	Floral City		US	28.7500	-82.2968	16	5217
 fruitland فروتلاند	Fruitland	فروتلاند	US	38.3221	-75.6202	16	5215
 fort-shevchenko	Fort-Shevchenko		KZ	44.5065	50.2639	250	5213
 frumusita	Frumusita		RO	45.6667	28.0667	81	5206
-al fuwayliq قويلق	Al Fuwayliq	القويلق	SA	26.4436	43.2516	31	5205
+fuwayliq قويلق	Al Fuwayliq	القويلق	SA	26.4436	43.2516	31	5205
 fonyod	Fonyod		HU	46.7430	17.5575	83	5199
 iowa falls	Iowa Falls		US	42.5225	-93.2513	53	5195
 findimanou	Findimanou		CI	6.8315	-4.0830	25	5194
@@ -1983,7 +1986,7 @@ fosso	Fosso		IT	45.3858	12.0463	62	5021
 munroe falls مونرو مونروي فولس	Munroe Falls	مونروي فولس	US	41.1445	-81.4398	16	5019
 fisterra	Fisterra		ES	42.9049	-9.2629	42	5005
 north fond du lac	North Fond du Lac		US	43.8114	-88.4834	53	5004
-qasr al farafirah	Qasr al Farafirah		EG	27.0568	27.9698	13	5000
+qasr farafirah	Qasr al Farafirah		EG	27.0568	27.9698	13	5000
 ponte felcino	Ponte Felcino		IT	43.1305	12.4491	62	5000
 goth faridabad	Goth Faridabad		PK	27.4579	68.2297	5	5000
 fonsagrada	Fonsagrada		ES	43.1240	-7.0679	42	4999
@@ -2152,7 +2155,7 @@ monte formoso	Monte Formoso		BR	-16.8675	-41.2546	7	4381
 fitzherbert	Fitzherbert		NZ	-40.3783	175.6302	91	4370
 gingen an der fils	Gingen an der Fils		DE	48.6598	9.7809	41	4365
 flor da serra do sul	Flor da Serra do Sul		BR	-26.2603	-53.3036	7	4364
-san francesco al campo	San Francesco al Campo		IT	45.2273	7.6548	62	4363
+san francesco campo	San Francesco al Campo		IT	45.2273	7.6548	62	4363
 florence	Florence		US	32.1535	-90.1312	53	4363
 la ferriere	La Ferriere		FR	46.7139	-1.3148	69	4362
 freemans bay	Freemans Bay		NZ	-36.8482	174.7402	91	4360
@@ -2553,7 +2556,7 @@ fridingen an der donau فريدينغن ان در دانوب	Fridingen an der Do
 askam in furness	Askam in Furness		GB	54.1872	-3.2047	15	3274
 hemlock farms	Hemlock Farms		US	41.3268	-75.0366	16	3271
 fontenilles	Fontenilles		FR	43.5535	1.1914	69	3266
-al fandaqumiyah فتدقوميه	Al Fandaqumiyah	الفتدقومية	PS	32.3206	35.2033	199	3266
+fandaqumiyah فتدقوميه	Al Fandaqumiyah	الفتدقومية	PS	32.3206	35.2033	199	3266
 furubira	Furubira		JP	43.2733	140.6375	12	3265
 san felipe	San Felipe		PA	8.9512	-79.5373	208	3262
 flynn	Flynn		AU	-35.2059	149.0439	26	3256
@@ -2638,7 +2641,7 @@ marina di fuscaldo	Marina di Fuscaldo		IT	39.4242	16.0069	62	3064
 primera fraccion de crespo	Primera Fraccion de Crespo		MX	20.4964	-100.8539	8	3062
 fort macleod	Fort Macleod		CA	49.7167	-113.4186	108	3060
 felda taib andak	FELDA Taib Andak		MY	1.7336	103.6452	101	3058
-fiorano al serio	Fiorano al Serio		IT	45.8002	9.8428	62	3057
+fiorano serio	Fiorano al Serio		IT	45.8002	9.8428	62	3057
 frejlev	Frejlev		DK	57.0062	9.8171	120	3056
 san francisco	San Francisco		MX	19.7772	-97.3281	8	3054
 holloman air force base	Holloman Air Force Base		US	32.8483	-106.0998	156	3054
@@ -3085,7 +3088,7 @@ futaleufu فيوتاليوفيو	Futaleufu	فيوتاليوفيو	CL	-43.1849	-7
 froesakull	Froesakull		SE	56.6833	12.7333	94	2296
 chambers flat	Chambers Flat		AU	-27.7481	153.0776	50	2294
 foloi	Foloi		GR	37.7898	21.7198	162	2293
-al faqaa فقع	Al Faqaa	الفقع	AE	24.7124	55.6705	39	2291
+faqaa فقع	Al Faqaa	الفقع	AE	24.7124	55.6705	39	2291
 forraskut	Forraskut		HU	46.3653	19.9097	83	2287
 y felinheli	Y Felinheli		GB	53.1874	-4.2048	15	2284
 fitzwilliam فيتزويليام	Fitzwilliam	فيتزويليام	US	42.7806	-72.1418	16	2280
@@ -3402,7 +3405,7 @@ ferri	Ferri		AR	-38.8878	-68.0083	189	1884
 fraccionamiento san miguel	Fraccionamiento San Miguel		MX	17.2128	-96.7869	8	1884
 fern prairie فرن	Fern Prairie		US	45.6365	-122.3987	38	1884
 fuentesauco	Fuentesauco		ES	41.2304	-5.4972	42	1879
-al funaytis فنيطيس	Al Funaytis	اَلْفُنَيْطِيس	KW	29.2253	48.1017	169	1878
+funaytis فنيطيس	Al Funaytis	اَلْفُنَيْطِيس	KW	29.2253	48.1017	169	1878
 farcasu de jos	Farcasu de Jos		RO	44.1354	24.4590	81	1876
 sao felix do tocantins	Sao Felix do Tocantins		BR	-10.1683	-46.6594	221	1875
 felda bukit damar	FELDA Bukit Damar		MY	3.5397	102.1189	101	1875
@@ -3416,7 +3419,7 @@ fakhrabad فخر اباد	Fakhrabad	فخر آباد	IR	32.4157	51.5756	24	1862
 fraccionamiento universo	Fraccionamiento Universo		MX	18.9617	-99.1864	8	1862
 farsijin فارسيجين	Farsijin	فارسيجين	IR	36.0278	49.4237	24	1860
 frankenfels	Frankenfels		AT	47.9823	15.3259	85	1859
-dayr al fawqa دير عسل فوقا	Dayr al 'Asal al Fawqa	دير العسل الفوقا	PS	31.4683	34.9383	199	1859
+dayr fawqa دير عسل فوقا	Dayr al 'Asal al Fawqa	دير العسل الفوقا	PS	31.4683	34.9383	199	1859
 castiglion fibocchi	Castiglion Fibocchi		IT	43.5274	11.7615	62	1858
 zell im fichtelgebirge زل	Zell im Fichtelgebirge		DE	50.1353	11.8227	41	1857
 favara	Favara		ES	39.1167	-0.2833	42	1855
@@ -4396,7 +4399,7 @@ prices fork	Prices Fork		US	37.2099	-80.4900	16	1066
 forette	Forette		IT	45.3422	10.9446	62	1065
 san francisco	San Francisco		MX	21.6337	-101.0601	8	1065
 frankfort	Frankfort		US	39.4014	-83.1807	16	1065
-al fasayil فصايل	Al Fasayil	الفصايل	PS	32.0251	35.4435	199	1064
+fasayil فصايل	Al Fasayil	الفصايل	PS	32.0251	35.4435	199	1064
 favaios	Favaios		PT	41.2688	-7.5046	190	1064
 ash flat	Ash Flat		US	36.2240	-91.6085	53	1064
 finca blanco	Finca Blanco		PA	8.3826	-82.8740	208	1063
@@ -4607,7 +4610,7 @@ fef	Fef		ID	-0.8089	132.4322	206	966
 forni di sopra	Forni di Sopra		IT	46.4203	12.5831	62	966
 fertilia	Fertilia		IT	40.5935	8.2823	62	966
 fraser lake	Fraser Lake		CA	54.0581	-124.8504	164	965
-bayt ar rush al fawqa بيت روش فوقا	Bayt ar Rush al Fawqa	بيت الروش الفوقا	PS	31.4520	34.9265	199	964
+bayt ar rush fawqa بيت روش فوقا	Bayt ar Rush al Fawqa	بيت الروش الفوقا	PS	31.4520	34.9265	199	964
 fray junipero serra	Fray Junipero Serra [Fraccionamiento]		MX	20.6597	-100.3700	8	963
 fulham	Fulham		AU	-38.1000	146.9833	28	962
 fairview	Fairview		US	47.8564	-104.0449	156	962
@@ -4869,7 +4872,7 @@ i filipponi	I filipponi		IT	43.8655	11.5588	62	853
 placido flores	Placido Flores		MX	16.8991	-91.6350	8	853
 ridge farm ريدج فارم	Ridge Farm	ريدج فارم	US	39.8956	-87.6520	53	853
 fonvouanou	Fonvouanou		CI	7.4792	-5.2873	25	852
-bayt al fawqa بيت عور فوقا	Bayt 'Ur al Fawqa	بيت عور الفوقا	PS	31.8853	35.1153	199	852
+bayt fawqa بيت عور فوقا	Bayt 'Ur al Fawqa	بيت عور الفوقا	PS	31.8853	35.1153	199	852
 ferschweiler	Ferschweiler		DE	49.8667	6.4000	41	851
 san felipe	San Felipe		MX	21.9794	-98.9328	8	851
 colonia la frontera aguacatillo	Colonia la Frontera Aguacatillo		MX	16.9567	-99.8019	8	851
@@ -4989,7 +4992,7 @@ fontellas	Fontellas		ES	42.0269	-1.5765	42	810
 fourquevaux	Fourquevaux		FR	43.5067	1.6167	69	810
 fournes	Fournes		FR	43.9288	4.6012	69	810
 furore	Furore		IT	40.6206	14.5490	62	810
-ad duyuk al fawqa عين ديوك فوقا	'Ayn ad Duyuk al Fawqa	عين الديوك الفوقا	PS	31.8871	35.4272	199	810
+ad duyuk fawqa عين ديوك فوقا	'Ayn ad Duyuk al Fawqa	عين الديوك الفوقا	PS	31.8871	35.4272	199	810
 fontana scurano	Fontana Scurano		IT	41.7349	13.3660	62	809
 great finborough	Great Finborough		GB	52.1807	0.9430	15	808
 fenny compton	Fenny Compton		GB	52.1673	-1.3916	15	808
@@ -5175,7 +5178,7 @@ san francisco de las tablas	San Francisco de las Tablas		MX	19.7657	-99.5291	8	7
 filfili	Filfili		AZ	41.1169	47.5951	61	749
 francisco sarabia	Francisco Sarabia		MX	20.3600	-97.5120	8	748
 murillo el fruto	Murillo el Fruto		ES	42.3927	-1.4603	42	747
-al funduq فندق	Al Funduq	الفندق	PS	32.1906	35.1371	199	747
+funduq فندق	Al Funduq	الفندق	PS	32.1906	35.1371	199	747
 ferrieres-sur-ariege	Ferrieres-sur-Ariege		FR	42.9425	1.6159	69	746
 sagrada familia	Sagrada Familia		MX	21.6581	-98.6627	8	746
 las fincas	Las Fincas		MX	20.4981	-86.9161	140	746
@@ -5840,7 +5843,7 @@ fuquene	Fuquene		CO	5.4043	-73.7964	21	563
 frankenfeld	Frankenfeld		DE	52.7684	9.4299	41	563
 fuentes de ropel	Fuentes de Ropel		ES	42.0038	-5.5453	42	563
 festinese	Festinese		IT	40.8939	14.0836	62	563
-al furayjat عرب فريجات	'Arab al Furayjat	عرب الفريجات	PS	31.3564	34.9207	199	563
+furayjat عرب فريجات	'Arab al Furayjat	عرب الفريجات	PS	31.3564	34.9207	199	563
 fairchild	Fairchild		US	44.6002	-90.9629	53	563
 fatouville-grestain	Fatouville-Grestain		FR	49.4049	0.3275	69	562
 felsopeteny	Felsopeteny		HU	47.8912	19.1969	83	562
@@ -6910,7 +6913,7 @@ feletto umberto	Feletto Umberto		IT	46.1032	13.2220	62	0
 falze	Falze		IT	45.7438	12.0926	62	0
 fluminata	Fluminata		IT	42.9438	13.1348	62	0
 campo dei fiori	Campo dei Fiori		IT	45.5506	9.1994	62	0
-al faysaliyah فيصليه	Al Faysaliyah	الفيصلية	JO	31.7491	35.7692	110	0
+faysaliyah فيصليه	Al Faysaliyah	الفيصلية	JO	31.7491	35.7692	110	0
 furudate	Furudate		JP	40.5293	141.3055	12	0
 fujimino	Fujimino		JP	35.8614	139.5153	12	0
 funabashi	Funabashi		JP	35.7204	140.0115	12	0
@@ -6961,9 +6964,10 @@ fartanesti	Fartanesti		RO	45.8167	27.9833	81	0
 fierbinti-targ	Fierbinti-Targ		RO	44.6820	26.4010	81	0
 fokino فوكينو استان	Fokino	فوكينو	RU	53.4547	34.4134	9	0
 fedorovka	Fedorovka		RU	53.1790	55.1856	97	0
-al furqlus فرقلس	Al Furqlus	فرقلس	SY	34.6064	37.0874	71	0
-al fakhurah فاخوره	Al Fakhurah	الفاخورة	SY	35.4985	36.0095	71	0
-al fijah عين فيجه	`Ayn al Fijah	عين الفيجة	SY	33.6153	36.1829	71	0
+fulah فوله	Al-Fulah	الفولة	SD	11.7119	28.3462	76	0
+furqlus فرقلس	Al Furqlus	فرقلس	SY	34.6064	37.0874	71	0
+fakhurah فاخوره	Al Fakhurah	الفاخورة	SY	35.4985	36.0095	71	0
+fijah عين فيجه	`Ayn al Fijah	عين الفيجة	SY	33.6153	36.1829	71	0
 fao rai	Fao Rai		TH	18.0179	103.3039	18	0
 tak fa	Tak Fa		TH	15.3492	100.4952	18	0
 thung fon	Thung Fon		TH	17.4717	103.2603	18	0

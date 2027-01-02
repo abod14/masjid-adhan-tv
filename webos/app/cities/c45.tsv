@@ -6,19 +6,19 @@ ciudad juarez سيوداد خواريز	Ciudad Juarez	سيوداد خواريز	
 khulna خولنا خولنه	Khulna	خولنا	BD	22.8098	89.5644	10	1500689
 zapopan خاليسكو	Zapopan		MX	20.7211	-103.3874	8	1476491
 kharkiv خاركوف	Kharkiv	خاركوف	UA	49.9818	36.2548	46	1421125
-shubra al khaymah شبرا خيمه	Shubra al Khaymah	شبرا الخيمة	EG	30.1251	31.2505	13	1240289
+shubra khaymah شبرا خيمه	Shubra al Khaymah	شبرا الخيمة	EG	30.1251	31.2505	13	1240289
 khartoum north بحري خرطوم	Khartoum North	بحري	SD	15.6493	32.5346	76	1012211
 naucalpan de juarez ناوكالبان دي خواريز د استادو	Naucalpan de Juarez	ناوكالبان دي خواريز	MX	19.4785	-99.2396	8	834434
 sao jose dos campos سائو خوزه دوس	Sao Jose dos Campos		BR	-23.1794	-45.8869	7	727078
 khabarovsk خاباروفسك	Khabarovsk	خاباروفسك	RU	48.4620	135.0971	176	618150
 rahim yar khan رحيم يار خان	Rahim Yar Khan	رحيم يار خان	PK	28.4199	70.3034	5	517000
 dera ghazi khan خان غازي	Dera Ghazi Khan		PK	30.0459	70.6403	5	494464
-al kharj خرج	Al Kharj	الخرج	SA	24.1554	47.3346	31	425300
+kharj خرج	Al Kharj	الخرج	SA	24.1554	47.3346	31	425300
 xalapa de enriquez khalapa anrykyz خالابا دي انريكيز د	Xalapa de Enriquez	خالابا دي انريكيز	MX	19.5312	-96.9159	8	424755
 san juan سان خوان	San Juan	سان خوان	PR	18.4663	-66.1057	204	418140
 gujangbagh ختن	Gujangbagh	ختن	CN	37.1093	79.9343	0	408894
 khamis mushait خميس مشيط	Khamis Mushait	خميس مشيط	SA	18.3000	42.7333	31	387553
-ras al khaimah اlkhaymat راس خيمه	Ras Al Khaimah	راس الخيمة	AE	25.7895	55.9432	39	351943
+ras khaimah اlkhaymat راس خيمه	Ras Al Khaimah	راس الخيمة	AE	25.7895	55.9432	39	351943
 sao jose dos pinhais ساو خوزه دوس	Sao Jose dos Pinhais		BR	-25.5302	-49.2084	7	349880
 san jose سان جوز خوزه خوسيه	San Jose	سان خوسيه	CR	9.9339	-84.0849	219	335007
 khorramshahr بندر خرمشهر	Khorramshahr	الخرمشهر	IR	30.4408	48.1843	24	330606
@@ -34,7 +34,7 @@ khimki خيمكي	Khimki	خيمكي	RU	55.9001	37.4285	9	239967
 jose paz sy خوسه خوسيه سي باز	Jose C. Paz	خوسيه سي باز	AR	-34.5154	-58.7681	47	230208
 khuzdar خضدار	Khuzdar	خضدار	PK	27.8119	66.6110	5	218112
 khouribga خريبكه	Khouribga	خريبكة	MA	32.8811	-6.9063	40	214241
-al khums خمس مرقب	Al Khums	المرقب	LY	32.6486	14.2619	109	201943
+khums خمس مرقب	Al Khums	المرقب	LY	32.6486	14.2619	109	201943
 khammam خامام	Khammam	خامام	IN	17.2477	80.1437	6	196283
 khirdalan خيردالان	Khirdalan	خيردالان	AZ	40.4481	49.7550	61	196200
 business bay خليج تجاري	Business Bay	الخليج التجاري	AE	25.1854	55.2697	39	191000
@@ -49,7 +49,7 @@ san juan de los morros jwan lws mwrws سان جوان لوس موروس خوان
 hebron خليل	Hebron	الخليل	PS	31.5294	35.0938	199	160470
 tuxtepec سان خوان سن	Tuxtepec		MX	18.0883	-96.1253	8	159452
 xai-xai خاي-خاي	Xai-Xai	خاي-خاي	MZ	-25.0519	33.6442	113	154356
-al ajaylat عجيلات نقاط خمس	Al Ajaylat	النقاط الخمس	LY	32.7572	12.3763	109	130546
+ajaylat عجيلات نقاط خمس	Al Ajaylat	النقاط الخمس	LY	32.7572	12.3763	109	130546
 khenifra خنيفره	Khenifra	خنيفرة	MA	32.9349	-5.6617	40	128318
 algeciras جزيره خضراء خيثيراس	Algeciras	الجزيرة الخضراء	ES	36.1333	-5.4505	42	121414
 tuz khurmatu توز خورماتو طوز طوزخورماتو	Tuz Khurmatu	طوزخورماتو	IQ	34.8881	44.6326	23	120712
@@ -64,8 +64,8 @@ renala khurd رينالا خورد خرد	Renala Khurd	رينالا خورد	PK	
 khost خوست متون	Khost	خوست	AF	33.3395	69.9204	33	96123
 wadi ad dawasir وادي دواسر خماسين	Wadi ad Dawasir	وادي الدواسر	SA	20.4660	44.7920	31	90000
 khalifah a city مدينه خليفه ا مطار ابوظبي دولي	Khalifah A City	مدينة خليفة أ	AE	24.4259	54.6050	39	85374
-al qanatir khayriyah قناطر خيريه	Al Qanatir al Khayriyah	القناطر الخيرية	EG	30.1933	31.1370	13	83568
-al kharjah خارجه	Al Kharjah	الخارجة	EG	25.4510	30.5465	13	83108
+qanatir khayriyah قناطر خيريه	Al Qanatir al Khayriyah	القناطر الخيرية	EG	30.1933	31.1370	13	83568
+kharjah خارجه	Al Kharjah	الخارجة	EG	25.4510	30.5465	13	83108
 khemis miliana افرفيل خميس مليانه	Khemis Miliana	خميس مليانة	DZ	36.2610	2.2201	60	80512
 bandar-e emam khomeyni بندر امام خميني بندرامام ميناء	Bandar-e Emam Khomeyni	ميناء الإمام الخميني	IR	30.4370	49.1029	24	78353
 rahat خضراء راهط رهط	Rahat	رهط	IL	31.3955	34.7570	135	77997
@@ -91,7 +91,7 @@ nong khai نونج خاي	Nong Khai	نونج خاي	TH	17.8785	102.7420	18	63609
 kirikhan قري خان قريخان	Kirikhan	قري خان	TR	36.4994	36.3576	2	60916
 xam nua خام نوا	Xam Nua	خام نوا	LA	20.4164	104.0450	147	56900
 jinotega خينوتيجا	Jinotega	خينوتيجا	NI	13.0910	-86.0023	134	55000
-al khafji خفجي	Al Khafji	الخفجي	SA	28.4391	48.4913	31	54857
+khafji خفجي	Al Khafji	الخفجي	SA	28.4391	48.4913	31	54857
 san jose de las lajas dy lahas سان لاس لاهاس خوسه لاخاس خوسيه دي	San Jose de las Lajas	سان خوسيه دي لاس لاخاس	CU	22.9612	-82.1515	68	54847
 san jose del guaviare gwwyar سان خوزه دل خوسيه ديل جوافيار	San Jose del Guaviare	سان خوسيه ديل جوافيار	CO	2.5680	-72.6397	21	52815
 elkhart خارت	Elkhart	إلخارت	US	41.6820	-85.9767	141	52348
@@ -99,7 +99,7 @@ hervey bay خليج هيرفي	Hervey Bay	خليج هيرفي	AU	-25.2876	152.76
 ta khmau تا خماؤ خماو	Ta Khmau	تا خماو	KH	11.4833	104.9500	90	52066
 khalkhal خلخال هرو اباد	Khalkhal	خلخال	IR	37.6184	48.5293	24	51024
 khorramdarreh خرمدره	Khorramdarreh	خرمدره	IR	36.2078	49.1953	24	50528
-al khaburah خابوره	Al Khaburah	الخابورة	OM	23.9714	57.0931	152	50223
+khaburah خابوره	Al Khaburah	الخابورة	OM	23.9714	57.0931	152	50223
 juigalpa خويجالبا	Juigalpa	خويجالبا	NI	12.1059	-85.3655	134	50000
 xebat خبات كلك	Xebat	كلك	IQ	36.2780	43.6707	23	49377
 khan shaykhun خان شيخون	Khan Shaykhun	خان شيخون	SY	35.4421	36.6510	71	48975
@@ -107,7 +107,7 @@ chomutov خموتو خومتو خوموتوف	Chomutov	خوموتوف	CZ	50.4605
 khordha خوردا	Khordha	خوردا	IN	20.1827	85.6163	6	46205
 madinat khalifah مدينه خليفه	Madinat Khalifah	مَدِينَة خَلِيفَة	QA	25.3205	51.4779	217	44459
 general pacheco جنرال باتشيكو خنرال	General Pacheco	جنرال باتشيكو	AR	-34.4526	-58.6431	47	43287
-khashm al qirbah خشم قربه	Khashm al Qirbah	خشم القربة	SD	14.9667	35.9167	76	42900
+khashm qirbah خشم قربه	Khashm al Qirbah	خشم القربة	SD	14.9667	35.9167	76	42900
 nueve de julio nwywy jwlyw نوه د نويفي دي خوليو	Nueve de Julio	نويفي دي خوليو	AR	-35.4439	-60.8846	47	42098
 khurmuj خورموج	Khurmuj	خورموج	IR	28.6543	51.3800	24	40722
 khawr fakkan مدينه خور فكان	Khawr Fakkan	مدينة خور فكان	AE	25.3313	56.3420	39	40677
@@ -131,11 +131,11 @@ khovd خوفد	Khovd	خوفد	MN	48.0056	91.6419	296	29800
 jinotepe خينوتيبي	Jinotepe	خينوتيبي	NI	11.8483	-86.1992	134	29507
 khowrzuq خورزوق	Khowrzuq	خورزوق	IR	32.7780	51.6469	24	29154
 khandela خاندلا	Khandela	خاندلا	IN	27.6050	75.5020	6	29044
-al khurmah خرمه	Al Khurmah	الخرمة	SA	21.9115	42.0309	31	28491
+khurmah خرمه	Al Khurmah	الخرمة	SA	21.9115	42.0309	31	28491
 geldermalsen خيلدرمالسن	Geldermalsen	خيلدرمالسن	NL	51.8808	5.2889	142	25734
 jumilla خوميا	Jumilla	خوميا	ES	38.4792	-1.3250	42	25685
 khan neshin خان نشين	Khan Neshin	خان نشين	AF	30.5488	63.7888	33	25600
-riyad al رياض خبراء	Riyad al Khabra'	رِياض الخَبراء	SA	26.0667	43.5534	31	25588
+riyad رياض خبراء	Riyad al Khabra'	رِياض الخَبراء	SA	26.0667	43.5534	31	25588
 king khalid military city مدينه ملك خالد عسكريه	King Khalid Military City	مدينة الملك خالد العسكرية	SA	27.9051	45.5533	31	25356
 ramshir خلف اباد	Ramshir	خلف آباد	IR	30.8931	49.4079	24	25009
 martos مارتس مارتوس خاين	Martos	مارتوس	ES	37.7211	-3.9726	42	24655
@@ -159,7 +159,7 @@ nueva gerona نويفا خيرونا	Nueva Gerona	نويفا خيرونا	CU	21.
 khulays خليص	Khulays	خليص	SA	22.1555	39.3201	31	20139
 khalifan خليفان	Khalifan	خليفان	IQ	36.6087	44.4048	23	19891
 khonj خنج	Khonj	خنج	IR	27.8913	53.4344	24	19217
-al khawr خور و والدخيره	Al Khawr	الخور	QA	25.6839	51.5058	217	18923
+khawr خور و والدخيره	Al Khawr	الخور	QA	25.6839	51.5058	217	18923
 art khwajah ارت خواجه	Art Khwajah	آرت خواجه	AF	37.0857	69.4796	33	18623
 kherameh خرامه	Kherameh	خرامه	IR	29.4990	53.3120	24	18477
 kharabali خارابالي	Kharabali	خارابالي	RU	47.4077	47.2539	187	18223
@@ -168,7 +168,7 @@ khasab خصب عمان ولايه	Khasab	خصب	OM	26.1799	56.2477	152	17904
 chortiatis خورتياتيس	Chortiatis	خورتياتيس	GR	40.6095	23.1001	162	17862
 velp خلدرلاند	Velp		NL	51.9950	5.9736	142	17669
 khabarabad خبر اباد خير	Khabarabad	خبر آباد	IR	35.5426	51.1481	24	17267
-al خبراء	Al Khabra'	الخَبراء	SA	26.0718	43.6250	31	16906
+خبراء	Al Khabra'	الخَبراء	SA	26.0718	43.6250	31	16906
 qasr khiyar قصر خيار	Qasr Khiyar	قصر خيار	LY	32.6968	13.8463	109	16708
 san juan bautista سان جوان باتستا خوان باوتيستا	San Juan Bautista	سان خوان باوتيستا	PY	-26.6703	-57.1407	98	16593
 gemert خيميرت	Gemert	خيميرت	NL	51.5558	5.6903	142	15995
@@ -207,11 +207,11 @@ khonsa خونسا	Khonsa	خونسا	IN	27.0167	95.5667	6	10187
 harsova خرسوه	Harsova	خرسوه	RO	44.6855	27.9501	81	10055
 nea chalkidona نيا خالكيدونا	Nea Chalkidona	نيا خالكيدونا	GR	38.0271	23.7305	162	9760
 khasht خشت	Khasht	خشت	IR	27.2346	53.4352	24	9599
-al خضراء	Al Khadra'	الخضراء	LY	32.4440	13.7674	109	9521
+خضراء	Al Khadra'	الخضراء	LY	32.4440	13.7674	109	9521
 juana diaz jwana جوانا خوانا دياز	Juana Diaz	خوانا دياز	PR	18.0525	-66.5066	204	9427
 horr بن خلف حر	Horr	حر	IR	32.1449	48.3911	24	9177
 خزاعه	Khuza'ah	خزاعة	PS	31.3068	34.3611	207	9023
-al khadir خضر	Al Khadir	الخضر	PS	31.6941	35.1668	199	9003
+khadir خضر	Al Khadir	الخضر	PS	31.6941	35.1668	199	9003
 khotyn خوتين	Khotyn	خوتين	UA	48.5055	26.4898	46	8936
 khark خارك	Khark	خارك	IR	29.2614	50.3306	24	8193
 cazorla خاين	Cazorla		ES	37.9149	-3.0034	42	8039
@@ -225,7 +225,7 @@ khubash خباش	Khubash	خباش	SA	17.5563	44.7480	31	7182
 kharas خاراس	Kharas	خاراس	PS	31.6148	35.0417	199	6885
 khemis sahel خميس ساحل	Khemis Sahel	خميس الساحل	MA	35.2534	-6.0796	40	6816
 khur خور	Khur	خور	IR	33.7751	55.0833	24	6765
-al khabaisi خبيصي	Al Khabaisi	الخبيصي	AE	25.2663	55.3338	39	6737
+khabaisi خبيصي	Al Khabaisi	الخبيصي	AE	25.2663	55.3338	39	6737
 jimena de la frontera خيمينا دي لا فرونتيرا	Jimena de la Frontera	خيمينا دي لا فرونتيرا	ES	36.4352	-5.4539	42	6681
 dust mohammad khan دوست محمد خان	Dust Mohammad Khan	دوست محمد خان	IR	31.1447	61.7925	24	6621
 khoramdasht خرمدشت نهاوند	Khoramdasht	خرمدشت	IR	35.9265	49.5153	24	6554
@@ -249,9 +249,9 @@ shotor khar دله شتر خان	Shotor Khar	شتر خان	IR	35.4613	51.1140	24
 now khaleseh قلعه نو خالصه غار نوغار	Qal'eh Now Khaleseh	قلعه نو خالصه	IR	35.5125	51.5154	24	5352
 eskhar اسخار محافظه خاركوف	Eskhar	اسخار	UA	49.7974	36.5902	46	5349
 khoshkrud خشكرود	Khoshkrud	خشكرود	IR	35.3986	50.3341	24	5246
-al khinzirah خنزيره طيبه-	Al Khinzirah	الطيبة- خنزيرة	JO	31.0506	35.6061	110	5231
+khinzirah خنزيره طيبه-	Al Khinzirah	الطيبة- خنزيرة	JO	31.0506	35.6061	110	5231
 jam khaneh جام خانه	Jam Khaneh	جام خانه	IR	36.5893	53.2564	24	5173
-kharbatha al misbah خربثا مصباح	Kharbatha al Misbah	خربثا المصباح	PS	31.8855	35.0718	199	5141
+kharbatha misbah خربثا مصباح	Kharbatha al Misbah	خربثا المصباح	PS	31.8855	35.0718	199	5141
 khajeh nafas خاجه نفس خواجه	Khajeh Nafas	خاجِه نَفَس	IR	36.9944	54.0952	24	5129
 eslamabad اسلام اباد اسلاماباد خشكه	Eslamabad	اِسلامابادِ خُشكِه	IR	35.6260	51.2989	24	4820
 tall khosrow تل خسرو	Tall Khosrow	تل خسرو	IR	30.6067	51.5848	24	4534
@@ -275,7 +275,7 @@ khenejin خنجين	Khenejin	خنجين	IR	34.7564	49.5321	24	3235
 juqin خوقين	Juqin	خوقين	IR	36.3710	48.3208	24	3129
 khan-e عبدالخان وان عبدل خان	'Abdol Khan-e Pa'in	الوان	IR	31.8743	48.3416	24	3061
 khaledabad خالد اباد	Khaledabad	خالد آباد	IR	33.7009	51.9883	24	3023
-kafr musa al-hmidiya ارض خربه كفر موسي	Kafr Musa Al-Hmidiya	أرض خربة كفر موسى	SY	34.5829	36.5339	71	3000
+kafr musa hmidiya ارض خربه كفر موسي	Kafr Musa Al-Hmidiya	أرض خربة كفر موسى	SY	34.5829	36.5339	71	3000
 khimar خمار - معمع	Khimar	خمار	YE	14.3198	46.7392	77	3000
 now deh-e khanduz نوده خاندوز	Now Deh-e Khanduz	نوده خاندوز	IR	37.0763	55.2625	24	2989
 beni kheddache بني خداش	Beni Kheddache	بني خداش	TN	33.2528	10.1988	158	2968
@@ -327,7 +327,7 @@ kham pich خم	Kham Pich		IR	33.3021	50.4450	24	1414
 khamesan خامسان خمسان	Khamesan	خامسان	IR	34.9827	47.0979	24	1405
 khallat an خله نعمان	Khallat an Nu'man	خلة النعمان	PS	31.7175	35.2423	199	1397
 khallat hamamah خله حمامه	Khallat Hamamah	خلة حمامة	PS	31.7216	35.1924	199	1397
-khallat al mayyah خله ميه	Khallat al Mayyah	خلة المية	PS	31.4422	35.1429	199	1391
+khallat mayyah خله ميه	Khallat al Mayyah	خلة المية	PS	31.4422	35.1429	199	1391
 qurchi bashi خرم دشت	Qurchi Bashi	خرم دشت	IR	33.6754	49.8775	24	1374
 khasabad خاص اباد خاصبان	Khasabad	خاص اباد	IR	37.9066	45.9369	24	1370
 banajuy-e shomali ينجي كند خانه برق ينغي	Banajuy-e Shomali	ينغي كند خانة برق	IR	37.2998	46.0219	24	1366
@@ -337,7 +337,7 @@ yolmeh khandan يلمه خندان يولمه	Yolmeh Khandan	يولمه خندا
 zaviyeh-e hasan khan حسن خان	Zaviyeh-e Hasan Khan		IR	38.5615	44.8782	24	1311
 khalaf tahuneh خلف طاحونه طاهونه	Khalaf Tahuneh	خلف طاحونه	IR	30.0050	52.9511	24	1303
 eljas خاس	Eljas	إلخاس	ES	40.2165	-6.8462	42	1125
-al-khasha upper خشعه عليا	AL-khasha upper	الخشعة العليا	YE	14.3404	46.7137	77	1100
+khasha upper خشعه عليا	AL-khasha upper	الخشعة العليا	YE	14.3404	46.7137	77	1100
 khosrowabad خسرو اباد	Khosrowabad	خسرو آباد	IR	35.7508	51.7003	24	1083
 khallat salih خله صالح	Khallat Salih	خلة صالح	PS	31.4201	35.1152	199	1077
 yengi kand ينجي كند خوشه مهر ينغي	Yengi Kand	ينغي كند خوشة مهر	IR	37.2890	46.1538	24	1061
@@ -357,7 +357,7 @@ khandan qoli خاندان	Khandan Qoli		IR	35.6948	47.4210	24	895
 khesht-e masjed بالا محله خشت مسجد	Khesht-e Masjed	بالا محله	IR	37.3159	49.7494	24	871
 khaleseh قلعه خالصه	Qal'eh Khaleseh	قلعه خالصه	IR	37.3360	46.1881	24	850
 gerkesklooster خيركيسكلاوستر	Gerkesklooster	خيركيسكلاوستر	NL	53.2379	6.2037	142	800
-al-khasha lower خشعه سفلي	AL-khasha Lower	الخشعة السفلى	YE	14.3470	46.7312	77	800
+khasha lower خشعه سفلي	AL-khasha Lower	الخشعة السفلى	YE	14.3470	46.7312	77	800
 kharmandeh خرمن ده خرمنده	Kharmandeh	خرمن ده	IR	29.5688	56.6967	24	799
 khosrow mahalleh خسرو محله	Khosrow Mahalleh	خسرو محله	IR	38.3128	48.8446	24	764
 sefid khani سفيد خانه	Sefid Khani	سِفيد خانِه	IR	34.0702	48.5079	24	747
@@ -375,20 +375,20 @@ shufaskaj شب خسكاج	Shufaskaj	شب خسكاج	IR	36.6243	51.5488	24	614
 khashm ad daraj خشم درج هذالين	Khashm ad Daraj	خشم الدرج	PS	31.4163	35.2395	199	597
 dieppe bay town dyp شهر مدينه خليج ديب	Dieppe Bay Town	مدينة خليج ديب	KN	17.4147	-62.8139	328	592
 san juan سان سن خوان	San Juan	سن خوان	US	36.0519	-106.0683	156	592
-khallat al luzah خله لوزه	Khallat al Luzah	خلة اللوزة	PS	31.6737	35.2027	199	571
+khallat luzah خله لوزه	Khallat al Luzah	خلة اللوزة	PS	31.6737	35.2027	199	571
 aq kand-e qareh khezer قره خضر اق	Aq Kand-e Qareh Khezer		IR	37.0404	46.1455	24	565
 nafar kheyl نفر خيل	Nafar Kheyl	نَفَر خِيل	IR	36.4667	52.4500	24	552
 mahalleh-ye kheyrabad خير اباد محله	Mahalleh-ye Kheyrabad	محله خير آباد	IR	35.5543	51.4084	24	542
 tazeh kand-e khan kandi تازه كند خانكندي خان	Tazeh Kand-e Khan Kandi	تازة كند خانكندي	IR	37.1591	46.0723	24	538
 khaneh sara خانسر قاسم اباد خانه سر سرا	Khaneh Sara	خانه سر	IR	37.0047	50.4655	24	530
 shotor khosb شتر خسب	Shotor Khosb	شتر خسب	IR	35.2671	59.2895	24	524
-umm al khayr ام خير فقير	Umm al Khayr	أم الخير	PS	31.4254	35.1957	199	508
+umm khayr ام خير فقير	Umm al Khayr	أم الخير	PS	31.4254	35.1957	199	508
 san jose سن خوزه	San Jose	سن خوزه	US	32.8201	-109.5920	88	506
 khndzorut خندزوروت	Khndzorut	خندزوروت	AM	39.5532	45.4052	122	504
-al khuljan خلجان	Al Khuljan	الخلجان	PS	32.4543	35.1443	199	503
+khuljan خلجان	Al Khuljan	الخلجان	PS	32.4543	35.1443	199	503
 dizaj-e jamshid khan خان	Dizaj-e Jamshid Khan		IR	38.6481	44.9497	24	387
 bay abrahym ky khlyj ابراهيم خليج	Abraham's Bay	خليج إبراهيم	BS	22.3667	-72.9667	234	235
-al khaniq خانق	Al Khaniq	الخانق	YE	15.5025	44.1816	77	2
+khaniq خانق	Al Khaniq	الخانق	YE	15.5025	44.1816	77	2
 yahya khel يحيي خيل	Yahya Khel	يحيى خيل	AF	32.9374	68.6462	33	0
 maidan khulah mydan ميدان خوله	Maidan Khulah	ميدان خوله	AF	33.6492	69.7812	33	0
 muta khan متا خان موتا	Muta Khan	موتا خان	AF	33.2400	68.8663	33	0
@@ -420,32 +420,32 @@ ciudad del libertador general san martin sywdad lbrtadwr jnrl سيوداد دي�
 san juan bautista سان جوان باؤتسطا خوان باؤتستا باوتيستا	San Juan Bautista	سان خوان باوتيستا	AR	-34.8090	-58.2762	47	0
 masons bay mysnz خليج ميسونز	Masons Bay	خليج ميسونز	BS	22.5435	-73.8778	234	0
 handegate khandyghaty خانديغاتي	Handegate		CN	47.7694	88.3801	36	0
-al khushniyah خشنيه	Al Khushniyah	الخشنية	IL	32.9994	35.8108	135	0
+khushniyah خشنيه	Al Khushniyah	الخشنية	IL	32.9994	35.8108	135	0
 hiran مركز ناحيه خوشان هيران	Hiran	مركز ناحية خوشان	IQ	36.2763	44.4943	23	0
-al khalis خالص ديلتاوه	Al Khalis	الخالص	IQ	33.8512	44.5205	23	0
-abi al khasib ابو خصيب ابي	Abi al Khasib	ابو الخصيب	IQ	30.4464	47.9781	23	0
-ibrahim al khalil ئيبراهيم ابراهيم خليل	Ibrahim al Khalil	ابراهيم الخليل	IQ	37.1396	42.5699	23	0
+khalis خالص ديلتاوه	Al Khalis	الخالص	IQ	33.8512	44.5205	23	0
+abi khasib ابو خصيب ابي	Abi al Khasib	ابو الخصيب	IQ	30.4464	47.9781	23	0
+ibrahim khalil ئيبراهيم ابراهيم خليل	Ibrahim al Khalil	ابراهيم الخليل	IQ	37.1396	42.5699	23	0
 khvajeh قلعه خواجه بالا	Qal`eh-ye Khvajeh	قلعه خواجه بالا	IR	32.2062	49.4453	24	0
-al khalidiyah خالديه	Al Khalidiyah	الخالدية	JO	32.1790	36.3033	110	0
+khalidiyah خالديه	Al Khalidiyah	الخالدية	JO	32.1790	36.3033	110	0
 khaybar خيبر	Khaybar	خيبر	SA	25.7134	39.2803	31	0
 talldaww تل دو تلدو خربه ناصريه	Talldaww	تل دو	SY	34.8763	36.5240	71	0
 khusham خشام	Khusham	خشام	SY	35.3009	40.2892	71	0
 khirbat tin nur خربه تين نور	Khirbat Tin Nur	خربة تين نور	SY	34.7012	36.5566	71	0
-al qabw خربه قبو	Al Qabw	القبو	SY	34.8432	36.4549	71	0
-khirbat al خربه معزه	Khirbat al Ma`azzah	خربة معزة	SY	34.8045	36.0008	71	0
+qabw خربه قبو	Al Qabw	القبو	SY	34.8432	36.4549	71	0
+khirbat خربه معزه	Khirbat al Ma`azzah	خربة معزة	SY	34.8045	36.0008	71	0
 khirbat ghazalah خربه غزاله	Khirbat Ghazalah	خربة الغزالة	SY	32.7338	36.2045	71	0
 khanasir خناصر	Khanasir	خناصر	SY	35.7816	37.4992	71	0
 khan arnabah خان ارنبه ارينبه	Khan Arnabah	خان أرنبة	SY	33.1838	35.8916	71	0
-al khafsah خفسه	Al Khafsah	خفسة	SY	36.2311	38.0217	71	0
-al khashufah راس خشوفه كشفه	Ra's al Khashufah	الكشفة	SY	34.8265	36.0517	71	0
+khafsah خفسه	Al Khafsah	خفسة	SY	36.2311	38.0217	71	0
+khashufah راس خشوفه كشفه	Ra's al Khashufah	الكشفة	SY	34.8265	36.0517	71	0
 an nasirah خريبه ناصره	An Nasirah	خريبة	SY	34.7877	36.2856	71	0
 bogazkale خاتوشا	Bogazkale	خاتوشا	TR	40.0219	34.6095	2	0
 khawr maksar خور مكسر	Khawr Maksar	خور مكسر	YE	12.8123	45.0334	77	0
 khawrah خوره	Khawrah	خورة	YE	14.4320	46.1544	77	0
 khamir خمر	Khamir	خمر	YE	15.9879	43.9536	77	0
-al khawkhah خوخه	Al Khawkhah	الخوخة	YE	13.8071	43.2493	77	0
-al khamis خميس بني سعد	Al Khamis	خميس بني سعد	YE	15.1853	43.5112	77	0
-al khirab خراب مراشي	Al Khirab	خراب المراشي	YE	16.5544	44.2905	77	0
-suq al khamis سوق خميس	Suq al Khamis	سوق الخميس	YE	17.1813	43.2881	77	0
-al kharab خراب	Al Kharab	الخراب	YE	16.9913	43.3389	77	0
+khawkhah خوخه	Al Khawkhah	الخوخة	YE	13.8071	43.2493	77	0
+khamis خميس بني سعد	Al Khamis	خميس بني سعد	YE	15.1853	43.5112	77	0
+khirab خراب مراشي	Al Khirab	خراب المراشي	YE	16.5544	44.2905	77	0
+suq khamis سوق خميس	Suq al Khamis	سوق الخميس	YE	17.1813	43.2881	77	0
+kharab خراب	Al Kharab	الخراب	YE	16.9913	43.3389	77	0
 khayran خيران	Khayran	خيران	YE	16.0219	43.3786	77	0

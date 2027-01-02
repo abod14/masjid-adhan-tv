@@ -113,7 +113,7 @@ dihok دهوك	Dihok	دهوك	IQ	36.8661	42.9879	23	340900
 vina del mar فينيا ديل مار دل	Vina del Mar	فينيا ديل مار	CL	-33.0246	-71.5518	30	334248
 soledad de graciano sanchez	Soledad de Graciano Sanchez		MX	22.1891	-100.9379	8	332072
 mogi das cruzes	Mogi das Cruzes		BR	-23.5228	-46.1883	7	325746
-al diwaniyah ديوانيه	Al Diwaniyah	الديوانية	IQ	31.9929	44.9255	23	318801
+diwaniyah ديوانيه	Al Diwaniyah	الديوانية	IQ	31.9929	44.9255	23	318801
 damanhur دمنهور	Damanhur	دمنهور	EG	31.0341	30.4682	13	318207
 new delhi دلهي جديده نيودلهي	New Delhi	دلهي الجديدة	IN	28.6214	77.2148	6	317797
 denizli دنيزلي	Denizli	دنيزلي	TR	37.7742	29.0875	2	313238
@@ -649,7 +649,7 @@ brandenburg an der havel ان در هاول	Brandenburg an der Havel		DE	52.4167
 sao miguel do guama	Sao Miguel do Guama		BR	-1.6267	-47.4833	96	59632
 date	Date		JP	37.8167	140.5000	12	59625
 den helder دن هلدر	Den Helder	دن هلدر	NL	52.9599	4.7593	142	59569
-dayr al balah دير بلح	Dayr al Balah	دير البلح	PS	31.4183	34.3493	207	59504
+dayr balah دير بلح	Dayr al Balah	دير البلح	PS	31.4183	34.3493	207	59504
 drummondville درومونفيل	Drummondville	درومونفيل	CA	45.8834	-72.4824	48	59489
 cachoeiras de macacu	Cachoeiras de Macacu		BR	-22.4625	-42.6531	7	59303
 dhone	Dhone		IN	15.3952	77.8715	6	59272
@@ -702,7 +702,7 @@ derbendixan دربندخان دربنديخان	Derbendixan	دربندخان	IQ	
 san jose de las lajas dy lahas سان لاس لاهاس خوسه لاخاس خوسيه دي	San Jose de las Lajas	سان خوسيه دي لاس لاخاس	CU	22.9612	-82.1515	68	54847
 sahibabad daulotpur	Sahibabad Daulotpur		IN	28.7471	77.1146	6	54773
 rio de mouro	Rio de Mouro		PT	38.7661	-9.3280	190	54695
-dumyat al jadidah دمياط جديده	Dumyat al Jadidah	دمياط الجديدة	EG	31.4348	31.6751	13	54508
+dumyat jadidah دمياط جديده	Dumyat al Jadidah	دمياط الجديدة	EG	31.4348	31.6751	13	54508
 deglur	Deglur		IN	18.5483	77.5769	6	54493
 bom despacho	Bom Despacho		BR	-19.7364	-45.2522	7	54377
 durbanville	Durbanville		ZA	-33.8308	18.6486	14	54286
@@ -967,8 +967,8 @@ san juan del cesar	San Juan del Cesar		CO	10.7711	-73.0031	21	40069
 daxing	Daxing		CN	29.5560	106.1600	0	40068
 huejutla de reyes	Huejutla de Reyes		MX	21.1400	-98.4194	8	40015
 dumila	Dumila		TZ	-6.3839	37.3433	29	40000
-dumat al jandal دومه جندل	Dumat al Jandal	دومة الجندل	SA	29.8110	39.8680	31	40000
-dhahran al janub ظهران جنوب	Dhahran al Janub	ظهران الجنوب	SA	17.6670	43.5170	31	40000
+dumat jandal دومه جندل	Dumat al Jandal	دومة الجندل	SA	29.8110	39.8680	31	40000
+dhahran janub ظهران جنوب	Dhahran al Janub	ظهران الجنوب	SA	17.6670	43.5170	31	40000
 duba ضباء	Duba	ضباء	SA	27.3490	35.6960	31	40000
 granadilla de abona غراناديا دي ابونا	Granadilla de Abona	غراناديا دي أبونا	ES	28.1188	-16.5760	211	39993
 duncanville دانكنفيل	Duncanville	دانكنفيل	US	32.6518	-96.9083	53	39826
@@ -1281,7 +1281,7 @@ dalung	Dalung		ID	-8.6255	115.1704	99	30228
 deland ديلاند	DeLand	ديلاند	US	29.0283	-81.3031	16	30195
 dandenong	Dandenong		AU	-37.9833	145.2000	28	30127
 divnogorsk ديفنوغورسك	Divnogorsk	ديفنوغورسك	RU	55.9570	92.3780	126	30018
-dibba al-fujairah دبا فجيره	Dibba Al-Fujairah	دبا الفجيرة	AE	25.5925	56.2618	39	30000
+dibba fujairah دبا فجيره	Dibba Al-Fujairah	دبا الفجيرة	AE	25.5925	56.2618	39	30000
 pinar de chamartin	Pinar de Chamartin		ES	40.4790	-3.6684	42	30000
 puerto del carmen	Puerto del Carmen		ES	28.9231	-13.6658	211	30000
 davydkovo	Davydkovo		RU	55.7182	37.4727	9	30000
@@ -1439,7 +1439,7 @@ dafengdong	Dafengdong		CN	26.7119	107.8114	0	26460
 lauf an der pegnitz لاوف ان در بغنيتز	Lauf an der Pegnitz	لاوف آن در بغنيتز	DE	49.5139	11.2825	41	26403
 sant andreu de la barca	Sant Andreu de la Barca		ES	41.4466	1.9719	42	26401
 dougabougou	Dougabougou		ML	13.8205	-6.1206	35	26399
-dibba al-hisn دبا حصن	Dibba Al-Hisn	دبا الحصن	AE	25.6196	56.2729	39	26395
+dibba hisn دبا حصن	Dibba Al-Hisn	دبا الحصن	AE	25.6196	56.2729	39	26395
 daud khel	Daud Khel		PK	32.8753	71.5712	5	26395
 dellys دلس	Dellys	دلّس	DZ	36.9172	3.9131	60	26384
 ad dujayl	Ad Dujayl		IQ	33.8467	44.2344	23	26362
@@ -1519,7 +1519,7 @@ encarnacion de diaz	Encarnacion de Diaz		MX	21.5263	-102.2402	8	25010
 dorset park	Dorset Park		CA	43.7539	-79.2822	48	25003
 barriera di orbassano	Barriera di Orbassano		IT	45.0491	7.6345	62	25003
 dombe grande	Dombe Grande		AO	-12.9517	13.1025	51	25000
-daliyat al karmel daliati اlkarmil daliatu داليه كرمل	Daliyat al Karmel	دالية الكرمل	IL	32.6938	35.0469	135	25000
+daliyat karmel daliati اlkarmil daliatu داليه كرمل	Daliyat al Karmel	دالية الكرمل	IL	32.6938	35.0469	135	25000
 marina di carrara	Marina di Carrara		IT	44.0384	10.0414	62	25000
 taman desa	Taman Desa		MY	3.1059	101.6868	101	25000
 nossa senhora das dores	Nossa Senhora das Dores		BR	-10.4917	-37.1933	128	24996
@@ -1530,7 +1530,7 @@ tres de maio	Tres de Maio		BR	-27.7733	-54.2400	7	24916
 daphne اباما ديفني	Daphne	ديفني	US	30.6035	-87.9036	53	24896
 dalandzadgad دالانزادجاد	Dalandzadgad	دالانزادجاد	MN	43.5708	104.4250	146	24863
 joao dourado	Joao Dourado		BR	-11.3448	-41.6632	52	24854
-ar ram wa dahiyat al barid رام وضاحيه بريد	Ar Ram wa Dahiyat al Barid	الرام وضاحية البريد	PS	31.8495	35.2342	199	24838
+ar ram wa dahiyat barid رام وضاحيه بريد	Ar Ram wa Dahiyat al Barid	الرام وضاحية البريد	PS	31.8495	35.2342	199	24838
 santa rita do passa quatro	Santa Rita do Passa Quatro		BR	-21.7103	-47.4781	7	24833
 sao lourenco do oeste	Sao Lourenco do Oeste		BR	-26.3592	-52.8511	7	24791
 orta di atella	Orta di Atella		IT	40.9644	14.2685	62	24750
@@ -1883,7 +1883,7 @@ novaya derevnya	Novaya Derevnya		RU	59.9875	30.2868	9	20000
 dagomys	Dagomys		RU	43.6697	39.6686	9	20000
 diinsoor دنسور	Diinsoor	دنسور	SO	2.4085	42.9771	55	20000
 dhurma ضرما	Dhurma	ضرما	SA	24.6000	46.1330	31	20000
-ad dayer داير بني مالك	Ad Dayer	الداير	SA	17.3000	43.4000	31	20000
+ad dayer داير بني مالك	Ad Dayer	الداير	SA	17.3625	43.1900	31	20000
 debary ديباري	DeBary	ديباري	US	28.8831	-81.3087	16	19998
 san juan de uraba	San Juan de Uraba		CO	8.7592	-76.5297	21	19992
 dumbarton دامبرتون دمبارتون	Dumbarton	دمبارتون	GB	55.9443	-4.5706	15	19950
@@ -2338,7 +2338,7 @@ dubai sports city مدينه دبي رياضيه	Dubai Sports City	مدينة د
 duuban	Duuban		ET	6.6799	46.0662	37	15000
 darras hall	Darras Hall		GB	55.0356	-1.7643	15	15000
 bosques de las lomas	Col. Bosques de las Lomas		MX	19.3789	-99.2659	8	15000
-ad dawhah al jadidah دوحه جديده	Ad Dawhah al Jadidah	اَلدَّوْحَة اَلْجَدِيدَة	QA	25.2771	51.5329	217	15000
+ad dawhah jadidah دوحه جديده	Ad Dawhah al Jadidah	اَلدَّوْحَة اَلْجَدِيدَة	QA	25.2771	51.5329	217	15000
 aldinigila wad dhahi	ALdinigila wad dhahi		SD	13.8823	32.3771	76	15000
 suffolk downs station	Suffolk Downs Station		US	42.3898	-70.9978	16	15000
 duong gjong	Duong GJong		VN	10.2172	103.9593	4	15000
@@ -3347,7 +3347,7 @@ rio del mar	Rio Del Mar		US	36.9683	-121.9002	38	9216
 derecske	Derecske		HU	47.3500	21.5667	83	9207
 alcacer do sal كاسر دو سال دوسال	Alcacer do Sal	الكاسر دو سال	PT	38.3733	-8.5144	190	9198
 dishu dary dyshw علاقه داري ديشو ده شو	'Alaqahdari Dishu	علاقه داري ديشو	AF	30.4321	63.2980	33	9196
-dayr al ghusun دير غصون	Dayr al Ghusun	دير الغصون	PS	32.3524	35.0769	199	9187
+dayr ghusun دير غصون	Dayr al Ghusun	دير الغصون	PS	32.3524	35.0769	199	9187
 gaucha do norte	Gaucha do Norte		BR	-13.2422	-53.0797	177	9181
 cerro grande do sul	Cerro Grande do Sul		BR	-30.5972	-51.7512	7	9178
 saint dennis	Saint Dennis		US	38.1884	-85.8458	174	9177
@@ -4358,7 +4358,7 @@ san casciano in val di pesa	San Casciano in Val di Pesa		IT	43.6598	11.1849	62	6
 jua dos vieiras	Jua dos Vieiras		BR	-3.5333	-41.3000	58	6215
 foiano della chiana	Foiano della Chiana		IT	43.2532	11.8165	62	6215
 rincon de nicolas romero tercera	Rincon de Nicolas Romero (Cedros Tercera Manzana)		MX	19.4136	-100.2975	8	6213
-dayr al دير عصافير	Dayr al 'Asafir	دير العصافير	SY	33.4659	36.4204	71	6209
+dayr دير عصافير	Dayr al 'Asafir	دير العصافير	SY	33.4659	36.4204	71	6209
 cofradia de juarez	Cofradia de Juarez		MX	18.9613	-103.9556	8	6202
 new dorp beach	New Dorp Beach		US	40.5654	-74.1029	16	6201
 ixtlahuacan del rio	Ixtlahuacan del Rio		MX	20.8639	-103.2392	8	6198
@@ -6842,7 +6842,7 @@ puebla de sancho perez	Puebla de Sancho Perez		ES	38.4000	-6.4000	42	2861
 sao martinho da serra	Sao Martinho da Serra		BR	-29.5336	-53.8543	7	2860
 damelevieres	Damelevieres		FR	48.5593	6.3845	69	2860
 edinburgh of the seven seas d aww smndrwnw ادنبره سبعه بحار هفت د اوو سمندرونو سات سمندر	Edinburgh of the Seven Seas	إدنبرة السبعة بحار	SH	-37.0676	-12.3116	353	2860
-dura al دورا قرع	Dura al Qar'	دورا قرع	PS	31.9586	35.2271	199	2858
+dura دورا قرع	Dura al Qar'	دورا قرع	PS	31.9586	35.2271	199	2858
 delphi	Delphi		US	40.5875	-86.6750	141	2858
 damal	Damal		TR	41.3415	42.8368	2	2856
 decordova ديكوردوفا	DeCordova	ديكوردوفا	US	32.4299	-97.6950	53	2855
@@ -7798,7 +7798,7 @@ san ignacio de hidalgo	San Ignacio de Hidalgo		MX	20.9117	-101.8606	8	2199
 pelayos de la presa	Pelayos de la Presa		ES	40.3605	-4.3346	42	2197
 san antonio del monte	San Antonio del Monte		MX	16.7603	-92.6531	8	2196
 loma larga de	Loma Larga (Barrio de Loma Larga)		MX	19.8672	-99.1161	8	2196
-dayr al hatab دير حطب	Dayr al Hatab	دير الحطب	PS	32.2173	35.3213	199	2194
+dayr hatab دير حطب	Dayr al Hatab	دير الحطب	PS	32.2173	35.3213	199	2194
 disentis	Disentis		CH	46.7034	8.8509	205	2193
 denmark	Denmark		US	44.3478	-87.8273	53	2193
 pobra de trives	Pobra de Trives		ES	42.3393	-7.2534	42	2191
@@ -8407,7 +8407,7 @@ domio	Domio		IT	45.6105	13.8310	62	1860
 zelechovice nad drevnici	Zelechovice nad Drevnici		CZ	49.2174	17.7448	118	1859
 cuevas del becerro	Cuevas del Becerro		ES	36.8754	-5.0449	42	1859
 belmez de la moraleda	Belmez de la Moraleda		ES	37.7238	-3.3821	42	1859
-dayr al fawqa دير عسل فوقا	Dayr al 'Asal al Fawqa	دير العسل الفوقا	PS	31.4683	34.9383	199	1859
+dayr fawqa دير عسل فوقا	Dayr al 'Asal al Fawqa	دير العسل الفوقا	PS	31.4683	34.9383	199	1859
 dohnany	Dohnany		SK	49.1487	18.2857	200	1858
 darien دارين	Darien	دارين	US	31.3702	-81.4340	16	1858
 dizy	Dizy		FR	49.0667	3.9667	69	1857
@@ -12256,7 +12256,7 @@ galera de la grulla	Galera de la Grulla		MX	20.6354	-101.6331	8	811
 demky	Demky		UA	50.0770	31.9267	46	811
 barrio santa juanita el deposito	Barrio Santa Juanita el Deposito		MX	19.5455	-100.1252	8	810
 colonia pozos y vias diecisiete	Colonia Pozos y Vias (Fraccion Diecisiete A)		MX	19.7033	-99.0767	8	810
-ad duyuk al fawqa عين ديوك فوقا	'Ayn ad Duyuk al Fawqa	عين الديوك الفوقا	PS	31.8871	35.4272	199	810
+ad duyuk fawqa عين ديوك فوقا	'Ayn ad Duyuk al Fawqa	عين الديوك الفوقا	PS	31.8871	35.4272	199	810
 dubrivka	Dubrivka		UA	48.4965	22.5034	46	810
 dvor	Dvor		HR	45.0703	16.3775	163	809
 colonia diez de noviembre	Colonia Diez de Noviembre (El Campamento)		MX	22.6150	-101.9331	8	809
@@ -14419,7 +14419,7 @@ maldarestii de jos	Maldarestii de Jos		RO	45.1071	24.0170	81	561
 decindea	Decindea		RO	44.6000	25.8667	81	561
 don valley	Don Valley		AU	-37.7364	145.5923	28	560
 diaradougou	Diaradougou		CI	9.0333	-6.3500	25	560
-san damiano al colle	San Damiano al Colle		IT	45.0271	9.3486	62	560
+san damiano colle	San Damiano al Colle		IT	45.0271	9.3486	62	560
 cuautitlan del parral	Cuautitlan del Parral		MX	19.8440	-96.7322	8	560
 rancho de santiago	Rancho de Santiago		MX	28.3501	-107.1830	137	560
 santa cruz de camotlan	Santa Cruz de Camotlan		MX	20.9577	-104.6706	150	560
@@ -14578,7 +14578,7 @@ el porvenir numero dos	El Porvenir Numero Dos		MX	20.1908	-97.1559	8	547
 ferreria de tula	Ferreria de Tula		MX	20.0648	-103.7307	8	547
 santo domingo	Santo Domingo		MX	17.9992	-89.3769	115	547
 dominowo	Dominowo		PL	52.2916	17.3575	84	547
-dayr al at tahta دير عسل تحتا	Dayr al 'Asal at Tahta	دير العسل التحتا	PS	31.4733	34.9446	199	547
+dayr at tahta دير عسل تحتا	Dayr al 'Asal at Tahta	دير العسل التحتا	PS	31.4733	34.9446	199	547
 valea mare de cris	Valea Mare de Cris		RO	46.9930	22.5741	81	547
 dopca	Dopca		RO	45.9838	25.3854	81	547
 derdil	Derdil		TR	37.6455	41.4911	2	547
@@ -18318,7 +18318,7 @@ dhiban ذيبان	Dhiban	ذيبان	JO	31.4989	35.7829	110	0
 dayr دير علا	Dayr `Alla	دير علا	JO	32.1957	35.6216	110	0
 dayr abu دير ابو سعيد ابي	Dayr Abu Sa`id	دير أبي سعيد	JO	32.4982	35.6867	110	0
 ad disah ديسه	Ad Disah	الديسة	JO	29.6528	35.5112	110	0
-dayr al kahf دير كهف	Dayr al Kahf	دير الكهف	JO	32.2754	36.8395	110	0
+dayr kahf دير كهف	Dayr al Kahf	دير الكهف	JO	32.2754	36.8395	110	0
 bat dambang	Bat Dambang		KH	13.2630	103.0904	90	0
 damnak	Damnak Chang'aeur		KH	10.5302	104.3688	90	0
 dangkao	Dangkao		KH	11.5617	104.8555	90	0
@@ -18513,7 +18513,7 @@ despotovac ديسبوتوفاتس	Despotovac	ديسبوتوفاتس	RS	44.0925	2
 dubrovka	Dubrovka		RU	56.3910	28.6385	9	0
 dubenki	Dubenki		RU	54.4472	46.3056	9	0
 dolgoye	Dolgoye		RU	52.0581	37.5249	9	0
-burri al drayssah بري درايسه	Burri Al Drayssah	بري الدرايسة	SD	15.6037	32.5668	76	0
+burri drayssah بري درايسه	Burri Al Drayssah	بري الدرايسة	SD	15.6037	32.5668	76	0
 sao joao dos angolares	Sao Joao dos Angolares		ST	0.1342	6.6494	281	0
 tall ad daman تل دامان ضمان	Tall ad Daman	تل ضمان	SY	35.8078	37.2538	71	0
 duwayr raslan دوير رسلان	Duwayr Raslan	دوير رسلان	SY	34.9491	36.1818	71	0

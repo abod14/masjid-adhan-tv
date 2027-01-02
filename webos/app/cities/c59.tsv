@@ -15,16 +15,16 @@ constantine قسنطينه	Constantine	قسنطينة	DZ	36.3650	6.6147	60	44802
 cusco قوسقو	Cusco	قوسقو	PE	-13.5319	-71.9670	20	428450
 east jerusalem قدس شرقيه	East Jerusalem	القدس الشرقية	PS	31.7834	35.2339	199	428304
 kahramanmaras قهرمان مراش مرعش	Kahramanmaras	مرعش	TR	37.5847	36.9264	2	384953
-al qadarif قضارف	Al Qadarif	القضارف	SD	14.0349	35.3834	76	363945
+qadarif قضارف	Al Qadarif	القضارف	SD	14.0349	35.3834	76	363945
 qyzylorda قزل اوردا اردا كيزيلوردا	Qyzylorda	كيزيلوردا	KZ	44.8528	65.5092	214	354800
-al qubbah حدائق قبه	Hada'iq al Qubbah	حدائق القبة	EG	30.0884	31.2835	13	339612
+qubbah حدائق قبه	Hada'iq al Qubbah	حدائق القبة	EG	30.0884	31.2835	13	339612
 qazvin قزوين	Qazvin	قزوين	IR	36.2688	50.0041	24	333635
 oral اورال قازقستان قزاقستان كازاخستان	Oral	أورال	KZ	51.2460	51.4256	220	330000
 pavlodar بافلودار قزاقستان	Pavlodar	بافلودار	KZ	52.2760	76.9688	75	329002
 cordoba قرطبه كوردوبا	Cordoba	قرطبة	ES	37.8916	-4.7728	42	325708
 constanta قسطنطه كونستانتسا	Constanta	كونستانتسا	RO	44.1807	28.6343	81	317832
 new cairo قاهره جديده	New Cairo	القاهرة الجديدة	EG	30.0300	31.4700	13	313139
-al qahirah jadidah قاهره جديده	Al Qahirah al Jadidah	القاهرة الجديدة	EG	30.0421	31.4445	13	313139
+qahirah jadidah قاهره جديده	Al Qahirah al Jadidah	القاهرة الجديدة	EG	30.0421	31.4445	13	313139
 qods شهر قدس شهرك قلعه حسن خان هسن كرج	Qods	شهر قدس	IR	35.7214	51.1090	24	309605
 atyrau ئاتراو اتيراو قزاقستان	Atyrau	أتيراو	KZ	47.1048	51.8843	222	290700
 katowice كاتوفيتسه قيرواني	Katowice	كاتوفيتسه	PL	50.2597	19.0217	84	286960
@@ -38,7 +38,7 @@ shahr قائم شهر	Qa'em Shahr	قائم شهر	IR	36.4667	52.8676	24	204953
 petropavl بتروبافل قزاقستان	Petropavl	بتروبافل	KZ	54.8734	69.1506	75	200920
 taguatinga قطاع فدرالي	Taguatinga		BR	-15.8333	-48.0551	7	193367
 jinshanlu yaltay ئالتاي تاي قالاسي	Jinshanlu	التاي قالاسى	CN	47.8505	88.1329	0	190064
-al qamishli قامشلو قامشلي	Al Qamishli	القامشلي	SY	37.0521	41.2314	71	184231
+qamishli قامشلو قامشلي	Al Qamishli	القامشلي	SY	37.0521	41.2314	71	184231
 karaman قرامان قرمان كارامان	Karaman	كارامان	TR	37.1811	33.2150	2	175390
 kunduz قندز قندوز كندز	Kunduz	قندوز	AF	36.7289	68.8570	33	161902
 rio cuarto ryw ريو قرطبه	Rio Cuarto		AR	-33.1304	-64.3527	70	157010
@@ -50,8 +50,8 @@ qeladize قلادزي قلعه دزه	Qeladize	قلعة دزة	IQ	36.1825	45.130
 kairouan قيروان	Kairouan	القيروان	TN	35.6781	10.0963	158	139070
 kousseri فور فورو قصور كوسيري	Kousseri	قصور	CM	12.0769	15.0306	105	139024
 shahreza شهرضا قمشه	Shahreza	شهرضا	IR	32.0088	51.8641	24	134952
-al qurnah قرنه	Al Qurnah	القرنة	IQ	31.0155	47.4336	23	134174
-al بيضاء قريه	Al Bayda'	قرية البيضاء	LY	32.7627	21.7551	109	129439
+qurnah قرنه	Al Qurnah	القرنة	IQ	31.0155	47.4336	23	134174
+بيضاء قريه	Al Bayda'	قرية البيضاء	LY	32.7627	21.7551	109	129439
 kastamonu قسطموني	Kastamonu	قسطموني	TR	41.3781	33.7753	2	125622
 karabuek قره كارابوك	Karabuek	كارابوك	TR	41.2049	32.6277	2	125403
 ekibastuz قزاقستان	Ekibastuz		KZ	51.7237	75.3229	75	121470
@@ -66,40 +66,40 @@ umm qasr ام قصر	Umm Qasr	ام قصر	IQ	30.0362	47.9195	23	107620
 zhezqazghan جيزقازغان قازغان	Zhezqazghan	جيزقازغان	KZ	47.7941	67.7063	75	104357
 qurayyat قريات	Qurayyat	القريات	SA	31.3318	37.3428	31	102903
 isulan سلطان قدرت	Isulan		PH	6.6294	124.6050	44	101455
-al qusiyah قوصيه	Al Qusiyah	القوصية	EG	27.4402	30.8171	13	99598
-minya al qamh منيا قمح	Minya al Qamh	منيا القمح	EG	30.5155	31.3463	13	99284
-al qatif قطيف	Al Qatif	القطيف	SA	26.5654	50.0089	31	98259
+qusiyah قوصيه	Al Qusiyah	القوصية	EG	27.4402	30.8171	13	99598
+minya qamh منيا قمح	Minya al Qamh	منيا القمح	EG	30.5155	31.3463	13	99284
+qatif قطيف	Al Qatif	القطيف	SA	26.5654	50.0089	31	98259
 kars قارص كارس	Kars	قارص	TR	40.5983	43.0855	2	96915
 caceres قشرش قصرش كاثيرس كاثيريس	Caceres	قصرش	ES	39.4765	-6.3722	42	96068
 gafsa قفصه	Gafsa	قفصة	TN	34.4250	8.7842	158	95242
 san fernando سان قادس	San Fernando		ES	36.4759	-6.1982	42	95174
-al qurayn قرين	Al Qurayn	القرين	EG	30.6162	31.7351	13	94632
-al-qasim قاسم ناحيه	Al-Qasim	القاسم	IQ	32.2980	44.6828	23	93546
+qurayn قرين	Al Qurayn	القرين	EG	30.6162	31.7351	13	94632
+qasim قاسم ناحيه	Al-Qasim	القاسم	IQ	32.2980	44.6828	23	93546
 soran ديانا سوران قريه	Soran	سوران	IQ	36.6556	44.5422	23	91589
 abu qurqas ابو قرقاص	Abu Qurqas	أبو قرقاص	EG	27.9304	30.8383	13	90266
 qorveh قروه	Qorveh	قروه	IR	35.1664	47.8056	24	87953
 qufu تشيوفو قوفو	Qufu	تشيوفو	CN	35.5967	116.9911	0	85144
-al-manakh حي مناخ قسم	Al-Manakh	حي المناخ	EG	31.2679	32.2846	13	84679
+manakh حي مناخ قسم	Al-Manakh	حي المناخ	EG	31.2679	32.2846	13	84679
 qus قوص	Qus	قوص	EG	25.9154	32.7629	13	84386
 kasserine قصرين	Kasserine	القصرين	TN	35.1676	8.8365	158	84365
 karakol قره قول	Karakol	قره قول	KG	42.4905	78.3920	139	84351
-al qanatir khayriyah قناطر خيريه	Al Qanatir al Khayriyah	القناطر الخيرية	EG	30.1933	31.1370	13	83568
+qanatir khayriyah قناطر خيريه	Al Qanatir al Khayriyah	القناطر الخيرية	EG	30.1933	31.1370	13	83568
 sidi kacem سدي قاسم	Sidi Kacem	سدي قاسم	MA	34.2215	-5.7077	40	82632
-al qunfudhah قنفذه	Al Qunfudhah	القنفذة	SA	19.1280	41.0790	31	80000
+qunfudhah قنفذه	Al Qunfudhah	القنفذة	SA	19.1280	41.0790	31	80000
 kambar قمبر	Kambar	قمبر	PK	27.5875	68.0007	5	77481
 kannauj قنوج	Kannauj	قنوج	IN	27.0552	79.9188	6	76714
-al حصيبه قائم مركز قضاء	Al Qa'im	القائم	IQ	34.3925	40.9894	23	74100
-shibin al qanatir شبين قناطر	Shibin al Qanatir	شبين القناطر	EG	30.3127	31.3202	13	73711
+حصيبه قائم مركز قضاء	Al Qa'im	القائم	IQ	34.3925	40.9894	23	74100
+shibin qanatir شبين قناطر	Shibin al Qanatir	شبين القناطر	EG	30.3127	31.3202	13	73711
 kiryat gat قسطينه ا كريات جات غات	Kiryat Gat	كريات غات	IL	31.6100	34.7642	135	72140
 qarasu قورغاس	Qarasu	قورغاس	CN	44.2028	80.4164	36	71446
-al qanayat قنايات	Al Qanayat	القنايات	EG	30.6193	31.4616	13	70687
+qanayat قنايات	Al Qanayat	القنايات	EG	30.6193	31.4616	13	70687
 qaraqash قاراقاش بازيري	Qaraqash	قاراقاش بازىرى	CN	37.2725	79.7344	36	66541
 quwaysina قويسنا	Quwaysina	قويسنا	EG	30.5648	31.1578	13	65690
 qurayyat قريات	Qurayyat	قريات	OM	23.2630	58.9201	152	63133
 kelibia قليبيه	Kelibia	قليبية	TN	36.8476	11.0939	158	62993
 biga قالا ضلع	Biga		TR	40.2281	27.2422	2	61066
 kirikhan قري خان قريخان	Kirikhan	قري خان	TR	36.4994	36.3576	2	60916
-umm al quwain city ام قيوين مدينه	Umm Al Quwain City	أم القيوين	AE	25.5647	55.5552	39	59098
+umm quwain city ام قيوين مدينه	Umm Al Quwain City	أم القيوين	AE	25.5647	55.5552	39	59098
 san francisco سان قرطبه	San Francisco		AR	-31.4250	-62.0840	70	59062
 goz beida gwz قوز بيدا بيض بيضه قوزبيضه	Goz Beida	قوز بيضة	TD	12.2264	21.4098	103	58941
 korce قورتشه	Korce	قورتشة	AL	40.6186	20.7808	203	58259
@@ -109,8 +109,8 @@ kavala قوله	Kavala	قولة	GR	40.9396	24.4069	162	54027
 sabbashahr صباشهر قاسم اباد	Sabbashahr	قاسم آباد	IR	35.5803	51.1139	24	53971
 ridder ريدر قازقستان قزاقستان	Ridder	ريدر	KZ	50.3452	83.5156	75	52664
 kabbasin قباسين	Kabbasin	قباسين	SY	36.4327	37.5686	71	51230
-al-hamdaniya قضاء حمدانيه	Al-Hamdaniya	قضاء الحمدانية	IQ	36.2709	43.3776	23	50000
-qasr al qarabulli قصر قربولي قرهبلي	Qasr al Qarabulli	قصر القربولي	LY	32.7451	13.7147	109	49610
+hamdaniya قضاء حمدانيه	Al-Hamdaniya	قضاء الحمدانية	IQ	36.2709	43.3776	23	50000
+qasr qarabulli قصر قربولي قرهبلي	Qasr al Qarabulli	قصر القربولي	LY	32.7451	13.7147	109	49610
 carcassonne قرقشونه	Carcassonne	قرقشونة	FR	43.2165	2.3486	69	49600
 garmsar شهر قشلاق	Garmsar	شَهرِ قِشلاق	IR	35.2182	52.3409	24	48672
 qillin قلين	Qillin	قلين	EG	31.0475	30.8549	13	48233
@@ -120,18 +120,18 @@ bani walid بني وليد قصر ليبيا	Bani Walid	قصر ليبيا	LY	31.
 gogrial جوقريال قوقريال	Gogrial	قوقريال	SS	8.5332	28.1004	197	44600
 quinte west قوينت ويست	Quinte West	قوينت ويست	CA	44.1074	-77.5704	48	43577
 qalqilyah قلقيليه	Qalqilyah	قلقيلية	PS	32.1897	34.9706	199	43212
-khashm al qirbah خشم قربه	Khashm al Qirbah	خشم القربة	SD	14.9667	35.9167	76	42900
+khashm qirbah خشم قربه	Khashm al Qirbah	خشم القربة	SD	14.9667	35.9167	76	42900
 قائن	Qa'en	قائن	IR	33.7265	59.1844	24	42323
 arkalyk ئارقالق قزاقستان اركاليك	Arkalyk	أركاليك	KZ	50.2503	66.9038	236	42000
 dasht-e dsht دشت قلعه دشته	Dasht-e Qal'ah	دشتة قلعة	AF	37.1539	69.4435	33	41659
-al qusayr قصير	Al Qusayr	القصير	SY	34.5078	36.5803	71	41062
-al quwayiyah قويعيه	Al Quwayiyah	القويعية	SA	24.0730	45.2810	31	40000
+qusayr قصير	Al Qusayr	القصير	SY	34.5078	36.5803	71	41062
+quwayiyah قويعيه	Al Quwayiyah	القويعية	SA	24.0730	45.2810	31	40000
 salih قلعه صالح	Qal'at Salih	قلعة صالح	IQ	31.5280	47.2936	23	39698
 abu qir ابو قير	Abu Qir	أبو قير	EG	31.3110	30.0612	13	37997
 ksour essaf قصور ساف	Ksour Essaf	قصور الساف	TN	35.4181	10.9947	158	37683
 qiamdasht شاهين شهر قيام دشت شهين	Qiamdasht	قيام دشت	IR	35.5237	51.6505	24	36446
 qaha قها	Qaha	قها	EG	30.2801	31.2053	13	36225
-al qunaytirah قنيطره	Al Qunaytirah	القنيطرة	SY	33.1260	35.8246	71	36143
+qunaytirah قنيطره	Al Qunaytirah	القنيطرة	SY	33.1260	35.8246	71	36143
 old city قدس قديمه	Old City	القدس القديمة	PS	31.7767	35.2342	199	36000
 el kala قاله	El Kala	القالة	DZ	36.8956	8.4433	60	35449
 aq qala اق قلا	Aq Qala	آق قلا	IR	37.0139	54.4550	24	35116
@@ -143,14 +143,14 @@ golden glades قلدن	Golden Glades		US	25.9118	-80.2003	16	33145
 kapan قابان	Kapan	قابان	AM	39.2076	46.4068	122	32900
 kaimganj قائم كنج	Kaimganj	قائم كنج	IN	27.5544	79.3353	6	32858
 gdyel سان كلو قديل	Gdyel	قديل	DZ	35.7811	-0.4258	60	32774
-hayy al quwaysimah حي قويسمه	Hayy al Quwaysimah	حي القويسمة	JO	31.9104	35.9498	110	32396
+hayy quwaysimah حي قويسمه	Hayy al Quwaysimah	حي القويسمة	JO	31.9104	35.9498	110	32396
 farrokh shahr فرخ شهر قترخ قهفرخ	Farrokh Shahr	قَهفِرُخ	IR	32.2717	50.9801	24	32391
 akcakale اقجه قلعه	Akcakale	أقجة قلعة	TR	36.7111	38.9475	2	32114
 qutur قطور	Qutur	قطور	EG	30.9722	30.9561	13	32043
-al qantarah قنطره	Al Qantarah	القنطرة	EG	30.8571	32.3118	13	31808
-al qaryatayn قريتين	Al Qaryatayn	القريتين	SY	34.2296	37.2407	71	31748
-al burayqah بريقه قصر مرسي	Al Burayqah	البريقة	LY	30.4062	19.5739	109	31300
-san al hajar qibliyah صان حجر قبليه	San al Hajar al Qibliyah	صان الحجر القبلية	EG	30.9748	31.8723	13	30969
+qantarah قنطره	Al Qantarah	القنطرة	EG	30.8571	32.3118	13	31808
+qaryatayn قريتين	Al Qaryatayn	القريتين	SY	34.2296	37.2407	71	31748
+burayqah بريقه قصر مرسي	Al Burayqah	البريقة	LY	30.4062	19.5739	109	31300
+san hajar qibliyah صان حجر قبليه	San al Hajar al Qibliyah	صان الحجر القبلية	EG	30.9748	31.8723	13	30969
 gumdag قومداغ	Gumdag	قومداغ	TM	39.2024	54.5875	129	30884
 shahrak-e qods غرب قدس	Shahrak-e Qods		IR	35.7594	51.3760	24	29774
 collo قل	Collo	القل	DZ	37.0056	6.5605	60	29354
@@ -168,10 +168,10 @@ siyazan قيزيل بورون برون	Siyazan	قيزيل بورون	AZ	41.0781	
 zhongxing new village zhwngshng nya kly قريه تشونغشينغ جديده	Zhongxing New Village	قرية تشونغشينغ الجديدة	TW	23.9591	120.6852	19	25549
 qeshm قشم	Qeshm	قشم	IR	26.9492	56.2691	24	25000
 calahorra قلهره	Calahorra	قلهرة	ES	42.3051	-1.9652	42	24787
-al qusayr قصير	Al Qusayr	القصير	EG	26.1061	34.2772	13	24653
-al qubbah قبه	Al Qubbah	القبة	LY	32.7568	22.2411	109	24631
+qusayr قصير	Al Qusayr	القصير	EG	26.1061	34.2772	13	24653
+qubbah قبه	Al Qubbah	القبة	LY	32.7568	22.2411	109	24631
 qarawul قراول	Qarawul	قراول	AF	37.2196	68.7802	33	24544
-al qassasin قصاصين جديده	Al Qassasin	القصاصين	EG	30.5641	31.9339	13	24364
+qassasin قصاصين جديده	Al Qassasin	القصاصين	EG	30.5641	31.9339	13	24364
 bandar-e deyr بندر دير قلئه	Bandar-e Deyr	دير	IR	27.8399	51.9378	24	24083
 qift قفط	Qift	قفط	EG	25.9984	32.8181	13	24010
 golden gate قلدن	Golden Gate		US	26.1879	-81.6951	16	23961
@@ -192,12 +192,12 @@ glen avon جلين افون غلين قلن	Glen Avon	غلين أفون	US	34.01
 calatayud قلعه ايوب	Calatayud	قلعة أيوب	ES	41.3535	-1.6432	42	20035
 az zayniyah qibli زينيه قبلي	Az Zayniyah Qibli	الزينية قبلي	EG	25.7509	32.6776	13	20000
 qaryat suluq سلوق قريه	Qaryat Suluq	سلوق	LY	31.6682	20.2521	109	19918
-al murar qadim مرر قديم	Al Murar al Qadim	المرر القديم	AE	25.2758	55.3074	39	19831
+murar qadim مرر قديم	Al Murar al Qadim	المرر القديم	AE	25.2758	55.3074	39	19831
 jericho اريحا مدينه قمر	Jericho	أريحا	PS	31.8667	35.4500	199	19783
-al qadimah عنه قديمه	'Anat al Qadimah	عنة القديمة	IQ	34.4693	41.9422	23	19719
-al qararah قراره	Al Qararah	القرارة	PS	31.3739	34.3409	207	19500
+qadimah عنه قديمه	'Anat al Qadimah	عنة القديمة	IQ	34.4693	41.9422	23	19719
+qararah قراره	Al Qararah	القرارة	PS	31.3739	34.3409	207	19500
 qandala قاندالا قندله كانداله	Qandala	قندلة	SO	11.4720	49.8728	55	19300
-manshiyat al qanatir منشيه قناطر	Manshiyat al Qanatir	منشية القناطر	EG	30.1848	31.1065	13	19185
+manshiyat qanatir منشيه قناطر	Manshiyat al Qanatir	منشية القناطر	EG	30.1848	31.1065	13	19185
 qabatiyah قباطيه	Qabatiyah	قباطية	PS	32.4104	35.2809	199	19127
 embi قزاقستان	Embi		KZ	48.8298	58.1504	192	18760
 qatana قطنا	Qatana	قطنا	SY	33.4376	36.0789	71	18511
@@ -210,7 +210,7 @@ gobu قبو قوبو	Gobu	قوبو	AZ	40.4047	49.7131	61	17600
 qalansuwa قلنسوه	Qalansuwa		IL	32.2849	34.9811	135	16898
 qormi قرمي	Qormi	قرمي	MT	35.8760	14.4720	294	16801
 qasr khiyar قصر خيار	Qasr Khiyar	قصر خيار	LY	32.6968	13.8463	109	16708
-al qutayfah قطيفه	Al Qutayfah	القطيفة	SY	33.7385	36.6007	71	16118
+qutayfah قطيفه	Al Qutayfah	القطيفة	SY	33.7385	36.6007	71	16118
 qusar قوسار	Qusar	قوسار	AZ	41.4275	48.4302	61	16022
 govlar قوولار	Govlar	قوولار	AZ	40.9460	45.7317	61	15600
 san jose village kly سان خوزه قريه خوسيه	San Jose Village	قرية سان خوسيه	MP	14.9682	145.6200	284	15000
@@ -220,7 +220,7 @@ baskale باش قلعه باق	Baskale	باش قلعه	TR	38.0453	44.0172	2	1451
 ksibet el mediouni قصيبه مديوني	Ksibet el Mediouni	قصيبة المديوني	TN	35.6856	10.8426	158	14490
 karaki قارقي	Karaki	قارقى	CN	36.9814	81.2251	36	14294
 khaznah tabah خزنه تبه قريه	Khaznah Tabah	قرية خزنة تبة	IQ	36.3631	43.3582	23	14075
-al qabil قابل	Al Qabil	القابل	OM	22.5710	58.6947	152	14008
+qabil قابل	Al Qabil	القابل	OM	22.5710	58.6947	152	14008
 qobustan قوبوستان	Qobustan	قوبوستان	AZ	40.0824	49.4121	61	13398
 adi keyh عدي قيح	Adi Keyh	عدي قيح	ER	14.8444	39.3772	181	13061
 قلعه	Sa'in Qal'eh		IR	36.3037	49.0745	24	12989
@@ -228,7 +228,7 @@ qarah bagh قره باغ	Qarah Bagh	قره باغ	AF	34.9402	61.7759	33	12412
 qalat قلات	Qalat	قلات	AF	32.1058	66.9083	33	12191
 glenn heights جلين هايتس غلين قلن	Glenn Heights	غلين هايتس	US	32.5487	-96.8567	53	12042
 goldenrod قولدن	Goldenrod		US	28.6103	-81.2887	16	12039
-al qurayn قرين	Al Qurayn	القرين	SA	25.4833	49.6000	31	12013
+qurayn قرين	Al Qurayn	القرين	SA	25.4833	49.6000	31	12013
 qabbasin خربه سوده قباسين	Qabbasin	قباسين	SY	36.3077	38.1560	71	12000
 qax قاخ	Qax	قاخ	AZ	41.4183	46.9204	61	11992
 arkavaz قلعه دره	Arkavaz	قَلعِه دَرِّه	IR	33.3828	46.5983	24	11977
@@ -237,7 +237,7 @@ qanavat قنوات	Qanavat	قنوات	IR	34.6133	51.0256	24	11667
 qibah قبه	Qibah	قبة	SA	27.4029	44.3277	31	11506
 goulds قاولدز	Goulds	قاولدز	US	25.5626	-80.3823	16	11446
 yangi قلعه	Yangi Qal'ah		AF	37.4657	69.6113	33	11100
-al-muwaffaqiyah قريه موفقيه	Al-Muwaffaqiyah	قرية الموفقية	IQ	36.3565	43.3299	23	10896
+muwaffaqiyah قريه موفقيه	Al-Muwaffaqiyah	قرية الموفقية	IQ	36.3565	43.3299	23	10896
 citrus قيتروس	Citrus	قيتروس	US	34.1150	-117.8917	38	10866
 qoroq قرق	Qoroq	قرق	IR	36.5905	53.0549	24	10704
 garden acres قاردن	Garden Acres		US	37.9638	-121.2294	38	10648
@@ -254,7 +254,7 @@ salmanshahr سلمان شهر سلمانشهر متل قو	Salmanshahr	متل ق
 qorveh-ye dargazin اروه در غروه قروه قوروه	Qorveh-ye Dargazin	قوروِه	IR	35.3095	49.1002	24	9540
 fernan-nunez قرطبه	Fernan-Nunez		ES	37.6704	-4.7264	42	9374
 qorovulbozor قاراوول بازار قراول قراوول	Qorovulbozor	قراوول بازار	UZ	39.5006	64.7936	178	9200
-al qarah قاره	Al Qarah	القارة	SA	25.4167	49.6667	31	9106
+qarah قاره	Al Qarah	القارة	SA	25.4167	49.6667	31	9106
 qala i naw nw قلعه ناو نو ناؤ	Qala i Naw	قلعة ناو	AF	34.9873	63.1289	33	9000
 stary sacz كيس قديم	Stary Sacz	كيس قديم	PL	49.5636	20.6350	84	8959
 abu ghaush ابو غوش ابوغوش قريه عناب	Abu Ghaush	أبو غوش	IL	31.8059	35.1093	135	8848
@@ -268,7 +268,7 @@ kokdala كوكدالا قالاسي	Kokdala	كوكدالا قالاسى	CN	43.78
 qanawat قنوات	Qanawat	قنوات	SY	32.7540	36.6145	71	8324
 aq qayeh اق قايه	Aq Qayeh	آق قايِه	IR	37.2747	55.1589	24	8148
 castro del rio كاسترو ديل قرطبه	Castro del Rio		ES	37.6912	-4.4806	42	8065
-qaryat al mukhtar عمر مختار قريه	Qaryat 'Umar al Mukhtar	عمر المختار	LY	32.6298	21.6765	109	8031
+qaryat mukhtar عمر مختار قريه	Qaryat 'Umar al Mukhtar	عمر المختار	LY	32.6298	21.6765	109	8031
 gold river قولد	Gold River		US	38.6263	-121.2466	38	7912
 qeshlaq-e jitu قشلاق جيتو	Qeshlaq-e Jitu	قشلاق جيتو	IR	35.4476	51.6067	24	7909
 garabogaz قره بوغاز	Garabogaz		TM	41.5401	52.5734	129	7877
@@ -280,16 +280,16 @@ hinojosa del duque هينوخوسا ديل قرطبه	Hinojosa del Duque		ES	38.
 herkimer قريه هريكيمر	Herkimer	قرية هريكيمر	US	43.0256	-74.9860	16	7519
 deh ده قائد قاعد	Deh Qa'ed	ده قاعد	IR	29.2984	51.1942	24	7509
 qotbabad قطب اباد	Qotbabad	قطب آباد	IR	28.6412	53.6384	24	7476
-al quwayrah قويره	Al Quwayrah	القويرة	JO	29.8005	35.3116	110	7372
+quwayrah قويره	Al Quwayrah	القويرة	JO	29.8005	35.3116	110	7372
 qatanah قطنه	Qatanah	قطنه	PS	31.8337	35.1189	199	7274
-al qatrun قطرون	Al Qatrun	القطرون	LY	24.9514	14.6486	109	7243
+qatrun قطرون	Al Qatrun	القطرون	LY	24.9514	14.6486	109	7243
 katzrin قصرين	Katzrin	قصرين	IL	32.9919	35.6914	135	7132
-al qatranah قطرانه	Al Qatranah	القطرانة	JO	31.2508	36.0493	110	7070
+qatranah قطرانه	Al Qatranah	القطرانة	JO	31.2508	36.0493	110	7070
 in guezzam an ان قزام عين	In Guezzam	عين قزام	DZ	19.5736	5.7681	60	7045
 qabalan قبلان	Qabalan	قبلان	PS	32.1018	35.2894	199	7043
 qirah قيره	Qirah	قيرة	LY	27.5860	14.3537	109	6997
 qubadli قبادلي	Qubadli	قبادلي	AZ	39.3444	46.5818	61	6890
-al qurayya قريا	Al Qurayya	القريا	SY	32.5434	36.5978	71	6789
+qurayya قريا	Al Qurayya	القريا	SY	32.5434	36.5978	71	6789
 qoroq قرق	Qoroq	قرق	IR	36.8900	54.7125	24	6701
 karaisali قره	Karaisali		TR	37.2567	35.0589	2	6690
 garden home-whitford قاردن هوم اورقن	Garden Home-Whitford		US	45.4640	-122.7589	38	6674
@@ -306,13 +306,13 @@ shahrak-e qamsar قمصر	Shahrak-e Qamsar	قمصر	IR	35.5085	51.4024	24	5717
 dibaj قلعه	Dibaj	قلعه	IR	36.4269	54.2237	24	5647
 bath قريو باث	Bath	قريو باث	US	42.3370	-77.3178	16	5635
 el ksour قصور	El Ksour	القصور	TN	35.8961	8.8849	158	5576
-qaryat al bayyadah بياضه قريه	Qaryat al Bayyadah	البياضة	LY	32.5650	21.2541	109	5538
+qaryat bayyadah بياضه قريه	Qaryat al Bayyadah	البياضة	LY	32.5650	21.2541	109	5538
 qarah chopoq قره تشبق	Qarah Chopoq	قرة تشبق	IR	37.3155	46.0208	24	5456
 goshen قريه غوشن	Goshen	قرية غوشن	US	41.4020	-74.3243	16	5397
 now khaleseh قلعه نو خالصه غار نوغار	Qal'eh Now Khaleseh	قلعه نو خالصه	IR	35.5125	51.5154	24	5352
 darab kola داراب كلا دارب قلعه	Darab Kola	دارَب قَلعِه	IR	36.5615	53.2521	24	5262
 grosse pointe جروس بوينت غروس قروس	Grosse Pointe	غروس بوينت	US	42.3862	-82.9119	168	5232
-al fuwayliq قويلق	Al Fuwayliq	القويلق	SA	26.4436	43.2516	31	5205
+fuwayliq قويلق	Al Fuwayliq	القويلق	SA	26.4436	43.2516	31	5205
 prairie grove بريري جروف غروف قرو	Prairie Grove	بريري غروف	US	35.9759	-94.3177	53	5186
 qumaym قميم	Qumaym	قميم	JO	32.5717	35.7345	110	5111
 qeshlaq-e malard قشلاق ملارد قوشن قوشه	Qeshlaq-e Malard	قشلاق ملارد	IR	35.6425	50.9777	24	5110
@@ -339,7 +339,7 @@ malpartida de caceres مالبارتيدا دي قصرش	Malpartida de Caceres	�
 kostik قوستيق	Kostik	قوستىق	CN	47.7868	87.3308	36	4324
 qusrah قصره	Qusrah	قصرة	PS	32.0854	35.3300	199	4316
 umm qays ام قيس	Umm Qays	أم قيس	JO	32.6535	35.6846	110	4294
-umm al qittayn ام قطين	Umm al Qittayn	أم القطّين	JO	32.3145	36.6283	110	4225
+umm qittayn ام قطين	Umm al Qittayn	أم القطّين	JO	32.3145	36.6283	110	4225
 gang mills جانج ميلس غانغ قنق	Gang Mills	غانغ ميلس	US	42.1462	-77.1116	16	4185
 golden triangle غولدن تريانغل قلدن	Golden Triangle	غولدن تريانغل	US	39.9279	-75.0388	16	4145
 tazeh تازه قلئه قلعه	Tazeh Qal'eh	تازه قلعه	IR	37.1357	46.0675	24	4058
@@ -350,9 +350,9 @@ qalat قلات	Qalat	قلات	IR	29.8169	52.3245	24	3953
 qamsar قمصر	Qamsar	قمصر	IR	33.7500	51.4320	24	3877
 catskill قريه كاتسكيل	Catskill	قرية كاتسكيل	US	42.2173	-73.8646	16	3874
 garden ridge جاردن ريدج غاردن قاردن	Garden Ridge	غاردن ريدج	US	29.6347	-98.3053	53	3850
-al qasr قصر	Al Qasr	القصر	JO	31.3141	35.7439	110	3840
+qasr قصر	Al Qasr	القصر	JO	31.3141	35.7439	110	3840
 cantemir قنطمير	Cantemir	قنطمير	MD	46.2775	28.2005	170	3829
-qaryat al قريه قيعان	Qaryat al Qi'an	قرية القيعان	LY	32.0557	11.5430	109	3797
+qaryat قريه قيعان	Qaryat al Qi'an	قرية القيعان	LY	32.0557	11.5430	109	3797
 golden beach جولدن بيتش غولدن قولدن	Golden Beach	غولدن بيتش	US	38.4898	-76.6822	16	3796
 qarawat bani hasan قراوه بني حسان	Qarawat Bani Hasan	قراوة بني حسان	PS	32.1257	35.1006	199	3761
 arasanj-e bala اراسنج بالا قديم	Arasanj-e Bala	آراسنج قديم	IR	35.6965	50.0899	24	3740
@@ -374,7 +374,7 @@ qrendi قرندي	Qrendi	قرندي	MT	35.8345	14.4578	294	3148
 qarah baba قره بابا	Qarah Baba	قره بابا	IR	37.7562	46.8574	24	3085
 sheykh قلعه شيخ	Qal'eh Sheykh	قلعه شيخ	IR	35.5026	51.3664	24	3078
 qaxbas قاخباش	Qaxbas	قاخباش	AZ	41.4325	46.9646	61	2983
-dura al دورا قرع	Dura al Qar'	دورا قرع	PS	31.9586	35.2271	199	2858
+dura دورا قرع	Dura al Qar'	دورا قرع	PS	31.9586	35.2271	199	2858
 qasemabad-e sofla قاسم اباد	Qasemabad-e Sofla		IR	36.9994	50.4886	24	2850
 umm an nasr ام نصر قريه بدويه مسلخ	Umm an Nasr	القرية البدوية المسلخ	PS	31.5608	34.5186	207	2763
 qax ingiloy قاخ	Qax Ingiloy		AZ	41.4241	46.9386	61	2747
@@ -394,7 +394,7 @@ qaryut قريوت	Qaryut	قريوت	PS	32.0700	35.2943	199	2399
 qareh chal قره تشال	Qareh Chal	قرة تشال	IR	37.1200	46.1259	24	2391
 qurujan قوريجان	Qurujan	قوريجان	IR	37.1729	46.1296	24	2371
 grand forks air force base قاعده جراند فوركس جويه	Grand Forks Air Force Base	قاعدة جراند فوركس الجوية	US	47.9549	-97.3866	53	2367
-al qibliyah عصيره قبليه	'Asirah al Qibliyah	عصيرة القبلية	PS	32.1784	35.2157	199	2341
+qibliyah عصيره قبليه	'Asirah al Qibliyah	عصيرة القبلية	PS	32.1784	35.2157	199	2341
 citrus city قيتروس	Citrus City	قيتروس	US	26.3265	-98.3853	53	2321
 qanqarmeh قانقرمه	Qanqarmeh	قانقرمه	IR	37.0131	54.5063	24	2197
 قيصرق قيصريه قيعرق	Qey'araq	قيصرق	IR	38.0644	47.2294	24	2155
@@ -404,14 +404,14 @@ quniya عين قنيه	'Ein Quniya	عين قنية	IL	33.2378	35.7311	135	2098
 huete قونكه	Huete		ES	40.1453	-2.6903	42	2075
 monturque قرطبه	Monturque		ES	37.4719	-4.5816	42	2032
 zelyony gorod قورود زيليوني غورود	Zelyony Gorod	زيليوني غورود	RU	56.1783	44.0744	9	2032
-al qubaybah قبيبه	Al Qubaybah	القبيبة	PS	31.8389	35.1368	199	2008
-al-medy qryt almdy قريه مدي	Al-Medy Village, qryt almdy		YE	14.4015	43.7918	77	2000
+qubaybah قبيبه	Al Qubaybah	القبيبة	PS	31.8389	35.1368	199	2008
+medy qryt almdy قريه مدي	Al-Medy Village, qryt almdy		YE	14.4015	43.7918	77	2000
 qarnabad قرن اباد	Qarnabad	قرن آباد	IR	36.8218	54.5919	24	1961
 qasemabad-e gorji قاسم اباد	Qasemabad-e Gorji		IR	35.8309	50.7425	24	1928
 shian قلعه	Qal'eh-ye Shian		IR	34.0656	46.6983	24	1923
 dayr qiddis دير قديس	Dayr Qiddis	دير قديس	PS	31.9486	35.0444	199	1916
 qasemabad-e kuchak قاسم اباد قاسماباد	Qasemabad-e Kuchak		IR	35.9118	50.6722	24	1901
-qaryat al lakk قريه لك	Qaryat al Lakk	قرية اللك	IQ	36.3016	43.2626	23	1889
+qaryat lakk قريه لك	Qaryat al Lakk	قرية اللك	IQ	36.3016	43.2626	23	1889
 glen lyon قلن	Glen Lyon		US	41.1751	-76.0747	16	1873
 jiq قلعه جوق	Qal'eh Jiq	قلعه جوق	IR	37.1732	46.1607	24	1863
 qarajeh-ye feyzollah قراجه فضل اله فيض	Qarajeh-ye Feyzollah	قراجه فضل اله	IR	38.4780	45.5281	24	1842
@@ -587,8 +587,8 @@ barkol bazyry باركول قالاشيعي بازيري	Barkol	باركول ق�
 awiytan ءابيتان قالاشيعي بازيري	Awiytan	ءابيتان قالاشىعى	CN	47.7246	88.0511	36	0
 karakabak قاراقا باق	Karakabak	قاراقا باق	CN	46.7679	83.1470	36	0
 qeredagh قرداغ قره داغ	Qeredagh	قره داغ	IQ	35.3071	45.3906	23	0
-al qayyarah قياره ناحيه	Al Qayyarah	ناحية القيارة	IQ	35.7993	43.2945	23	0
-al hawijah حويجه قضاء	Al Hawijah	الحويجة	IQ	35.3259	43.7727	23	0
+qayyarah قياره ناحيه	Al Qayyarah	ناحية القيارة	IQ	35.7993	43.2945	23	0
+hawijah حويجه قضاء	Al Hawijah	الحويجة	IQ	35.3259	43.7727	23	0
 qushtepe قوش تبه قوشتبه مركز	Qushtepe	قوش تبة	IQ	36.0089	44.0320	23	0
 qarah aghaj قره اغاج	Qarah Aghaj	قره آغاج	IR	37.2187	47.2167	24	0
 ganj قلعه	Qal`eh Ganj		IR	27.5236	57.8811	24	0
@@ -596,24 +596,24 @@ khvajeh قلعه خواجه بالا	Qal`eh-ye Khvajeh	قلعه خواجه با�
 qasr-e qand قصر قند	Qasr-e Qand	قصر قند	IR	26.2324	60.7393	24	0
 shahr قائم شهر	Qa'em Shahr	قائم شهر	IR	36.4822	52.8869	24	0
 garden city جاردن سيتي قاردن	Garden City	جاردن سيتي	SD	15.6108	32.5653	76	0
-al qutaylibiyah قطيلبيه	Al Qutaylibiyah	قطيلبية	SY	35.2920	36.0159	71	0
+qutaylibiyah قطيلبيه	Al Qutaylibiyah	قطيلبية	SY	35.2920	36.0159	71	0
 qurqina قورقنيا قورقينا	Qurqina	قورقنيا	SY	36.1385	36.6125	71	0
-al qahtaniyah قبور بيض قحطانيه	Al Qahtaniyah	القحطانية	SY	37.0290	41.5460	71	0
+qahtaniyah قبور بيض قحطانيه	Al Qahtaniyah	القحطانية	SY	37.0290	41.5460	71	0
 qastal قسطل معاف معف	Qastal Ma`af	قسطل معاف	SY	35.8244	35.9519	71	0
-al qamsiyah قمسيه قمصيه	Al Qamsiyah	قمسية	SY	35.0336	36.0145	71	0
-al madiq قلعه مضيق	Qal`at al Madiq	قلعة المضيق	SY	35.4147	36.3909	71	0
+qamsiyah قمسيه قمصيه	Al Qamsiyah	قمسية	SY	35.0336	36.0145	71	0
+madiq قلعه مضيق	Qal`at al Madiq	قلعة المضيق	SY	35.4147	36.3909	71	0
 qadsayya قدسيا	Qadsayya	قدسيا	SY	33.5483	36.2156	71	0
-al qabw خربه قبو	Al Qabw	القبو	SY	34.8432	36.4549	71	0
-al qardahah قرداحه	Al Qardahah	القرداحة	SY	35.4564	36.0591	71	0
-al qadmus قدموس	Al Qadmus	القدموس	SY	35.0986	36.1598	71	0
+qabw خربه قبو	Al Qabw	القبو	SY	34.8432	36.4549	71	0
+qardahah قرداحه	Al Qardahah	القرداحة	SY	35.4564	36.0591	71	0
+qadmus قدموس	Al Qadmus	القدموس	SY	35.0986	36.1598	71	0
 abu qalqal ابو قلقل	Abu Qalqal	أبو قلقل	SY	36.4381	38.1198	71	0
 qishn قشن	Qishn	قشن	YE	15.4241	51.6784	77	0
 قعطبه	Qa`tabah	قعطبة	YE	13.8549	44.7058	77	0
 ميفعه قديمه	Mayfa`ah	ميفعة	YE	14.2753	47.5841	77	0
-al qurh قرح	Al Qurh	القرح	YE	16.7333	51.4833	77	0
-al qanawis قناوص	Al Qanawis	القناوص	YE	15.4929	43.1343	77	0
-al qaflah قفله	Al Qaflah	القفلة	YE	16.3190	43.7679	77	0
-qaryat al qabil قريه قابل	Qaryat al Qabil	قرية القابل	YE	15.4503	44.1277	77	0
-al qatan قطن	Al Qatan	القطن	YE	15.8406	48.4556	77	0
+qurh قرح	Al Qurh	القرح	YE	16.7333	51.4833	77	0
+qanawis قناوص	Al Qanawis	القناوص	YE	15.4929	43.1343	77	0
+qaflah قفله	Al Qaflah	القفلة	YE	16.3190	43.7679	77	0
+qaryat qabil قريه قابل	Qaryat al Qabil	قرية القابل	YE	15.4503	44.1277	77	0
+qatan قطن	Al Qatan	القطن	YE	15.8406	48.4556	77	0
 qaryat ad قريه دعيس	Qaryat ad Da`is	قرية الدعيس	YE	13.9877	44.2749	77	0
-al qurayshiyah ساه قريشيه	Al Qurayshiyah	القريشية	YE	14.5122	44.8536	77	0
+qurayshiyah ساه قريشيه	Al Qurayshiyah	القريشية	YE	14.5122	44.8536	77	0

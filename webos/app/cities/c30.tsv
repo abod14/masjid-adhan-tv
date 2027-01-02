@@ -491,6 +491,7 @@ thul تهول	Thul	تهول	PK	28.2403	68.7755	5	88554
 takayama تاكاياما	Takayama	تاكاياما	JP	36.1333	137.2500	12	88473
 tanda	Tanda		IN	26.5495	82.6584	6	88073
 taikkyi	Taikkyi		MM	17.3144	95.9629	32	88000
+tabqa ثوره طبقه	Al-Tabqa	ثورة	SY	35.8376	38.5483	71	87880
 jhumri telaiya	Jhumri Telaiya		IN	24.4349	85.5295	6	87867
 tagaytay تاجايتاي	Tagaytay	تاجايتاى	PH	14.0953	120.9335	44	87811
 takasago	Takasago		JP	34.7630	134.7923	12	87722
@@ -903,7 +904,7 @@ takashima تاكاشيما	Takashima	تاكاشيما	JP	35.4135	136.0161	12	469
 tlapa de comonfort	Tlapa de Comonfort		MX	17.5463	-98.5824	8	46975
 tighri	Tighri		IN	28.5123	77.2408	6	46974
 tizimin	Tizimin		MX	21.1430	-88.1519	115	46971
-at tall al kabir تل كبير	At Tall al Kabir	التل الكبير	EG	30.5432	31.7850	13	46962
+at tall kabir تل كبير	At Tall al Kabir	التل الكبير	EG	30.5432	31.7850	13	46962
 et taiyiba طيبه	Et Taiyiba		IL	32.2662	35.0089	135	46870
 muara teweh	Muara Teweh		ID	-0.9473	114.8962	159	46652
 tombua	Tombua		AO	-15.8039	11.8448	51	46573
@@ -1291,7 +1292,7 @@ trelleborg	Trelleborg		SE	55.3751	13.1569	94	29316
 tarsadi	Tarsadi		IN	21.4700	72.9521	6	29305
 timaru ضلع	Timaru		NZ	-44.3967	171.2536	91	29300
 tambunan	Tambunan		MY	5.7167	116.4000	193	29294
-tayyibat al imam طيبه امام	Tayyibat al Imam	طيبة الامام	SY	35.2659	36.7122	71	29259
+tayyibat imam طيبه امام	Tayyibat al Imam	طيبة الامام	SY	35.2659	36.7122	71	29259
 tenes	Tenes		DZ	36.5108	1.3081	60	29220
 totana	Totana		ES	37.7688	-1.5023	42	29211
 tequila تيكيلا	Tequila	تيكيلا	MX	20.8820	-103.8360	8	29203
@@ -1726,7 +1727,7 @@ taloc	Taloc		PH	10.5746	122.8954	44	20409
 tartar تارتار ترتر	Tartar	تارتار	AZ	40.3420	46.9316	61	20400
 tilili	Tilili		ET	10.8500	37.0167	37	20400
 tanhacu	Tanhacu		BR	-14.0214	-41.2481	52	20393
-timayy al imdid تمي امديد	Timayy al Imdid	تمي الإمديد	EG	30.9438	31.5293	13	20389
+timayy imdid تمي امديد	Timayy al Imdid	تمي الإمديد	EG	30.9438	31.5293	13	20389
 tewkesbury	Tewkesbury		GB	51.9924	-2.1601	15	20360
 tomboco	Tomboco		AO	-6.8052	13.3302	51	20358
 tubbergen	Tubbergen		NL	52.4075	6.7847	142	20334
@@ -2473,7 +2474,7 @@ raymond terrace	Raymond Terrace		AU	-32.7595	151.7505	26	12620
 at tayyibah طيبه	At Tayyibah	الطيبة	JO	32.5430	35.7176	110	12615
 toplita	Toplita		RO	46.9243	25.3519	81	12609
 taopingxiang	Taopingxiang		CN	34.1611	104.9528	0	12601
-san vito al tagliamento	San Vito al Tagliamento		IT	45.9168	12.8595	62	12599
+san vito tagliamento	San Vito al Tagliamento		IT	45.9168	12.8595	62	12599
 tukrah توكره	Tukrah	توكرة	LY	32.5341	20.5791	109	12593
 tsimbeo صيمبيهو	Tsimbeo	صيمبيهو	KM	-12.2058	44.4647	272	12590
 triel-sur-seine	Triel-sur-Seine		FR	48.9782	2.0074	69	12574
@@ -2528,7 +2529,7 @@ tamagawa	Tamagawa		JP	35.6155	139.6243	12	12170
 tirumalaiyampalaiyam	Tirumalaiyampalaiyam		IN	10.8790	76.9295	6	12164
 travilah ترافيلا	Travilah	ترافيلا	US	39.0690	-77.2630	16	12159
 tamm تام	Tamm	تام	DE	48.9199	9.1156	41	12129
-al twar first	Al Twar First		AE	25.2715	55.3616	39	12114
+twar first	Al Twar First		AE	25.2715	55.3616	39	12114
 tidworth	Tidworth		GB	51.2314	-1.6632	15	12089
 teiri	Teiri		CI	6.3981	-5.9846	25	12086
 talant	Talant		FR	47.3369	5.0089	69	12082
@@ -2674,7 +2675,7 @@ tanping	Tanping		CN	33.8112	104.9754	0	11199
 sarab-e taveh سراب تاوه سرابتاوه	Sarab-e Taveh	سرابتاوه	IR	30.5981	51.5768	24	11195
 sao tiago	Sao Tiago		BR	-20.9131	-44.5092	7	11192
 tundhul	Tundhul		IN	23.3247	85.2447	6	11190
-al twar 3	Al Twar 3		AE	25.2516	55.3941	39	11185
+twar 3	Al Twar 3		AE	25.2516	55.3941	39	11185
 san clemente del tuyu	San Clemente del Tuyu		AR	-36.3542	-56.7257	47	11174
 toumoukro	Toumoukro		CI	10.3855	-5.7506	25	11172
 terra nova	Terra Nova		BR	-12.3667	-40.6667	52	11169
@@ -4326,7 +4327,7 @@ tabina	Tabina		PH	7.4669	123.4081	44	5074
 todtnau توتتناو تودناو	Todtnau	تودناو	DE	47.8294	7.9438	41	5072
 tiszaalpar	Tiszaalpar		HU	46.8128	19.9984	83	5070
 torre a mare	Torre a Mare		IT	41.0833	17.0000	62	5070
-al twar second	AL Twar Second		AE	25.2631	55.3803	39	5068
+twar second	AL Twar Second		AE	25.2631	55.3803	39	5068
 teneriffe	Teneriffe		AU	-27.4559	153.0470	50	5067
 villanueva del trabuco	Villanueva del Trabuco		ES	37.0283	-4.3389	42	5067
 tumcon ilawod	Tumcon Ilawod		PH	10.9167	122.6667	44	5067
@@ -5099,7 +5100,7 @@ tad طاد	Tad	طاد	IR	32.4530	51.5232	24	3740
 te kauwhata	Te Kauwhata		NZ	-37.4000	175.1500	91	3740
 tabara arriba	Tabara Arriba		DO	18.5700	-70.8798	66	3736
 south toms river تامز	South Toms River		US	39.9421	-74.2043	16	3736
-san michele al tagliamento	San Michele al Tagliamento		IT	45.7644	12.9949	62	3735
+san michele tagliamento	San Michele al Tagliamento		IT	45.7644	12.9949	62	3735
 tachott brana	Tachott Brana		MR	15.4326	-12.2679	116	3735
 toliesso	Toliesso		CI	5.5000	-2.9000	25	3734
 teeli	Teeli		RU	51.0140	90.2009	126	3732
@@ -7286,7 +7287,7 @@ santiago tlapanaloya	Santiago Tlapanaloya		MX	19.8706	-99.3508	8	1785
 trion	Trion		US	34.5440	-85.3105	16	1785
 tafetan	Tafetan		MX	19.4188	-100.9076	8	1784
 tamai	Tamai		IT	45.9243	12.5719	62	1783
-san giorgio al tagliamento-pozzi	San Giorgio al Tagliamento-Pozzi		IT	45.7964	12.9636	62	1782
+san giorgio tagliamento-pozzi	San Giorgio al Tagliamento-Pozzi		IT	45.7964	12.9636	62	1782
 san pablo tejalpa	San Pablo Tejalpa		MX	18.8667	-99.5911	8	1782
 santa teresa	Santa Teresa		MX	20.6379	-100.8583	8	1781
 tepe	Tepe		TR	40.3352	42.5922	2	1781
@@ -7533,7 +7534,7 @@ tarro	Tarro		AU	-32.8000	151.6667	26	1636
 trogen	Trogen		DE	50.3667	11.9500	41	1636
 canada del tabaco	Canada del Tabaco		MX	21.7097	-105.3542	150	1636
 san martin tlamapa	San Martin Tlamapa		MX	18.9775	-98.3969	8	1636
-pieve al toppo	Pieve al Toppo		IT	43.4076	11.7969	62	1635
+pieve toppo	Pieve al Toppo		IT	43.4076	11.7969	62	1635
 san jose de tarros	San Jose de Tarros		HN	15.3000	-88.7000	143	1634
 tarakaniv	Tarakaniv		UA	50.3801	25.7077	46	1634
 tibolon	Tibolon		MX	20.6658	-88.9399	115	1633
@@ -8188,7 +8189,7 @@ tennessee ridge	Tennessee Ridge		US	36.3120	-87.7734	53	1329
 texcala	Texcala		MX	18.3972	-97.4452	8	1328
 taras	Taras		RS	45.4674	20.1987	111	1328
 tidnish	Tidnish		CA	45.9937	-64.0095	196	1327
-carbonara al ticino	Carbonara al Ticino		IT	45.1637	9.0649	62	1326
+carbonara ticino	Carbonara al Ticino		IT	45.1637	9.0649	62	1326
 terrassa padovana	Terrassa Padovana		IT	45.2441	11.9027	62	1326
 santa clara del tule	Santa Clara del Tule		MX	19.8239	-100.8269	8	1326
 talpa-ograzile	Talpa-Ograzile		RO	44.2873	25.2933	81	1326
@@ -8348,7 +8349,7 @@ tasad	Tasad		RO	46.9377	22.1252	81	1267
 takht-e qeysar تخت	Takht-e Qeysar		IR	32.0591	48.8675	24	1266
 tapere	Tapere		CI	9.0836	-5.8620	25	1265
 yen thuong	Yen Thuong		VN	18.8833	105.2833	4	1264
-san martino al tagliamento	San Martino al Tagliamento		IT	46.0170	12.8699	62	1263
+san martino tagliamento	San Martino al Tagliamento		IT	46.0170	12.8699	62	1263
 tre fontane	Tre Fontane		IT	37.5699	12.7242	62	1263
 san miguel tenango	San Miguel Tenango		MX	19.9088	-97.9347	8	1263
 tibeni	Tibeni		RO	47.8162	26.0244	81	1263
@@ -8664,7 +8665,7 @@ el triunfo seccion	El Triunfo 1ra. Seccion (Cardona)		MX	17.6078	-93.2331	8	1141
 tolabonou	Tolabonou		CI	7.2423	-5.0264	25	1140
 las tejeras	Las Tejeras		HN	14.8044	-88.5951	143	1140
 traplice	Traplice		CZ	49.1309	17.4362	118	1139
-tirabin al-sana ترابين	Tirabin al-Sana		IL	31.3448	34.7387	135	1139
+tirabin sana ترابين	Tirabin al-Sana		IL	31.3448	34.7387	135	1139
 topac	Topac		TR	38.4771	34.5603	2	1139
 la tordilla	La Tordilla		AR	-31.2365	-63.0611	70	1138
 velykyi trostianets	Velykyi Trostianets		UA	49.4976	34.5374	46	1137
@@ -8737,7 +8738,7 @@ san antonio de los tepetates	San Antonio de los Tepetates		MX	21.0447	-101.6761	
 san felipe tilpam	San Felipe Tilpam		MX	18.1889	-96.5864	8	1118
 tupesy	Tupesy		CZ	49.0843	17.3698	118	1117
 teguajinal	Teguajinal		HN	15.3667	-86.6000	143	1117
-san pietro al tanagro	San Pietro al Tanagro		IT	40.4549	15.4869	62	1117
+san pietro tanagro	San Pietro al Tanagro		IT	40.4549	15.4869	62	1117
 timmenrode	Timmenrode		DE	51.7711	11.0062	41	1116
 tourville-sur-arques	Tourville-sur-Arques		FR	49.8593	1.1024	69	1116
 trarivi	Trarivi		IT	43.9367	12.5440	62	1116
@@ -8843,7 +8844,7 @@ troviggiano	Troviggiano		IT	43.3787	13.2502	62	1085
 tecolcuautla	Tecolcuautla		MX	17.7869	-98.9489	8	1085
 martin of tennengebirge	St. Martin of Tennengebirge		AT	47.4650	13.3776	85	1083
 tagmersheim	Tagmersheim		DE	48.8167	10.9667	41	1083
-san vito al torre	San Vito al Torre		IT	45.8959	13.3759	62	1083
+san vito torre	San Vito al Torre		IT	45.8959	13.3759	62	1083
 tipton	Tipton		US	40.6359	-78.2959	16	1083
 kampung sungai teraban	Kampung Sungai Teraban		BN	4.5845	114.1812	275	1082
 tequepexpan	Tequepexpan		MX	21.2148	-104.5697	150	1082
@@ -9534,7 +9535,7 @@ tembladera del castillo	Tembladera del Castillo		MX	18.3933	-96.4994	8	908
 tepes voda	Tepes Voda		RO	45.1714	27.6220	81	908
 taskino	Taskino		RU	56.3195	92.9517	126	908
 san juan tetelcingo	San Juan Tetelcingo		MX	17.9219	-99.5183	8	907
-turah al gharbiyah طوره غربيه	Turah al Gharbiyah	طورة الغربية	PS	32.4688	35.1525	199	907
+turah gharbiyah طوره غربيه	Turah al Gharbiyah	طورة الغربية	PS	32.4688	35.1525	199	907
 taslidere	Taslidere		TR	38.2210	41.2605	2	907
 terme	Sant'Orsola Terme		IT	46.1088	11.3024	62	906
 tlaltengo	Tlaltengo		MX	19.0820	-97.0042	8	906
@@ -10210,7 +10211,7 @@ tampico تامبيكو	Tampico	تامبيكو	US	41.6303	-89.7862	53	759
 thieulain	Thieulain		BE	50.6181	3.6051	131	758
 taize	Taize		FR	46.9250	-0.1155	69	758
 kirkby thore	Kirkby Thore		GB	54.6254	-2.5621	15	758
-campolongo al torre-cavenzano	Campolongo al Torre-Cavenzano		IT	45.8631	13.3894	62	758
+campolongo torre-cavenzano	Campolongo al Torre-Cavenzano		IT	45.8631	13.3894	62	758
 tlanipatlan	Tlanipatlan		MX	18.1592	-99.7478	8	758
 nuevo tejamanil	Nuevo Tejamanil		MX	20.7231	-97.3924	8	758
 tecoanapa	Tecoanapa		MX	17.6748	-99.0431	8	758
@@ -10363,7 +10364,7 @@ tescani	Tescani		RO	46.5116	26.6561	81	731
 troshkovo	Troshkovo		RU	55.6024	38.4119	9	731
 tutak	Tutak		TR	39.7224	43.7726	2	731
 tanne	Tanne		DE	51.6984	10.7224	41	730
-camino al tagliamento	Camino al Tagliamento		IT	45.9277	12.9449	62	730
+camino tagliamento	Camino al Tagliamento		IT	45.9277	12.9449	62	730
 tepango	Tepango		MX	16.8977	-99.0850	8	730
 tepaxapa	Tepaxapa		MX	18.6614	-97.1822	8	730
 termaar	Termaar		NL	50.8683	5.8889	142	730
@@ -10445,7 +10446,7 @@ toolern vale	Toolern Vale		AU	-37.6000	144.6000	28	716
 takana-dioulasso	Takana-Dioulasso		CI	8.4333	-4.6833	25	716
 tensbuttel-rost	Tensbuttel-Rost		DE	54.1000	9.2333	41	716
 thoard	Thoard		FR	44.1496	6.1481	69	716
-campolongo al torre	Campolongo al Torre		IT	45.8639	13.3967	62	716
+campolongo torre	Campolongo al Torre		IT	45.8639	13.3967	62	716
 san andres tianguistengo	San Andres Tianguistengo		MX	20.2692	-98.8497	8	716
 tepehuixco	Tepehuixco		MX	17.6067	-99.2518	8	716
 tultita	Tultita		MX	25.4442	-108.0529	150	716
@@ -11548,7 +11549,7 @@ tala tappeh طلا	Tala Tappeh		IR	37.7204	45.1796	24	547
 ferreria de tula	Ferreria de Tula		MX	20.0648	-103.7307	8	547
 el tecuan	El Tecuan		MX	20.8266	-101.8656	8	547
 tecomate	Tecomate		MX	20.9708	-98.0330	8	547
-dayr al at tahta دير عسل تحتا	Dayr al 'Asal at Tahta	دير العسل التحتا	PS	31.4733	34.9446	199	547
+dayr at tahta دير عسل تحتا	Dayr al 'Asal at Tahta	دير العسل التحتا	PS	31.4733	34.9446	199	547
 teghes	Teghes		RO	44.3820	25.8737	81	547
 tramain	Tramain		FR	48.4014	-2.4019	69	546
 san francisco terrerillos	San Francisco Terrerillos		MX	19.9102	-98.1640	8	546
@@ -12002,7 +12003,7 @@ terranova sappo minulio	Terranova Sappo Minulio		IT	38.3218	16.0075	62	433
 trondel	Trondel		DE	54.3333	10.5167	41	432
 treplin	Treplin		DE	52.4000	14.4000	41	431
 talla	Talla		IT	43.6018	11.7871	62	431
-pinzano al tagliamento	Pinzano al Tagliamento		IT	46.1822	12.9443	62	430
+pinzano tagliamento	Pinzano al Tagliamento		IT	46.1822	12.9443	62	430
 monte grimano terme	Monte Grimano Terme		IT	43.8677	12.4712	62	430
 terzo	Terzo		IT	44.6705	8.4216	62	428
 tegau	Tegau		DE	50.6500	11.8667	41	426
@@ -14218,7 +14219,7 @@ tsaryn	Bol'shoy Tsaryn		RU	47.8498	45.4272	9	0
 troitskoye	Troitskoye		RU	49.4413	136.5478	176	0
 tsunta	Tsunta		RU	42.2009	45.9374	9	0
 tathlith تثليث	Tathlith	تثليث	SA	19.5318	43.5197	31	0
-al taif طائف	Al Taif	الطائف	SD	15.5662	32.5708	76	0
+taif طائف	Al Taif	الطائف	SD	15.5662	32.5708	76	0
 trindade	Trindade		ST	0.2967	6.6814	281	0
 tasil تسيل	Tasil	تسيل	SY	32.8340	35.9697	71	0
 tall tamr تل تامر تمر	Tall Tamr	تل تمر	SY	36.6556	40.3708	71	0
@@ -14510,7 +14511,7 @@ thamud ثمود	Thamud	ثمود	YE	17.2924	49.9195	77	0
 tarim تريم	Tarim	تريم	YE	16.0569	48.9989	77	0
 at turbah تربه	At Turbah	التربة	YE	13.2127	44.1242	77	0
 at tawahi تواهي	At Tawahi	التواهي	YE	12.7847	44.9802	77	0
-tawr al bahah طور باحه	Tawr al Bahah	طور الباحة	YE	13.1818	44.2997	77	0
+tawr bahah طور باحه	Tawr al Bahah	طور الباحة	YE	13.1818	44.2997	77	0
 at talh طلح	At Talh	الطلح	YE	15.1560	47.3990	77	0
 tugela ferry	Tugela Ferry		ZA	-28.7465	30.4513	14	0
 taung	Taung		ZA	-27.5311	24.7866	14	0

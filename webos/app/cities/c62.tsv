@@ -12,7 +12,7 @@ mashhad سناباد مشهد	Mashhad	مشهد	IR	36.2981	59.6057	24	2307177
 manaus ماناوس مناؤس مناوس	Manaus	ماناوس	BR	-3.1019	-60.0250	64	2219580
 multan ملتان	Multan	مُلتان	PK	30.1968	71.4782	5	2169915
 mbuji-mayi مبوجي ماي	Mbuji-Mayi	مبوجي ماي	CD	-6.1360	23.5898	63	2101332
-al mawsil jadidah موصل جديده	Al Mawsil al Jadidah	الموصل الجديدة	IQ	36.3327	43.1056	23	2065597
+mawsil jadidah موصل جديده	Al Mawsil al Jadidah	الموصل الجديدة	IQ	36.3327	43.1056	23	2065597
 medellin ميديللين ميديلين	Medellin	ميديلين	CO	6.2450	-75.5715	21	1999979
 almaty ماتي	Almaty	ألماتي	KZ	43.2525	76.9115	75	1977011
 sharjah اماره شارقه شارجه مدينه	Sharjah	إمارة الشارقة	AE	25.3342	55.4122	39	1800000
@@ -52,7 +52,7 @@ mysuru مايسور	Mysuru	مايسور	IN	12.2979	76.6393	6	920550
 sao luis ساؤ سائو مارانهاو ساو لويز لويس	Sao Luis	ساو لويز	BR	-2.5297	-44.3028	58	917237
 malang مالانغ	Malang	مالانغ	ID	-7.9797	112.6304	17	889359
 marseille مارساي مارسيليا مرسيليا مرسيليه	Marseille	مرسيليا	FR	43.2970	5.3811	69	877215
-al ain city عين مدينه	Al Ain City	العين	AE	24.1917	55.7606	39	846747
+ain city عين مدينه	Al Ain City	العين	AE	24.1917	55.7606	39	846747
 muscat مسقط عمان	Muscat	مسقط	OM	23.5841	58.4078	152	797000
 homs حمص مدينه	Homs	حمص	SY	34.7240	36.7256	71	775404
 malatya ملطيه	Malatya	ملطية	TR	38.3502	38.3167	2	750491
@@ -63,11 +63,11 @@ zanzibar زنجبار مدينه	Zanzibar	مدينة زنجبار	TZ	-6.1639	39.
 macau ماكاو	Macau	ماكاو	MO	22.2006	113.5461	166	649335
 maturin ماتورين	Maturin	ماتورين	VE	9.7457	-63.1832	45	647459
 memphis ممفيس	Memphis	ممفيس	US	35.1495	-90.0490	53	633104
-al mansurah منصوره	Al Mansurah	منصورة	EG	31.0364	31.3807	13	621953
+mansurah منصوره	Al Mansurah	منصورة	EG	31.0364	31.3807	13	621953
 makhachkala ماخاتشكالا	Makhachkala	ماخاتشكالا	RU	42.9778	47.5003	9	596356
 mukalla مكلا	Mukalla	المكلا	YE	14.5425	49.1242	77	594951
 mar del plata مار دل ماريه ديل بلاتا	Mar del Plata	ماريه ديل بلاتا	AR	-38.0004	-57.5562	47	593337
-al mahallah kubra محله كبري	Al Mahallah al Kubra	المحلة الكبرى	EG	30.9706	31.1669	13	592573
+mahallah kubra محله كبري	Al Mahallah al Kubra	المحلة الكبرى	EG	30.9706	31.1669	13	592573
 malaga مالاجا مالاغا مالقه مالكا ملقه	Malaga	مالقة	ES	36.7202	-4.4203	42	592346
 malacca ملقا	Malacca	ملقا	MY	2.1960	102.2405	101	579000
 manchester مانشستر	Manchester	مانشستر	GB	53.4809	-2.2374	15	568996
@@ -78,7 +78,7 @@ bremen برمن بريمن مدينه	Bremen	بريمن	DE	53.0758	8.8072	41	546
 mbeya مبيا	Mbeya	مبيا	TZ	-8.9000	33.4500	29	541603
 quebec مدينه كيبك	Quebec	مدينة كيبك	CA	46.8123	-71.2145	48	531902
 mazar-e sharif مزار شريف	Mazar-e Sharif	مزار شريف	AF	36.7090	67.1109	33	523300
-al fayyum استان فيوم محافظه	Al Fayyum	الفيوم	EG	29.3100	30.8418	13	519047
+fayyum استان فيوم محافظه	Al Fayyum	الفيوم	EG	29.3100	30.8418	13	519047
 ulhasnagar اولاسناقر اولهاسنجر اولهاسنغر ممبئي	Ulhasnagar	أولهاسنغر	IN	19.2167	73.1500	6	516584
 macapa ماكابا	Macapa	ماكابا	BR	0.0389	-51.0664	96	512902
 matsuyama ماتسوياما	Matsuyama	ماتسوياما	JP	33.8392	132.7657	12	511192
@@ -134,7 +134,7 @@ miri ميري	Miri	ميري	MY	4.3993	113.9916	193	300543
 mardan مردان	Mardan	مردان	PK	34.1979	72.0496	5	300424
 merida مارده ميريدا	Merida	ماردة	VE	8.5790	-71.1692	45	300000
 murmansk مورمانسك	Murmansk	مورمانسك	RU	68.9678	33.0992	9	295374
-al mubarraz مبرز	Al Mubarraz	المبرز	SA	25.4077	49.5903	31	290802
+mubarraz مبرز	Al Mubarraz	المبرز	SA	25.4077	49.5903	31	290802
 morioka موريوكا	Morioka	موريوكا	JP	39.7000	141.1500	12	290700
 machala ماتشالا	Machala	ماتشالا	EC	-3.2589	-79.9588	49	289141
 karlsruhe كارلسروه محل	Karlsruhe	كارلسروه	DE	49.0094	8.4044	41	283799
@@ -150,14 +150,14 @@ moenchengladbach مونشنغلادباخ	Moenchengladbach	مونشنغلادب�
 mahajanga ماجنكا	Mahajanga	ماجنكا	MG	-15.7167	46.3167	104	260556
 milton keynes ميلتون كينز	Milton Keynes	ميلتون كينز	GB	52.0417	-0.7558	15	256385
 mossamedes موسامديس	Mossamedes	موسامديس	AO	-15.1961	12.1522	51	255000
-al madinah مدينه	Al Madinah	المدينة	IQ	30.9632	47.2700	23	255000
+madinah مدينه	Al Madinah	المدينة	IQ	30.9632	47.2700	23	255000
 mueang nonthaburi mwyang موانج نونتابوري	Mueang Nonthaburi	موانج نونتابوري	TH	13.8607	100.5148	18	254375
 muridke موريدكي	Muridke	موريدكي	PK	31.8026	74.2577	5	254291
 menongue مينونجي	Menongue	مينونجي	AO	-14.6585	17.6910	51	251178
 mzuzu مزوزو	Mzuzu	مزوزو	MW	-11.4656	34.0207	125	249564
 montpellier مونبلييه	Montpellier	مونبلييه	FR	43.6109	3.8763	69	248252
 san miguel سان ميغيل	San Miguel	سان ميغيل	SV	13.4826	-88.1821	188	247126
-al min ramadan 10 رمضان عاشر من مدينه	Al 'Ashir min Ramadan	العاشر من رمضان	EG	30.2964	31.7463	13	246148
+min ramadan 10 رمضان عاشر من مدينه	Al 'Ashir min Ramadan	العاشر من رمضان	EG	30.2964	31.7463	13	246148
 mau مئو ماؤ ماو	Mau	مئو	IN	25.9417	83.5611	6	246050
 puerto montt بويرتو مونت	Puerto Montt	بويرتو مونت	CL	-41.4693	-72.9424	30	245902
 magdeburg ماغديبورغ	Magdeburg	ماغديبورغ	DE	52.1313	11.6319	41	244329
@@ -187,7 +187,7 @@ mostoles موستولس موستوليس	Mostoles	موستوليس	ES	40.3223	-3
 mpanda مبندا	Mpanda	مبندا	TZ	-6.3438	31.0695	29	204338
 moreno valley مورنو مورينو فالي	Moreno Valley	مورينو فالي	US	33.9375	-117.2306	38	204198
 matsue ماتسوئه ماتسوا	Matsue	ماتسوا	JP	35.4833	133.0500	12	203616
-al khums خمس مرقب	Al Khums	المرقب	LY	32.6486	14.2619	109	201943
+khums خمس مرقب	Al Khums	المرقب	LY	32.6486	14.2619	109	201943
 ciudad madero مادرو	Ciudad Madero		MX	22.2475	-97.8367	123	197216
 almeria مريه	Almeria	ألمرية	ES	36.8381	-2.4597	42	196851
 middelburg مدلبورخ	Middelburg	مدلبورخ	ZA	-25.7751	29.4648	14	196263
@@ -198,7 +198,7 @@ mopti مبتي موبتي	Mopti	موبتي	ML	14.4843	-4.1830	35	186187
 modena مودينا	Modena	مودينا	IT	44.6478	10.9254	62	184732
 mobile اباما موبيل	Mobile	موبيل	US	30.6944	-88.0430	53	183289
 monywa مونيوا	Monywa	مونيوا	MM	22.1086	95.1358	32	182011
-al muharraq محرق	Al Muharraq	اَلْمُحَرَّق	BH	26.2572	50.6119	243	176583
+muharraq محرق	Al Muharraq	اَلْمُحَرَّق	BH	26.2572	50.6119	243	176583
 marsa matruh مرسي مطروح	Marsa Matruh	مرسى مطروح	EG	31.3529	27.2372	13	176498
 almere stad مره استاد	Almere Stad	آلمره استاد	NL	52.3702	5.2141	142	176432
 san miguel de allende سان ميغيل دي ليندي سن د ند	San Miguel de Allende	سان ميغيل دي الليندي	MX	20.9153	-100.7439	8	174615
@@ -212,14 +212,14 @@ musoma ماسوما موسوما	Musoma	موسوما	TZ	-1.5000	33.8000	29	16417
 mckinney ماككيني	McKinney	ماككيني	US	33.1976	-96.6153	53	162898
 mostaganem مستاغانم مستغانم	Mostaganem	مستغانم	DZ	35.9312	0.0892	60	162885
 bandar-e mahshahr بندر ماهشهر	Bandar-e Mahshahr	بندر ماهشهر	IR	30.5566	49.1885	24	162797
-al matariyah مطريه	Al Matariyah	المطرية	EG	31.1829	32.0311	13	162045
+matariyah مطريه	Al Matariyah	المطرية	EG	31.1829	32.0311	13	162045
 miyakonojo مياكونوجو	Miyakonojo	مياكونوجو	JP	31.7333	131.0667	12	161137
 san juan de los morros jwan lws mwrws سان جوان لوس موروس خوان دي	San Juan de los Morros	سان خوان دي لوس موروس	VE	9.9125	-67.3540	45	160868
 malakal ملكال	Malakal	ملكال	SS	9.5334	31.6605	197	160765
 mytishchi مايتشي	Mytishchi	مايتشي	RU	55.9110	37.7296	9	160542
 dubai investments park مجمع دبي للاستثمار	Dubai Investments Park	مجمع دبي للاستثمار	AE	25.0083	55.1568	39	160000
 marbella ماربلا ماربيا ماربيلا	Marbella	ماربيا	ES	36.5154	-4.8858	42	156295
-al miqdadiyah مقداديه	Al Miqdadiyah	المقدادية	IQ	33.9786	44.9369	23	155968
+miqdadiyah مقداديه	Al Miqdadiyah	المقدادية	IQ	33.9786	44.9369	23	155968
 malabo مالابو ملابو	Malabo	مالابو	GQ	3.7558	8.7817	244	155963
 miskolc ميشكولتس	Miskolc	ميشكولتس	HU	48.1033	20.7781	83	154521
 mit ghamr ميت غمر	Mit Ghamr	ميت غمر	EG	30.7152	31.2592	13	153754
@@ -253,7 +253,7 @@ manokwari مانوكواري	Manokwari	مانوكواري	ID	-0.8629	134.0640	20
 baharkah بحركه بركه بهركه مركز	Baharkah	بركه	IQ	36.3156	44.0353	23	130518
 masaya ماسايا	Masaya	ماسايا	NI	11.9732	-86.0959	134	130113
 mardin ماردن ماردين	Mardin	ماردين	TR	37.3131	40.7436	2	129864
-al manzalah منزله	Al Manzalah	المنزلة	EG	31.1582	31.9360	13	127394
+manzalah منزله	Al Manzalah	المنزلة	EG	31.1582	31.9360	13	127394
 murom موروم	Murom	موروم	RU	55.5685	42.0239	9	126931
 maxixe ماكسيكسي	Maxixe	ماكسيكسي	MZ	-23.8597	35.3472	113	126408
 munuf منوف	Munuf	منوف	EG	30.4660	30.9320	13	125707
@@ -261,7 +261,7 @@ san francisco de macoris fransskw mkwrys سان فرانسيسكو دي ماكو
 monza منزا	Monza	منزا	IT	45.5800	9.2725	62	124398
 marand مرند	Marand	مرند	IR	38.4329	45.7749	24	124191
 metz متز	Metz	متز	FR	49.1191	6.1727	69	123914
-al mahmudiyah محموديه	Al Mahmudiyah	المحمودية	IQ	33.0622	44.3656	23	122384
+mahmudiyah محموديه	Al Mahmudiyah	المحمودية	IQ	33.0622	44.3656	23	122384
 maastricht ماسترخت ماسترشت	Maastricht	ماسترخت	NL	50.8483	5.6889	142	122378
 fernando de la mora فرناندو دلا مورا فيرناندو دي لا	Fernando de la Mora	فيرناندو دي لا مورا	PY	-25.3386	-57.5217	98	120167
 international city مدينه عالميه	International City	المدينة العالمية	AE	25.1638	55.4099	39	120000
@@ -274,7 +274,7 @@ san rafael سان رافائل مندوزا رافايل	San Rafael	سان را�
 manfalut منفلوط	Manfalut	منفلوط	EG	27.3126	30.9699	13	117925
 merauke ميروكي	Merauke	ميروكي	ID	-8.4996	140.4061	206	116864
 el monte ال مونتي	El Monte	إل مونتي	US	34.0686	-118.0276	38	116732
-al majaz مجاز	Al Majaz	المجاز	AE	25.3235	55.3877	39	116503
+majaz مجاز	Al Majaz	المجاز	AE	25.3235	55.3877	39	116503
 bani mazar بني مزار	Bani Mazar	بني مزار	EG	28.4946	30.8053	13	115759
 mendoza مندوزا	Mendoza	مندوزا	AR	-32.8895	-68.8458	240	114893
 costa mesa كوستا ميسا	Costa Mesa	كوستا ميسا	US	33.6411	-117.9187	38	113204
@@ -299,13 +299,13 @@ mostar موستار موسطار	Mostar	موستار	BA	43.3433	17.8081	157	1045
 san mateo سان ماتيو	San Mateo	سان ماتيو	US	37.5630	-122.3255	38	103536
 moers مئرس مورز مويرس	Moers	مويرس	DE	51.4534	6.6326	41	103487
 maldonado مالدونادو	Maldonado	مالدونادو	UY	-34.8979	-54.9502	112	102000
-al-musayab مسيب	Al-Musayab	المسيب	IQ	32.7787	44.2901	23	101873
+musayab مسيب	Al-Musayab	المسيب	IQ	32.7787	44.2901	23	101873
 malappuram مالابورام	Malappuram	مالابورام	IN	11.0420	76.0815	6	101386
 mezhdurechensk ميجدوريتشينسك اوبلاست	Mezhdurechensk	ميجدوريتشينسك	RU	53.6899	88.0622	182	101026
 masjed soleyman مسجد	Masjed Soleyman		IR	31.9364	49.3039	24	100497
-al-yarmuk مخيم يرموك	al-Yarmuk	مخيم اليرموك	SY	33.4699	36.3018	71	99999
+yarmuk مخيم يرموك	al-Yarmuk	مخيم اليرموك	SY	33.4699	36.3018	71	99999
 manbij منبج	Manbij	منبج	SY	36.5281	37.9549	71	99497
-minya al qamh منيا قمح	Minya al Qamh	منيا القمح	EG	30.5155	31.3463	13	99284
+minya qamh منيا قمح	Minya al Qamh	منيا القمح	EG	30.5155	31.3463	13	99284
 moron مورون بوينس ايرس	Moron	مورون	AR	-34.6512	-58.6221	47	99066
 minab ميناب	Minab	ميناب	IR	27.1310	57.0872	24	97986
 parand شهر محل احداث	Parand		IR	35.4719	50.9755	24	97464
@@ -335,7 +335,7 @@ miami beach ميامي بيتش	Miami Beach	ميامي بيتش	US	25.7906	-80.1
 muan موان	Muan	موان	KR	34.9901	126.4790	11	92009
 marl مان	Marl		DE	51.6567	7.0904	41	91398
 macon ماكون	Macon	ماكون	US	32.8407	-83.6324	16	91351
-al minshah منشاه	Al Minshah	المنشاة	EG	26.4775	31.8039	13	91149
+minshah منشاه	Al Minshah	المنشاة	EG	26.4775	31.8039	13	91149
 myitkyina ميتكينا	Myitkyina	ميتكينا	MM	25.3833	97.3964	32	90894
 meridian ميريديان	Meridian	ميريديان	US	43.6121	-116.3915	231	90739
 masvingo ماسفينجو	Masvingo	ماسفينجو	ZW	-20.0637	30.8277	92	90286
@@ -350,21 +350,21 @@ moncton مونكتون	Moncton	مونكتون	CA	46.0945	-64.7965	269	86106
 melilla مليليه	Melilla	مليلية	ES	35.2937	-2.9383	270	85985
 khalifah a city مدينه خليفه ا مطار ابوظبي دولي	Khalifah A City	مدينة خليفة أ	AE	24.4259	54.6050	39	85374
 maun ماؤن ماون بوتسوانا	Maun	ماون	BW	-19.9833	23.4167	229	85350
-al marj شعبيه مرج	Al Marj	شعبية المرج	LY	32.4926	20.8291	109	85315
+marj شعبيه مرج	Al Marj	شعبية المرج	LY	32.4926	20.8291	109	85315
 mehestan شهر مهستان	Mehestan		IR	35.9891	50.7451	24	85200
 essaouira صويره موغادور موكادور	Essaouira	الصويرة	MA	31.5125	-9.7700	40	85137
 makeni ماكيني	Makeni	ماكيني	SL	8.8860	-12.0442	151	85116
 monte chingolo مونته مونتي شينجولو شينغولو	Monte Chingolo	مونتي شينغولو	AR	-34.7296	-58.3542	47	85060
 puerto maldonado pwyrtw بويرتو مالدونادو	Puerto Maldonado	بويرتو مالدونادو	PE	-12.5895	-69.1995	20	85024
 mohammed bin zayed city مدينه محمد بن زايد	Mohammed Bin Zayed City	مدينة محمد بن زايد	AE	24.3479	54.5537	39	85000
-al-manakh حي مناخ قسم	Al-Manakh	حي المناخ	EG	31.2679	32.2846	13	84679
+manakh حي مناخ قسم	Al-Manakh	حي المناخ	EG	31.2679	32.2846	13	84679
 melbourne ملبورن	Melbourne	ملبورن	US	28.0836	-80.6081	16	84678
 mackay ماكاي	Mackay	ماكاي	AU	-21.1534	149.1655	50	84333
 mission ميشن	Mission	ميشن	US	26.2159	-98.3253	53	83298
 mar del tuyu twyw مار دل ديل تويو	Mar del Tuyu	مار ديل تويو	AR	-36.5743	-56.6939	47	83016
 minden مندن	Minden	مندن	DE	52.2895	8.9146	41	82879
 montego bay مونتيغو باي	Montego Bay	مونتيغو باي	JM	18.4712	-77.9188	136	82867
-marj al hamam مرج حمام	Marj Al Hamam	مرج الحمام	JO	31.9027	35.8464	110	82788
+marj hamam مرج حمام	Marj Al Hamam	مرج الحمام	JO	31.9027	35.8464	110	82788
 san martin سان مارتين	San Martin	سان مارتين	AR	-33.0834	-68.4731	240	82549
 mus موش مووش	Mus	موش	TR	38.7316	41.4848	2	82536
 merced ميرسيد	Merced	ميرسيد	US	37.3022	-120.4830	38	82436
@@ -385,7 +385,7 @@ milpitas ميلبيتاس	Milpitas	ميلبيتاس	US	37.4283	-121.9066	38	7760
 mechelen مشلان	Mechelen	مشلان	BE	51.0257	4.4776	131	77530
 mafikeng مافيكينج	Mafikeng	مافيكينج	ZA	-25.8652	25.6442	14	77110
 mawana موانا	Mawana	موانا	IN	29.1029	77.9220	6	76973
-al matar مطار عتيق	Al Matar al 'Atiq	المطار العتيق	QA	25.2514	51.5557	217	76774
+matar مطار عتيق	Al Matar al 'Atiq	المطار العتيق	QA	25.2514	51.5557	217	76774
 champigny-sur-marne شامبيني سور مارن مرن	Champigny-sur-Marne	شامبيني سور مارن	FR	48.8164	2.4937	69	76726
 rueil-malmaison روي-مالميزون ملمزون	Rueil-Malmaison	روي-مالميزون	FR	48.8765	2.1897	69	76616
 mineralnye vody منرالني فودي مينيرالنايي	Mineralnye Vody	مينيرالنايي فودي	RU	44.2103	43.1353	9	76280
@@ -400,7 +400,7 @@ saint-maur-des-fosses سان مور ديه فوسيه سن دفوسه سن-مر-
 molepolole مولبولول بوتسوانا	Molepolole	مولبولول	BW	-24.4066	25.4951	229	74861
 moroni موروني	Moroni	موروني	KM	-11.7022	43.2551	272	74749
 missouri city ميسوري سيتي	Missouri City	ميسوري سيتي	US	29.6186	-95.5377	53	74139
-al حصيبه قائم مركز قضاء	Al Qa'im	القائم	IQ	34.3925	40.9894	23	74100
+حصيبه قائم مركز قضاء	Al Qa'im	القائم	IQ	34.3925	40.9894	23	74100
 fort myers فورت مايرز	Fort Myers	فورت مايرز	US	26.6217	-81.8406	16	74013
 bocholt مان	Bocholt		DE	51.8388	6.6153	41	73943
 msalatah مسلاته	Msalatah	مسلاتة	LY	32.5834	14.0363	109	73907
@@ -425,7 +425,7 @@ marysville ماريسفيلي	Marysville	ماريسفيلي	US	48.0518	-122.1771
 fort mcmurray فورت ماكموراي	Fort McMurray	فورت ماكموراي	CA	56.7268	-111.3810	108	66573
 marondera مارونديرا	Marondera	مارونديرا	ZW	-18.1853	31.5519	92	66204
 silvan باقر ميافارقين	Silvan	ميافارقين	TR	38.1371	41.0082	2	65956
-al mansurah منصوره	Al Mansurah	اَلْمَنْصُورَة	QA	25.2681	51.5322	217	65493
+mansurah منصوره	Al Mansurah	اَلْمَنْصُورَة	QA	25.2681	51.5322	217	65493
 meleuz ملئوز مليوز	Meleuz	مليوز	RU	52.9647	55.9328	97	65362
 belize city bylyz مدينه بليز	Belize City	مدينة بليز	BZ	17.4995	-88.1976	274	65222
 lalmonirhat lal mnyr لال منير هات لالمونيرهات	Lalmonirhat	لالمونيرهات	BD	25.9172	89.4459	10	65127
@@ -449,7 +449,7 @@ la seyne-sur-mer لا لسن سور مر	La Seyne-sur-Mer	لسن سور مر	FR	
 millcreek ميلكريك	Millcreek	ميلكريك	US	40.6869	-111.8755	156	62139
 meshkin dasht مشكين اباد دشت	Meshkin Dasht	مُشكين آباد	IR	35.7499	50.9438	24	62005
 moca موكا	Moca	موكا	DO	19.3929	-70.5235	66	61834
-al shamkhah city مدينه شامخه	Al Shamkhah City	مدينة الشامخة	AE	24.3927	54.7078	39	61710
+shamkhah city مدينه شامخه	Al Shamkhah City	مدينة الشامخة	AE	24.3927	54.7078	39	61710
 monterey park مونته مونتيري بارك	Monterey Park	مونتيري بارك	US	34.0625	-118.1228	38	61468
 mushie موشي	Mushie	موشي	CD	-3.0173	16.9224	1	61336
 kesennuma مياغي	Kesennuma		JP	38.9011	141.5775	12	61147
@@ -465,7 +465,7 @@ muhayil محايل عسير	Muhayil	محايل عسير	SA	18.5464	42.0470	31	60
 meriden ميريديان	Meriden	ميريديان	US	41.5382	-72.8070	16	59988
 merida مارده مريدا	Merida	ماردة	ES	38.9180	-6.3429	42	59857
 great falls غريت مونتانا	Great Falls		US	47.5002	-111.3008	156	59638
-umm al quwain city ام قيوين مدينه	Umm Al Quwain City	أم القيوين	AE	25.5647	55.5552	39	59098
+umm quwain city ام قيوين مدينه	Umm Al Quwain City	أم القيوين	AE	25.5647	55.5552	39	59098
 marietta ماريتا	Marietta	ماريتا	US	33.9526	-84.5499	16	59067
 mikhaylovka ميخايلوفكا اوبلاست	Mikhaylovka	ميخايلوفكا	RU	50.0619	43.2334	132	58898
 menzel bourguiba منزل بورقيبه	Menzel Bourguiba	منزل بورقيبة	TN	37.1537	9.7859	158	58800
@@ -487,14 +487,14 @@ rocky mount روكي ماونت	Rocky Mount	روكي ماونت	US	35.9382	-77.7
 anderson مدينه اندرسون	Anderson	مدينة اندرسون	US	40.1053	-85.6803	141	55305
 meerbusch ميربوش	Meerbusch	ميربوش	DE	51.2527	6.6881	41	54826
 mount prospect مونت بروسبكت	Mount Prospect	مونت بروسبكت	US	42.0664	-87.9373	53	54747
-al mayadin ميادين	Al Mayadin	ميادين	SY	35.0198	40.4515	71	54534
+mayadin ميادين	Al Mayadin	ميادين	SY	35.0198	40.4515	71	54534
 maisons-alfort مزون فور مزون-الفور ميزون	Maisons-Alfort	ميزون ألفور	FR	48.8117	2.4394	69	53964
 meaux مو فرانسه	Meaux	مو	FR	48.9601	2.8788	69	53811
 mongo منقو مونجو مونقو مونكو	Mongo	مونقو	TD	12.1851	18.6884	103	53768
-al maraghah مراغه	Al Maraghah	المراغة	EG	26.6998	31.6046	13	53643
+maraghah مراغه	Al Maraghah	المراغة	EG	26.6998	31.6046	13	53643
 bordj el bahri برج بحري راس ماتيفو كاب	Bordj el Bahri	برج البحري	DZ	36.7907	3.2495	60	52816
 milford ميلفورد	Milford	ميلفورد	US	41.2223	-73.0565	16	52759
-muadamiyat al-sham معضميه شام شيح شيخ	Muadamiyat al-Sham	معضمية	SY	33.4647	36.2017	71	52738
+muadamiyat sham معضميه شام شيح شيخ	Muadamiyat al-Sham	معضمية	SY	33.4647	36.2017	71	52738
 boadilla del monte بواديلا ديل مونتي	Boadilla del Monte	بواديلا ديل مونتي	ES	40.4050	-3.8784	42	52626
 menden مندن	Menden	مندن	DE	51.4434	7.7782	41	52452
 montauban مونتوبان	Montauban	مونتوبان	FR	44.0176	1.3542	69	52434
@@ -526,7 +526,7 @@ murray موراي	Murray	موراي	US	40.6669	-111.8880	156	49250
 hof هوف مان	Hof	هوف	DE	50.3130	11.9126	41	49239
 valladolid فالادوليد مكسيك	Valladolid	فالادوليد	MX	20.6881	-88.1994	115	48973
 middletown ميدلتاون	Middletown	ميدلتاون	US	39.5151	-84.3983	16	48760
-al muteena مطينه	Al Muteena	المطينة	AE	25.2737	55.3227	39	48739
+muteena مطينه	Al Muteena	المطينة	AE	25.2737	55.3227	39	48739
 elmshorn مزهورن مسهورن	Elmshorn	إلمسهورن	DE	53.7491	9.6618	41	48703
 megion ميجون	Megion	ميجون	RU	61.0343	76.1068	97	48691
 maricopa ماريكوبا	Maricopa	ماريكوبا	US	33.0581	-112.0476	88	48602
@@ -591,8 +591,8 @@ maplewood مابلوود	Maplewood	مابلوود	US	44.9530	-92.9952	53	40567
 mukdahan موكدهان	Mukdahan	موكدهان	TH	16.5453	104.7235	18	40480
 mirny ميرني سخا	Mirny	ميرني	RU	62.5353	113.9611	232	40308
 mahanoro ماهانورو	Mahanoro	ماهانورو	MG	-19.9000	48.8000	104	40033
-ahad al masarihah احد مسارحه	Ahad al Masarihah	أحد المسارحة	SA	16.7100	42.9550	31	40000
-al muzahimiyah مزاحميه	Al Muzahimiyah	المزاحمية	SA	24.4660	46.2670	31	40000
+ahad masarihah احد مسارحه	Ahad al Masarihah	أحد المسارحة	SA	16.7100	42.9550	31	40000
+muzahimiyah مزاحميه	Al Muzahimiyah	المزاحمية	SA	24.4660	46.2670	31	40000
 massakory مسكوري	Massakory	مسكوري	TD	12.9981	15.7319	103	39944
 amherst اميرست ماساتشوستس	Amherst	أميرست	US	42.3672	-72.5185	16	39833
 marlborough مارلبورو	Marlborough	مارلبورو	US	42.3459	-71.5523	16	39818
@@ -604,7 +604,7 @@ miranda de ebro ميراندا دي ايبرو	Miranda de Ebro	ميراندا د
 mantua استان منتووا مانتووا ضلع مقاطعه مانتوفا	Mantua	مقاطعة مانتوفا	IT	45.1603	10.7978	62	39260
 muravlenko ميورافلنكو	Muravlenko	ميورافلنكو	RU	63.7898	74.5230	97	39137
 el meghaier مغير	El Meghaier	المغير	DZ	33.9514	5.9222	60	39106
-al manqaf منقف	Al Manqaf	اَلْمَنْقَف	KW	29.0961	48.1328	169	39025
+manqaf منقف	Al Manqaf	اَلْمَنْقَف	KW	29.0961	48.1328	169	39025
 metlaoui متلوي	Metlaoui	متلوي	TN	34.3208	8.4016	158	39021
 maintal ماينتال	Maintal	ماينتال	DE	50.1500	8.8333	41	38987
 melun مولن	Melun	مولن	FR	48.5457	2.6536	69	38953
@@ -644,7 +644,7 @@ moussoro موسورو	Moussoro	موسورو	TD	13.6444	16.4895	103	35100
 yecla مرسيه	Yecla		ES	38.6136	-1.1147	42	35025
 marijampole ماريامبوله	Marijampole	ماريامبوله	LT	54.5579	23.3500	186	34975
 merseburg مرسيبورغ	Merseburg	مرسيبورغ	DE	51.3548	11.9892	41	34780
-al mahmudiyah محموديه	Al Mahmudiyah	المحمودية	EG	31.1835	30.5245	13	34660
+mahmudiyah محموديه	Al Mahmudiyah	المحمودية	EG	31.1835	30.5245	13	34660
 monroe مونرو	Monroe	مونرو	US	34.9854	-80.5495	16	34623
 san jose de metan mtan mytan سان خوسه د متان خوسيه دي ميتان	San Jose de Metan	سان خوسيه دي ميتان	AR	-25.4971	-64.9711	189	34601
 mildura ملدورا	Mildura	ملدورا	AU	-34.1855	142.1625	28	34565
@@ -666,7 +666,7 @@ marmaris ضلع مرمارس مرماريس	Marmaris	مرماريس	TR	36.8550	2
 mount hagen hyjn جبل هاجن مونت	Mount Hagen	جبل هاجن	PG	-5.8575	144.2306	224	33623
 almendralejo مندراليخو	Almendralejo	ألمندراليخو	ES	38.6832	-6.4075	42	33468
 menlo park منلو مينلو بارك	Menlo Park	مينلو بارك	US	37.4538	-122.1822	38	33449
-al mithnab مذنب	Al Mithnab	المذنب	SA	25.8601	44.2223	31	33341
+mithnab مذنب	Al Mithnab	المذنب	SA	25.8601	44.2223	31	33341
 mohnyin موهنين	Mohnyin	موهنين	MM	24.7782	96.3686	32	33290
 elmont مونت	Elmont	إلمونت	US	40.7009	-73.7129	16	33198
 manitowoc مانيتووك	Manitowoc	مانيتووك	US	44.0886	-87.6576	53	33010
@@ -700,11 +700,11 @@ santa maria capua vetere سانتا ماريا كابوا فيتيري	Santa Mar
 mundelein موندلين	Mundelein	موندلين	US	42.2631	-88.0040	53	31582
 mozhaysk موجايسك	Mozhaysk	موجايسك	RU	55.5019	36.0272	9	31557
 michigan city ميشيجان سيتي ميشيغان	Michigan City	ميشيغان سيتي	US	41.7075	-86.8950	53	31459
-al burayqah بريقه قصر مرسي	Al Burayqah	البريقة	LY	30.4062	19.5739	109	31300
+burayqah بريقه قصر مرسي	Al Burayqah	البريقة	LY	30.4062	19.5739	109	31300
 nogent-sur-marne سور مرن	Nogent-sur-Marne		FR	48.8367	2.4825	69	31236
 athis-mons مون	Athis-Mons		FR	48.7052	2.3915	69	31225
 des moines دز دس ديس موينس	Des Moines	ديس موينس	US	47.4018	-122.3243	38	31221
-al mahawil محاويل	Al Mahawil	المحاويل	IQ	32.6614	44.4085	23	31200
+mahawil محاويل	Al Mahawil	المحاويل	IQ	32.6614	44.4085	23	31200
 merzig مرتسيغ	Merzig	مرتسيغ	DE	49.4433	6.6387	41	31118
 myrtle beach مرتل ميرتل بيتش	Myrtle Beach	ميرتل بيتش	US	33.6891	-78.8867	16	31035
 miami lakes ميامي ليكس	Miami Lakes	ميامي ليكس	US	25.9087	-80.3087	16	30972
@@ -721,7 +721,7 @@ villiers-sur-marne سور مرن	Villiers-sur-Marne		FR	48.8310	2.5484	69	30252
 motomiya موتومايا	Motomiya	موتومايا	JP	37.5139	140.4006	12	30236
 madison heights ماديسون هايتس	Madison Heights	ماديسون هايتس	US	42.4859	-83.1052	168	30198
 minudasht مينودشت	Minudasht	مينودشت	IR	37.2302	55.3721	24	30085
-al makhwah مخواه	Al Makhwah	المخواة	SA	19.7740	41.4340	31	30000
+makhwah مخواه	Al Makhwah	المخواة	SA	19.7740	41.4340	31	30000
 marhaura ماراهورا	Marhaura	ماراهورا	IN	25.9735	84.8680	6	29932
 mitu ميتو	Mitu	ميتو	CO	1.2574	-70.2355	21	29850
 villa general san martin wila jnrl فيلا جنرال سان مارتين ولا جنرل	Villa General San Martin	فيلا جنرال سان مارتين	AR	-31.4396	-68.5205	253	29789
@@ -783,7 +783,7 @@ gibraltar جبل طارق محميه	Gibraltar	جبل طارق	GI	36.1447	-5.352
 mevasseret tsiyyon مفسيرت تصيون منطقه مواسرت	Mevasseret Tsiyyon	مفسيرت تصيون	IL	31.8019	35.1507	135	26534
 medina مدينا	Medina	مدينا	US	41.1384	-81.8637	16	26339
 moutsamoudou موتسامودو	Moutsamoudou	موتسامودو	KM	-12.1667	44.3994	272	26313
-al malikiyah ديريك كير ذيريك مالكيه	Al Malikiyah	المالكية	SY	37.1770	42.1401	71	26311
+malikiyah ديريك كير ذيريك مالكيه	Al Malikiyah	المالكية	SY	37.1770	42.1401	71	26311
 mendi مندي ميندي	Mendi	ميندي	PG	-6.1475	143.6563	224	26252
 mount pleasant ماونت بليزانت	Mount Pleasant	ماونت بليزانت	US	43.5978	-84.7675	168	26060
 montreux مونترو	Montreux	مونترو	CH	46.4330	6.9114	205	25984
@@ -846,9 +846,9 @@ morton grove مورتون غروف	Morton Grove	مورتون غروف	US	42.0406
 mcdonough ماكدونو	McDonough	ماكدونو	US	33.4473	-84.1469	16	23417
 metahara ماتهارا	Metahara	ماتهارا	ET	8.9000	39.9167	37	23403
 mansfield مانسفيلد	Mansfield	مانسفيلد	US	42.0334	-71.2189	16	23380
-al مشعليه	Al Mash'iliyah	المشعلية	SA	17.7556	44.4680	31	23252
+مشعليه	Al Mash'iliyah	المشعلية	SA	17.7556	44.4680	31	23252
 motul موتول يوكاتان	Motul		MX	21.0957	-89.2833	115	23240
-al mishkhab مشخاب	Al Mishkhab	المشخاب	IQ	31.8044	44.4893	23	23189
+mishkhab مشخاب	Al Mishkhab	المشخاب	IQ	31.8044	44.4893	23	23189
 mequon ميكيون	Mequon	ميكيون	US	43.2156	-88.0300	53	23132
 massawa مصوع	Massawa	مصوع	ER	15.6081	39.4746	181	23100
 mont-saint-aignan مو	Mont-Saint-Aignan		FR	49.4631	1.0936	69	23078
@@ -913,10 +913,10 @@ mill creek ميل كريك	Mill Creek	ميل كريك	US	47.8601	-122.2043	38	20
 miamisburg مياميسبيرغ	Miamisburg	مياميسبيرغ	US	39.6428	-84.2866	16	20034
 mossingen موسينغن	Mossingen	موسينغن	DE	48.4057	9.0542	41	20010
 rijal alma رجال مع	Rijal Alma	رجال ألمع	SA	18.2080	42.2620	31	20000
-ad dayer داير بني مالك	Ad Dayer	الداير	SA	17.3000	43.4000	31	20000
+ad dayer داير بني مالك	Ad Dayer	الداير	SA	17.3625	43.1900	31	20000
 morsang-sur-orge مورسان سور	Morsang-sur-Orge		FR	48.6618	2.3534	69	19917
 alhama de murcia اما دي مرسيه	Alhama de Murcia	ألاما دي مرسية	ES	37.8510	-1.4251	42	19860
-al murar qadim مرر قديم	Al Murar al Qadim	المرر القديم	AE	25.2758	55.3074	39	19831
+murar qadim مرر قديم	Al Murar al Qadim	المرر القديم	AE	25.2758	55.3074	39	19831
 marblehead ماربل ماربلهيد	Marblehead	ماربلهيد	US	42.5001	-70.8578	16	19808
 jericho اريحا مدينه قمر	Jericho	أريحا	PS	31.8667	35.4500	199	19783
 meyrin ميرين	Meyrin	ميرين	CH	46.2342	6.0803	205	19772
@@ -932,7 +932,7 @@ mamaroneck مامارونيك	Mamaroneck	مامارونيك	US	40.9487	-73.7326	
 melksham مالكشم	Melksham	مالكشم	GB	51.3728	-2.1400	15	19357
 baddomalhi بدو ملهي	Baddomalhi	بدو ملهي	PK	31.9904	74.6641	5	19351
 mandelieu-la-napoule مانديليو لا نابول	Mandelieu-la-Napoule	مانديليو لا نابول	FR	43.5458	6.9373	69	19292
-manshiyat al qanatir منشيه قناطر	Manshiyat al Qanatir	منشية القناطر	EG	30.1848	31.1065	13	19185
+manshiyat qanatir منشيه قناطر	Manshiyat al Qanatir	منشية القناطر	EG	30.1848	31.1065	13	19185
 mineola مينيولا	Mineola	مينيولا	US	40.7493	-73.6407	16	19139
 madison ماديسون	Madison	ماديسون	US	41.2795	-72.5984	16	19100
 marupe مارويب	Marupe	مارويب	LV	56.9054	24.0511	155	19096
@@ -963,7 +963,7 @@ mount isa مائونت ماونت ايزا مونت	Mount Isa	ماونت إيز�
 mcalester ماكالستر	McAlester	ماكالستر	US	34.9334	-95.7697	53	18310
 san martin de la vega سان مارتين دي لا فيغا	San Martin de la Vega	سان مارتين دي لا فيغا	ES	40.2073	-3.5706	42	18256
 marktredwitz ماركتردفيتس	Marktredwitz	ماركتردفيتس	DE	50.0044	12.0859	41	18204
-al mahbulah مهبوله	Al Mahbulah	اَلْمَهْبُولَة	KW	29.1450	48.1303	169	18178
+mahbulah مهبوله	Al Mahbulah	اَلْمَهْبُولَة	KW	29.1450	48.1303	169	18178
 nea makri نئا نيا ماكري	Nea Makri	نيا ماكري	GR	38.0873	23.9764	162	18114
 mattoon ماتون	Mattoon	ماتون	US	39.4831	-88.3728	53	18113
 monroe مونرو	Monroe	مونرو	US	47.8554	-121.9710	38	18090
@@ -1019,7 +1019,7 @@ mount clemens ماونت كليمنس	Mount Clemens	ماونت كليمنس	US	4
 saint michael سانت مايكل سنت	Saint Michael	سانت مايكل	US	45.2100	-93.6650	53	16399
 mazkeret batya مزكيرت باتيا	Mazkeret Batya	مزكيرت باتيا	IL	31.8536	34.8465	135	16334
 menomonie مينوموني	Menomonie	مينوموني	US	44.8755	-91.9193	53	16305
-al munayzilah منيزله	Al Munayzilah	المنيزلة	SA	25.3833	49.6667	31	16296
+munayzilah منيزله	Al Munayzilah	المنيزلة	SA	25.3833	49.6667	31	16296
 hope mills هوب ميلز	Hope Mills	هوب ميلز	US	34.9704	-78.9453	16	16163
 lohr am main مان	Lohr am Main		DE	49.9892	9.5722	41	16127
 maryland city ماريلند مرلند	Maryland City	ماريلند	US	39.0921	-76.8178	16	16093
@@ -1058,7 +1058,7 @@ mamuju ماموجو	Mamuju	ماموجو	ID	-2.6806	118.8861	99	15000
 muyinga موينقا	Muyinga	موينقا	BI	-2.8451	30.3414	153	14869
 midlothian ميدلوثيان	Midlothian	ميدلوثيان	US	41.6253	-87.7176	53	14847
 mashpee ماشبي	Mashpee	ماشبي	US	41.6484	-70.4811	16	14834
-al majaridah مجارده	Al Majaridah	المجاردة	SA	19.1320	41.9240	31	14830
+majaridah مجارده	Al Majaridah	المجاردة	SA	19.1320	41.9240	31	14830
 matane ماتان كيبك	Matane	ماتان	CA	48.8286	-67.5220	48	14812
 mariental ماريينتال	Mariental	ماريينتال	NA	-24.6271	17.9647	210	14789
 tel mond تل موند	Tel Mond	تل موند	IL	32.2532	34.9182	135	14771
@@ -1080,7 +1080,7 @@ murak مورك	Murak	مورك	SY	35.3762	36.6897	71	14307
 maridi ماريدي	Maridi	ماريدي	SS	4.9167	29.4694	197	14224
 moorestown-lenola مورستاون لنولا لينولا	Moorestown-Lenola	مورستاون لينولا	US	39.9659	-74.9644	16	14217
 murraysville مورايسفيل	Murraysville	مورايسفيل	US	34.2957	-77.8475	16	14215
-al mayah مايه	Al Mayah	الماية	LY	32.8019	12.8792	109	14203
+mayah مايه	Al Mayah	الماية	LY	32.8019	12.8792	109	14203
 mount holly ماونت مونت هولي	Mount Holly	مونت هولي	US	35.2982	-81.0159	16	14176
 cherry hill mall شيري هيل مول مال	Cherry Hill Mall	شيري هيل مول	US	39.9359	-75.0091	16	14171
 mamadysh ماماديش	Mamadysh	ماماديش	RU	55.7027	51.4044	9	14148
@@ -1198,7 +1198,7 @@ miesbach ميزباخ	Miesbach	ميزباخ	DE	47.7890	11.8338	41	11354
 walker mill ووكر ميل	Walker Mill	ووكر ميل	US	38.8754	-76.8883	16	11302
 merriam ميريام	Merriam	ميريام	US	39.0236	-94.6936	53	11288
 baharan shahr بهاران شهر سهلوان محله	Baharan Shahr	محله سهلوان	IR	32.5122	51.5424	24	11284
-al markhiyah مرخيه	Al Markhiyah	اَلْمَرْخِيَّة	QA	25.3249	51.4984	217	11272
+markhiyah مرخيه	Al Markhiyah	اَلْمَرْخِيَّة	QA	25.3249	51.4984	217	11272
 mendota heights مندوتا ميندوتا هايتس	Mendota Heights	ميندوتا هايتس	US	44.8836	-93.1383	53	11223
 villa media agua wyla agwa فيلا ميديا اغوا	Villa Media Agua	فيلا ميديا أغوا	AR	-31.9831	-68.4250	253	11187
 majdal shams مجدل شمس	Majdal Shams	مجدل شمس	IL	33.2703	35.7716	135	11180
@@ -1210,7 +1210,7 @@ millington ميلينجتون	Millington	ميلينجتون	US	35.3415	-89.8973	
 marktheidenfeld ماركت هايدنفلد	Marktheidenfeld	ماركت هايدنفلد	DE	49.8454	9.6036	41	11024
 martin مارتن	Martin	مارتن	US	36.3434	-88.8503	53	10959
 malvern مالفيرن مالورن	Malvern	مالفيرن	US	34.3623	-92.8130	53	10928
-al-muwaffaqiyah قريه موفقيه	Al-Muwaffaqiyah	قرية الموفقية	IQ	36.3565	43.3299	23	10896
+muwaffaqiyah قريه موفقيه	Al-Muwaffaqiyah	قرية الموفقية	IQ	36.3565	43.3299	23	10896
 mona vale مونا ساوت ولز	Mona Vale		AU	-33.6776	151.3031	26	10877
 maryanaj مرجان مريانج	Maryanaj	مَريانَج	IR	34.8310	48.4593	24	10848
 miami shores ميامي شورز	Miami Shores	ميامي شورز	US	25.8632	-80.1928	16	10831
@@ -1230,12 +1230,12 @@ darb-e behesht درب بهشت مزار	Darb-e Behesht	درب بهشت	IR	29.235
 muscoy موسكوي	Muscoy	موسكوي	US	34.1542	-117.3442	38	10644
 morro bay موررو سان لويس كاليفورنيا مورو	Morro Bay		US	35.3658	-120.8499	38	10639
 imeni morozova موروزووا	Imeni Morozova		RU	59.9757	31.0376	9	10623
-al mahwit محويت	Al Mahwit	المحويت	YE	15.4701	43.5448	77	10593
+mahwit محويت	Al Mahwit	المحويت	YE	15.4701	43.5448	77	10593
 manchester مانشستر	Manchester	مانشستر	US	35.4817	-86.0886	53	10517
 montgomery مونتغومري	Montgomery	مونتغومري	US	39.2281	-84.3541	16	10506
 marovantaza ماروفانتازا مارووانتازا	Marovantaza	ماروفانتازا	MG	-15.3833	47.6667	104	10504
 middle island ميدل ايلاند	Middle Island	ميدل آيلاند	US	40.8843	-72.9373	16	10483
-al musayfirah مسيفره	Al Musayfirah	المسيفرة	SY	32.6326	36.3398	71	10466
+musayfirah مسيفره	Al Musayfirah	المسيفرة	SY	32.6326	36.3398	71	10466
 muelheim-kaerlich مولهايم-كيرليش	Muelheim-Kaerlich	مولهايم-كيرليش	DE	50.3851	7.4989	41	10451
 melvindale ميلفيندال	Melvindale	ميلفيندال	US	42.2825	-83.1752	168	10404
 celina سيلينا مرسر	Celina	سيلينا	US	40.5489	-84.5702	16	10387
@@ -1293,7 +1293,7 @@ mansoa مانسوا	Mansoa	مانسوا	GW	12.0733	-15.3189	198	9422
 mehrian اب مهريان مريان مهربان سفلي عليا	Mehrian	مِهرَبان	IR	30.6991	51.5640	24	9421
 anaconda اناكوندا مونتانا	Anaconda	أناكوندا	US	46.1285	-112.9423	156	9417
 general la madrid jnral jnrl جنرال لا مدريد جنرل	General La Madrid	جنرال لا مدريد	AR	-37.2467	-61.2631	47	9400
-al mazar janubi مزار جنوبي	Al Mazar al Janubi	المزار الجنوبي	JO	31.0672	35.6949	110	9383
+mazar janubi مزار جنوبي	Al Mazar al Janubi	المزار الجنوبي	JO	31.0672	35.6949	110	9383
 mount airy ماونت ايري	Mount Airy	ماونت إيري	US	39.3762	-77.1547	16	9380
 marvast مروست	Marvast	مروست	IR	30.4783	54.2117	24	9379
 moe مو موء	Moe	مو	AU	-38.1783	146.2610	28	9375
@@ -1307,10 +1307,10 @@ miribel ميريبيل	Miribel	ميريبيل	FR	45.8258	4.9544	69	9282
 modra مدرا مودرا	Modra	مودرا	SK	48.3340	17.3071	200	9237
 merrill ميريل	Merrill	ميريل	US	45.1805	-89.6835	53	9233
 mapleton مابلتون	Mapleton	مابلتون	US	40.1302	-111.5785	156	9232
-al mindak مندق	Al Mindak	المندق	SA	20.1588	41.2834	31	9218
+mindak مندق	Al Mindak	المندق	SA	20.1588	41.2834	31	9218
 alma ما	Alma	ألما	US	43.3789	-84.6597	168	9193
 bay minette باي مينيتي	Bay Minette	باي مينيتي	US	30.8830	-87.7730	53	9118
-mukharram al fawqani مخرم فوقاني	Mukharram al Fawqani	مخرم الفوقاني	SY	34.8152	37.0868	71	9112
+mukharram fawqani مخرم فوقاني	Mukharram al Fawqani	مخرم الفوقاني	SY	34.8152	37.0868	71	9112
 mae hong son sn سن سون ماي هونغ مه سان	Mae Hong Son	ماي هونغ سون	TH	19.3003	97.9685	18	9109
 marianna ماريانا	Marianna	ماريانا	US	30.7744	-85.2269	53	9100
 marlton مارلتون	Marlton	مارلتون	US	38.7737	-76.7900	16	9031
@@ -1342,7 +1342,7 @@ moundsville مووندسفيل	Moundsville	مووندسفيل	US	39.9203	-80.743
 milton ميلتون	Milton	ميلتون	US	47.2482	-122.3129	38	8697
 murphy ميرفي	Murphy	ميرفي	US	38.4903	-90.4871	53	8690
 el molar مولار	El Molar	ألمولار	ES	40.7321	-3.5797	42	8666
-al madam اlmadam مدام	Al Madam	المدام	AE	24.9735	55.7778	39	8652
+madam اlmadam مدام	Al Madam	المدام	AE	24.9735	55.7778	39	8652
 montague مونتاغو	Montague	مونتاغو	US	42.5356	-72.5351	16	8637
 mecca مكه	Mecca	مكة	US	33.5722	-116.0782	38	8577
 billy-montigny بيلي مونتيجني	Billy-Montigny	بيلي مونتيجني	FR	50.4171	2.9029	69	8533
@@ -1378,7 +1378,7 @@ montpelier مونبلييه ورمونت	Montpelier	مونبلييه	US	44.2601	
 city of london لندن مدينه	City of London	مدينة لندن	GB	51.5128	-0.0918	15	8072
 mahomet ماهومت	Mahomet	ماهومت	US	40.1953	-88.4042	53	8056
 millis ميليس	Millis	ميليس	US	42.1676	-71.3578	16	8040
-qaryat al mukhtar عمر مختار قريه	Qaryat 'Umar al Mukhtar	عمر المختار	LY	32.6298	21.6765	109	8031
+qaryat mukhtar عمر مختار قريه	Qaryat 'Umar al Mukhtar	عمر المختار	LY	32.6298	21.6765	109	8031
 belgrade مونتانا بيلجراد بيلغراد	Belgrade	بيلغراد	US	45.7760	-111.1769	156	8029
 montrose مونتروز	Montrose	مونتروز	US	37.5207	-77.3783	16	7993
 munnerstadt مونراشتات	Munnerstadt	مونراشتات	DE	50.2464	10.2019	41	7987
@@ -1425,9 +1425,9 @@ mexia ماكسيا ماهيا	Mexia	ماهيا	US	31.6799	-96.4822	53	7406
 san miguel سان ميغيل سن	San Miguel	سان ميغيل	AR	-27.9983	-57.5874	70	7396
 mezzouna مزونه	Mezzouna	المزونة	TN	34.5776	9.8419	158	7390
 mtskheta متسختا محميه مدينه ومتحف متسخيتا	Mtskheta	محمية المدينة ومتحف متسخيتا	GE	41.8451	44.7188	106	7380
-al muwayh مويه	Al Muwayh	المويه	SA	22.4333	41.7583	31	7364
+muwayh مويه	Al Muwayh	المويه	SA	22.4333	41.7583	31	7364
 morrow مورو	Morrow	مورو	US	33.5832	-84.3394	16	7338
-al mahbas محبس	Al Mahbas	المحبس	EH	27.4143	-9.0479	239	7334
+mahbas محبس	Al Mahbas	المحبس	EH	27.4143	-9.0479	239	7334
 mohajeran مهاجران	Mohajeran	مهاجران	IR	35.0762	48.6163	24	7331
 george town jarj جارج جورج شهر جرج مدينه	George Town	مدينة جورج	BS	23.5162	-75.7866	234	7314
 livingston ليفينغستون مونتانا	Livingston	ليفينغستون	US	45.6624	-110.5610	156	7302
@@ -1455,7 +1455,7 @@ merritt ميريت	Merritt	ميريت	CA	50.1123	-120.7942	164	7139
 mantua مانتوفا منتوا	Mantua	مانتوفا	US	38.8537	-77.2594	16	7135
 villefranche-sur-mer فيلفرانش سور مير	Villefranche-sur-Mer	فيلفرانش سور مير	FR	43.7039	7.3109	69	7105
 markneukirchen ماركنويكيرشن	Markneukirchen	ماركنويكيرشن	DE	50.3114	12.3295	41	7095
-al مزارع عقده	Mazari' al 'Uqdah	مزارع العقدة	OM	24.2411	55.8424	152	7091
+مزارع عقده	Mazari' al 'Uqdah	مزارع العقدة	OM	24.2411	55.8424	152	7091
 skanoer med falsterbo مد فلستربو	Skanoer med Falsterbo		SE	55.4000	12.8500	94	7077
 whitefish وايتفيش مونتانا	Whitefish	وايتفيش	US	48.4111	-114.3376	156	7073
 morehead مورهيد	Morehead	مورهيد	US	38.1840	-83.4327	16	7045
@@ -1466,7 +1466,7 @@ anbar alum انبار وم شاه مزرعه	Anbar Alum	انبار الوم	IR	3
 manato ماناتو	Manato	ماناتو	MG	-22.4000	47.4833	104	7000
 fort myers beach فورت مايرز بيتش	Fort Myers Beach	فورت مايرز بيتش	US	26.4527	-81.9501	16	6983
 middlebury ميدلبوري	Middlebury	ميدلبوري	US	41.5279	-73.1276	16	6974
-al مليداء	Al Mulayda'	المُلَيدَاء	SA	26.3178	43.7853	31	6967
+مليداء	Al Mulayda'	المُلَيدَاء	SA	26.3178	43.7853	31	6967
 san martin de valdeiglesias سان مارتن دي فالديجليسياس	San Martin de Valdeiglesias	سان مارتن دي فالديجليسياس	ES	40.3618	-4.3983	42	6965
 mellouleche ملولش	Mellouleche		TN	35.1662	11.0350	158	6948
 mokhsogollokh موخسوقولوخ	Mokhsogollokh	موخسوقولوخ	RU	61.3962	128.9381	232	6947
@@ -1480,7 +1480,7 @@ mechanicstown ميكانيكستاون	Mechanicstown	ميكانيكستاون	US
 malka ملكا ملكه	Malka	ملكة	JO	32.6765	35.7485	110	6856
 mira monte مونت	Mira Monte		US	34.4336	-119.2851	38	6854
 muhmand dara mhmnd باسول محمند دره مهمنددره	Muhmand Dara	محمند دره	AF	34.2475	70.8722	33	6835
-al مزارع عبدلي	Mazari' al 'Abdali	مزارع العبدلي	KW	30.0422	47.7221	169	6835
+مزارع عبدلي	Mazari' al 'Abdali	مزارع العبدلي	KW	30.0422	47.7221	169	6835
 middleton ميديلتاون	Middleton	ميديلتاون	US	43.7068	-116.6201	231	6828
 sidney سيدني مونتانا	Sidney	سيدني	US	47.7167	-104.1563	156	6828
 maulbronn ماولبرون	Maulbronn	ماولبرون	DE	48.9996	8.8034	41	6817
@@ -1508,7 +1508,7 @@ shakhbout city مدينه خليفه ب	Shakhbout City	مدينة خليفة ب	
 monticello مونتيسيلو	Monticello	مونتيسيلو	US	41.6557	-74.6893	16	6505
 macclenny ماكليني	Macclenny	ماكليني	US	30.2822	-82.1221	16	6487
 medfield ميدفيلد	Medfield	ميدفيلد	US	42.1876	-71.3064	16	6483
-al mughraqah ابو مدين مغراقه	Al Mughraqah	المغراقه	PS	31.4659	34.4121	207	6448
+mughraqah ابو مدين مغراقه	Al Mughraqah	المغراقه	PS	31.4659	34.4121	207	6448
 mattydale ماتيدال	Mattydale	ماتيدال	US	43.0978	-76.1452	16	6446
 south monroe ساوت منرو	South Monroe	ساوت منرو	US	41.8959	-83.4177	168	6433
 quartier militaire كوارتير ميليتير	Quartier Militaire	كوارتير ميليتير	MU	-20.2479	57.5974	247	6424
@@ -1554,7 +1554,7 @@ milan ميلان	Milan	ميلان	US	42.0853	-83.6824	168	5983
 fort meade فورت ميد	Fort Meade	فورت ميد	US	27.7523	-81.8017	16	5975
 medina ميدينا	Medina	ميدينا	US	45.0352	-93.5825	53	5973
 west miami وزت وست ويسانت ميامي ويست	West Miami	ويست ميامي	US	25.7570	-80.2960	16	5965
-al mutayrifi مطيرفي	Al Mutayrifi	المطيرفي	SA	25.4788	49.5582	31	5962
+mutayrifi مطيرفي	Al Mutayrifi	المطيرفي	SA	25.4788	49.5582	31	5962
 marion ماريون	Marion	ماريون	US	36.8348	-81.5148	16	5957
 mcmasterville مك ماسترفيل	McMasterville	مك ماسترفيل	CA	45.5501	-73.2659	48	5936
 zagh marz زاغ مرز	Zagh Marz	زاغ مرز	IR	36.8046	53.3026	24	5932
@@ -1640,7 +1640,7 @@ muleshoe مولشو	Muleshoe	مولشو	US	34.2265	-102.7238	53	5185
 mechanicville ميشنيسفيل	Mechanicville	ميشنيسفيل	US	42.9029	-73.6873	16	5169
 munderkingen موندركينغن	Munderkingen	موندركينغن	DE	48.2357	9.6440	41	5156
 mocksville موكسفيل	Mocksville	موكسفيل	US	35.8940	-80.5614	16	5151
-kharbatha al misbah خربثا مصباح	Kharbatha al Misbah	خربثا المصباح	PS	31.8855	35.0718	199	5141
+kharbatha misbah خربثا مصباح	Kharbatha al Misbah	خربثا المصباح	PS	31.8855	35.0718	199	5141
 bad muenstereifel باد مونستر ايفل	Bad Muenstereifel	باد مونستر آيفل	DE	50.5567	6.7642	41	5130
 homestead meadows north هومستد نورت هومستياد ميدوز نورث	Homestead Meadows North	هومستياد ميدوز نورث	US	31.8496	-106.1728	156	5124
 rotthalmunster روتهال مونستر	Rotthalmunster	روتهال مونستر	DE	48.3582	13.2016	41	5115
@@ -1722,7 +1722,7 @@ battlement mesa بتلمنت مسا	Battlement Mesa	بتلمنت مسا	US	39.44
 middletown ميدلتاون	Middletown	ميدلتاون	US	39.4437	-77.5447	16	4469
 millinocket ميلينكوت	Millinocket	ميلينكوت	US	45.6573	-68.7098	16	4466
 muellrose مولروزه	Muellrose	مولروزه	DE	52.2474	14.4179	41	4461
-al ash sharqiyah مزرعه شرقيه	Al Mazra'ah ash Sharqiyah	المزرعة الشرقية	PS	32.0002	35.2815	199	4435
+ash sharqiyah مزرعه شرقيه	Al Mazra'ah ash Sharqiyah	المزرعة الشرقية	PS	32.0002	35.2815	199	4435
 mahlberg مالبرغ	Mahlberg	مالبرغ	DE	48.2864	7.8141	41	4421
 mauren مورن	Mauren	مورن	LI	47.2180	9.5442	350	4404
 mogila موغيلا	Mogila	موغيلا	MK	41.1081	21.3790	195	4392
@@ -1815,7 +1815,7 @@ north el monte نورث ال مونتي مونته	North El Monte	نورث إل 
 mertzwiller ميرتزويلير	Mertzwiller	ميرتزويلير	FR	48.8656	7.6814	69	3716
 mizia ميزيا	Mizia	ميزيا	BG	43.6862	23.8537	121	3712
 marktbreit ماركت برايت	Marktbreit	ماركت برايت	DE	49.6654	10.1481	41	3700
-al murqab مرقاب	Al Murqab	اَلْمُرْقَاب	KW	29.3656	47.9781	169	3699
+murqab مرقاب	Al Murqab	اَلْمُرْقَاب	KW	29.3656	47.9781	169	3699
 minerva مينيرفا	Minerva	مينيرفا	US	40.7298	-81.1054	16	3678
 marktleuthen ماركتلويتن	Marktleuthen	ماركتلويتن	DE	50.1301	12.0023	41	3673
 marlboro meadows مارلوو	Marlboro Meadows		US	38.8362	-76.7150	16	3672
@@ -1912,7 +1912,7 @@ minden ميندن	Minden	ميندن	US	40.4986	-98.9479	53	3006
 murfreesboro مورفريسبورو	Murfreesboro	مورفريسبورو	US	36.4424	-77.0986	16	3002
 cut bank كت بانك مونتانا	Cut Bank	كت بانك	US	48.6330	-112.3262	156	3002
 minden نوادا ميندين	Minden	ميندين	US	38.9541	-119.7657	38	3001
-kafr musa al-hmidiya ارض خربه كفر موسي	Kafr Musa Al-Hmidiya	أرض خربة كفر موسى	SY	34.5829	36.5339	71	3000
+kafr musa hmidiya ارض خربه كفر موسي	Kafr Musa Al-Hmidiya	أرض خربة كفر موسى	SY	34.5829	36.5339	71	3000
 warm springs وارم مونتانا	Warm Springs		US	46.1813	-112.7848	156	3000
 khimar خمار - معمع	Khimar	خمار	YE	14.3198	46.7392	77	3000
 marion ماريون	Marion	ماريون	US	37.3328	-88.0811	53	2986
@@ -1991,7 +1991,7 @@ bayt maqdum بيت مقدوم	Bayt Maqdum	بيت مقدوم	PS	31.5354	34.9719	1
 moscow mills موسكو ميلس	Moscow Mills	موسكو ميلس	US	38.9478	-90.9182	53	2567
 mauth ماوت	Mauth	ماوت	DE	48.8897	13.5846	41	2566
 lake meade لاك ميد	Lake Meade	لاك ميد	US	39.9851	-77.0372	16	2563
-masakin shirkat abu al wafa lil muqawalat wa istithmar مساكن شركه ابو وفا للمقاولات و استثمار عقاري	Masakin Shirkat Abu al Wafa lil Muqawalat wa al Istithmar al 'Aqari	مساكن شركة ابو الوفا للمقاولات و الإستثمار العقاري	EG	30.0325	31.2963	13	2560
+masakin shirkat abu wafa lil muqawalat wa istithmar مساكن شركه ابو وفا للمقاولات و استثمار عقاري	Masakin Shirkat Abu al Wafa lil Muqawalat wa al Istithmar al 'Aqari	مساكن شركة ابو الوفا للمقاولات و الإستثمار العقاري	EG	30.0325	31.2963	13	2560
 eshkavand قلعه مردان	Eshkavand	قلعه مردان	IR	32.5788	51.7591	24	2557
 malekabad اباد ملك	Malekabad	مَلَك آباد	IR	34.0866	49.8770	24	2536
 maniitsoq مانيتسوك	Maniitsoq	مانيتسوك	GL	65.4151	-52.8982	323	2534
@@ -2038,7 +2038,7 @@ meeker ميكر	Meeker	ميكر	US	40.0375	-107.9131	156	2362
 marshfield hills مارشفيلد هيلز	Marshfield Hills	مارشفيلد هيلز	US	42.1459	-70.7398	16	2356
 maynardville مايناردفيل	Maynardville	مايناردفيل	US	36.2506	-83.7974	16	2355
 colstrip كوستريب مونتانا	Colstrip	كوستريب	US	45.8842	-106.6236	156	2336
-al mughayyir مغير	Al Mughayyir	المغير	PS	32.0192	35.3478	199	2328
+mughayyir مغير	Al Mughayyir	المغير	PS	32.0192	35.3478	199	2328
 green meadows جرين ميدوز غرين	Green Meadows	غرين ميدوز	US	39.8689	-83.9444	16	2327
 mitchellville ميتشلفيل	Mitchellville	ميتشلفيل	US	41.6686	-93.3577	53	2304
 nea mesimvria ني ميسيمفريا ثيسالونيكي	Nea Mesimvria	نى ميسيمفريا	GR	40.7516	22.7690	162	2303
@@ -2055,7 +2055,7 @@ munising مونيسينغ	Munising	مونيسينغ	US	46.4112	-86.6493	168	2288
 mount vernon ماونت فيرنون مونت	Mount Vernon	ماونت فيرنون	US	32.1785	-82.5946	16	2276
 megugorje ميديوغوريه	Megugorje	ميديوغوريه	BA	43.1958	17.6755	157	2265
 moorhead مورهيد	Moorhead	مورهيد	US	33.4501	-90.5056	53	2261
-al jadidah مدحاء جديده	Madha' al Jadidah	مدحاء الجديدة	OM	25.2834	56.3328	152	2260
+jadidah مدحاء جديده	Madha' al Jadidah	مدحاء الجديدة	OM	25.2834	56.3328	152	2260
 spring mount ماونت	Spring Mount		US	40.2757	-75.4566	16	2259
 pablo مونتانا	Pablo		US	47.6002	-114.1190	156	2254
 madelia ميدليا	Madelia	ميدليا	US	44.0508	-94.4183	53	2250
@@ -2078,7 +2078,7 @@ misliyah مسليه	Misliyah	مسلية	PS	32.3861	35.2878	199	2187
 morenci مورينسي	Morenci	مورينسي	US	41.7195	-84.2180	168	2187
 mason city ماسون سيتي	Mason City	ماسون سيتي	US	40.2023	-89.6982	53	2180
 slater-marietta سلاتر ماريتا	Slater-Marietta	سلاتر ماريتا	US	35.0347	-82.4926	16	2176
-al mughayyir مغير	Al Mughayyir	المغير	PS	32.4223	35.3848	199	2175
+mughayyir مغير	Al Mughayyir	المغير	PS	32.4223	35.3848	199	2175
 mesen مسن	Mesen	مسن	IR	26.7428	56.0058	24	2162
 east missoula ايست ميسولا مونتانا	East Missoula	إيست ميسولا	US	46.8708	-113.9446	156	2157
 mahibadhoo ماهيبادو بادو	Mahibadhoo	ماهيبادو	MV	3.7571	72.9689	261	2156
@@ -2123,11 +2123,11 @@ montanchez مونتانشيز	Montanchez	مونتانشيز	ES	39.2255	-6.1491	4
 mount olive ماونت اوليف	Mount Olive	ماونت أوليف	US	39.0723	-89.7273	53	2013
 baker بيكر مونتانا	Baker	بيكر	US	46.3670	-104.2847	156	2011
 minneapolis مينيابوليس	Minneapolis	مينيابوليس	US	39.1219	-97.7067	53	2002
-al-medy qryt almdy قريه مدي	Al-Medy Village, qryt almdy		YE	14.4015	43.7918	77	2000
+medy qryt almdy قريه مدي	Al-Medy Village, qryt almdy		YE	14.4015	43.7918	77	2000
 khalaf-e mosallam خلف مسلم ايت له	Khalaf-e Mosallam	خلف مسلم	IR	32.1171	48.2423	24	1999
 mozaffarabad مظفر اباد	Mozaffarabad	مظفّر آباد	IR	37.0355	46.0790	24	1994
 medicine lodge ميديسن لودج	Medicine Lodge	ميديسن لودج	US	37.2811	-98.5804	53	1988
-al madu مضو	Al Madu	المضو	YE	13.8567	44.8184	77	1986
+madu مضو	Al Madu	المضو	YE	13.8567	44.8184	77	1986
 mashah مسحه	Mashah	مسحة	PS	32.1083	35.0510	199	1982
 ronan رونان مونتانا	Ronan	رونان	US	47.5288	-114.1015	156	1981
 peyghambar محمد اباد	Peyghambar	مُحَمَّد آباد	IR	35.5407	51.0441	24	1980
@@ -2160,7 +2160,7 @@ clark mills كلارك ميلس	Clark Mills	كلارك ميلس	US	43.0923	-75.3
 mayer ماير	Mayer	ماير	US	44.8850	-93.8877	53	1903
 fashtakeh فشتكه - مهندس	Fashtakeh	فشتكه	IR	37.4279	49.6614	24	1901
 winnsboro mills وينسبورو ميلس	Winnsboro Mills	وينسبورو ميلس	US	34.3618	-81.0854	16	1898
-al majd مجد	Al Majd	المجد	PS	31.4809	34.9506	199	1896
+majd مجد	Al Majd	المجد	PS	31.4809	34.9506	199	1896
 marcignago مارسيغناغو	Marcignago	مارسيغناغو	IT	45.2531	9.0793	62	1895
 forsyth فورسيث مونتانا	Forsyth	فورسيث	US	46.2664	-106.6778	156	1892
 oliva de merida اولايفا دي ميرايدا	Oliva de Merida	أولايفا دي ميرايدا	ES	38.7905	-6.1240	42	1888
@@ -2171,7 +2171,7 @@ mislinja ميسلينيا	Mislinja	ميسلينيا	SI	46.4414	15.2003	225	1862
 milton ميلتون	Milton	ميلتون	US	44.6398	-73.1104	16	1861
 milo ميلو	Milo	ميلو	US	45.2537	-68.9859	16	1847
 mouries مورييس	Mouries	مورييس	GR	41.2533	22.7960	162	1846
-al musaddar مصدر	Al Musaddar	المصدر	PS	31.4105	34.3780	207	1845
+musaddar مصدر	Al Musaddar	المصدر	PS	31.4105	34.3780	207	1845
 mcmechen ماكمشين	McMechen	ماكمشين	US	39.9881	-80.7315	16	1842
 roundup راونداب مونتانا	Roundup	راوندأب	US	46.4452	-108.5418	156	1836
 mitcham ميتشام	Mitcham	ميتشام	AU	-34.9789	138.6218	100	1832
@@ -2278,7 +2278,7 @@ miren ميرين	Miren	ميرين	SI	45.8954	13.6082	225	1460
 fort benton فرت مونتانا فورت بنتون	Fort Benton	فورت بنتون	US	47.8183	-110.6674	156	1460
 montello مونتيلو	Montello	مونتيلو	US	43.7914	-89.3198	53	1456
 jose de san martin martn سان مارتن خوسه خوسيه دي مارتين	Jose de San Martin	خوسيه دي سان مارتين	AR	-44.0514	-70.4695	246	1453
-madinat al haqq مدينه حق	Madinat al Haqq	مدينة الحق	OM	17.1776	54.3862	152	1451
+madinat haqq مدينه حق	Madinat al Haqq	مدينة الحق	OM	17.1776	54.3862	152	1451
 moroni موروني	Moroni	موروني	US	39.5250	-111.5905	156	1451
 marmet مارميت	Marmet	مارميت	US	38.2454	-81.5671	16	1450
 monninkylae مونينكيلا	Monninkylae	مونينكيلا	FI	60.4953	25.5398	165	1443
@@ -2297,7 +2297,7 @@ manchester مانشستر	Manchester	مانشستر	US	37.1537	-83.7619	16	1401
 philipsburg فيليبسبورج مارتن	Philipsburg	فيليبسبورج	SX	18.0260	-63.0458	337	1400
 montague مونتاجوي مونتاغوي	Montague	مونتاغوي	US	41.7282	-122.5278	38	1399
 mirna مرنا ميرنا	Mirna	ميرنا	SI	45.9517	15.0619	225	1398
-khallat al mayyah خله ميه	Khallat al Mayyah	خلة المية	PS	31.4422	35.1429	199	1391
+khallat mayyah خله ميه	Khallat al Mayyah	خلة المية	PS	31.4422	35.1429	199	1391
 manshiyet zabda منشيه زبده	Manshiyet Zabda		IL	32.7067	35.1930	135	1389
 manteo مانتيو	Manteo	مانتيو	US	35.9082	-75.6757	16	1388
 mashhad-e elkubeh مشهد كوبه مشهدلكوبه	Mashhad-e Elkubeh	مَشهَد الكوبِه	IR	34.3513	49.6136	24	1386
@@ -2328,7 +2328,7 @@ almendral مندرال ميندرال	Almendral	الميندرال	ES	38.6142	-6
 grand marais غراند ماريس	Grand Marais	غراند ماريس	US	47.7505	-90.3343	53	1327
 middletown ميدلتاون تاون	Middletown	ميدلتاون	US	38.7524	-122.6150	38	1323
 madzharovo ماجاروفو	Madzharovo	ماجاروفو	BG	41.6346	25.8644	121	1319
-al mazim مازم	Al Mazim	المازم	OM	23.4019	56.2831	152	1318
+mazim مازم	Al Mazim	المازم	OM	23.4019	56.2831	152	1318
 middletown ميدلتاون	Middletown	ميدلتاون	US	39.0276	-78.2806	16	1315
 manly مانلي	Manly	مانلي	US	43.2872	-93.2022	53	1310
 maple park مابل بارك	Maple Park	مابل بارك	US	41.9075	-88.5992	53	1308
@@ -2338,7 +2338,7 @@ maharishi vedic city ماهاريشي فيديك سيتي	Maharishi Vedic City	�
 mountain view ماونتن فيو	Mountain View	ماونتن فيو	US	41.2688	-110.3399	156	1294
 marsing مارسينج مارسينغ	Marsing	مارسينغ	US	43.5454	-116.8132	231	1287
 mangesh مانكيش عراق	Mangesh	مانكيش	IQ	37.0361	43.0957	23	1285
-al midyah مديه	Al Midyah	المدية	PS	31.9359	35.0050	199	1284
+midyah مديه	Al Midyah	المدية	PS	31.9359	35.0050	199	1284
 mooreland موريلاند	Mooreland	موريلاند	US	36.4392	-99.2048	53	1282
 general mosconi جنرال موسكوني جنرل	General Mosconi	جنرال موسكوني	AR	-23.1845	-62.3070	70	1279
 moreland مورلند	Moreland	مورلند	US	43.2227	-112.4425	231	1278
@@ -2467,7 +2467,7 @@ maysville مايسفيل	Maysville	مايسفيل	US	34.9049	-77.2313	16	1004
 gargur ميان	Gargur		IR	28.8712	51.0472	24	1002
 ellora ورا مغارات	Ellora	مغارات إلورا	IN	20.0231	75.1630	6	1000
 mashpee neck ماشبي نيك	Mashpee Neck	ماشبي نيك	US	41.6101	-70.4647	16	1000
-al maniyah منيه	Al Maniyah	المنية	PS	31.6185	35.2212	199	999
+maniyah منيه	Al Maniyah	المنية	PS	31.6185	35.2212	199	999
 almstedt مستد	Almstedt	المستد	DE	52.0324	9.9615	41	992
 morristown مورس موريستاون	Morristown	موريستاون	US	44.2272	-93.4447	53	992
 mirna pec مرنا ميرنا بيتش	Mirna Pec	ميرنا بيتش	SI	45.8594	15.0831	225	990
@@ -2582,7 +2582,7 @@ marchovelette مارشولت	Marchovelette	مارشولت	BE	50.5230	4.9406	131	
 mccammon ماكمون	McCammon	ماكمون	US	42.6505	-112.1930	231	797
 millersburg ميلرزبورغ ميلرزبيرج	Millersburg	ميلرزبورغ	US	38.3020	-84.1474	16	796
 blue ridge manor بلو ريدج مانور	Blue Ridge Manor	بلو ريدج مانور	US	38.2431	-85.5630	174	794
-al معصره	Al Ma'sarah	المعصرة	PS	31.6553	35.1793	199	793
+معصره	Al Ma'sarah	المعصرة	PS	31.6553	35.1793	199	793
 mott موت	Mott	موت	US	46.3725	-102.3271	156	793
 meriden ميريديان	Meriden	ميريديان	US	39.1889	-95.5697	53	790
 middlebourne ميدلبورن	Middlebourne	ميدلبورن	US	39.4923	-80.9037	16	790
@@ -2616,7 +2616,7 @@ mahal-e jadid-e zanjiran محل	Mahal-e Jadid-e Zanjiran		IR	29.0564	52.6215	24	
 moose creek موز كريك موس مووز	Moose Creek	موز كريك	US	64.7100	-147.1436	223	747
 mounds ماوندز	Mounds	ماوندز	US	37.1142	-89.1979	53	745
 victor فيكتور مونتانا	Victor	فيكتور	US	46.4166	-114.1501	156	745
-badiw al بدو معرجات	Badiw al Mu'arrajat	بدو المعرجات	PS	31.9255	35.3183	199	743
+badiw بدو معرجات	Badiw al Mu'arrajat	بدو المعرجات	PS	31.9255	35.3183	199	743
 metolius اورقن ميتوليوس	Metolius	ميتوليوس	US	44.5865	-121.1784	38	743
 mirabel ميرابل	Mirabel	ميرابل	ES	39.8623	-6.2327	42	742
 quitman كويتمن من	Quitman	كويتمن	US	35.3843	-92.2157	53	742
@@ -2808,7 +2808,7 @@ monterey مونتيري	Monterey	مونتيري	US	38.4123	-79.5806	16	136
 fale old settlement d skwnt prany abady د فاله مستوطنه فالي قديمه	Fale old settlement	مستوطنة فالي القديمة	TK	-9.3852	-171.2467	389	120
 port nelson nylsn ميناء نيلسون نلسون	Port Nelson	ميناء نيلسون	BS	23.6497	-74.8416	234	91
 duncan town شهر مدينه دنكان	Duncan Town	مدينة دنكان	BS	22.1908	-75.7258	234	70
-al musaymir مسيمير	Al Musaymir	المسيمير	YE	13.4439	44.6153	77	3
+musaymir مسيمير	Al Musaymir	المسيمير	YE	13.4439	44.6153	77	3
 miray ميراي	Miray	ميراي	AF	33.3246	68.4407	33	0
 ziarat-e shah maqsud zyart mqswd شاه مقصود زياره اغا	Ziarat-e Shah Maqsud	زيارة شاه مقصود	AF	31.9848	65.4736	33	0
 markaz-e hukumat-e sultan-e bakwah mrkz hkwmt sltan سلطان مركز حكومه بكوه	Markaz-e Hukumat-e Sultan-e Bakwah	مركز حكومة سلطان بكوه	AF	32.2414	62.9494	33	0
@@ -2854,14 +2854,14 @@ manasi ماناس	Manasi	ماناس	CN	44.3064	86.2137	0	0
 mori موري	Mori	مورى	CN	43.8301	90.2798	36	0
 markina-xemein ماركاينا-كزيماين	Markina-Xemein	ماركاينا-كزيماين	ES	43.2667	-2.5000	42	0
 wandsworth lndn bwrw لندن بورو منطقه واندزوورث واندزورث	Wandsworth	واندزورث	GB	51.4577	-0.2078	15	0
-al butayhah بطيحه عامريه محجار منجار	Al Butayhah	المحجار	IL	32.9087	35.6320	135	0
+butayhah بطيحه عامريه محجار منجار	Al Butayhah	المحجار	IL	32.9087	35.6320	135	0
 mergasur swr swwr ميركسور ميركه سور سوور	Mergasur	ميركسور	IQ	36.8407	44.3023	23	0
 mexmur مخمور	Mexmur	مخمور	IQ	35.7762	43.5797	23	0
 kani masi كاني ماسي	Kani Masi	كاني ماسي	IQ	37.2278	43.4373	23	0
 hiran مركز ناحيه خوشان هيران	Hiran	مركز ناحية خوشان	IQ	36.2763	44.4943	23	0
 عينكاوه مركز	'Aynkawah	عينكاوة	IQ	36.2306	43.9944	23	0
-al maymunah ميمونه	Al Maymunah	الميمونة	IQ	31.6784	46.9691	23	0
-al manadhirah ابو صخير مناذره	Al Manadhirah	ابو صخير	IQ	31.9069	44.4865	23	0
+maymunah ميمونه	Al Maymunah	الميمونة	IQ	31.6784	46.9691	23	0
+manadhirah ابو صخير مناذره	Al Manadhirah	ابو صخير	IQ	31.9069	44.4865	23	0
 qushtepe قوش تبه قوشتبه مركز	Qushtepe	قوش تبة	IQ	36.0089	44.0320	23	0
 dare tu داراتو دارتو توو مركز	Dare Tu	داراتو	IQ	36.1263	44.0461	23	0
 choman جومان مصطفي اغا	Choman	جومان مصطفى آغا	IQ	36.6367	44.8882	23	0
@@ -2870,38 +2870,38 @@ mollasani ملا	Mollasani		IR	31.5847	48.8859	24	0
 mohammadabad محمد اباد	Mohammadabad	محمد آباد	IR	28.6688	59.0734	24	0
 mohammadabad محمد اباد	Mohammadabad	محمّد آباد	IR	30.8855	61.4630	24	0
 mulayh مليح	Mulayh	مليح	JO	31.5852	35.8072	110	0
-al mughayyir مغير	Al Mughayyir	مغيّر	JO	31.4063	35.7708	110	0
+mughayyir مغير	Al Mughayyir	مغيّر	JO	31.4063	35.7708	110	0
 ماعين	Ma`in	ماعين	JO	31.6800	35.7320	110	0
-al murayghah مريغه	Al Murayghah	المريغة	JO	30.0953	35.5231	110	0
-muthallath al azraq مثلث ازرق	Muthallath al Azraq	مثلث الأزرق	JO	31.8327	36.8149	110	0
-ghawr al غور مزرعه	Ghawr al Mazra`ah	غور المزرعة	JO	31.2659	35.5167	110	0
-al mazar ash shamali مزار شمالي	Al Mazar ash Shamali	المزار الشمالي	JO	32.4704	35.7969	110	0
-al mastabah مصطبه	Al Mastabah	المصطبة	JO	32.1843	35.8559	110	0
+murayghah مريغه	Al Murayghah	المريغة	JO	30.0953	35.5231	110	0
+muthallath azraq مثلث ازرق	Muthallath al Azraq	مثلث الأزرق	JO	31.8327	36.8149	110	0
+ghawr غور مزرعه	Ghawr al Mazra`ah	غور المزرعة	JO	31.2659	35.5167	110	0
+mazar ash shamali مزار شمالي	Al Mazar ash Shamali	المزار الشمالي	JO	32.4704	35.7969	110	0
+mastabah مصطبه	Al Mastabah	المصطبة	JO	32.1843	35.8559	110	0
 manshiyat bani hasan منشيه بني حسن	Manshiyat Bani Hasan	منشية بني حسن	JO	32.3707	36.0793	110	0
-al muwaqqar موقر	Al Muwaqqar	الموقر	JO	31.8147	36.1088	110	0
+muwaqqar موقر	Al Muwaqqar	الموقر	JO	31.8147	36.1088	110	0
 muthallath sabha مثلث صبحا	Muthallath Sabha	مثلث صبحا	JO	32.2601	36.4678	110	0
-muthallath al bayt مثلث جامعه ال بيت	Muthallath Jami`at Al al Bayt	مثلث جامعة آل البيت	JO	32.3459	36.2335	110	0
-mubarak al kabir مبارك كبير	Mubarak al Kabir	مبارك الكبير	KW	29.1898	48.0872	169	0
+muthallath bayt مثلث جامعه ال بيت	Muthallath Jami`at Al al Bayt	مثلث جامعة آل البيت	JO	32.3459	36.2335	110	0
+mubarak kabir مبارك كبير	Mubarak al Kabir	مبارك الكبير	KW	29.1898	48.0872	169	0
 marjayoun مرجعيون	Marjayoun	مرجعيون	LB	33.3603	35.5911	80	0
 jdaidet el matn جديده متن	Jdaidet el Matn	جديدة المتن	LB	33.8906	35.5664	80	0
 plymouth بليموث مونتسرات	Plymouth	بليموث	MS	16.7055	-62.2129	381	0
-al mazyunah مزيونه	Al Mazyunah	المزيونة	OM	17.8384	52.6604	152	0
+mazyunah مزيونه	Al Mazyunah	المزيونة	OM	17.8384	52.6604	152	0
 mladenovac ملادنوواس	Mladenovac	ملادنوواس	RS	44.4386	20.6992	111	0
 malo crnice مالو	Malo Crnice		RS	44.5561	21.2856	111	0
-al مجمعه	Al Majma'ah	المجمعة	SA	25.9110	45.3567	31	0
+مجمعه	Al Majma'ah	المجمعة	SA	25.9110	45.3567	31	0
 manjid منجد	Manjid	منجد	SA	17.4282	42.9201	31	0
-al manshiya منشيه	Al Manshiya	المنشية	SD	15.5942	32.5795	76	0
-burri al mahas بري محس	Burri Al Mahas	بري المحس	SD	15.6061	32.5597	76	0
+manshiya منشيه	Al Manshiya	المنشية	SD	15.5942	32.5795	76	0
+burri mahas بري محس	Burri Al Mahas	بري المحس	SD	15.6061	32.5597	76	0
 muh hasan موح حسن موحسن	Muh Hasan	موح حسن	SY	35.2335	40.3166	71	0
 qastal قسطل معاف معف	Qastal Ma`af	قسطل معاف	SY	35.8244	35.9519	71	0
-al madiq قلعه مضيق	Qal`at al Madiq	قلعة المضيق	SY	35.4147	36.3909	71	0
-al muzayrib مزيريب	Al Muzayrib	المزيريب	SY	32.7108	36.0275	71	0
-al مزيرعه	Al Muzayri`ah	المزيرعة	SY	35.5318	36.0700	71	0
-al جلاء مسلخه	Al Jala'	المسلّخة	SY	34.6335	40.8405	71	0
+madiq قلعه مضيق	Qal`at al Madiq	قلعة المضيق	SY	35.4147	36.3909	71	0
+muzayrib مزيريب	Al Muzayrib	المزيريب	SY	32.7108	36.0275	71	0
+مزيرعه	Al Muzayri`ah	المزيرعة	SY	35.5318	36.0700	71	0
+جلاء مسلخه	Al Jala'	المسلّخة	SY	34.6335	40.8405	71	0
 muhambal محمبل محنبل	Muhambal	محنبل	SY	35.7874	36.4721	71	0
 bayt jinn مزرعه بيت جن	Mazra`at Bayt Jinn	مزرعة بيت جن	SY	33.3284	35.9214	71	0
 maskanah بالس مسكنه	Maskanah	مسكنة	SY	35.9658	38.0416	71	0
-mashta al hulw مشتي حلو	Mashta al Hulw	مشتى الحلو	SY	34.8746	36.2510	71	0
+mashta hulw مشتي حلو	Mashta al Hulw	مشتى الحلو	SY	34.8746	36.2510	71	0
 مسعده	Mas'adah	مسعدة	SY	33.2320	35.7557	71	0
 markadah مرقدا مرقده مركده	Markadah	مرقدة	SY	35.7461	40.7530	71	0
 مارع	Mari`	مارع	SY	36.4826	37.1971	71	0
@@ -2909,21 +2909,21 @@ malah ملح	Malah	ملح	SY	32.5068	36.8538	71	0
 mahin مهين	Mahin	مهين	SY	34.2417	37.0584	71	0
 معدان معدن جديد	Ma`dan	معدن جديد	SY	35.7552	39.5984	71	0
 madaya مضايا	Madaya	مضايا	SY	33.6903	36.1035	71	0
-al معبطلي	Al Ma`batli	معبطلي	SY	36.5625	36.7429	71	0
+معبطلي	Al Ma`batli	معبطلي	SY	36.5625	36.7429	71	0
 an معره نعمان	Ma`arrat an Nu`man	معرة النعمان	SY	35.6483	36.6769	71	0
-khirbat al خربه معزه	Khirbat al Ma`azzah	خربة معزة	SY	34.8045	36.0008	71	0
-harf al musaytirah حرف مسيتره	Harf al Musaytirah	حرف المسيترة	SY	35.3881	36.1344	71	0
-brummanat al mashayikh برمانه مشايخ	Brummanat al Mashayikh	برمانة المشايخ	SY	35.0188	36.1708	71	0
-al سجن مزرعه	Al Mazra`ah	السجن	SY	32.7815	36.4784	71	0
-al mushannaf مشنف	Al Mushannaf	المشنف	SY	32.7438	36.7759	71	0
-al mulayhah مليحه	Al Mulayhah	المليحة	SY	33.4852	36.3756	71	0
+khirbat خربه معزه	Khirbat al Ma`azzah	خربة معزة	SY	34.8045	36.0008	71	0
+harf musaytirah حرف مسيتره	Harf al Musaytirah	حرف المسيترة	SY	35.3881	36.1344	71	0
+brummanat mashayikh برمانه مشايخ	Brummanat al Mashayikh	برمانة المشايخ	SY	35.0188	36.1708	71	0
+سجن مزرعه	Al Mazra`ah	السجن	SY	32.7815	36.4784	71	0
+mushannaf مشنف	Al Mushannaf	المشنف	SY	32.7438	36.7759	71	0
+mulayhah مليحه	Al Mulayhah	المليحة	SY	33.4852	36.3756	71	0
 mismiyah مسميه	Mismiyah	مسمية	SY	33.1290	36.3940	71	0
-al mansurah منصوره	Al Mansurah	المنصورة	SY	35.8392	38.7429	71	0
-al masaliyah مساليه مشرعه	Al Masaliyah	مشرعة	YE	13.5320	43.9956	77	0
+mansurah منصوره	Al Mansurah	المنصورة	SY	35.8392	38.7429	71	0
+masaliyah مساليه مشرعه	Al Masaliyah	مشرعة	YE	13.5320	43.9956	77	0
 suq sirwah سوق صرواح مركز	Suq Sirwah	سوق صرواح	YE	15.4493	45.0189	77	0
 majzar مجزر	Majzar	مجزر	YE	15.8500	44.7750	77	0
 matwah متوح	Matwah	متوح	YE	15.0676	43.6421	77	0
-al mirwah مرواح	Al Mirwah	المرواح	YE	15.4722	43.4294	77	0
+mirwah مرواح	Al Mirwah	المرواح	YE	15.4722	43.4294	77	0
 مستباء	Mustaba'	مستباء	YE	16.2282	43.2490	77	0
 mukayras مكيراس	Mukayras	مكيراس	YE	13.9443	45.6707	77	0
 mudiyah موديه	Mudiyah	مودية	YE	13.9284	46.0825	77	0
@@ -2935,43 +2935,43 @@ midi ميدي	Midi	ميدي	YE	16.3210	42.8130	77	0
 mawiyah ماويه	Mawiyah	ماوية	YE	13.5830	44.3477	77	0
 manakhah مناخه	Manakhah	مناخة	YE	15.0742	43.7416	77	0
 milah ملاح	Milah	ملاح	YE	14.4162	44.7862	77	0
-al malahit ملاحيط	Al Malahit	الملاحيط	YE	16.7685	43.2758	77	0
-al mafud مافود	Al Mafud	المافود	YE	15.3426	47.2522	77	0
+malahit ملاحيط	Al Malahit	الملاحيط	YE	16.7685	43.2758	77	0
+mafud مافود	Al Mafud	المافود	YE	15.3426	47.2522	77	0
 mafhaq مفحق	Mafhaq	مفحق	YE	15.1016	43.9030	77	0
-al madid مديد	Al Madid	المديد	YE	15.6445	44.4734	77	0
+madid مديد	Al Madid	المديد	YE	15.6445	44.4734	77	0
 معبر	Ma`bar	معبر	YE	14.7940	44.2935	77	0
-al معلاء	Al Ma`alla'	المعلاء	YE	12.7899	45.0024	77	0
+معلاء	Al Ma`alla'	المعلاء	YE	12.7899	45.0024	77	0
 khawr maksar خور مكسر	Khawr Maksar	خور مكسر	YE	12.8123	45.0334	77	0
 madinat مدينه لبعوس	Madinat Lab`us	مدينة لبعوس	YE	13.8667	45.2500	77	0
 marbat رباط مرباط	Marbat	الرباط	YE	14.2057	46.3881	77	0
-al ال معوضه حكومه طفه	Al Ma`udah	الطفة	YE	14.2105	45.3873	77	0
-al munirah منيره	Al Munirah	المنيرة	YE	15.3225	42.9301	77	0
-al misrakh مسراخ	Al Misrakh	المسراخ	YE	13.4606	44.0204	77	0
-al milah ملاح	Al Milah	الملاح	YE	13.4261	44.8256	77	0
-al mighlaf مغلاف	Al Mighlaf	المغلاف	YE	15.2877	43.1891	77	0
-markaz al marir مركز مرير	Markaz al Marir	مركز المرير	YE	13.9818	43.5955	77	0
-al مراوعه	Al Marawi`ah	المراوعة	YE	14.8307	43.1539	77	0
-al mansuriyah منصوريه	Al Mansuriyah	المنصورية	YE	14.6856	43.2992	77	0
-al mansurah منصوره	Al Mansurah	المنصورة	YE	12.8602	44.9817	77	0
-al makhadir مخادر	Al Makhadir	المخادر	YE	14.1222	44.1980	77	0
-al mahfid محفد	Al Mahfid	المحفد	YE	14.0585	46.9133	77	0
-hajar al حجر مشائخ	Hajar al Masha'ikh	حجر المشائخ	YE	16.1395	47.8323	77	0
+ال معوضه حكومه طفه	Al Ma`udah	الطفة	YE	14.2105	45.3873	77	0
+munirah منيره	Al Munirah	المنيرة	YE	15.3225	42.9301	77	0
+misrakh مسراخ	Al Misrakh	المسراخ	YE	13.4606	44.0204	77	0
+milah ملاح	Al Milah	الملاح	YE	13.4261	44.8256	77	0
+mighlaf مغلاف	Al Mighlaf	المغلاف	YE	15.2877	43.1891	77	0
+markaz marir مركز مرير	Markaz al Marir	مركز المرير	YE	13.9818	43.5955	77	0
+مراوعه	Al Marawi`ah	المراوعة	YE	14.8307	43.1539	77	0
+mansuriyah منصوريه	Al Mansuriyah	المنصورية	YE	14.6856	43.2992	77	0
+mansurah منصوره	Al Mansurah	المنصورة	YE	12.8602	44.9817	77	0
+makhadir مخادر	Al Makhadir	المخادر	YE	14.1222	44.1980	77	0
+mahfid محفد	Al Mahfid	المحفد	YE	14.0585	46.9133	77	0
+hajar حجر مشائخ	Hajar al Masha'ikh	حجر المشائخ	YE	16.1395	47.8323	77	0
 markaz bilad at مركز بلاد طعام	Markaz Bilad at Ta`am	مركز بلاد الطعام	YE	14.8336	43.5364	77	0
-al maghrabah مغربه	Al Maghrabah	المغربة	YE	15.8772	43.6667	77	0
+maghrabah مغربه	Al Maghrabah	المغربة	YE	15.8772	43.6667	77	0
 mabyan مبين	Mabyan	مبين	YE	15.7377	43.5570	77	0
 matnah متنه	Matnah	متنة	YE	15.2533	44.0247	77	0
-al mahjal محجل	Al Mahjal	المحجل	YE	16.7117	44.8477	77	0
-al khirab خراب مراشي	Al Khirab	خراب المراشي	YE	16.5544	44.2905	77	0
-al madan مدان	Al Madan	المدان	YE	16.2241	43.6438	77	0
-al matun متون	Al Matun	المتون	YE	16.2306	44.5848	77	0
-al maslub مصلوب	Al Maslub	المصلوب	YE	16.1827	44.6261	77	0
+mahjal محجل	Al Mahjal	المحجل	YE	16.7117	44.8477	77	0
+khirab خراب مراشي	Al Khirab	خراب المراشي	YE	16.5544	44.2905	77	0
+madan مدان	Al Madan	المدان	YE	16.2241	43.6438	77	0
+matun متون	Al Matun	المتون	YE	16.2306	44.5848	77	0
+maslub مصلوب	Al Maslub	المصلوب	YE	16.1827	44.6261	77	0
 maqbanah مقبنه	Maqbanah	مقبنة	YE	13.6639	43.6873	77	0
-al ميفعه	Al Mayfa'ah	الميفعة	YE	14.4639	44.5487	77	0
+ميفعه	Al Mayfa'ah	الميفعة	YE	14.4639	44.5487	77	0
 maswarah مسوره	Maswarah	مسورة	YE	14.3440	45.7262	77	0
-al miftah مفتاح	Al Miftah	المفتاح	YE	15.9743	43.4638	77	0
+miftah مفتاح	Al Miftah	المفتاح	YE	15.9743	43.4638	77	0
 madghil مدغل جدعان	Madghil	مدغل	YE	15.5986	45.0401	77	0
-al mashaf مشاف	Al Mashaf	المشاف	YE	16.8584	43.1978	77	0
-jawl al جول مجمع	Jawl al Majma'	جول المجمع	YE	14.9328	47.0276	77	0
+mashaf مشاف	Al Mashaf	المشاف	YE	16.8584	43.1978	77	0
+jawl جول مجمع	Jawl al Majma'	جول المجمع	YE	14.9328	47.0276	77	0
 matarah مطره	Matarah	مطرة	YE	15.5259	47.6334	77	0
-al husun حصون مركز ال جلال	Al Husun	الحصون	YE	15.4739	45.3669	77	0
+husun حصون مركز ال جلال	Al Husun	الحصون	YE	15.4739	45.3669	77	0
 majz مجز	Majz	مجز	YE	17.0694	43.5751	77	0

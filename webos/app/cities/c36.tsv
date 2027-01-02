@@ -1257,7 +1257,7 @@ colonia emiliano zapata	Colonia Emiliano Zapata		MX	19.3911	-99.5253	8	3213
 la zacatecana	La Zacatecana		MX	22.7308	-102.4755	8	3210
 zugliano	Zugliano		IT	45.7298	11.5240	62	3209
 zapponeta	Zapponeta		IT	41.4571	15.9561	62	3206
-san zenone al lambro	San Zenone al Lambro		IT	45.3268	9.3560	62	3203
+san zenone lambro	San Zenone al Lambro		IT	45.3268	9.3560	62	3203
 zingst	Zingst		DE	54.4357	12.6888	41	3198
 zelenec	Zelenec		CZ	50.1336	14.6607	118	3197
 zalalovo	Zalalovo		HU	46.8480	16.5875	83	3195
@@ -2758,7 +2758,7 @@ union zapata	Union Zapata		MX	16.9173	-96.4127	8	641
 zelenyi hai	Zelenyi Hai		UA	47.0177	34.7115	46	641
 zabalotstsye	Zabalotstsye		BY	54.0052	28.0272	82	640
 zagvozd	Zagvozd		HR	43.3975	17.0569	163	640
-zibido al lambro	Zibido al Lambro		IT	45.2793	9.2739	62	640
+zibido lambro	Zibido al Lambro		IT	45.2793	9.2739	62	640
 zabratau	Zabratau		RO	45.6162	26.1313	81	640
 zanjas de arena	Zanjas de Arena		MX	20.2058	-97.0173	8	639
 san martin zacatepec	San Martin Zacatepec		MX	17.8076	-98.0606	8	639
@@ -2848,7 +2848,7 @@ zickhusen	Zickhusen		DE	53.7589	11.4139	41	596
 zilefti	Zilefti		GR	39.5868	21.8194	162	596
 zaton	Zaton		HR	44.2206	15.1736	163	595
 zompeltepec	Zompeltepec		MX	17.5603	-99.0631	8	595
-san zenone al po	San Zenone al Po		IT	45.1086	9.3618	62	593
+san zenone po	San Zenone al Po		IT	45.1086	9.3618	62	593
 zaicesti	Zaicesti		RO	47.6900	26.7250	81	593
 zibreira	Zibreira		PT	39.4826	-8.6099	190	592
 zabrodzie	Zabrodzie		PL	52.5103	21.4184	84	590
@@ -3857,7 +3857,7 @@ zgharta زغرتا	Zgharta	زغرتا	LB	34.3974	35.8949	80	0
 zelmeni	Zelmeni		LV	56.4517	23.3519	155	0
 zinat	Zinat		MA	35.4300	-5.4000	40	0
 zerkten	Zerkten		MA	31.4447	-7.3922	40	0
-zawit al bour	Zawit Al Bour		MA	30.6748	-8.1742	40	0
+zawit bour	Zawit Al Bour		MA	30.6748	-8.1742	40	0
 zurmi	Zurmi		NG	12.7767	6.7840	3	0
 zonkwa	Zonkwa		NG	9.7845	8.2906	3	0
 zing	Zing		NG	8.9906	11.7476	3	0
@@ -3892,7 +3892,7 @@ zombo	Zombo		UG	2.5135	30.9091	86	0
 ziyodin shaharchasi	Ziyodin Shaharchasi		UZ	40.0311	65.6662	178	0
 zarbdor shaharchasi	Zarbdor Shaharchasi		UZ	40.0808	68.1645	178	0
 zafarobod shaharchasi	Zafarobod Shaharchasi		UZ	40.3890	67.8217	178	0
-zalmah al ظلمه حبيش عليا	Zalmah al `Ulya	ظلمة حبيش	YE	14.1023	44.0940	77	0
+zalmah ظلمه حبيش عليا	Zalmah al `Ulya	ظلمة حبيش	YE	14.1023	44.0940	77	0
 zarajah زراجه	Zarajah	زراجة	YE	14.8669	44.3787	77	0
 az zahir زاهر	Az Zahir	الزاهر	YE	13.9667	45.4833	77	0
 az zuhrah زهره	Az Zuhrah	الزهرة	YE	15.7238	42.9958	77	0

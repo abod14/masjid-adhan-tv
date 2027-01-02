@@ -57,7 +57,7 @@ cancun كانكون رو	Cancun	كانكون	MX	21.1743	-86.8466	140	888797
 duque de caxias دوق دي كاكسياس دو	Duque de Caxias	دوق دي كاكسياس	BR	-22.7856	-43.3117	7	866347
 pasig city	Pasig City		PH	14.5869	121.0614	44	853050
 cheongju-si تشيونغجو	Cheongju-si	تشيونغجو	KR	36.6372	127.4897	11	852147
-al ain city عين مدينه	Al Ain City	العين	AE	24.1917	55.7606	39	846747
+ain city عين مدينه	Al Ain City	العين	AE	24.1917	55.7606	39	846747
 cochabamba كوتشابامبا	Cochabamba	كوتشابامبا	BO	-17.3819	-66.1599	72	841276
 sao bernardo do campo	Sao Bernardo do Campo		BR	-23.6939	-46.5650	7	840499
 chenzhou	Chenzhou		CN	25.8000	113.0333	0	822534
@@ -534,7 +534,7 @@ ciudad guzman ثيوداد جوثمان	Ciudad Guzman	ثيوداد جوثمان	
 chelmsford تشيلمسفورد	Chelmsford	تشيلمسفورد	GB	51.7358	0.4696	15	111511
 chiquimula	Chiquimula		GT	14.8009	-89.5464	133	111505
 cileunyi	Cileunyi		ID	-6.9389	107.7528	17	111476
-al fqih ben calah	Al Fqih Ben Calah		MA	32.5021	-6.6877	40	111402
+fqih ben calah	Al Fqih Ben Calah		MA	32.5021	-6.6877	40	111402
 cambe	Cambe		BR	-23.2758	-51.2783	7	110923
 caen كاين	Caen	كاين	FR	49.1859	-0.3591	69	110624
 cambridge كامبريدج	Cambridge	كامبريدج	US	42.3751	-71.1056	16	110402
@@ -718,7 +718,7 @@ sioux city سو سيوكس سيتي	Sioux City	سيوكس سيتي	US	42.5000	-9
 changqing	Changqing		CN	36.5575	116.7272	0	82598
 cruzeiro	Cruzeiro		BR	-22.5732	-44.9711	7	82571
 cukai	Cukai		MY	4.2500	103.4167	101	82425
-reef al fujairah city ريف فجيره	Reef Al Fujairah City	ريف الفجيرة	AE	25.1448	56.2476	39	82310
+reef fujairah city ريف فجيره	Reef Al Fujairah City	ريف الفجيرة	AE	25.1448	56.2476	39	82310
 colombes او دو سين	Colombes		FR	48.9188	2.2540	69	82300
 les corts	Les Corts		ES	41.3871	2.1301	42	82270
 caldas	Caldas		CO	6.0911	-75.6357	21	82234
@@ -956,7 +956,7 @@ sao miguel dos campos	Sao Miguel dos Campos		BR	-9.7811	-36.0936	128	61797
 yingshang chengguanzhen	Yingshang Chengguanzhen		CN	32.6294	116.2701	0	61771
 carmichael	Carmichael		US	38.6171	-121.3283	38	61762
 kampong cham كامبونج تشام	Kampong Cham	كامبونج تشام	KH	11.9934	105.4635	90	61750
-al shamkhah city مدينه شامخه	Al Shamkhah City	مدينة الشامخة	AE	24.3927	54.7078	39	61710
+shamkhah city مدينه شامخه	Al Shamkhah City	مدينة الشامخة	AE	24.3927	54.7078	39	61710
 cortazar	Cortazar		MX	20.4830	-100.9635	8	61658
 chambery شامبيري	Chambery	شامبيري	FR	45.5663	5.9208	69	61640
 cheruvannur	Cheruvannur		IN	11.1903	75.8283	6	61614
@@ -996,7 +996,7 @@ cachoeiras de macacu	Cachoeiras de Macacu		BR	-22.4625	-42.6531	7	59303
 coconut creek كوكونت كريك	Coconut Creek	كوكونت كريك	US	26.2518	-80.1789	16	59302
 craigavon	Craigavon		GB	54.4471	-6.3870	15	59236
 chalkida	Chalkida		GR	38.4635	23.6028	162	59125
-umm al quwain city ام قيوين مدينه	Umm Al Quwain City	أم القيوين	AE	25.5647	55.5552	39	59098
+umm quwain city ام قيوين مدينه	Umm Al Quwain City	أم القيوين	AE	25.5647	55.5552	39	59098
 camacupa	Camacupa		AO	-12.0167	17.4833	51	59000
 cruz alta	Cruz Alta		BR	-28.6440	-53.6063	7	58913
 cerro de pasco syrw paskw سيرو دي باسكو ده	Cerro de Pasco	سيرو دي باسكو	PE	-10.6658	-76.2531	20	58899
@@ -3232,7 +3232,7 @@ chuk yuen south estate	Chuk Yuen South Estate		HK	22.3446	114.1928	22	14147
 chirgaon	Chirgaon		IN	25.5720	78.8143	6	14147
 cameia	Cameia		AO	-11.6905	20.8392	51	14138
 corso italia-davenport	Corso Italia-Davenport		CA	43.6777	-79.4475	48	14133
-cardano al campo	Cardano al Campo		IT	45.6489	8.7693	62	14124
+cardano campo	Cardano al Campo		IT	45.6489	8.7693	62	14124
 canet de mar	Canet de Mar		ES	41.5905	2.5812	42	14123
 hazel crest هازل كرست	Hazel Crest	هازل كرست	US	41.5717	-87.6945	53	14118
 curua	Curua		BR	-1.8881	-55.1167	212	14117
@@ -3833,7 +3833,7 @@ camp verde كامب فيردي	Camp Verde	كامب فيردي	US	34.5636	-111.85
 canet-en-roussillon	Canet-en-Roussillon		FR	42.7000	3.0167	69	11148
 central 14th street wmata northern bus barn	Central 14th Street / WMATA Northern Bus Barn		US	38.9447	-77.0326	16	11147
 antonio cardoso	Antonio Cardoso		BR	-12.4353	-39.1197	52	11146
-cologno al serio	Cologno al Serio		IT	45.5760	9.7089	62	11145
+cologno serio	Cologno al Serio		IT	45.5760	9.7089	62	11145
 santo antonio da charneca	Santo Antonio da Charneca		PT	38.6256	-9.0304	190	11143
 chino valley شينو فالي	Chino Valley	شينو فالي	US	34.7575	-112.4538	88	11137
 cernay	Cernay		FR	47.8097	7.1770	69	11127
@@ -5328,7 +5328,7 @@ costa del este	Costa del Este		AR	-36.6112	-56.6933	47	6916
 south cleveland	South Cleveland		US	35.1060	-84.8900	16	6912
 copalillo	Copalillo		MX	18.0330	-99.0417	8	6910
 concepcion	Concepcion		BO	-16.4333	-60.9000	72	6900
-san colombano al lambro	San Colombano al Lambro		IT	45.1832	9.4903	62	6896
+san colombano lambro	San Colombano al Lambro		IT	45.1832	9.4903	62	6896
 almodovar del campo	Almodovar del Campo		ES	38.7094	-4.1791	42	6893
 canicattini bagni	Canicattini Bagni		IT	37.0317	15.0639	62	6893
 casserengue	Casserengue		BR	-6.7816	-35.8183	58	6889
@@ -5736,7 +5736,7 @@ san pietro in cariano	San Pietro in Cariano		IT	45.5175	10.8862	62	6119
 calamonte	Calamonte		ES	38.8886	-6.3879	42	6117
 cao thuong	Cao Thuong		VN	21.3871	106.1293	18	6115
 lamitan city	Lamitan City		PH	6.6502	122.1295	44	6114
-cadorago-caslino al piano	Cadorago-Caslino al Piano		IT	45.7273	9.0378	62	6112
+cadorago-caslino piano	Cadorago-Caslino al Piano		IT	45.7273	9.0378	62	6112
 cana	Cana		SK	48.6099	21.3262	200	6109
 cosrou	Cosrou		CI	5.3191	-4.6589	25	6108
 cannonvale	Cannonvale		AU	-20.2768	148.6976	50	6107
@@ -6558,7 +6558,7 @@ san bartolo cuitareo	San Bartolo Cuitareo		MX	19.6514	-100.6011	8	4989
 college park east	College Park East		CA	52.1195	-106.5756	226	4987
 caceres	Caceres		CO	7.5808	-75.3484	21	4987
 calberlah	Calberlah		DE	52.4207	10.6233	41	4987
-cividate al piano	Cividate al Piano		IT	45.5547	9.8302	62	4985
+cividate piano	Cividate al Piano		IT	45.5547	9.8302	62	4985
 castelnuovo di garfagnana	Castelnuovo di Garfagnana		IT	44.1126	10.4052	62	4983
 concession	Concession		ZW	-17.3833	30.9500	92	4983
 chisholm تشيشولم	Chisholm	تشيشولم	US	47.4891	-92.8838	53	4981
@@ -7064,7 +7064,7 @@ malpartida de caceres مالبارتيدا دي قصرش	Malpartida de Caceres	�
 cranbrook	Cranbrook		GB	51.0966	0.5357	15	4368
 gropello cairoli	Gropello Cairoli		IT	45.1771	8.9935	62	4365
 novaya chara	Novaya Chara		RU	56.7968	118.2695	216	4365
-san francesco al campo	San Francesco al Campo		IT	45.2273	7.6548	62	4363
+san francesco campo	San Francesco al Campo		IT	45.2273	7.6548	62	4363
 camohaguin	Camohaguin		PH	13.9089	122.1666	44	4363
 cochran كوتشران	Cochran	كوتشران	US	32.3868	-83.3546	16	4363
 capela nova	Capela Nova		BR	-20.9231	-43.6178	7	4362
@@ -9858,7 +9858,7 @@ callingwood north	Callingwood North		CA	53.5083	-113.6236	108	2376
 canoves i samalus	Canoves i Samalus		ES	41.6833	2.3500	42	2375
 chateauponsac	Chateauponsac		FR	46.1342	1.2750	69	2374
 chapeshlu	Chapeshlu		IR	37.3517	59.0767	24	2374
-cerro al lambro	Cerro al Lambro		IT	45.3300	9.3391	62	2373
+cerro lambro	Cerro al Lambro		IT	45.3300	9.3391	62	2373
 hacienda la cruz	Hacienda la Cruz [Fraccionamiento]		MX	20.6333	-100.2628	8	2373
 cartwright	Cartwright		AU	-33.9250	150.8895	26	2372
 charnawchytsy	Charnawchytsy		BY	52.2195	23.7404	82	2372
@@ -9927,7 +9927,7 @@ horse cave هورس كيف	Horse Cave	هورس كيف	US	37.1795	-85.9069	53	234
 new concord	New Concord		US	39.9937	-81.7340	16	2343
 comerio	Comerio		IT	45.8419	8.7421	62	2342
 santa clara de olimar	Santa Clara de Olimar		UY	-32.9225	-54.9445	112	2341
-san martino al cimino	San Martino al Cimino		IT	42.3698	12.1251	62	2340
+san martino cimino	San Martino al Cimino		IT	42.3698	12.1251	62	2340
 santa caterina	Santa Caterina D'este		IT	45.1958	11.6209	62	2340
 cofradia de morelos	Cofradia de Morelos		MX	18.8683	-103.8355	8	2339
 calumboyan	Calumboyan		PH	10.7913	124.0275	44	2339
@@ -11431,7 +11431,7 @@ cassopolis كاسوبوليس	Cassopolis	كاسوبوليس	US	41.9117	-86.0100	
 colchane كولشاني	Colchane	كولشاني	CL	-19.2759	-68.6376	30	1728
 csolyospalos	Csolyospalos		HU	46.4184	19.8395	83	1728
 conty	Conty		FR	49.7410	2.1512	69	1727
-cuasso al piano	Cuasso al Piano		IT	45.8945	8.8795	62	1727
+cuasso piano	Cuasso al Piano		IT	45.8945	8.8795	62	1727
 clunes	Clunes		AU	-37.2947	143.7864	28	1725
 rakhine chaung south	Rakhine Chaung South		MM	16.6567	96.1786	32	1725
 santa cruz das flores	Santa Cruz das Flores		PT	39.4578	-31.1299	315	1725
@@ -12906,7 +12906,7 @@ sugar city شوجير سيتي شوغير شوقر	Sugar City	شوغير سيت�
 crystal springs	Crystal Springs		US	28.1814	-82.1576	16	1327
 dolni cermna	Dolni Cermna		CZ	49.9795	16.5648	118	1326
 chamigny	Chamigny		FR	48.9724	3.1517	69	1326
-carbonara al ticino	Carbonara al Ticino		IT	45.1637	9.0649	62	1326
+carbonara ticino	Carbonara al Ticino		IT	45.1637	9.0649	62	1326
 casale cremasco	Casale Cremasco		IT	45.4319	9.7142	62	1326
 santa clara del tule	Santa Clara del Tule		MX	19.8239	-100.8269	8	1326
 codrington كودرينغتون	Codrington	كودرينغتون	AG	17.6394	-61.8244	282	1325
@@ -13489,7 +13489,7 @@ campanario	Campanario		MX	16.8330	-99.5666	8	1213
 capeni	Capeni		RO	46.0411	25.5786	81	1213
 sant julia de cerdanyola	Sant Julia de Cerdanyola		ES	42.2235	1.8931	42	1212
 chanac	Chanac		FR	44.4662	3.3430	69	1212
-calceranica al lago	Calceranica al Lago		IT	46.0046	11.2437	62	1212
+calceranica lago	Calceranica al Lago		IT	46.0046	11.2437	62	1212
 san juan coatzospam	San Juan Coatzospam		MX	18.0500	-96.7630	8	1212
 cottonwood	Cottonwood		US	44.6088	-95.6742	53	1212
 canaan كانان	Canaan	كانان	US	42.0273	-73.3293	16	1212
@@ -16837,7 +16837,7 @@ comoraste	Comoraste		RO	45.1818	21.5630	81	759
 crab orchard كراب اورتشارد	Crab Orchard	كراب أورتشارد	US	35.9092	-84.8780	53	759
 coudeville-sur-mer	Coudeville-sur-Mer		FR	48.8815	-1.5274	69	758
 carrouges	Carrouges		FR	48.5674	-0.1456	69	758
-campolongo al torre-cavenzano	Campolongo al Torre-Cavenzano		IT	45.8631	13.3894	62	758
+campolongo torre-cavenzano	Campolongo al Torre-Cavenzano		IT	45.8631	13.3894	62	758
 concei	Concei		IT	45.9060	10.7290	62	758
 canicab	Canicab		MX	20.8602	-89.4316	115	758
 cruces de rojas	Cruces de Rojas		MX	20.2518	-101.8911	8	758
@@ -17148,7 +17148,7 @@ carno	Carno		GB	52.5599	-3.5354	15	730
 chalgrave	Chalgrave		GB	51.9351	-0.5363	15	730
 coreggia	Coreggia		IT	40.8066	17.2635	62	730
 chitignano	Chitignano		IT	43.6616	11.8813	62	730
-camino al tagliamento	Camino al Tagliamento		IT	45.9277	12.9449	62	730
+camino tagliamento	Camino al Tagliamento		IT	45.9277	12.9449	62	730
 el carmelo	El Carmelo		MX	16.9319	-93.1206	8	730
 la cristalina	La Cristalina		MX	18.7293	-91.0554	115	730
 chila	Chila		MX	20.4614	-102.9703	8	730
@@ -17303,7 +17303,7 @@ log cabin لوج كابين لوغ	Log Cabin	لوغ كابين	US	32.2224	-96.02
 canning	Canning		CA	45.1579	-64.4252	196	716
 cheswardine	Cheswardine		GB	52.8650	-2.4184	15	716
 campolungo-villa	Campolungo-Villa Sant'Antonio		IT	42.8500	13.6833	62	716
-campolongo al torre	Campolongo al Torre		IT	45.8639	13.3967	62	716
+campolongo torre	Campolongo al Torre		IT	45.8639	13.3967	62	716
 el chaparral	El Chaparral		MX	19.8706	-96.6496	8	716
 el carmen	El Carmen		MX	21.2413	-100.3205	8	716
 canada de san ignacio	Canada de San Ignacio		MX	20.5522	-102.3533	8	716
@@ -19542,7 +19542,7 @@ chenay	Chenay		FR	46.3253	-0.0340	69	560
 castelnau-de-mandailles	Castelnau-de-Mandailles		FR	44.5360	2.8859	69	560
 cardaillac	Cardaillac		FR	44.6798	1.9966	69	560
 chaqar	Chaqar		IR	37.4674	59.1529	24	560
-san damiano al colle	San Damiano al Colle		IT	45.0271	9.3486	62	560
+san damiano colle	San Damiano al Colle		IT	45.0271	9.3486	62	560
 casi	Casi		IT	41.2591	14.0376	62	560
 guadalupe cuauhtemoc	Guadalupe Cuauhtemoc		MX	19.5180	-98.2389	8	560
 cuautitlan del parral	Cuautitlan del Parral		MX	19.8440	-96.7322	8	560
@@ -19691,7 +19691,7 @@ capalbio scalo	Capalbio Scalo		IT	42.4100	11.3722	62	551
 san crisanto	San Crisanto		MX	21.3532	-89.1722	115	551
 san vicente el chico	San Vicente el Chico		MX	19.7776	-100.4811	8	551
 el calabozo segunda fraccion	El Calabozo Segunda Fraccion		MX	19.7664	-100.3478	8	551
-santa clara al lienzo	Santa Clara (Camino al Lienzo Charro)		MX	18.9156	-96.9642	8	551
+santa clara lienzo	Santa Clara (Camino al Lienzo Charro)		MX	18.9156	-96.9642	8	551
 chungui	Chungui		PE	-13.2220	-73.6214	20	551
 calumet	Calumet		CA	45.6515	-74.6354	48	550
 bragg creek	Bragg Creek		CA	50.9513	-114.5603	108	550
@@ -20155,7 +20155,7 @@ cestice	Cestice		CZ	50.1278	16.1457	118	524
 el cerro	El Cerro		ES	40.3167	-5.9167	42	524
 cepinski martinci	Cepinski Martinci		HR	45.5108	18.4692	163	524
 colli sul velino	Colli sul Velino		IT	42.4983	12.7815	62	524
-cuasso al monte	Cuasso al Monte		IT	45.9148	8.8792	62	524
+cuasso monte	Cuasso al Monte		IT	45.9148	8.8792	62	524
 casaglia	Casaglia		IT	44.9021	11.5421	62	524
 lazaro cardenas	Lazaro Cardenas		MX	17.9171	-90.8123	115	524
 chicoacan	Chicoacan (Ampliacion)		MX	17.7561	-93.4525	8	524
@@ -21061,7 +21061,7 @@ citerna تشيتيرنا	Citerna	تشيتيرنا	IT	43.4988	12.1138	62	299
 castelvisconti	Castelvisconti		IT	45.3054	9.9411	62	299
 castrillo de don juan	Castrillo de Don Juan		ES	41.7909	-4.0703	42	298
 san floriano del collio	San Floriano del Collio		IT	45.9809	13.5887	62	297
-cerro al volturno	Cerro al Volturno		IT	41.6542	14.1032	62	297
+cerro volturno	Cerro al Volturno		IT	41.6542	14.1032	62	297
 costa nobili	Costa de' Nobili		IT	45.1322	9.3789	62	297
 caleruela	Caleruela		ES	39.8748	-5.2569	42	296
 mata de cuellar	Mata de Cuellar		ES	41.3965	-4.4717	42	296
@@ -21685,7 +21685,7 @@ castilfale	Castilfale		ES	42.2199	-5.4212	42	86
 castil de vela	Castil de Vela		ES	41.9846	-4.9592	42	85
 king and queen court house	King and Queen Court House		US	37.6699	-76.8775	16	85
 cabreros del monte	Cabreros del Monte		ES	41.8491	-5.2702	42	84
-calice al cornoviglio	Calice al Cornoviglio		IT	44.2433	9.8367	62	84
+calice cornoviglio	Calice al Cornoviglio		IT	44.2433	9.8367	62	84
 villamuriel de campos	Villamuriel de Campos		ES	41.9469	-5.2072	42	83
 chincho	Chincho		PE	-12.9667	-74.3667	20	83
 villarroya del campo	Villarroya del Campo		ES	41.1431	-1.3242	42	82

@@ -38,7 +38,7 @@ hamamatsu هاماماتسو	Hamamatsu	هاماماتسو	JP	34.7000	137.7333	12
 hondlon	Hondlon		CN	40.6483	109.7939	0	787681
 homs حمص مدينه	Homs	حمص	SY	34.7240	36.7256	71	775404
 hegang هيغانغ	Hegang	هيغانغ	CN	47.3473	130.2903	0	743307
-al hudaydah حديده	Al Hudaydah	الحديدة	YE	14.7978	42.9545	77	734699
+hudaydah حديده	Al Hudaydah	الحديدة	YE	14.7978	42.9545	77	734699
 huangshi	Huangshi		CN	30.2471	115.0481	0	688090
 hlaingthaya	Hlaingthaya		MM	16.8500	96.0667	32	687867
 hongkou	Hongkou		CN	31.2500	121.4892	0	687500
@@ -70,12 +70,12 @@ heyuan	Heyuan		CN	23.7333	114.6833	0	463907
 huangshan	Huangshan		CN	29.7114	118.3125	0	460786
 hamah حماه	Hamah	حماة	SY	35.1318	36.7578	71	460602
 huancayo وانكاشو	Huancayo	وانكاشو	PE	-12.0687	-75.2103	20	456250
-al hillah حله	Al Hillah	الحلة	IQ	32.4637	44.4196	23	455700
+hillah حله	Al Hillah	الحلة	IQ	32.4637	44.4196	23	455700
 hsinchu سين شو	Hsinchu	سين شو	TW	24.8036	120.9686	19	453536
-al hasakah حسكه	Al Hasakah	الحسكة	SY	36.5024	40.7477	71	422445
+hasakah حسكه	Al Hasakah	الحسكة	SY	36.5024	40.7477	71	422445
 hirakata اوساكا	Hirakata		JP	34.8135	135.6491	12	406331
 hancheng	Hancheng		CN	35.4603	110.4292	0	397020
-al hoceima حسيمه	Al Hoceima	الحسيمة	MA	35.2516	-3.9372	40	395644
+hoceima حسيمه	Al Hoceima	الحسيمة	MA	35.2516	-3.9372	40	395644
 heliopolis مصر جديده	Heliopolis	مصر الجديدة	EG	30.1088	31.3792	13	387000
 hechuan	Hechuan		CN	29.9923	106.2646	0	377213
 miguel hidalgo	Miguel Hidalgo		MX	19.4341	-99.2002	8	372889
@@ -94,11 +94,11 @@ kingston upon hull	Kingston upon Hull		GB	53.7446	-0.3352	15	314018
 hisar حصار	Hisar	حصار	IN	29.1539	75.7229	6	307024
 hai ba trung	Hai Ba Trung		VN	21.0134	105.8477	18	303586
 hamburg-mitte	Hamburg-Mitte		DE	53.5500	10.0167	41	301231
-al hufuf احساء هفوف	Al Hufuf	الهفوف	SA	25.3647	49.5876	31	293179
+hufuf احساء هفوف	Al Hufuf	الهفوف	SA	25.3647	49.5876	31	293179
 henderson هندرسون نوادا	Henderson	هندرسون	US	36.0397	-114.9819	38	285667
 haifa جحفيه حيفا	Haifa	حيفا	IL	32.8130	34.9993	135	285316
 hakodate هاكوداته	Hakodate	هاكوداته	JP	41.7758	140.7367	12	275730
-hafar al-batin حفر باطن	Hafar Al-Batin	حفر الباطن	SA	28.4328	45.9708	31	271642
+hafar batin حفر باطن	Hafar Al-Batin	حفر الباطن	SA	28.4328	45.9708	31	271642
 ha long ها هالونج lang	Ha Long	هالونج	VN	20.9505	107.0734	18	270054
 ha tinh ها تينه	Ha Tinh	ها تينه	VN	18.3428	105.9057	18	266321
 hulan ergi	Hulan Ergi		CN	47.2042	123.6333	0	265344
@@ -183,7 +183,7 @@ harar هرر	Harar	هرر	ET	9.3139	42.1181	37	157000
 hitachi-naka	Hitachi-Naka		JP	36.3966	140.5348	12	156581
 tuy hoa توي هوا	Tuy Hoa	توي هوا	VN	13.0955	109.3209	4	155921
 hanumangarh	Hanumangarh		IN	29.5818	74.3294	6	155687
-al hawamidiyah	Al Hawamidiyah		EG	29.9000	31.2500	13	155055
+hawamidiyah	Al Hawamidiyah		EG	29.9000	31.2500	13	155055
 hassan هاسان هسن	Hassan	هاسان	IN	13.0071	76.0962	6	155006
 hazaribagh	Hazaribagh		IN	23.9924	85.3616	6	153595
 washington heights	Washington Heights		US	40.8501	-73.9354	16	152613
@@ -203,7 +203,7 @@ huelva	Huelva		ES	37.2664	-6.9400	42	144258
 heidelberg هايدلبرغ	Heidelberg	هايدلبرغ	DE	49.4077	8.6908	41	143345
 alto hospicio تو هوسبيكيو	Alto Hospicio	ألتو هوسبيكيو	CL	-20.2687	-70.1049	30	142086
 torbat-e heydariyeh تربت	Torbat-e Heydariyeh		IR	35.2740	59.2195	24	140019
-al hindiyah هنديه	Al Hindiyah	الهندية	IQ	32.5419	44.2247	23	139578
+hindiyah هنديه	Al Hindiyah	الهندية	IQ	32.5419	44.2247	23	139578
 haldwani هالدواني	Haldwani	هالدوانى	IN	29.2225	79.5286	6	139497
 habra	Habra		IN	22.8420	88.6561	6	139297
 huadian	Huadian		CN	42.9721	126.7411	0	139047
@@ -308,7 +308,7 @@ boyle heights	Boyle Heights		US	34.0339	-118.2053	38	92785
 banco filipino homes	Banco Filipino Homes		PH	14.4338	121.0223	44	92752
 high peak	High Peak		GB	53.3680	-1.8454	15	92666
 clementi housing estate	Clementi Housing Estate		SG	1.3158	103.7647	27	92420
-al harithah هارثه	Al Harithah	الهارثة	IQ	30.5848	47.7611	23	92395
+harithah هارثه	Al Harithah	الهارثة	IQ	30.5848	47.7611	23	92395
 hohoe	Hohoe		GH	7.1518	0.4736	56	92076
 higashi-matsuyama	Higashi-Matsuyama		JP	36.0333	139.4167	12	91791
 huazhou	Huazhou		CN	21.6333	110.5833	0	91701
@@ -343,7 +343,7 @@ heidelberg	Heidelberg		ZA	-26.5048	28.3592	14	85858
 helong	Helong		CN	42.5397	128.9972	0	85756
 hingoli	Hingoli		IN	19.7146	77.1424	6	85103
 hoover هوفر اباما	Hoover	هوفر	US	33.4054	-86.8114	53	84848
-hawr al هور عنز	Hawr al 'Anz	هور العنز	AE	25.2774	55.3368	39	84661
+hawr هور عنز	Hawr al 'Anz	هور العنز	AE	25.2774	55.3368	39	84661
 heroica zitacuaro	Heroica Zitacuaro		MX	19.4366	-100.3564	8	84307
 hellersdorf	Hellersdorf		DE	52.5332	13.6088	41	84103
 higashiyamato هيغاشي ياماتو	Higashiyamato	هيغاشي ياماتو	JP	35.7630	139.4458	12	83901
@@ -352,7 +352,7 @@ hilversum هيلفرسوم	Hilversum	هيلفرسوم	NL	52.2233	5.1764	142	8364
 hamma bouziane	Hamma Bouziane		DZ	36.4121	6.5960	60	83603
 harihar	Harihar		IN	14.5129	75.8072	6	83219
 hawsh	Hawsh 'Isa		EG	30.9128	30.2902	13	82999
-marj al hamam مرج حمام	Marj Al Hamam	مرج الحمام	JO	31.9027	35.8464	110	82788
+marj hamam مرج حمام	Marj Al Hamam	مرج الحمام	JO	31.9027	35.8464	110	82788
 havirov هافروف	Havirov	هافروف	CZ	49.7798	18.4369	118	82768
 an hai	An Hai		VN	16.0667	108.2333	4	82635
 halifax	Halifax		GB	53.7167	-1.8500	15	82624
@@ -361,7 +361,7 @@ hengelo	Hengelo		NL	52.2658	6.7931	142	82311
 huaiyang	Huaiyang		CN	37.7615	114.5170	0	81861
 farmington hills فارمنجتون هيلز فارمنغتون	Farmington Hills	فارمنغتون هيلز	US	42.4853	-83.3772	168	81330
 himatnagar	Himatnagar		IN	23.5989	72.9660	6	81137
-al hurshah حرشه	Al Hurshah	الحرشة	LY	32.7647	12.6739	109	81119
+hurshah حرشه	Al Hurshah	الحرشة	LY	32.7647	12.6739	109	81119
 east hastings	East Hastings		CA	49.2717	-123.0619	164	80740
 homestead هومستيد	Homestead	هومستيد	US	25.4687	-80.4776	16	80737
 hanno هانو	Hanno	هانو	JP	35.8519	139.3181	12	80361
@@ -372,7 +372,7 @@ coffs harbour بندر كوفس هاربور هاربر	Coffs Harbour	كوفس �
 hengbei	Hengbei		CN	23.8797	115.7255	0	78575
 honjo هونجو	Honjo	هونجو	JP	36.2378	139.1902	12	78569
 chino hills	Chino Hills		US	33.9938	-117.7589	38	78309
-al hayy حي	Al Hayy	الحي	IQ	32.1742	46.0434	23	78272
+hayy حي	Al Hayy	الحي	IQ	32.1742	46.0434	23	78272
 huai khwang	Huai Khwang		TH	13.7768	100.5790	18	78175
 shap pat heung	Shap Pat Heung		HK	22.4248	114.0358	22	77775
 huankou	Huankou		CN	34.8700	116.6697	0	77758
@@ -491,7 +491,7 @@ hezuo	Hezuo		CN	34.9856	102.9094	0	59148
 haizhou	Haizhou		CN	34.5817	119.1289	0	59098
 hanyu هانيا	Hanyu	هانيا	JP	36.1667	139.5333	12	58686
 hameln هاملن	Hameln	هاملن	DE	52.1040	9.3562	41	58666
-al hamul حامول	Al Hamul	الحامول	EG	31.3115	31.1477	13	58430
+hamul حامول	Al Hamul	الحامول	EG	31.3115	31.1477	13	58430
 hongqiao	Hongqiao		CN	26.7684	112.1081	0	58287
 hardenberg هاردنبيرخ	Hardenberg	هاردنبيرخ	NL	52.5758	6.6194	142	57909
 hagere maryam	Hagere Maryam		ET	5.6342	38.2360	37	57700
@@ -575,7 +575,7 @@ the hammocks	The Hammocks		US	25.6715	-80.4445	16	51003
 ha gjong	Ha GJong		VN	20.9714	105.7788	18	50877
 hunsur	Hunsur		IN	12.3036	76.2927	6	50865
 hinckley	Hinckley		GB	52.5389	-1.3761	15	50712
-al husayniyah حسينيه	Al Husayniyah	الحسينية	EG	30.8616	31.9181	13	50651
+husayniyah حسينيه	Al Husayniyah	الحسينية	EG	30.8616	31.9181	13	50651
 herning	Herning		DK	56.1362	8.9766	120	50565
 hyeres هييريس	Hyeres	هييريس	FR	43.1204	6.1286	69	50487
 hanyuan	Hanyuan		CN	32.8340	106.2503	0	50440
@@ -583,6 +583,7 @@ havertown هاورتاون	Havertown	هاورتاون	US	39.9809	-75.3085	16	504
 harrisburg هاريسبرج	Harrisburg	هاريسبرج	US	40.2737	-76.8844	16	50183
 hodal	Hodal		IN	27.8920	77.3674	6	50143
 heidenheim an der brenz هايدنهايم ان در برنتس	Heidenheim an der Brenz	هايدنهايم	DE	48.6780	10.1516	41	50067
+hamdaniya قضاء حمدانيه	Al-Hamdaniya	قضاء الحمدانية	IQ	36.2709	43.3776	23	50000
 hpa-an هبا ان an	Hpa-An	هبا آن	MM	16.8895	97.6348	32	50000
 east honolulu هونولولو	East Honolulu		US	21.2891	-157.7173	215	49914
 horishni plavni	Horishni Plavni		UA	49.0084	33.6293	46	49854
@@ -605,7 +606,7 @@ ramat hasharon رامات هاشارون رمت هشارون	Ramat HaSharon	را
 higashine هيغاشينا	Higashine	هيغاشينا	JP	38.4389	140.4006	12	47682
 horsholm	Horsholm		DK	55.8810	12.5011	120	47680
 heerhugowaard	Heerhugowaard		NL	52.6714	4.8486	142	47580
-al hasaheisa	Al Hasaheisa		SD	14.7526	33.2984	76	47408
+hasaheisa	Al Hasaheisa		SD	14.7526	33.2984	76	47408
 upper hutt حوتت هوت عليا	Upper Hutt	هوت العليا	NZ	-41.1383	175.0502	91	47400
 herzogenrath هرتسوغنرات	Herzogenrath	هرتسوغنرات	DE	50.8687	6.0932	41	47381
 hekou	Hekou		CN	34.5778	116.8139	0	47281
@@ -773,7 +774,7 @@ hato mayor del rey هاتو مايور ديل ري mayr ry	Hato Mayor del Rey	ه
 humbe	Humbe		AO	-16.6864	14.9032	51	35985
 hyde	Hyde		GB	53.4513	-2.0794	15	35895
 linton hall لينتون هال	Linton Hall	لينتون هال	US	38.7598	-77.5750	16	35725
-saddat al hindiyah سده هنديه ناحيه	Saddat al Hindiyah	ناحية سدة الهندية	IQ	32.7156	44.2786	23	35720
+saddat hindiyah سده هنديه ناحيه	Saddat al Hindiyah	ناحية سدة الهندية	IQ	32.7156	44.2786	23	35720
 hwangju-up	Hwangju-up		KP	38.6703	125.7761	43	35641
 hot springs	Hot Springs		US	34.5037	-93.0552	53	35635
 casco historico de vicalvaro	Casco Historico de Vicalvaro		ES	40.3924	-3.5701	42	35519
@@ -840,7 +841,7 @@ haojiaqiao	Haojiaqiao		CN	38.0167	106.2833	0	32507
 hatta	Hatta		IN	24.1341	79.6012	6	32465
 howick	Howick		ZA	-29.4779	30.2306	14	32453
 haruta	Haruta		JP	35.1422	136.8121	12	32399
-hayy al quwaysimah حي قويسمه	Hayy al Quwaysimah	حي القويسمة	JO	31.9104	35.9498	110	32396
+hayy quwaysimah حي قويسمه	Hayy al Quwaysimah	حي القويسمة	JO	31.9104	35.9498	110	32396
 huzhai	Huzhai		CN	34.6694	117.0083	0	32231
 hopkinsville هوبكينزفيل	Hopkinsville	هوبكينزفيل	US	36.8656	-87.4912	53	32205
 harir حرير ديره	Harir	حرير	IQ	36.5511	44.3526	23	32171
@@ -870,7 +871,7 @@ hirado هيرادو	Hirado	هيرادو	JP	33.3685	129.5525	12	31192
 houilles	Houilles		FR	48.9216	2.1926	69	31121
 heusden	Heusden		BE	51.0366	5.2801	131	31017
 hellin ايين	Hellin	إيين	ES	38.5106	-1.7010	42	30976
-san al hajar qibliyah صان حجر قبليه	San al Hajar al Qibliyah	صان الحجر القبلية	EG	30.9748	31.8723	13	30969
+san hajar qibliyah صان حجر قبليه	San al Hajar al Qibliyah	صان الحجر القبلية	EG	30.9748	31.8723	13	30969
 hirakawa هيراكاوا	Hirakawa	هيراكاوا	JP	40.5873	140.5711	12	30938
 hadithah حديثه	Hadithah	حديثة	IQ	34.1366	42.3773	23	30925
 holladay هولاداي	Holladay	هولاداي	US	40.6688	-111.8247	156	30864
@@ -890,7 +891,7 @@ chicago heights شيكاغو هايتس	Chicago Heights	شيكاغو هايتس	
 hufeng	Hufeng		CN	29.7155	106.1109	0	30248
 hirakud	Hirakud		IN	21.5250	83.8727	6	30207
 madison heights ماديسون هايتس	Madison Heights	ماديسون هايتس	US	42.4859	-83.1052	168	30198
-al hawatah	Al Hawatah		SD	13.4167	34.6333	76	30184
+hawatah	Al Hawatah		SD	13.4167	34.6333	76	30184
 houthalen	Houthalen		BE	51.0343	5.3743	131	30050
 helchteren	Helchteren		BE	51.0559	5.3824	131	30050
 rais hamidou بلديه رئيس حميدو بوانت بسكاد رايس لا	Rais Hamidou	الرئيس حميدو	DZ	36.8169	3.0127	60	30000
@@ -989,7 +990,7 @@ holbrook	Holbrook		US	40.8123	-73.0784	16	27195
 horten هورتن	Horten	هورتن	NO	59.4172	10.4834	127	27178
 hidirbey	Hidirbey		TR	36.2080	36.1279	2	27057
 haverhill	Haverhill		GB	52.0823	0.4389	15	27041
-al hamidiyah حميديه	Al Hamidiyah	الحميدية	AE	25.4000	55.5292	39	27000
+hamidiyah حميديه	Al Hamidiyah	الحميدية	AE	25.4000	55.5292	39	27000
 huatugou	Huatugou		CN	38.2554	90.8679	0	27000
 bayt hanina بيت حنينا	Bayt Hanina	بيت حنينا	PS	31.8300	35.2254	199	27000
 hopital saint-louis	Hopital Saint-Louis		FR	48.8772	2.3669	69	26926
@@ -1005,6 +1006,7 @@ hualmay	Hualmay		PE	-11.0964	-77.6139	20	26658
 holubivka	Holubivka		UA	48.6375	38.6428	46	26654
 horta	Horta		ES	41.4363	2.1572	42	26597
 hennaya	Hennaya		DZ	34.9514	-1.3681	60	26515
+dibba hisn دبا حصن	Dibba Al-Hisn	دبا الحصن	AE	25.6196	56.2729	39	26395
 vernon hills	Vernon Hills		US	42.2195	-87.9795	53	26314
 hazro city حضرو	Hazro City	حضرو	PK	33.9099	72.4918	5	26309
 dar el haj taieb	Dar el Haj Taieb		TN	34.7844	10.7439	158	26304
@@ -1108,7 +1110,7 @@ hialeah gardens هياليه غاردنز	Hialeah Gardens	هياليه غارد�
 high park-swansea	High Park-Swansea		CA	43.6451	-79.4679	48	23925
 hunt valley	Hunt Valley		US	39.4998	-76.6411	16	23915
 fountain hills	Fountain Hills		US	33.6117	-111.7174	88	23899
-al hirak حراك	Al Hirak	الحراك	SY	32.7495	36.3058	71	23784
+hirak حراك	Al Hirak	الحراك	SY	32.7495	36.3058	71	23784
 hajduszoboszlo	Hajduszoboszlo		HU	47.4500	21.4000	83	23781
 chestnut hill	Chestnut Hill		US	42.3306	-71.1662	16	23649
 hanworth	Hanworth		GB	51.4333	-0.3833	15	23563
@@ -1284,7 +1286,7 @@ hampton	Hampton		GB	51.4133	-0.3670	15	20000
 kempston hardwick	Kempston Hardwick		GB	52.0896	-0.4991	15	20000
 kampung hutan arau	Kampung Hutan Arau		MY	6.4294	100.2817	101	20000
 huraymila حريملاء	Huraymila	حريملاء	SA	25.1230	46.1260	31	20000
-al hinakiyah حناكيه	Al Hinakiyah	الحناكية	SA	24.8780	40.5150	31	20000
+hinakiyah حناكيه	Al Hinakiyah	الحناكية	SA	24.8780	40.5150	31	20000
 hambantota هامبانتوتا	Hambantota	هامبانتوتا	LK	6.1241	81.1185	167	19999
 huy هوي	Huy	هوي	BE	50.5189	5.2328	131	19973
 hirokawa	Hirokawa		JP	33.2429	130.5521	12	19969
@@ -1371,7 +1373,7 @@ hemmingen	Hemmingen		DE	52.3143	9.7236	41	18470
 hostomel	Hostomel		UA	50.5684	30.2651	46	18466
 hespeler	Hespeler		CA	43.4334	-80.3164	48	18445
 hillegom	Hillegom		NL	52.2908	4.5833	142	18419
-al hammam حمام	Al Hammam	الحمام	EG	30.8453	29.3882	13	18407
+hammam حمام	Al Hammam	الحمام	EG	30.8453	29.3882	13	18407
 honjo	Honjo		JP	31.9833	131.3333	12	18398
 highton	Highton		AU	-38.1706	144.3114	28	18388
 hasune	Hasune		JP	35.7830	139.6756	12	18388
@@ -1379,7 +1381,7 @@ hutagalli	Hutagalli		IN	12.3417	76.5863	6	18308
 howli	Howli		IN	26.4224	90.9800	6	18301
 hadleigh	Hadleigh		GB	51.5527	0.6098	15	18300
 helena اباما هيلينا	Helena	هيلينا	US	33.2962	-86.8436	53	18264
-al hazm حزم	Al Hazm	الحزم	YE	16.1641	44.7769	77	18241
+hazm حزم	Al Hazm	الحزم	YE	16.1641	44.7769	77	18241
 vitryani hory	Vitryani Hory		UA	50.5114	30.4366	46	18200
 heckmondwike	Heckmondwike		GB	53.7065	-1.6775	15	18149
 heiligensee	Heiligensee		DE	52.6145	13.2450	41	18099
@@ -1396,7 +1398,7 @@ hedehusene	Hedehusene		DK	55.6495	12.1983	120	17953
 hang dong	Hang Dong		TH	18.6870	98.9194	18	17931
 honnali	Honnali		IN	14.2398	75.6451	6	17928
 hranice	Hranice		CZ	49.5480	17.7347	118	17910
-outat oulad al haj	Outat Oulad Al Haj		MA	33.3450	-3.7039	40	17895
+outat oulad haj	Outat Oulad Al Haj		MA	33.3450	-3.7039	40	17895
 handia	Handia		IN	25.3638	82.1865	6	17861
 sunnybank hills	Sunnybank Hills		AU	-27.6103	153.0539	50	17842
 hannibal هانيبال	Hannibal	هانيبال	US	39.7084	-91.3585	53	17839
@@ -1433,7 +1435,7 @@ hummelsbuettel	Hummelsbuettel		DE	53.6477	10.0415	41	17365
 houba	Houba		CN	31.2051	108.5063	0	17358
 huoshilafu	Huoshilafu		CN	37.8664	76.6958	36	17351
 coventry hills	Coventry Hills		CA	51.1687	-114.0590	108	17350
-al hilaliyya	Al Hilaliyya		SD	14.9398	33.2340	76	17345
+hilaliyya	Al Hilaliyya		SD	14.9398	33.2340	76	17345
 haydock	Haydock		GB	53.4672	-2.6817	15	17333
 hillside	Hillside		AU	-37.6905	144.7417	28	17331
 huimin	Huimin		CN	22.2614	100.0829	0	17303
@@ -1579,8 +1581,8 @@ huanuni	Huanuni		BO	-18.2890	-66.8358	72	15492
 south hayling	South Hayling		GB	50.7877	-0.9770	15	15485
 harrison	Harrison		US	40.7465	-74.1563	16	15474
 fortress hill	Fortress Hill		HK	22.2886	114.1942	22	15464
-al hilal gharbiyah هلال غربيه	Al Hilal al Gharbiyah	اَلْهِلاَل اَلْغَرْبِيَّة	QA	25.2586	51.5310	217	15461
-al hilal ash sharqiyah هلال شرقيه	Al Hilal ash Sharqiyah	اَلْهِلاَل اَلشَّرْقِيَّة	QA	25.2604	51.5463	217	15461
+hilal gharbiyah هلال غربيه	Al Hilal al Gharbiyah	اَلْهِلاَل اَلْغَرْبِيَّة	QA	25.2586	51.5310	217	15461
+hilal ash sharqiyah هلال شرقيه	Al Hilal ash Sharqiyah	اَلْهِلاَل اَلشَّرْقِيَّة	QA	25.2604	51.5463	217	15461
 terrace heights	Terrace Heights		US	40.7215	-73.7693	16	15421
 heusy	Heusy		BE	50.5746	5.8662	131	15420
 taylors hill	Taylors Hill		AU	-37.7099	144.7548	28	15419
@@ -1699,7 +1701,7 @@ hall in tirol هال ان	Hall in Tirol		AT	47.2833	11.5167	85	13985
 hekimhan	Hekimhan		TR	38.8162	37.9288	2	13946
 hockley	Hockley		GB	52.5000	-1.9167	15	13919
 hutchinson هوتشينسون	Hutchinson	هوتشينسون	US	44.8877	-94.3697	53	13913
-al hayathim هياثم	Al Hayathim	الهياثم	SA	24.1655	47.2376	31	13893
+hayathim هياثم	Al Hayathim	الهياثم	SA	24.1655	47.2376	31	13893
 horikoshi	Horikoshi		JP	34.4575	134.3013	12	13870
 hoechstadt an der aisch هواشتات ان در هوشتات ايش	Hoechstadt an der Aisch	هوشتات أن در آيش	DE	49.7062	10.8133	41	13867
 hidaj	Hidaj		IR	36.2563	49.1326	24	13840
@@ -1731,7 +1733,7 @@ henghe	Henghe		CN	30.5315	108.7541	0	13606
 hampton bays	Hampton Bays		US	40.8690	-72.5176	16	13603
 handwara	Handwara		IN	34.3968	74.2814	6	13600
 new hamburg	New Hamburg		CA	43.3834	-80.6997	48	13595
-nadd al humr ند حمر	Nadd al Humr	ند الحمر	AE	25.2013	55.3839	39	13589
+nadd humr ند حمر	Nadd al Humr	ند الحمر	AE	25.2013	55.3839	39	13589
 milford haven ميلفورد هافن	Milford Haven	ميلفورد هافن	GB	51.7128	-5.0341	15	13582
 hau-ri	Hau-ri		KP	41.2006	129.4703	43	13581
 harnes هارنيس	Harnes	هارنيس	FR	50.4464	2.9048	69	13569
@@ -1818,7 +1820,7 @@ heesch	Heesch		NL	51.7336	5.5267	142	12810
 mandir hasaud	Mandir Hasaud		IN	21.2237	81.7676	6	12807
 hot springs village هوت سبرينجز سبرينغز	Hot Springs Village	هوت سبرينغز	US	34.6720	-92.9988	53	12807
 forest hill north	Forest Hill North		CA	43.7042	-79.4281	48	12806
-al hadd حد	Al Hadd	اَلْحَدّ	BH	26.2456	50.6542	243	12797
+hadd حد	Al Hadd	اَلْحَدّ	BH	26.2456	50.6542	243	12797
 herzberg am harz هرتسبرغ ام هارتس	Herzberg am Harz	هرتسبرغ آم هارتس	DE	51.6555	10.3394	41	12792
 hamilton square	Hamilton Square		US	40.2273	-74.6532	16	12784
 chester hill	Chester Hill		AU	-33.8790	150.9994	26	12765
@@ -2158,7 +2160,7 @@ herrsching am ammersee	Herrsching am Ammersee		DE	47.9989	11.1768	41	10000
 herzliya pituah	Herzliya Pituah		IL	32.1741	34.8028	135	10000
 hampi هامبي	Hampi	هامبي	IN	15.3352	76.4603	6	10000
 ayer hangat	Ayer Hangat		MY	6.4206	99.8220	101	10000
-al hariq حريق	Al Hariq	الحريق	SA	23.6230	46.5120	31	10000
+hariq حريق	Al Hariq	الحريق	SA	23.6230	46.5120	31	10000
 huguenot	Huguenot		US	40.5373	-74.1946	16	9995
 harrisonville ميزوري	Harrisonville		US	38.6533	-94.3488	53	9986
 south huron	South Huron		CA	43.3168	-81.5165	48	9982
@@ -2234,7 +2236,7 @@ haapsalu	Haapsalu		EE	58.9394	23.5413	209	9595
 haymarket	Haymarket		AU	-33.8787	151.2053	26	9587
 hackettstown	Hackettstown		US	40.8540	-74.8291	16	9579
 hamburg	Hamburg		US	42.7159	-78.8295	16	9576
-silat al harithiyah سيله حارثيه	Silat al Harithiyah	سيلة الحارثية	PS	32.5085	35.2275	199	9557
+silat harithiyah سيله حارثيه	Silat al Harithiyah	سيلة الحارثية	PS	32.5085	35.2275	199	9557
 hellin	Hellin		ES	40.4310	-3.6168	42	9555
 higuera de zaragoza	Higuera de Zaragoza		MX	25.9686	-109.3022	150	9555
 huixquilucan de degollado	Huixquilucan de Degollado		MX	19.3600	-99.3516	8	9554
@@ -2333,7 +2335,7 @@ haing ku	Haing Ku		MM	17.2770	96.1902	32	9093
 huepil	Huepil		CL	-37.2394	-71.9416	30	9092
 hammam el rhezez	Hammam el Rhezez		TN	36.8748	11.1084	158	9087
 portola hills	Portola Hills		US	33.6792	-117.6312	38	9083
-souq al had bradya	Souq Al Had Bradya		MA	32.4493	-6.5366	40	9080
+souq had bradya	Souq Al Had Bradya		MA	32.4493	-6.5366	40	9080
 hernando	Hernando		US	28.9000	-82.3745	16	9054
 lake hopatcong	Lake Hopatcong		US	40.9484	-74.6171	16	9054
 huichapan	Huichapan		MX	20.3763	-99.6491	8	9051
@@ -2465,8 +2467,8 @@ herrenhausen	Herrenhausen		DE	52.3918	9.6970	41	8401
 highland heights	Highland Heights		US	41.5520	-81.4784	16	8396
 horning	Horning		DK	56.4120	10.2002	120	8395
 harrodsburg هارودسبورغ	Harrodsburg	هارودسبورغ	US	37.7623	-84.8433	16	8394
-al hitmi هتمي	Al Hitmi	اَلْهِتْمِي	QA	25.2849	51.5461	217	8386
-fariq al hitmi فريق هتمي	Fariq al Hitmi	فريق الهتمي	QA	25.2863	51.5326	217	8386
+hitmi هتمي	Al Hitmi	اَلْهِتْمِي	QA	25.2849	51.5461	217	8386
+fariq hitmi فريق هتمي	Fariq al Hitmi	فريق الهتمي	QA	25.2863	51.5326	217	8386
 hayrat	Hayrat		TR	40.8853	40.3650	2	8384
 harmelen	Harmelen		NL	52.0900	4.9611	142	8374
 hanawa	Hanawa		JP	36.9473	140.4165	12	8369
@@ -2615,7 +2617,7 @@ habo هابو	Habo	هابو	SE	57.9119	14.0744	94	7740
 hollis هوليس	Hollis	هوليس	US	42.7431	-71.5917	16	7711
 habay-la-vieille	Habay-la-Vieille		BE	49.7233	5.6200	131	7704
 horadiz هورادز	Horadiz	هورادز	AZ	39.4502	47.3350	61	7700
-al hudaiba	Al Hudaiba		AE	25.2415	55.2781	39	7699
+hudaiba	Al Hudaiba		AE	25.2415	55.2781	39	7699
 hollymead	Hollymead		US	38.1171	-78.4417	16	7690
 hanover	Hanover		CA	44.1501	-81.0330	48	7688
 harduli	Harduli		IN	22.9278	79.9030	6	7682
@@ -2634,7 +2636,7 @@ hood river هود هوود ريفير	Hood River	هوود ريفير	US	45.7054	
 houdain هوداين	Houdain	هوداين	FR	50.4504	2.5378	69	7622
 hitchcock	Hitchcock		US	29.3483	-95.0160	53	7621
 heer	Heer		NL	50.8384	5.7299	142	7615
-al hiyar شعبيه هير	Sha'biyyat Al Hiyar	شعبية الهير	AE	24.5824	55.7467	39	7610
+hiyar شعبيه هير	Sha'biyyat Al Hiyar	شعبية الهير	AE	24.5824	55.7467	39	7610
 holly springs هولي سبرينغز	Holly Springs	هولي سبرينغز	US	34.7676	-89.4487	53	7610
 belle vue harel	Belle Vue Harel		MU	-20.0658	57.5942	247	7607
 grange hill	Grange Hill		GB	51.6118	0.0861	15	7602
@@ -2807,7 +2809,7 @@ homeacre-lyndora	Homeacre-Lyndora		US	40.8721	-79.9206	16	6906
 holm-seppensen	Holm-Seppensen		DE	53.2873	9.8697	41	6903
 boa hora	Boa Hora		BR	-4.4052	-42.1227	58	6902
 haslach im kinzigtal هازلاخ	Haslach im Kinzigtal	هازلاخ	DE	48.2777	8.0894	41	6893
-al hada هدا	Al Hada	الهدا	SA	21.3590	40.2803	31	6885
+hada هدا	Al Hada	الهدا	SA	21.3590	40.2803	31	6885
 tuart hill	Tuart Hill		AU	-31.8981	115.8350	59	6880
 hurfeish	Hurfeish		IL	33.0176	35.3479	135	6877
 haslach	Haslach		DE	48.5653	8.0566	41	6874
@@ -3200,7 +3202,7 @@ west hills وزت وست ويست هيلز	West Hills	ويست هيلز	US	40.81
 hadfield	Hadfield		AU	-37.7073	144.9416	28	5589
 horomerice	Horomerice		CZ	50.1317	14.3388	118	5586
 hachirougata	Hachirougata		JP	39.9333	140.0833	12	5583
-hayy al bunayyat حي بنيات	Hayy al Bunayyat	حي البنيات	JO	31.8960	35.8847	110	5579
+hayy bunayyat حي بنيات	Hayy al Bunayyat	حي البنيات	JO	31.8960	35.8847	110	5579
 hidden valley lake هيدن فالي لاك	Hidden Valley Lake	هيدن فالي لاك	US	38.8080	-122.5583	38	5579
 falcon heights فالكون هايتس	Falcon Heights	فالكون هايتس	US	44.9916	-93.1663	53	5571
 hart bei graz	Hart bei Graz		AT	47.0431	15.5153	85	5570
@@ -3471,7 +3473,7 @@ grymes hill	Grymes Hill		US	40.6187	-74.0935	16	4985
 bukit kayu hitam	Bukit Kayu Hitam		MY	6.5167	100.4189	101	4983
 hongchun	Hongchun		CN	30.8524	109.7121	0	4980
 hilders	Hilders		DE	50.5719	10.0030	41	4973
-al hulwah	Al Hulwah		SA	23.4390	46.7877	31	4973
+hulwah	Al Hulwah		SA	23.4390	46.7877	31	4973
 hotton اوتون	Hotton	اوتون	BE	50.2674	5.4461	131	4969
 gregory hills	Gregory Hills		AU	-34.0267	150.7707	26	4968
 hollywood	Hollywood		US	32.7343	-80.2418	16	4962
@@ -3651,7 +3653,7 @@ houailou	Houailou		NC	-21.2833	165.6167	265	4562
 hummelstown	Hummelstown		US	40.2654	-76.7083	16	4561
 hollandscheveld	Hollandscheveld		NL	52.7058	6.5389	142	4560
 harpstedt	Harpstedt		DE	52.9080	8.5895	41	4558
-al hawamid	Al Hawamid		LY	31.9753	11.1622	109	4558
+hawamid	Al Hawamid		LY	31.9753	11.1622	109	4558
 hidalgo	Hidalgo		MX	24.2481	-99.4378	123	4558
 hebbronville	Hebbronville		US	27.3069	-98.6803	53	4558
 hancock هانكوك	Hancock	هانكوك	US	47.1269	-88.5810	168	4555
@@ -4318,7 +4320,7 @@ hosszuheteny	Hosszuheteny		HU	46.1641	18.3508	83	3299
 hubbard هوبارد اورقن	Hubbard	هوبارد	US	45.1823	-122.8079	38	3299
 hannahs mill	Hannahs Mill		US	32.9329	-84.3494	16	3298
 hollywood park	Hollywood Park		US	29.6005	-98.4872	53	3298
-al hamriyah حمريه	Al Hamriyah	الحمرية	AE	25.4782	55.5338	39	3297
+hamriyah حمريه	Al Hamriyah	الحمرية	AE	25.4782	55.5338	39	3297
 heaton chapel	Heaton Chapel		GB	53.4301	-2.1754	15	3296
 himaya	Himaya		PH	10.4516	122.8325	44	3296
 honcharivske	Honcharivske		UA	51.2989	30.9198	46	3289
@@ -4551,6 +4553,7 @@ hersilia	Hersilia		AR	-30.0038	-61.8387	70	3000
 hoernsheim	Hoernsheim		DE	50.5183	8.6298	41	3000
 hoachanas	Hoachanas		NA	-23.9211	18.0533	210	3000
 hovslaett	Hovslaett		SE	57.7297	14.1195	94	3000
+kafr musa hmidiya ارض خربه كفر موسي	Kafr Musa Al-Hmidiya	أرض خربة كفر موسى	SY	34.5829	36.5339	71	3000
 hornaing	Hornaing		FR	50.3683	3.3371	69	2998
 ivanovice na hane	Ivanovice na Hane		CZ	49.3054	17.0934	118	2996
 helena valley northeast	Helena Valley Northeast		US	46.6988	-111.9521	156	2995
@@ -4566,7 +4569,7 @@ hazeldean	Hazeldean		CA	53.5020	-113.4798	108	2984
 greystone heights	Greystone Heights		CA	52.1187	-106.6117	226	2982
 hudson bend هدسون بيند هودسون بند	Hudson Bend	هدسون بيند	US	30.4171	-97.9292	53	2981
 heirok	Heirok		IN	24.5856	94.0667	6	2974
-souq al had	Souq al Had		MA	33.2923	-5.4908	40	2973
+souq had	Souq al Had		MA	33.2923	-5.4908	40	2973
 hickory withe	Hickory Withe		US	35.2440	-89.5887	53	2973
 hunuku	Hunuku		MX	20.8523	-88.0895	115	2971
 haasrode	Haasrode		BE	50.8317	4.7295	131	2970
@@ -5296,7 +5299,7 @@ hrnciarovce nad parnou	Hrnciarovce nad Parnou		SK	48.3426	17.5677	200	2196
 halytsynove	Halytsynove		UA	46.8004	31.9513	46	2196
 hermigua ارميغوا	Hermigua	إرميغوا	ES	28.1677	-17.1905	211	2195
 nova haleshchyna	Nova Haleshchyna		UA	49.1705	33.7561	46	2195
-dayr al hatab دير حطب	Dayr al Hatab	دير الحطب	PS	32.2173	35.3213	199	2194
+dayr hatab دير حطب	Dayr al Hatab	دير الحطب	PS	32.2173	35.3213	199	2194
 hisar	Hisar		TR	37.6011	41.2282	2	2194
 lawson heights لاوسون	Lawson Heights		US	40.2917	-79.3892	16	2194
 hessigheim	Hessigheim		DE	48.9941	9.1863	41	2193
@@ -5482,6 +5485,7 @@ herlies	Herlies		FR	50.5775	2.8529	69	2052
 huziyivka	Huziyivka		UA	49.1279	38.6052	46	2052
 hoyanger	Hoyanger		NO	61.2235	6.0847	127	2051
 gban houye	Gban Houye		CI	7.3315	-8.3553	25	2048
+rumat hayb رمه هيب	Rumat al-Hayb	رمة الهيب	IL	32.7775	35.3046	135	2047
 hirvensalmi	Hirvensalmi		FI	61.6333	26.8000	165	2046
 yale heights	Yale Heights		US	39.2761	-76.6906	16	2046
 st helens	St Helens		AU	-41.3203	148.2389	228	2045
@@ -6040,7 +6044,7 @@ cumberland head كامبرلاند هيد هد	Cumberland Head	كامبرلان�
 church hill	Church Hill		US	40.6820	-77.5986	16	1627
 hochpoint	Hochpoint		AT	48.1614	14.0384	85	1625
 herrlisheim-pres-colmar	Herrlisheim-pres-Colmar		FR	48.0183	7.3267	69	1624
-baqat al hatab باقه حطب	Baqat al Hatab	باقة الحطب	PS	32.2043	35.1143	199	1624
+baqat hatab باقه حطب	Baqat al Hatab	باقة الحطب	PS	32.2043	35.1143	199	1624
 hamcearca	Hamcearca		RO	45.1167	28.3667	81	1624
 haelleforsnaes	Haelleforsnaes		SE	59.1521	16.4970	94	1624
 vista hermosa	Vista Hermosa		MX	17.7964	-97.7569	8	1623
@@ -6305,7 +6309,7 @@ holoubkov	Holoubkov		CZ	49.7760	13.6925	118	1454
 los santos de la humosa	Los Santos de la Humosa		ES	40.4997	-3.2533	42	1454
 honeyville هونيفيل	Honeyville	هونيفيل	US	41.6385	-112.0794	156	1454
 hanza هنزا هنزاء	Hanza	هنزاء	IR	29.3013	57.1896	24	1452
-madinat al haqq مدينه حق	Madinat al Haqq	مدينة الحق	OM	17.1776	54.3862	152	1451
+madinat haqq مدينه حق	Madinat al Haqq	مدينة الحق	OM	17.1776	54.3862	152	1451
 hong kim	Hong Kim		VN	16.3352	107.2372	4	1451
 hagestein	Hagestein		NL	51.9808	5.1222	142	1450
 hampden sydney هامبدن سيدني	Hampden Sydney	هامبدن سيدني	US	37.2424	-78.4597	16	1450
@@ -6486,7 +6490,7 @@ higueruela	Higueruela		ES	38.9637	-1.4437	42	1351
 hurst	Hurst		GB	51.4579	-0.8520	15	1351
 hasson heights	Hasson Heights		US	41.4490	-79.6770	16	1351
 holetown hwl هول تاون هولتاون	Holetown	هولتاون	BB	13.1867	-59.6381	263	1350
-abu al hasaniya	Abu Al Hasaniya		KW	29.1908	48.1135	169	1350
+abu hasaniya	Abu Al Hasaniya		KW	29.1908	48.1135	169	1350
 gjoa haven	Gjoa Haven		CA	68.6260	-95.8784	373	1349
 hromnice	Hromnice		CZ	49.8491	13.4415	118	1349
 huryivka	Huryivka		UA	47.1247	31.8629	46	1349
@@ -6673,7 +6677,7 @@ cotswold hills	Cotswold Hills		AU	-27.5224	151.8952	50	1274
 hemmatabad همت اباد شهر	Hemmatabad	همت آباد	IR	36.2979	58.4633	24	1274
 hurt	Hurt		US	37.0926	-79.2964	16	1274
 hewlett harbor	Hewlett Harbor		US	40.6362	-73.6815	16	1274
-al hamdi حمدي	Al Hamdi	الحمدي	YE	15.9473	48.7796	77	1273
+hamdi حمدي	Al Hamdi	الحمدي	YE	15.9473	48.7796	77	1273
 country club hills كونتري كلب هيلز	Country Club Hills	كونتري كلب هيلز	US	38.7209	-90.2748	53	1272
 muehlbach am hochkoenig	Muehlbach am Hochkoenig		AT	47.3775	13.1293	85	1271
 hrascica	Hrascica		HR	46.3249	16.2943	163	1270
@@ -6698,7 +6702,7 @@ hodynivka	Hodynivka		UA	48.1833	26.1333	46	1261
 hackberry	Hackberry		US	29.9961	-93.3421	53	1261
 woodland heights	Woodland Heights		US	41.4098	-79.7117	16	1261
 plantation mobile home park	Plantation Mobile Home Park		US	26.7031	-80.1323	16	1260
-al hilah حيله	Al Hilah	الحيلة	PS	31.4745	35.1074	199	1258
+hilah حيله	Al Hilah	الحيلة	PS	31.4745	35.1074	199	1258
 hettinger	Hettinger		US	46.0014	-102.6368	156	1257
 houthem	Houthem		BE	50.7869	2.9638	131	1256
 gabriel hernandez	Gabriel Hernandez (Mancinas)		MX	23.8117	-104.0244	123	1256
@@ -7210,7 +7214,7 @@ heudreville-sur-eure	Heudreville-sur-Eure		FR	49.1409	1.1881	69	1040
 heide	Heide		NL	51.0683	5.8722	142	1040
 hyriavi iskivtsi	Hyriavi Iskivtsi		UA	50.4263	33.3105	46	1040
 regensdorf hofacher-geeren	Regensdorf / Hofacher-Geeren		CH	47.4353	8.4624	205	1038
-al hashimiyah هاشميه	Al Hashimiyah	الهاشمية	PS	32.4639	35.2194	199	1038
+hashimiyah هاشميه	Al Hashimiyah	الهاشمية	PS	32.4639	35.2194	199	1038
 humansville هيومانزفيل	Humansville	هيومانزفيل	US	37.7945	-93.5780	53	1038
 hachmuehlen	Hachmuehlen		DE	52.1639	9.4813	41	1037
 hiersac	Hiersac		FR	45.6685	0.0042	69	1037
@@ -7322,7 +7326,7 @@ hohenschwangau	Hohenschwangau		DE	47.5563	10.7409	41	1000
 herrstein	Herrstein		DE	49.7833	7.3333	41	1000
 hillsborough	Hillsborough		GD	12.4829	-61.4560	341	1000
 villa permata hijau	VILLA PERMATA HIJAU		ID	-6.0423	106.0845	17	1000
-qasr al hallabat	Qasr al Hallabat		JO	32.0955	36.3323	110	1000
+qasr hallabat	Qasr al Hallabat		JO	32.0955	36.3323	110	1000
 kampung bukit hantu	Kampung Bukit Hantu		MY	6.3626	99.7832	101	1000
 hei- en boeicop	Hei- en Boeicop		NL	51.9446	5.0820	142	1000
 hisarkoey	Hisarkoey		TR	37.1501	36.9042	2	1000
@@ -8833,7 +8837,7 @@ hastings هاستنغز	Hastings	هاستنغز	US	29.7180	-81.5081	16	632
 hampton	Hampton		US	39.9295	-77.0583	16	632
 harmannsdorf	Harmannsdorf		AT	48.3972	16.3722	85	631
 habrough	Habrough		GB	53.6080	-0.2665	15	631
-hadb al حدب علقه	Hadb al 'Alqah	حدب العلقة	PS	31.4555	34.9949	199	631
+hadb حدب علقه	Hadb al 'Alqah	حدب العلقة	PS	31.4555	34.9949	199	631
 holden beach	Holden Beach		US	33.9135	-78.3039	16	631
 hengyangcun	Hengyangcun		CN	26.5779	118.9271	0	630
 hachelbich	Hachelbich		DE	51.3438	10.9653	41	630
@@ -11258,11 +11262,11 @@ hnahthial	Hnahthial		IN	22.9100	92.7600	6	0
 haveli	Haveli		IN	18.4297	73.8822	6	0
 harsiddhi ram mission nadiad	Harsiddhi Society, Ram Talavadi, Mission Road, Nadiad		IN	22.7048	72.8429	6	0
 hiran مركز ناحيه خوشان هيران	Hiran	مركز ناحية خوشان	IQ	36.2763	44.4943	23	0
-al haqlaniyah حقلانيه	Al Haqlaniyah	الحقلانية	IQ	34.0860	42.3617	23	0
-al hashimiyah هاشميه	Al Hashimiyah	الهاشمية	IQ	32.3635	44.6601	23	0
-al hamzah حمزه	Al Hamzah	الحمزة	IQ	31.7244	44.9769	23	0
-al hadar حضر	Al Hadar	الحضر	IQ	35.5729	42.7340	23	0
-al hawijah حويجه قضاء	Al Hawijah	الحويجة	IQ	35.3259	43.7727	23	0
+haqlaniyah حقلانيه	Al Haqlaniyah	الحقلانية	IQ	34.0860	42.3617	23	0
+hashimiyah هاشميه	Al Hashimiyah	الهاشمية	IQ	32.3635	44.6601	23	0
+hamzah حمزه	Al Hamzah	الحمزة	IQ	31.7244	44.9769	23	0
+hadar حضر	Al Hadar	الحضر	IQ	35.5729	42.7340	23	0
+hawijah حويجه قضاء	Al Hawijah	الحويجة	IQ	35.3259	43.7727	23	0
 halshaw شو هلشو	Halshaw	هلشو	IQ	36.2068	45.2727	23	0
 nahiyat hiran ناحيه هيران	Nahiyat Hiran	ناحية هيران	IQ	36.2790	44.4881	23	0
 hayraw هيرو	Hayraw	هيرو	IQ	36.1268	45.2828	23	0
@@ -11271,11 +11275,11 @@ le hocq	Le Hocq		JE	49.1682	-2.0618	302	0
 hisban حسبان	Hisban	حسبان	JO	31.7982	35.8099	110	0
 hawsha حوشا	Hawsha	حوشا	JO	32.4514	36.0990	110	0
 manshiyat bani hasan منشيه بني حسن	Manshiyat Bani Hasan	منشية بني حسن	JO	32.3707	36.0793	110	0
-al husayniyah حسينيه	Al Husayniyah	الحسينية	JO	31.0261	35.7229	110	0
-al hisn حصن	Al Hisn	الحصن	JO	32.4845	35.8841	110	0
-al hashimiyah هاشميه	Al Hashimiyah	الهاشمية	JO	32.1290	36.1213	110	0
-al hasa حسا	Al Hasa	الحسا	JO	30.8213	35.9750	110	0
-al husayniyah حسينيه	Al Husayniyah	الحسينية	JO	30.5954	35.7970	110	0
+husayniyah حسينيه	Al Husayniyah	الحسينية	JO	31.0261	35.7229	110	0
+hisn حصن	Al Hisn	الحصن	JO	32.4845	35.8841	110	0
+hashimiyah هاشميه	Al Hashimiyah	الهاشمية	JO	32.1290	36.1213	110	0
+hasa حسا	Al Hasa	الحسا	JO	30.8213	35.9750	110	0
+husayniyah حسينيه	Al Husayniyah	الحسينية	JO	30.5954	35.7970	110	0
 hioki هيوكي	Hioki	هيوكي	JP	31.5833	130.3500	12	0
 higashiomi	Higashiomi		JP	35.1039	136.2627	12	0
 higashiyamato	Higashiyamato		JP	35.7505	139.4296	12	0
@@ -11432,27 +11436,27 @@ hijin حجن	Hijin	حجن	SA	17.4050	42.9865	31	0
 ayn halaqim عين حلاقيم	Ayn Halaqim	عين حلاقيم	SY	34.9400	36.3221	71	0
 muh hasan موح حسن موحسن	Muh Hasan	موح حسن	SY	35.2335	40.3166	71	0
 tall hamis تل حميس	Tall Hamis	تل حميس	SY	36.7568	41.3994	71	0
-shaykh al hadid شيخ حديد	Shaykh al Hadid	شيخ الحديد	SY	36.5007	36.5994	71	0
-rasm al harmal رسم حرمل امام	Rasm al Harmal	رسم الحرمل	SY	36.2449	37.7161	71	0
-mashta al hulw مشتي حلو	Mashta al Hulw	مشتى الحلو	SY	34.8746	36.2510	71	0
+shaykh hadid شيخ حديد	Shaykh al Hadid	شيخ الحديد	SY	36.5007	36.5994	71	0
+rasm harmal رسم حرمل امام	Rasm al Harmal	رسم الحرمل	SY	36.2449	37.7161	71	0
+mashta hulw مشتي حلو	Mashta al Hulw	مشتى الحلو	SY	34.8746	36.2510	71	0
 hish حيش	Hish	حيش	SY	35.5479	36.6436	71	0
 himmin حمين	Himmin	حمين	SY	34.9004	36.0401	71	0
-harran al حران عواميد	Harran al `Awamid	حرّان العواميد	SY	33.4489	36.5600	71	0
+harran حران عواميد	Harran al `Awamid	حرّان العواميد	SY	33.4489	36.5600	71	0
 huraytan حريتان	Huraytan	حريتان	SY	36.2886	37.0853	71	0
 harim حارم	Harim	حارم	SY	36.2118	36.5208	71	0
-harf al musaytirah حرف مسيتره	Harf al Musaytirah	حرف المسيترة	SY	35.3881	36.1344	71	0
+harf musaytirah حرف مسيتره	Harf al Musaytirah	حرف المسيترة	SY	35.3881	36.1344	71	0
 harbinafsah حربنفسه	Harbinafsah	حربنفسه	SY	34.9374	36.6224	71	0
 hammam wasil حمام واصل	Hammam Wasil	حمام واصل	SY	35.0744	36.0868	71	0
 hadidah حديده	Hadidah	حديدة	SY	34.6734	36.3973	71	0
-al hadir حاضر هادر	Al Hadir	الهادر	SY	35.9902	37.0509	71	0
-al hulw wardiyah بئر حلو ورديه بير	Bi'r al Hulw al Wardiyah	بئر الحلو الوردية	SY	36.6969	41.0353	71	0
-al hinadi هنادي	Al Hinadi	الهنادي	SY	35.5132	35.8744	71	0
-al hawl حول	Al Hawl	الحول	SY	36.3904	41.1498	71	0
-al hawash حواش	Al Hawash	الحواش	SY	34.7600	36.3213	71	0
-al hamidiyah حميديه	Al Hamidiyah	الحميدية	SY	34.7146	35.9516	71	0
-al hajib حاجب	Al Hajib	الحاجب	SY	35.8641	37.3968	71	0
-al haffah حفه	Al Haffah	الحفة	SY	35.5982	36.0301	71	0
-al hajar aswad حجر اسود	Al Hajar al Aswad	الحجر الأسود	SY	33.4576	36.3042	71	0
+hadir حاضر هادر	Al Hadir	الهادر	SY	35.9902	37.0509	71	0
+hulw wardiyah بئر حلو ورديه بير	Bi'r al Hulw al Wardiyah	بئر الحلو الوردية	SY	36.6969	41.0353	71	0
+hinadi هنادي	Al Hinadi	الهنادي	SY	35.5132	35.8744	71	0
+hawl حول	Al Hawl	الحول	SY	36.3904	41.1498	71	0
+hawash حواش	Al Hawash	الحواش	SY	34.7600	36.3213	71	0
+hamidiyah حميديه	Al Hamidiyah	الحميدية	SY	34.7146	35.9516	71	0
+hajib حاجب	Al Hajib	الحاجب	SY	35.8641	37.3968	71	0
+haffah حفه	Al Haffah	الحفة	SY	35.5982	36.0301	71	0
+hajar aswad حجر اسود	Al Hajar al Aswad	الحجر الأسود	SY	33.4576	36.3042	71	0
 ban huai i huak	Ban Huai I Huak		TH	18.0786	98.0350	18	0
 wiang haeng	Wiang Haeng		TH	19.5570	98.6425	18	0
 hot	Hot		TH	18.1932	98.6104	18	0
@@ -11593,32 +11597,32 @@ haswayn حصوين	Haswayn	حصوين	YE	15.5905	52.1008	77	0
 harib حريب	Harib	حريب	YE	14.9316	45.5036	77	0
 harad حرض	Harad	حرض	YE	16.4096	43.0588	77	0
 hammam حمام علي	Hammam `Ali	حمام علي	YE	14.6637	44.1476	77	0
-habil al jabr حبيل جبر	Habil al Jabr	حبيل الجبر	YE	13.6042	44.9858	77	0
-al habilayn حبيلين	Al Habilayn	الحبيلين	YE	13.5200	44.8508	77	0
+habil jabr حبيل جبر	Habil al Jabr	حبيل الجبر	YE	13.6042	44.9858	77	0
+habilayn حبيلين	Al Habilayn	الحبيلين	YE	13.5200	44.8508	77	0
 habban حبان	Habban	حبان	YE	14.3541	47.0765	77	0
 hababah حبابه	Hababah	حبابة	YE	15.5442	43.8756	77	0
 bani hujjaj	Bani Hujjaj		YE	15.4168	43.3193	77	0
-al hajab حجب عين	Al Hajab	عين	YE	14.8519	45.5290	77	0
-al husayn حصين	Al Husayn	الحصين	YE	13.7920	44.7689	77	0
+hajab حجب عين	Al Hajab	عين	YE	14.8519	45.5290	77	0
+husayn حصين	Al Husayn	الحصين	YE	13.7920	44.7689	77	0
 huraydah حريضه	Huraydah	حريضة	YE	15.5986	48.1828	77	0
-al harf حرف	Al Harf	الحرف	YE	16.3639	44.0942	77	0
-hajar al حجر مشائخ	Hajar al Masha'ikh	حجر المشائخ	YE	16.1395	47.8323	77	0
-al hadiyah حديه	Al Hadiyah	الحدية	YE	14.5264	43.5705	77	0
-al hayfah حيفه	Al Hayfah	الحيفة	YE	15.7349	44.2379	77	0
-al hashwah حشوه	Al Hashwah	الحشوة	YE	16.9064	44.2762	77	0
-al humaydat حميدات	Al Humaydat	الحميدات	YE	16.4844	44.4293	77	0
+harf حرف	Al Harf	الحرف	YE	16.3639	44.0942	77	0
+hajar حجر مشائخ	Hajar al Masha'ikh	حجر المشائخ	YE	16.1395	47.8323	77	0
+hadiyah حديه	Al Hadiyah	الحدية	YE	14.5264	43.5705	77	0
+hayfah حيفه	Al Hayfah	الحيفة	YE	15.7349	44.2379	77	0
+hashwah حشوه	Al Hashwah	الحشوة	YE	16.9064	44.2762	77	0
+humaydat حميدات	Al Humaydat	الحميدات	YE	16.4844	44.4293	77	0
 hisn bani حصن بني سعد	Hisn Bani Sa`d	حصن بني سعد	YE	16.2729	44.4773	77	0
 habur حبور	Habur	حبور	YE	16.0510	43.7070	77	0
 hammam damt حمام دمت	Hammam Damt	حمام دمت	YE	14.0903	44.6701	77	0
 haydan حيدان	Haydan	حيدان	YE	16.7790	43.4337	77	0
-al harjah حرجه	Al Harjah	الحرجة	YE	15.4887	44.6657	77	0
-al hijrah هجره	Al Hijrah	الهجرة	YE	17.2979	43.3872	77	0
-hazm al	Hazm al `Udayn		YE	14.0274	44.0053	77	0
+harjah حرجه	Al Harjah	الحرجة	YE	15.4887	44.6657	77	0
+hijrah هجره	Al Hijrah	الهجرة	YE	17.2979	43.3872	77	0
+hazm	Hazm al `Udayn		YE	14.0274	44.0053	77	0
 hawrah حوره	Hawrah	حورة	YE	13.3575	44.1458	77	0
 hat بئر حات	Bi'r Hat	بئر حات	YE	17.3220	52.0957	77	0
 hadadah حداده	Hadadah	حدادة	YE	13.1753	44.2746	77	0
-al hazm حزم	Al Hazm	الحزم	YE	14.6892	45.6096	77	0
+hazm حزم	Al Hazm	الحزم	YE	14.6892	45.6096	77	0
 habil ar raydah حبيل ريده	Habil ar Raydah	حبيل الريدة	YE	13.6444	44.8510	77	0
-al husun حصون مركز ال جلال	Al Husun	الحصون	YE	15.4739	45.3669	77	0
+husun حصون مركز ال جلال	Al Husun	الحصون	YE	15.4739	45.3669	77	0
 hopetown	Hopetown		ZA	-29.6246	24.0852	14	0
 hartswater	Hartswater		ZA	-27.7496	24.7971	14	0
