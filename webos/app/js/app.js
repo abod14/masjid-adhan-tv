@@ -117,6 +117,13 @@
   var fmtCache = {};
   function tzOffset(ms) {
     var tz = cfg.c_tz;
+    // جدول التوقيت داخل التطبيق أولًا: بيانات المتصفح في التلفزيونات القديمة قديمة (المغرب، الأردن، مصر…)
+    var tt = tz && typeof TZT !== 'undefined' ? TZT[tz] : null;
+    if (tt && ms >= tt[0] * 1000 && ms < 2145916800000) {
+      var sec = Math.floor(ms / 1000), lo = 0, hi = tt.length / 2 - 1;
+      while (lo < hi) { var mid = (lo + hi + 1) >> 1; if (tt[mid * 2] <= sec) lo = mid; else hi = mid - 1; }
+      return tt[lo * 2 + 1] * 60000;
+    }
     if (tz) {
       try {
         var f = fmtCache[tz];
